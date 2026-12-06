@@ -1,11 +1,16 @@
 [
 {"d":"2026-12-04","h":"2026-12-07","t":"Recuento oficial de votos","txt":"Las juntas electorales hacen el escrutinio, que suma el voto desde el extranjero."},
-{"d":"2026-12-05","t":"Comité Federal del PSOE","txt":"Nombra la gestora que dirigirá el partido hasta que elija nuevo líder."},
-{"d":"2026-12-08","t":"Diputados y senadores, oficiales","txt":"Se proclama quién ha sido elegido."},
+{"d":"2026-12-08","t":"Diputados y senadores, oficiales","txt":"Está previsto que las juntas electorales proclamen a los diputados y senadores elegidos. Después hay tres días para recurrir ante el Tribunal Supremo."},
+{"d":"2026-12-11","h":"2026-12-12","t":"Puertas abiertas en el Congreso","txt":"Jornadas para visitar el edificio del Congreso."},
+{"d":"2026-12-15","h":"2026-12-16","t":"Presupuestos de Castilla y León","txt":"Debate y votación final previstos en las Cortes de Castilla y León."},
+{"d":"2026-12-16","t":"Presupuestos de Asturias: totalidad","txt":"Debate de las enmiendas a la totalidad en la Junta General."},
 {"d":"2026-12-17","t":"Presupuestos de Navarra","txt":"Votación final prevista en el Parlamento de Navarra."},
+{"d":"2026-12-17","h":"2026-12-18","t":"Presupuestos de Madrid","txt":"Aprobación definitiva prevista en la Asamblea de Madrid."},
 {"d":"2026-12-21","t":"Presupuestos vascos","txt":"Votación final prevista en el Parlamento Vasco."},
+{"d":"2026-12-22","t":"Últimos decretos del Gobierno","txt":"La Diputación Permanente prevé votar los decretos de permisos por nacimiento y fallecimiento, impuesto a la banca, créditos al consumo y abonos de transporte."},
 {"d":"2026-12-23","t":"Primer día del nuevo Congreso y Senado","txt":"A las 10.00. Cada cámara elige su Mesa."},
 {"d":"2026-12-23","t":"Presupuestos de Extremadura","txt":"Aprobación final prevista en la Asamblea de Extremadura."},
+{"d":"2026-12-28","t":"Presupuestos de Asturias","txt":"Votación final prevista en la Junta General."},
 {"d":"2027-01-01","t":"Presupuestos prorrogados","txt":"El Estado empieza el año con los presupuestos de 2023."},
 {"d":"2027-01-15","aprox":true,"t":"Consultas del Rey e investidura","txt":"Sin fecha todavía. El Rey habla con los partidos y propone un candidato, y el Congreso vota."},
 {"d":"2027-05-23","t":"Elecciones municipales y autonómicas","txt":"Se eligen todos los ayuntamientos y los parlamentos de varias comunidades."}

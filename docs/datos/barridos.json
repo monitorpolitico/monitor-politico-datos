@@ -1,5 +1,138 @@
 [
  {
+  "fecha": "2026-12-06",
+  "titular": "La Constitución cumple 48 años con el primer acto que reúne a Sánchez y Feijóo tras las elecciones. Esta semana acaba el recuento oficial y se proclama a los diputados elegidos.",
+  "resumen": [
+   "La Constitución cumple hoy 48 años. El Congreso lo celebra con Pedro Sánchez, en funciones, y Alberto Núñez Feijóo en el mismo acto por primera vez desde las elecciones. Vox vuelve a asistir.",
+   "El recuento oficial, que suma el voto desde el extranjero, pasa un escaño de A Coruña del BNG al PSOE, según la prensa. PP y Vox siguen sumando 184 de los 350 diputados.",
+   "El PSOE aprobó el sábado por unanimidad su gestora, presidida por Francina Armengol.",
+   "Esta semana: el lunes acaba el recuento y el martes, festivo, está prevista la proclamación de diputados y senadores. El nuevo Congreso y el nuevo Senado empiezan el 23 de diciembre.",
+   "El 22 de diciembre se prevé votar los últimos cuatro decretos del Gobierno, entre ellos los descuentos del abono de transporte en 2027 y los nuevos permisos por nacimiento y por fallecimiento."
+  ],
+  "secciones": [
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "La Constitución cumple hoy 48 años. El Congreso lo celebra con el izado de la bandera a las 10.30 y una recepción a las 12.00. Es el primer acto que reúne a Pedro Sánchez, presidente del Gobierno en funciones, y a Alberto Núñez Feijóo desde las elecciones. Francina Armengol interviene por última vez como presidenta del Congreso: el 23 de diciembre la Cámara elegirá a quien la sustituya.",
+      "claro": "Vox vuelve a este acto, al que no acudía desde 2022. Según EFE, Santiago Abascal no asiste y el partido envía a dos diputados. ERC, Junts, EH Bildu, PNV y BNG no van.",
+      "src": "EFE (Infobae) y Europa Press (PressDigital)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/06/los-actos-de-la-constitucion-reunen-por-primera-vez-a-los-lideres-politicos-tras-el-29n/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El recuento oficial de las elecciones del 29 de noviembre, que suma el voto de quienes viven en el extranjero (voto CERA), cambia por ahora un escaño: en A Coruña, el último diputado pasa del BNG al PSOE. Así, el PSOE tendría 117 diputados y el BNG, 2. En Asturias, el PSOE conserva el escaño que disputaba con Frente Amplio por 122 votos.",
+      "claro": "PP (132) y Vox (52) siguen sumando 184 de los 350 diputados, más de la mitad. El recuento acaba el lunes 7 y todavía caben reclamaciones: Frente Amplio ha pedido revisar actas en Asturias y el PSOE, unos 350 sobres del extranjero que cree que eran de A Coruña.",
+      "src": "Diario de Pontevedra, EFE (Infobae) y El Constitucional",
+      "url": "https://www.diariodepontevedra.es/elecciones-generales-29n/directo-recuento-voto-exterior-elecciones-generales-29n/202612041921241480143.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "galicia",
+       "asturias"
+      ]
+     },
+     {
+      "txt": "El calendario de esta semana: el lunes 7 acaban los recuentos en las juntas electorales y se abre un plazo corto para reclamar. Está previsto que el martes 8 se proclame a los diputados y senadores elegidos. Después hay tres días para recurrir ante el Tribunal Supremo.",
+      "claro": "Proclamar es hacer oficial quién ha ganado cada escaño. El nuevo Congreso y el nuevo Senado se reúnen por primera vez el miércoles 23 de diciembre a las 10.00 para elegir a sus presidentes. Después, el Rey hablará con los partidos para proponer un candidato a la investidura, previsiblemente en enero.",
+      "src": "Telecinco y Libertad Digital",
+      "url": "https://www.telecinco.es/noticias/espana/20261130/plazos-fechas-investidura-formacion-cortes-gobierno-elecciones-generales-2026-29n_18_020849169.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "La Diputación Permanente, que hace las veces del Congreso mientras está disuelto, prevé votar el 22 de diciembre los cuatro últimos decretos-ley del Gobierno: los nuevos permisos por nacimiento y por fallecimiento, la prórroga del impuesto a la banca en 2027, las nuevas normas de los créditos al consumo y los descuentos en los abonos de transporte en 2027.",
+      "claro": "Los decretos-ley se aplican desde que se publican, pero tienen que ser convalidados en 30 días hábiles; si se rechazan, dejan de aplicarse. El de permisos amplía el de nacimiento a 20 semanas por progenitor y el de fallecimiento del cónyuge, padres o hijos a 10 días.",
+      "src": "Demócrata y BOE (Reales Decretos-ley 42 a 45/2026)",
+      "url": "https://www.democrata.es/politica/congreso-votacion-decretos-gobierno-22-diciembre-diputacion-permanente/",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo",
+       "transporte",
+       "impuestos"
+      ]
+     },
+     {
+      "txt": "El Comité Federal del PSOE aprobó el sábado por unanimidad la gestora de 22 personas que dirigirá el partido tras la salida de Pedro Sánchez de la Secretaría General. La preside Francina Armengol y la coordina Rebeca Torró.",
+      "claro": "El congreso que elegirá al nuevo líder sigue sin fecha: unas federaciones quieren hacerlo después de las elecciones autonómicas y municipales de mayo de 2027, y otras, antes. Según Fuentes Informadas, la gestora se reúne por primera vez el miércoles 9.",
+      "src": "EFE (Infobae) y Fuentes Informadas",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/05/el-comite-federal-del-psoe-aprueba-por-unanimidad-la-gestora-del-partido/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "País Vasco: el Parlamento Vasco rechazó el viernes las enmiendas a la totalidad de PP, Sumar y Vox a los presupuestos de 2027, de 17.629 millones. El proyecto sigue adelante y la votación final está prevista el 21 de diciembre.",
+      "claro": "Rechazar las enmiendas a la totalidad significa que el parlamento no devuelve el proyecto al Gobierno vasco y sigue debatiéndolo, ahora con cambios más pequeños.",
+      "src": "Demócrata",
+      "url": "https://www.democrata.es/euskadi/ampliacion-el-parlamento-vasco-tumba-las-enmiendas-de-pp-sumar-y-vox-a-las-cuentas-de-2027/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
+     },
+     {
+      "txt": "Las próximas votaciones de presupuestos autonómicos de 2027: Castilla y León prevé debatirlos y votarlos el 15 y 16 de diciembre; Asturias, debatir las enmiendas a la totalidad el 16 y aprobarlos el 28; Navarra, votarlos el 17; y Madrid, aprobar los suyos, de 32.911 millones, el 17 y 18 de diciembre.",
+      "claro": "Si una comunidad no aprueba sus presupuestos antes del 1 de enero, se prorrogan los del año anterior. El Estado empezará 2027 con los de 2023 prorrogados, porque no llegó a presentar el proyecto de 2027.",
+      "src": "Demócrata y Diario de Castilla y León",
+      "url": "https://www.democrata.es/comunidad-de-madrid/la-asamblea-afronta-las-enmiendas-a-la-totalidad-de-los-presupuestos-en-un-pleno-sin-control-a-ayuso/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "castillayleon",
+       "asturias",
+       "navarra",
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "El Mundo publica que Vox votará a favor de la investidura de Feijóo aunque no haya acuerdo de Gobierno con el PP, y Qué! dice lo mismo citando a fuentes de la dirección de Vox. Vox no lo ha confirmado en público: el 30 de noviembre, Abascal no quiso decir si entrará en el Gobierno ni cómo será la investidura.",
+      "claro": "Sin confirmación oficial, no lo damos por hecho. Lo que sí han dicho los dos partidos es que negocian con equipos reducidos y que quieren un acuerdo en diciembre. La investidura no tiene fecha.",
+      "src": "El Mundo (vía Europa Press), Qué! y Europa Press (Canal Extremadura)",
+      "url": "https://www.que.es/2026/12/06/pacto-pp-vox-investidura-feijoo",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El Debate publica que el PP ofrece a Vox cuatro ministerios (Cultura, Agricultura, Familia y Defensa) y una vicepresidencia para Santiago Abascal. Ni el PP ni Vox lo han confirmado.",
+      "claro": "El periódico no cita fuentes con nombre. Vox todavía no ha dicho si quiere entrar en el Gobierno.",
+      "src": "El Debate",
+      "url": "https://www.eldebate.com/espana/20261205/pp-ofrece-vox-cuatro-ministerios-abascal-ocuparia-vicepresidencia-nuevo-gobierno_488668.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-05",
   "titular": "El PSOE nombra hoy la dirección provisional que sustituye a Pedro Sánchez, y Ione Belarra deja el liderazgo de Podemos.",
   "resumen": [
