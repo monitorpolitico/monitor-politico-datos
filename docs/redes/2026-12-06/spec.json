@@ -1,0 +1,79 @@
+{
+ "fecha": "Domingo, 6 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Qué pasa en política este puente? Acaba el recuento de votos",
+  "sub": "Lo que se decide esta semana en política, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "lupa",
+   "etq": "Lunes 7",
+   "titular": "Acaba el recuento oficial de votos",
+   "txt": "Se suma el voto de quienes viven fuera de España. Por ahora mueve un escaño: en A Coruña pasa del BNG al PSOE.",
+   "claro": "PP y Vox siguen sumando 184 de los 350 diputados, más de la mitad.",
+   "fuente": "Diario de Pontevedra y EFE"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Martes 8, festivo",
+   "titular": "Se hace oficial quién es diputado",
+   "txt": "Está previsto que las juntas electorales proclamen a los diputados y senadores elegidos. Luego hay tres días para recurrir.",
+   "claro": "El nuevo Congreso y el nuevo Senado empiezan a funcionar el 23 de diciembre.",
+   "fuente": "Telecinco"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Miércoles 9",
+   "titular": "La dirección provisional del PSOE se reúne",
+   "txt": "La gestora que preside Francina Armengol, aprobada el sábado por unanimidad, tiene su primera reunión.",
+   "claro": "Llevará el partido hasta elegir a quien sustituya a Pedro Sánchez como líder. Aún sin fecha.",
+   "fuente": "EFE y Fuentes Informadas"
+  },
+  {
+   "icono": "transporte",
+   "etq": "22 de diciembre",
+   "titular": "Se vota el descuento del abono en 2027",
+   "txt": "La Diputación Permanente prevé votar los últimos decretos del Gobierno: abonos de transporte, permisos por nacimiento y por fallecimiento, y más.",
+   "claro": "Ya se aplican. Si no se aprueban en esa votación, dejan de aplicarse.",
+   "fuente": "Demócrata y BOE"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "Sin fecha cerrada",
+   "titular": "PP y Vox siguen negociando un Gobierno",
+   "txt": "Quieren cerrar un acuerdo en diciembre. La investidura no tiene fecha: antes, el Rey tiene que hablar con los partidos.",
+   "claro": "Vox no ha dicho en público si entrará en el Gobierno.",
+   "fuente": "EFE, Qué! y Europa Press"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "recuento de votos elecciones",
+  "gancho": "¿Quién es diputado de verdad? Esta semana acaba el recuento de votos",
+  "sub": "Lo que pasa en política este puente, con fuentes.",
+  "claves": [1, 2],
+  "compartir": "Mándaselo a quien no sabe qué pasa tras las elecciones"
+ },
+ "instagram": {
+  "texto": "Recuento de votos, diputados electos y nuevo Gobierno: esto es lo que pasa en política este puente. El lunes acaba el recuento oficial de las elecciones, que suma el voto desde el extranjero; por ahora mueve un escaño en A Coruña, del BNG al PSOE. El martes está previsto que se haga oficial quién es diputado y senador.\n\nEl miércoles se reúne por primera vez la gestora del PSOE, presidida por Francina Armengol. Y el 22 de diciembre se prevé votar los últimos decretos del Gobierno, entre ellos el descuento del abono de transporte en 2027 y los nuevos permisos por nacimiento y fallecimiento. PP y Vox siguen negociando; la investidura aún no tiene fecha.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#elecciones #recuento #abonotransporte #política #España",
+  "alt": [
+   "Portada: ¿Qué pasa en política este puente? Acaba el recuento de votos. Lo que se decide esta semana en política, explicado en un minuto. Domingo, 6 de diciembre.",
+   "Lunes 7: acaba el recuento oficial de votos, que suma el voto de quienes viven fuera de España. Por ahora mueve un escaño en A Coruña, del BNG al PSOE. PP y Vox siguen sumando 184 de los 350 diputados.",
+   "Martes 8, festivo: está previsto que las juntas electorales proclamen a los diputados y senadores elegidos. Luego hay tres días para recurrir. El nuevo Congreso y el nuevo Senado empiezan el 23 de diciembre.",
+   "Miércoles 9: la gestora del PSOE, presidida por Francina Armengol y aprobada el sábado por unanimidad, se reúne por primera vez. Llevará el partido hasta elegir nuevo líder.",
+   "22 de diciembre: la Diputación Permanente prevé votar los últimos decretos del Gobierno, entre ellos el descuento del abono de transporte en 2027 y los permisos por nacimiento y por fallecimiento. Ya se aplican; si no se aprueban, dejan de aplicarse.",
+   "Sin fecha cerrada: PP y Vox siguen negociando un Gobierno y quieren un acuerdo en diciembre. La investidura no tiene fecha. Vox no ha dicho en público si entrará en el Gobierno.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Recuento de votos elecciones: esta semana se sabe quién es diputado",
+  "texto": "Recuento de votos elecciones: el lunes acaba el recuento oficial, que suma el voto del extranjero y por ahora pasa un escaño de A Coruña del BNG al PSOE. El martes se prevé proclamar a los diputados elegidos. Fuentes en la web (enlace en la biografía). #elecciones #recuento #diputados #Congreso"
+ }
+}

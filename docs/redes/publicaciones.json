@@ -4,5 +4,6 @@
 {"fecha":"2026-12-03","tipo":"diario","variante":"claro"},
 {"fecha":"2026-12-04","tipo":"diario","variante":"color"},
 {"fecha":"2026-12-05","tipo":"semana","variante":"oscuro"},
-{"fecha":"2026-12-05","tipo":"express","variante":"claro","tema":"aborto en Extremadura"}
+{"fecha":"2026-12-05","tipo":"express","variante":"claro","tema":"aborto en Extremadura"},
+{"fecha":"2026-12-06","tipo":"diario","variante":"color"}
 ]
