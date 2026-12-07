@@ -2,8 +2,8 @@
  "voz": "Max - Elegant Narration",
  "modelo": "eleven_v4",
  "estado": "ok",
- "duracion_s": 25.3,
- "caracteres": 249,
+ "duracion_s": 23.8,
+ "caracteres": 59,
  "piezas": [
   {
    "tipo": "portada",
@@ -14,10 +14,10 @@
   },
   {
    "tipo": "clave",
-   "texto": "Si naciste en 1998, lo que entonces costaba 100 euros, en 2025 ya costaba 188.",
-   "archivo": "voz/escena-02-846f30065757.mp3",
-   "audio_s": 7.85,
-   "pantalla_s": 8.77
+   "texto": "Si naciste en 1998, 100 euros de entonces eran 188 en 2025.",
+   "archivo": "voz/escena-02-936b917d897d.mp3",
+   "audio_s": 6.4,
+   "pantalla_s": 7.3
   },
   {
    "tipo": "clave",
