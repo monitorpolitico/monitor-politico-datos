@@ -1,0 +1,65 @@
+{
+ "fecha": "Datos de 2025",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Cuánto cuestan hoy 100 € de cuando naciste?",
+  "sub": "Busca tu año: lo que ha subido la vida, con datos oficiales."
+ },
+ "claves": [
+  {
+   "icono": "dinero",
+   "etq": "Nacidos en 1998",
+   "titular": "Si naciste en 1998: 100 € de entonces, 188 € en 2025",
+   "txt": "Lo que en 1998 costaba 100 € costaba de media 188 € en 2025. Los precios han subido un 88 % desde ese año.",
+   "fuente": "Eurostat, IPC armonizado (media anual)"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Nacidos en 2002",
+   "titular": "Si naciste en 2002: 100 € de entonces, 167 € en 2025",
+   "txt": "Lo que en 2002 costaba 100 € costaba de media 167 € en 2025. Los precios han subido un 67 % desde ese año.",
+   "fuente": "Eurostat, IPC armonizado (media anual)"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Nacidos en 2006",
+   "titular": "Si naciste en 2006: 100 € de entonces, 147 € en 2025",
+   "txt": "Lo que en 2006 costaba 100 € costaba de media 147 € en 2025. Los precios han subido un 47 % desde ese año.",
+   "fuente": "Eurostat, IPC armonizado (media anual)"
+  }
+ ],
+ "cierre": {
+  "titular": "Busca tu año en la web",
+  "txt": "Precios, alquiler y sueldos desde 1996, con sus fuentes. Síguenos para entender lo que te afecta.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo prepara una inteligencia artificial a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "cuánto ha subido la vida",
+  "claves": "todas",
+  "breve": true,
+  "sub": "Busca tu año. Datos oficiales de precios.",
+  "compartir": "Mándaselo a alguien de tu quinta",
+  "narracion": [
+   "¿Cuánto cuestan hoy cien euros de cuando naciste?",
+   "Si naciste en 1998, lo que entonces costaba 100 euros, en 2025 ya costaba 188.",
+   "Si naciste en 2002: 167 euros.",
+   "Y si naciste en 2006: 147.",
+   "¿Y el tuyo? Búscalo en la web. Y mándaselo a alguien de tu quinta."
+  ]
+ },
+ "instagram": {
+  "alt": [
+   "Portada: ¿Cuánto cuestan hoy 100 € de cuando naciste?",
+   "Si naciste en 1998, 100 € de entonces son 188 € en 2025.",
+   "Si naciste en 2002, 100 € de entonces son 167 € en 2025.",
+   "Si naciste en 2006, 100 € de entonces son 147 € en 2025.",
+   "Cierre: busca tu año en la web, enlace en la biografía."
+  ],
+  "texto": "Cuánto ha subido la vida desde que naciste: lo que costaba 100 € en 1998 costaba 188 € en 2025; en 2002, 167 €; en 2006, 147 €.\n\nSon medias anuales del IPC armonizado de Eurostat. ¿De qué año eres tú?\n\nFuentes y más detalle en la web (enlace en la biografía).\n\n#inflación #precios #IPC #dinero"
+ },
+ "tiktok": {
+  "titulo": "Cuánto ha subido la vida desde que naciste: 100 € de tu año, en 2025",
+  "texto": "Cuánto ha subido la vida desde que naciste: lo que costaba 100 € en 1998 costaba 188 € en 2025; en 2002, 167 €, y en 2006, 147 €. Datos de Eurostat. ¿De qué año eres tú? #inflación #precios #IPC #dinero"
+ }
+}
