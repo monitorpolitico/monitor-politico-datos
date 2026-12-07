@@ -50,6 +50,8 @@ def valida_video(d):
         err.append("tiktok.texto: la frase de video.busqueda tiene que estar al principio (en los primeros 150 caracteres)")
     if "hecho con ia" in plano(texto):
         err.append("tiktok.texto: sin “Hecho con IA” (TikTok ya pone su etiqueta de contenido con IA)")
+    if "maximo" in v and not (isinstance(v["maximo"], (int, float)) and 15 <= v["maximo"] <= 60):
+        err.append("video.maximo: un número de segundos entre 15 y 60")
     if "voz" in v and not isinstance(v["voz"], bool):
         err.append("video.voz: true o false")
     nar = v.get("narracion")
@@ -77,9 +79,9 @@ def avisos(d, nombre):
     av = [f"vídeo de {dur} s con {salen} clave(s)" + (f" (estimado con la voz de {video.VOZ.get('nombre_voz', 'ElevenLabs')}; "
                                                        "la duración real la da el audio)" if video.con_voz(d) else "")]
     if salen < pedidas:
-        av.append(f"aviso: el vídeo pasaba de {video.MAXIMO:.0f} s; se quedan {salen} de las {pedidas} claves pedidas")
-    elif dur > video.OBJETIVO:
-        av.append("aviso: mejor entre 15 y 25 s; quita una clave o usa “breve”")
+        av.append(f"aviso: el vídeo pasaba de {video.maximo(d):.0f} s; se quedan {salen} de las {pedidas} claves pedidas")
+    elif dur > video.objetivo(d):
+        av.append(f"aviso: mejor entre 15 y {video.objetivo(d):.0f} s; quita una clave o usa “breve”")
     texto = d["tiktok"].get("texto", "")
     n = len(re.findall(r"#\w+", texto))
     if n < 3:

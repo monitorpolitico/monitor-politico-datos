@@ -1,0 +1,72 @@
+{
+ "fecha": "Votación del 16 de septiembre de 2026",
+ "variante": "claro",
+ "portada": {
+  "titular": "Feijóo prometió regular los lobbies. ¿Qué votó el PP?",
+  "sub": "Lo que se votó, la razón del no y lo que promete ahora.",
+  "grafico": {
+   "tipo": "retrato",
+   "id": "feijoo"
+  }
+ },
+ "claves": [
+  {
+   "icono": "documento",
+   "etq": "Lo que se votaba",
+   "titular": "Un registro obligatorio de lobbies",
+   "txt": "Los grupos de presión tendrían que registrarse, se sabría quién influye en cada norma (la “huella normativa”) y habría sanciones.",
+   "fuente": "BOE, Real Decreto-ley 21/2026; Público"
+  },
+  {
+   "icono": "congreso",
+   "etq": "16 de septiembre de 2026",
+   "titular": "PP, Vox, Junts y UPN lo tumbaron: 179 votos a 155",
+   "txt": "Era un decreto del Gobierno y necesitaba el sí del Congreso. Hubo además 12 abstenciones.",
+   "claro_t": "Su razón",
+   "claro": "El PP dijo estar a favor de regularlos, pero no con un decreto repentino que trataba como lobbies a sindicatos y patronal.",
+   "fuente": "Congreso, datos abiertos; Europa Press"
+  },
+  {
+   "icono": "balance",
+   "etq": "Antes y después",
+   "titular": "Dos meses antes, Feijóo prometió regularlos",
+   "txt": "Iba en su Plan de Limpieza Institucional del 17 de julio. Y su programa del 29N promete un registro público y obligatorio de lobbies.",
+   "fuente": "Moncloa.com; programa del PP, punto 90"
+  }
+ ],
+ "cierre": {
+  "titular": "Todas las votaciones, en la web",
+  "txt": "Busca cualquier votación de la legislatura y mira qué votó cada partido, con su fuente.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo prepara una inteligencia artificial a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "ley de lobbies",
+  "claves": "todas",
+  "maximo": 45,
+  "completo": true,
+  "sub": "Lo que se votó, la razón del no y lo que promete ahora.",
+  "compartir": "Mándaselo a quien le importa la transparencia",
+  "narracion": [
+   "Feijóo prometió regular los lobbies. ¿Qué votó el PP?",
+   "Un registro obligatorio de lobbies, con sanciones, para saber quién influye en cada norma.",
+   "PP, Vox, Junts y UPN lo tumbaron: 179 votos a 155. El PP dijo estar a favor de regularlos, pero no con un decreto repentino que trataba como lobbies a sindicatos y patronal.",
+   "Dos meses antes, Feijóo había prometido regularlos. Y su programa lo vuelve a prometer.",
+   "Mándaselo a quien le importa la transparencia. Más votaciones, en la web."
+  ]
+ },
+ "instagram": {
+  "alt": [
+   "Portada: Feijóo prometió regular los lobbies. ¿Qué votó el PP? Debajo, una ilustración hecha con IA de Alberto Núñez Feijóo.",
+   "Lo que se votaba: un registro obligatorio de lobbies, con huella normativa y sanciones.",
+   "16 de septiembre de 2026: PP, Vox, Junts y UPN lo tumbaron por 179 votos a 155, y la razón del PP.",
+   "Dos meses antes, Feijóo prometió regularlos; su programa del 29N promete un registro obligatorio.",
+   "Cierre: todas las votaciones, en la web. Enlace en la biografía."
+  ],
+  "texto": "Ley de lobbies: el 16 de septiembre de 2026, PP, Vox, Junts y UPN tumbaron por 179 votos a 155 el decreto que creaba un registro obligatorio de grupos de presión, con sanciones y la “huella normativa” de cada norma.\n\nEl PP dijo estar a favor de regularlos, pero no con un decreto repentino que trataba como lobbies a sindicatos y patronal. Dos meses antes, el 17 de julio, Feijóo había incluido regular los lobbies en su Plan de Limpieza Institucional, y su programa del 29N promete un registro público y obligatorio.\n\nTodas las votaciones de la legislatura, con lo que votó cada partido, en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#lobbies #transparencia #Congreso #política #España"
+ },
+ "tiktok": {
+  "titulo": "Ley de lobbies: Feijóo prometió regularlos y el PP votó no al decreto",
+  "texto": "Ley de lobbies: PP, Vox, Junts y UPN tumbaron el 16 de septiembre de 2026 el registro obligatorio de lobbies. El PP dijo que no con un decreto repentino. Feijóo lo había prometido dos meses antes. #lobbies #transparencia #Congreso"
+ }
+}

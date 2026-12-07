@@ -1,0 +1,68 @@
+{
+ "fecha": "Votaciones de 2025 y 2026",
+ "variante": "color",
+ "portada": {
+  "titular": "El PP votó sí al escudo social en 2025. ¿Qué votó en 2026?",
+  "sub": "Desahucios y cortes de luz a familias vulnerables: así se votó."
+ },
+ "claves": [
+  {
+   "icono": "vivienda",
+   "etq": "Lo que se votaba",
+   "titular": "No desahuciar ni cortar la luz a familias vulnerables",
+   "txt": "El decreto alargaba la suspensión de desahucios de familias vulnerables sin otra casa y prohibía cortarles la luz, el agua y el gas.",
+   "fuente": "BOE; Ministerio de Justicia"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Febrero de 2025",
+   "titular": "El PP votó sí a esa misma suspensión",
+   "txt": "Iba en el decreto 1/2025, junto a la subida de las pensiones. Salió por 315 votos a 33: solo Vox votó en contra.",
+   "fuente": "Congreso, datos abiertos; Ministerio de Justicia"
+  },
+  {
+   "icono": "balance",
+   "etq": "Enero y febrero de 2026",
+   "titular": "En 2026 lo tumbaron dos veces: PP, Vox y Junts",
+   "txt": "27 de enero: 178 votos en contra (también UPN) y 171 a favor. 26 de febrero: 177 en contra y 172 a favor.",
+   "claro_t": "Su razón",
+   "claro": "Dicen que la suspensión favorece la okupación. Junts dijo que sin esa parte habría votado sí.",
+   "fuente": "Congreso, datos abiertos; Europa Press; Ara"
+  }
+ ],
+ "cierre": {
+  "titular": "Todas las votaciones, en la web",
+  "txt": "Busca cualquier votación de la legislatura y mira qué votó cada partido, con su fuente.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo prepara una inteligencia artificial a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "escudo social",
+  "claves": "todas",
+  "maximo": 45,
+  "completo": true,
+  "sub": "Desahucios y cortes de luz a familias vulnerables: así se votó.",
+  "compartir": "Mándaselo a quien vive de alquiler",
+  "narracion": [
+   "El PP votó sí al escudo social en 2025. ¿Y en 2026?",
+   "Frenaba los desahucios de familias vulnerables sin otra casa, y prohibía cortarles la luz, el agua y el gas.",
+   "En febrero de 2025, el PP votó sí a esa suspensión, que iba junto a la subida de las pensiones. 315 votos a 33. Solo Vox votó en contra.",
+   "En 2026, PP, Vox y Junts lo tumbaron dos veces. Dicen que favorece la okupación. Junts dijo que, sin esa parte, habría votado sí.",
+   "Mándaselo a quien vive de alquiler. Más votaciones, en la web."
+  ]
+ },
+ "instagram": {
+  "alt": [
+   "Portada: El PP votó sí al escudo social en 2025. ¿Qué votó en 2026?",
+   "Lo que se votaba: no desahuciar ni cortar la luz, el agua y el gas a familias vulnerables.",
+   "Febrero de 2025: el PP votó sí a esa misma suspensión; salió por 315 votos a 33, solo Vox en contra.",
+   "2026: PP, Vox y Junts lo tumbaron dos veces, el 27 de enero y el 26 de febrero, y su razón.",
+   "Cierre: todas las votaciones, en la web. Enlace en la biografía."
+  ],
+  "texto": "Escudo social y desahucios: en febrero de 2025 el PP votó sí a prorrogar la suspensión de desahucios de familias vulnerables y la prohibición de cortarles la luz, el agua y el gas. Salió por 315 votos a 33; solo Vox votó en contra.\n\nEn 2026, PP, Vox y Junts tumbaron esa prórroga dos veces: el 27 de enero (178 en contra, también UPN, y 171 a favor) y el 26 de febrero (177 a 172). Dicen que la suspensión favorece la okupación; Junts dijo que sin esa parte habría votado sí.\n\nTodas las votaciones de la legislatura, con lo que votó cada partido, en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#escudosocial #desahucios #vivienda #política #España"
+ },
+ "tiktok": {
+  "titulo": "Escudo social y desahucios: el PP votó sí en 2025 y no en 2026",
+  "texto": "Escudo social y desahucios: en 2025 el PP votó sí a suspender los desahucios de familias vulnerables. En 2026, PP, Vox y Junts lo tumbaron dos veces. Dicen que favorece la okupación. Votaciones en la web (enlace en la biografía). #escudosocial #desahucios #vivienda"
+ }
+}

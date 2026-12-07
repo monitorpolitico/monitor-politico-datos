@@ -1,0 +1,76 @@
+{
+ "fecha": "Votación del 16 de septiembre de 2025",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Quién tumbó la oficina contra la corrupción?",
+  "sub": "Lo que se votó, las razones del no y lo que se dijo después.",
+  "grafico": {
+   "tipo": "hemiciclo",
+   "si": 170,
+   "no": 176,
+   "abst": 1,
+   "novota": 3,
+   "mayoria": 0
+  }
+ },
+ "claves": [
+  {
+   "icono": "escudo",
+   "etq": "Lo que se votaba",
+   "titular": "Una oficina independiente para prevenir la corrupción",
+   "txt": "Vigilaría instituciones, partidos, sindicatos y empresas con dinero público, con alertas tempranas, inspecciones y capacidad de sancionar.",
+   "fuente": "Congreso; elDiario.es; Ara"
+  },
+  {
+   "icono": "congreso",
+   "etq": "16 de septiembre de 2025",
+   "titular": "PP, Vox y Junts la frenaron: 176 votos a 170",
+   "txt": "Era el primer paso: decidir si el Congreso empezaba a tramitar la ley, que había propuesto Sumar.",
+   "claro_t": "Sus razones",
+   "claro": "El PP dijo que Sumar no tenía credibilidad por estar en un Gobierno que llama corrupto. Junts la vio recentralizadora.",
+   "fuente": "elDiario.es; Congreso, datos abiertos"
+  },
+  {
+   "icono": "balance",
+   "etq": "Diez meses después",
+   "titular": "Feijóo: “La corrupción se irá cuando se vaya Sánchez”",
+   "txt": "Lo dijo el 17 de julio de 2026, al presentar su Plan de Limpieza Institucional, que llamó el eje de su proyecto electoral.",
+   "fuente": "Demócrata; Moncloa.com"
+  }
+ ],
+ "cierre": {
+  "titular": "Todas las votaciones, en la web",
+  "txt": "Busca cualquier votación de la legislatura y mira qué votó cada partido, con su fuente.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo prepara una inteligencia artificial a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "oficina anticorrupción",
+  "claves": "todas",
+  "maximo": 45,
+  "completo": true,
+  "sub": "Lo que se votó, las razones del no y lo que se dijo después.",
+  "compartir": "Mándaselo a quien quiere menos corrupción",
+  "narracion": [
+   "¿Quién tumbó la oficina contra la corrupción?",
+   "Una oficina independiente para prevenir la corrupción, con inspecciones y capacidad de sancionar.",
+   "PP, Vox y Junts la frenaron: 176 votos a 170. El PP dijo que Sumar no tenía credibilidad, por estar en un Gobierno que llama corrupto. Junts la vio recentralizadora.",
+   "Diez meses después, Feijóo presentó su plan de limpieza institucional: la corrupción se irá cuando se vaya Sánchez, dijo.",
+   "Mándaselo a quien quiere menos corrupción. Más votaciones, en la web."
+  ]
+ },
+ "instagram": {
+  "alt": [
+   "Portada: ¿Quién tumbó la oficina contra la corrupción? Hemiciclo: 170 sí, 176 no y 1 abstención.",
+   "Lo que se votaba: una oficina independiente para prevenir la corrupción, con inspecciones y capacidad de sancionar.",
+   "16 de septiembre de 2025: PP, Vox y Junts la frenaron por 176 votos a 170, y sus razones.",
+   "Diez meses después, Feijóo: la corrupción se irá cuando se vaya Sánchez.",
+   "Cierre: todas las votaciones, en la web. Enlace en la biografía."
+  ],
+  "texto": "Oficina anticorrupción: el 16 de septiembre de 2025, PP, Vox y Junts frenaron por 176 votos a 170 una ley para crear una oficina independiente que vigilaría instituciones, partidos, sindicatos y empresas con dinero público.\n\nEl PP dijo que Sumar, que la proponía, no tenía credibilidad por estar en un Gobierno que llama corrupto; Junts la vio recentralizadora. El 17 de julio de 2026, Feijóo presentó su Plan de Limpieza Institucional: “La corrupción se irá cuando se vaya Sánchez”.\n\nTodas las votaciones de la legislatura, con lo que votó cada partido, en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#corrupción #anticorrupción #Congreso #política #España"
+ },
+ "tiktok": {
+  "titulo": "Oficina anticorrupción: quién la tumbó en el Congreso y qué dijo después",
+  "texto": "Oficina anticorrupción: PP, Vox y Junts la frenaron el 16 de septiembre de 2025, por 176 votos a 170. En julio de 2026, Feijóo presentó su Plan de Limpieza Institucional. Votaciones en la web (enlace en la biografía). #corrupción #anticorrupción #Congreso"
+ }
+}

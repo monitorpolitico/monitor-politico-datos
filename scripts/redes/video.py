@@ -10,6 +10,7 @@ El bloque opcional “video” del spec decide qué sale (ver README, “Redes s
   breve      true: de cada clave solo el titular y la fuente (para series de cifras)
   completo   true: de cada clave, txt y “Qué significa” (por defecto solo “Qué significa”, o txt si no lo hay)
   compartir  frase final para animar a compartir (“Mándaselo a quien vive de alquiler”)
+  maximo     segundos como mucho (por defecto 28; hasta 60) para piezas propias más largas que el vídeo diario
   voz        false: vídeo sin locución aunque esté activada en locucion.json
   narracion  lista opcional con lo que dice la voz en cada pantalla (portada, cada clave, cierre); si no está, se lee lo que sale escrito
 Con locución (scripts/redes/locucion.py), cada pantalla dura lo que dura su audio.
@@ -179,13 +180,24 @@ def escenas(d, voz=None):
         todo = [portada] + claves + [cierre]
         todo = [(t, c, dur_voz(t, x)) for (t, c, _), x in zip(todo, narracion(d, todo))]
         portada, claves, cierre = todo[0], todo[1:-1], todo[-1]
-    while len(claves) > 1 and portada[2] + sum(x[2] for x in claves) + cierre[2] > MAXIMO:
+    while len(claves) > 1 and portada[2] + sum(x[2] for x in claves) + cierre[2] > maximo(d):
         claves.pop()
     lista = [portada] + claves + [cierre]
     fijas = d.get("duraciones")
     if fijas and len(fijas) == len(lista):
         lista = [(t, c, f) for (t, c, _), f in zip(lista, fijas)]
     return lista
+
+
+def maximo(d):
+    """Duración máxima del vídeo: MAXIMO, o video.maximo (hasta 60 s) para piezas propias más largas."""
+    m = opciones(d).get("maximo")
+    return min(60.0, float(m)) if isinstance(m, (int, float)) and m > 0 else MAXIMO
+
+
+def objetivo(d):
+    """Duración recomendada: OBJETIVO, o video.maximo si la pieza lo fija."""
+    return maximo(d) if opciones(d).get("maximo") else OBJETIVO
 
 
 def duracion(d):

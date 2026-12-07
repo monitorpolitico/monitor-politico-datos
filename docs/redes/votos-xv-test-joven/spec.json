@@ -1,0 +1,75 @@
+{
+ "fecha": "Votación del 17 de febrero de 2026",
+ "variante": "claro",
+ "portada": {
+  "titular": "Una ley para medir cómo te afectan las leyes. ¿Quién votó no?",
+  "sub": "Se quedó a dos votos. Así se votó y qué se dijo después.",
+  "grafico": {
+   "tipo": "hemiciclo",
+   "si": 172,
+   "no": 174,
+   "abst": 0,
+   "novota": 4,
+   "mayoria": 0
+  }
+ },
+ "claves": [
+  {
+   "icono": "aprende",
+   "etq": "Lo que se votaba",
+   "titular": "Un “test joven” para cada política del Estado",
+   "txt": "La ley obligaba a estudiar cómo afecta a la gente joven cada política pública, por ejemplo el salario mínimo o la reforma laboral.",
+   "fuente": "Congreso; Europa Press"
+  },
+  {
+   "icono": "congreso",
+   "etq": "17 de febrero de 2026",
+   "titular": "PP, Vox y Junts la frenaron: 174 votos a 172",
+   "txt": "Era el primer paso: decidir si el Congreso la empezaba a tramitar. Se perdió por dos votos.",
+   "claro_t": "Sus razones",
+   "claro": "El PP dijo que a España le faltan resultados, no diagnósticos. Vox la llamó “fraude” a los jóvenes.",
+   "fuente": "Diario de Sesiones del Congreso; Europa Press"
+  },
+  {
+   "icono": "balance",
+   "etq": "Ocho meses después",
+   "titular": "Feijóo: el Gobierno “le ha robado a los jóvenes el futuro”",
+   "txt": "Lo dijo el 21 de octubre de 2026 en Sevilla, al prometer “la mayor ayuda de la historia” para que los jóvenes compren vivienda.",
+   "fuente": "RTVC; Europa Press"
+  }
+ ],
+ "cierre": {
+  "titular": "Todas las votaciones, en la web",
+  "txt": "Busca cualquier votación de la legislatura y mira qué votó cada partido, con su fuente.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo prepara una inteligencia artificial a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "test joven",
+  "claves": "todas",
+  "maximo": 45,
+  "sub": "Se quedó a dos votos. Así se votó y qué se dijo después.",
+  "compartir": "Mándaselo a alguien de tu edad",
+  "narracion": [
+   "Una ley para medir cómo te afecta cada ley. ¿Quién votó que no?",
+   "El test joven: estudiar cómo afecta a la gente joven cada política, como el salario mínimo o la reforma laboral.",
+   "PP, Vox y Junts la frenaron por dos votos: 174 a 172. El PP dijo que faltan resultados, no diagnósticos. Vox la llamó fraude.",
+   "Ocho meses después, Feijóo acusó al Gobierno de haberle robado a los jóvenes el futuro.",
+   "Mándaselo a alguien de tu edad. Más votaciones, en la web."
+  ]
+ },
+ "instagram": {
+  "alt": [
+   "Portada: Una ley para medir cómo te afectan las leyes. ¿Quién votó no? Hemiciclo: 172 sí y 174 no.",
+   "Lo que se votaba: un test joven para estudiar cómo afecta a la gente joven cada política pública.",
+   "17 de febrero de 2026: PP, Vox y Junts la frenaron por 174 votos a 172, y sus razones.",
+   "Ocho meses después, Feijóo acusó al Gobierno de haber robado a los jóvenes el futuro.",
+   "Cierre: todas las votaciones, en la web. Enlace en la biografía."
+  ],
+  "texto": "Test joven: el 17 de febrero de 2026, PP, Vox y Junts frenaron por 174 votos a 172 una ley para estudiar cómo afecta a la gente joven cada política pública, como el salario mínimo o la reforma laboral.\n\nEl PP dijo que a España le faltan resultados, no diagnósticos; Vox la llamó “fraude” a los jóvenes. El 21 de octubre, Feijóo acusó al Gobierno de haber “robado a los jóvenes el futuro”.\n\nTodas las votaciones de la legislatura, con lo que votó cada partido, en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#jóvenes #testjoven #Congreso #política #España"
+ },
+ "tiktok": {
+  "titulo": "Test joven: la ley para medir cómo te afectan las leyes y quién votó no",
+  "texto": "Test joven: PP, Vox y Junts frenaron el 17 de febrero de 2026, por 174 votos a 172, una ley para estudiar cómo afecta a los jóvenes cada política. Ocho meses después, Feijóo acusó al Gobierno de “robar a los jóvenes el futuro”. #jóvenes #testjoven #Congreso"
+ }
+}

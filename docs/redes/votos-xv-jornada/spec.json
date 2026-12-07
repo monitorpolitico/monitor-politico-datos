@@ -1,0 +1,73 @@
+{
+ "fecha": "Votación del 10 de septiembre de 2025",
+ "variante": "claro",
+ "portada": {
+  "titular": "¿Quién frenó la semana de 37,5 horas sin bajar el sueldo?",
+  "sub": "Qué se votó, quién votó en contra y qué proponen ahora.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "37,5",
+   "unidad": "horas a la semana",
+   "texto": "En vez de 40, y sin bajar el sueldo"
+  }
+ },
+ "claves": [
+  {
+   "icono": "trabajo",
+   "etq": "Lo que se votaba",
+   "titular": "Bajar la jornada máxima de 40 a 37,5 horas",
+   "txt": "Una ley del Gobierno: menos horas a la semana sin bajar el sueldo, para unos 12 millones de personas. Era la primera rebaja desde 1983.",
+   "fuente": "Congreso; El Salto"
+  },
+  {
+   "icono": "congreso",
+   "etq": "10 de septiembre de 2025",
+   "titular": "PP, Vox, Junts y UPN la tumbaron: 178 votos a 170",
+   "txt": "Aprobaron sus enmiendas a la totalidad y la ley volvió al Gobierno sin llegar a debatirse artículo por artículo.",
+   "claro_t": "Sus razones",
+   "claro": "El PP pidió pactarla también con la patronal. Vox dijo que el problema de verdad es la precariedad.",
+   "fuente": "Congreso, datos abiertos; The Objective; El Cronista"
+  },
+  {
+   "icono": "balance",
+   "etq": "Lo que proponen ahora",
+   "titular": "El programa del PP para el 29N no baja la jornada",
+   "txt": "Su responsable de Economía ha defendido subir el límite de horas extra. Feijóo promete subir el salario mínimo y el medio.",
+   "fuente": "El Folio; Telecinco, 10 de noviembre de 2026"
+  }
+ ],
+ "cierre": {
+  "titular": "Todas las votaciones, en la web",
+  "txt": "Busca cualquier votación de la legislatura y mira qué votó cada partido, con su fuente.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo prepara una inteligencia artificial a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "reducción de jornada 37,5 horas",
+  "claves": "todas",
+  "maximo": 45,
+  "sub": "Qué se votó, quién votó en contra y qué proponen ahora.",
+  "compartir": "Mándaselo a quien trabaja 40 horas",
+  "narracion": [
+   "¿Quién frenó la semana de treinta y siete horas y media?",
+   "Una ley para trabajar treinta y siete horas y media en vez de cuarenta, sin bajar el sueldo. Para unos doce millones de personas.",
+   "PP, Vox, Junts y UPN la tumbaron: 178 votos a 170. El PP quería pactarla también con la patronal. Vox dijo que el problema es la precariedad.",
+   "¿Y ahora? El programa del PP no baja la jornada, y su responsable de Economía ha defendido subir el límite de horas extra.",
+   "Mándaselo a quien trabaja cuarenta horas. Más votaciones, en la web."
+  ]
+ },
+ "instagram": {
+  "alt": [
+   "Portada: ¿Quién frenó la semana de 37,5 horas sin bajar el sueldo? Cifra grande: 37,5 horas a la semana, en vez de 40.",
+   "Lo que se votaba: bajar la jornada máxima de 40 a 37,5 horas sin bajar el sueldo, para unos 12 millones de personas.",
+   "10 de septiembre de 2025: PP, Vox, Junts y UPN la tumbaron por 178 votos a 170. Razones del PP y de Vox.",
+   "Lo que proponen ahora: el programa del PP para el 29N no baja la jornada; su responsable de Economía defendió subir el límite de horas extra.",
+   "Cierre: todas las votaciones, en la web. Enlace en la biografía."
+  ],
+  "texto": "Reducción de jornada a 37,5 horas: el 10 de septiembre de 2025, PP, Vox, Junts y UPN tumbaron la ley por 178 votos a 170. Bajaba la jornada máxima de 40 a 37,5 horas a la semana sin bajar el sueldo.\n\nEl PP pidió pactarla también con la patronal; Vox dijo que el problema de verdad es la precariedad. El programa del PP para el 29N no incluye bajar la jornada.\n\nTodas las votaciones de la legislatura, con lo que votó cada partido, en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#jornadalaboral #trabajo #Congreso #política #España"
+ },
+ "tiktok": {
+  "titulo": "Reducción de jornada 37,5 horas: quién la tumbó y qué proponen ahora",
+  "texto": "Reducción de jornada 37,5 horas: PP, Vox, Junts y UPN la tumbaron el 10 de septiembre de 2025, por 178 votos a 170. El programa del PP para el 29N no baja la jornada. Todas las votaciones, en la web (enlace en la biografía). #jornadalaboral #trabajo #Congreso"
+ }
+}

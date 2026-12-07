@@ -81,9 +81,12 @@ def hemiciclo(g, p):
             else:
                 out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.6" fill="{p[clave]}"/>')
             k += 1
+    # "mayoria": 0 = votación por mayoría simple (más síes que noes): sin línea ni cifra de mayoría
+    marca = ("" if mayoria <= 0 else
+             f'<line x1="0" y1="-214" x2="0" y2="-74" stroke="{p["txt"]}" stroke-width="1.2" stroke-dasharray="3 3"/>'
+             f'<text x="0" y="-218" text-anchor="middle" font-size="17" font-weight="700" fill="{p["txt"]}">Mayoría: {mayoria}</text>')
     svg = (f'<svg viewBox="-212 -240 424 244" preserveAspectRatio="xMinYMax meet" role="img" aria-label="Votación: {si} sí, {no} no, {ab} abstenciones">'
-           f'{"".join(out)}<line x1="0" y1="-214" x2="0" y2="-74" stroke="{p["txt"]}" stroke-width="1.2" stroke-dasharray="3 3"/>'
-           f'<text x="0" y="-218" text-anchor="middle" font-size="17" font-weight="700" fill="{p["txt"]}">Mayoría: {mayoria}</text></svg>')
+           f'{"".join(out)}{marca}</svg>')
     ley = (f'<div class="ley" style="color:{p["txt"]}"><span><i style="background:{p["si"]}"></i>Sí {si}</span>'
            f'<span><i style="background:{p["no"]}"></i>No {no}</span>'
            + (f'<span><i style="background:{p["abst"]}"></i>Abst. {ab}</span>' if ab else "") + "</div>")
