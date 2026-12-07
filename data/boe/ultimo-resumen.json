@@ -1,126 +1,60 @@
 {
- "fecha": "2026-12-05",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261205",
+ "fecha": "2026-12-07",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261207",
  "formato": "json",
- "total_items": 236,
+ "total_items": 120,
  "seccion_I": [
   {
-   "id": "BOE-A-2026-25570",
-   "titulo": "Orden AUC/1326/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria de España en Numea, con categoría de Consulado Honorario, y se modifica la categoría de la Oficina Consular Honoraria de España en Papeete.",
+   "id": "BOE-A-2026-25630",
+   "titulo": "Entrada en vigor del Acuerdo entre el Gobierno del Reino de España y el Gobierno de Granada sobre supresión recíproca de visados para titulares de pasaportes diplomáticos, hecho en Nueva York el 22 de septiembre de 2014.",
    "seccion": "I. Disposiciones generales",
    "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "epigrafe": "Tratados internacionales",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25630.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25630"
+  },
+  {
+   "id": "BOE-A-2026-25631",
+   "titulo": "Corrección de errores de la Orden TRM/1034/2026, de 1 de octubre, por la que se establecen adaptaciones y concreciones relativas a las ayudas a los sectores del transporte terrestre por ferrocarril contempladas en el artículo 3 del Real Decreto-ley 9/2026, de 14 de abril, de medidas urgentes en materia de transporte, y en el artículo 28 del Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio, en materia de adecuación al régimen de ayudas de Estado.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "epigrafe": "Transporte de mercancías por ferrocarril",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25631.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25631"
+  },
+  {
+   "id": "BOE-A-2026-25632",
+   "titulo": "Orden CNU/1340/2026, de 27 de noviembre, por la que se crean y regulan el Consejo Asesor y la Alianza de la Estrategia Deep Tech España 2026-2030, y se establecen sus funciones, su composición y su régimen de funcionamiento.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
    "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25570.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25570"
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25632.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25632"
   },
   {
-   "id": "BOE-A-2026-25571",
-   "titulo": "Orden AUC/1327/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria de España en Santo Domingo Este, con categoría de Consulado Honorario, en la República Dominicana.",
+   "id": "BOE-A-2026-25633",
+   "titulo": "Orden CNU/1341/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Dentista.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25571.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25571"
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Planes de estudios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25633.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25633"
   },
   {
-   "id": "BOE-A-2026-25572",
-   "titulo": "Orden AUC/1328/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria en Valera, con categoría de Viceconsulado Honorario, y se modifica la circunscripción consular de la Oficina Consular Honoraria en Mérida, en la República Bolivariana de Venezuela.",
+   "id": "BOE-A-2026-25634",
+   "titulo": "Orden CNU/1342/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Farmacéutico o Farmacéutica.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25572.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25572"
-  },
-  {
-   "id": "BOE-A-2026-25573",
-   "titulo": "Orden AUC/1329/2026, de 26 de noviembre, por la que se crean las Oficinas Consulares Honorarias de España en Banská Bystrica, Zilina y Nitra, con categoría de Consulados Honorarios, en la República Eslovaca.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25573.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25573"
-  },
-  {
-   "id": "BOE-A-2026-25574",
-   "titulo": "Orden AUC/1330/2026, de 26 de noviembre, por la que se crean las Oficinas Consulares Honorarias de España en Punta del Este, Colonia del Sacramento y Salto, con categoría de Consulados Honorarios, en la República Oriental del Uruguay.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25574.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25574"
-  },
-  {
-   "id": "BOE-A-2026-25575",
-   "titulo": "Orden AUC/1331/2026, de 26 de noviembre, por la que se eleva a la categoría de Consulado Honorario la Oficina Consular Honoraria de España en Thorshavn (Islas Feroe).",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25575.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25575"
-  },
-  {
-   "id": "BOE-A-2026-25576",
-   "titulo": "Resolución de 4 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE HACIENDA",
-   "epigrafe": "Tabaco. Precios",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25576.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25576"
-  },
-  {
-   "id": "BOE-A-2026-25577",
-   "titulo": "Circular 2/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, por la que se modifican la Circular 4/2008, de 11 de septiembre, la Circular 6/2009, de 9 de diciembre, la Circular 3/2022, de 21 de julio y la Circular 1/2014, de 26 de febrero.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
-   "epigrafe": "Instituciones de inversión colectiva",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25577.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25577"
-  },
-  {
-   "id": "BOE-A-2026-25578",
-   "titulo": "Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
-   "epigrafe": "Mercado de valores",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25578.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25578"
-  },
-  {
-   "id": "BOE-A-2026-25579",
-   "titulo": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA",
-   "epigrafe": "Espectáculos públicos y actividades recreativas",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25579.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25579"
-  },
-  {
-   "id": "BOE-A-2026-25580",
-   "titulo": "Ley 7/2026, de 23 de octubre, de medidas urgentes para la movilización de suelo, el impulso de la vivienda y la simplificación urbanística de Castilla-La Mancha.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA",
-   "epigrafe": "Urbanismo",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25580.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25580"
-  },
-  {
-   "id": "BOE-A-2026-25581",
-   "titulo": "Decreto-ley 6/2026, de 27 de octubre, por el que se regula la concesión de ayuda extraordinaria a explotaciones de cereza afectadas por adversidades climáticas y la concesión de ayuda de emergencia a explotaciones de cereal y apícolas por el incremento de costes provocado por la crisis en oriente próximo y se modifica la Ley 6/2015, de 24 de marzo, agraria de Extremadura.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "COMUNIDAD AUTÓNOMA DE EXTREMADURA",
-   "epigrafe": "Ayudas",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25581.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25581"
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Planes de estudios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25634.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25634"
   }
  ],
  "secciones": [
   "I. Disposiciones generales",
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
-  "III. Otras disposiciones",
-  "IV. Administración de Justicia",
-  "V. Anuncios. - B. Otros anuncios oficiales",
-  "V. Anuncios. - C. Anuncios particulares"
+  "III. Otras disposiciones"
  ],
- "generado": "2026-12-05T09:21+01:00"
+ "generado": "2026-12-07T07:53+01:00"
 }
