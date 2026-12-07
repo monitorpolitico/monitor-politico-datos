@@ -1,0 +1,30 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 19.5,
+ "caracteres": 0,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Este mapa muestra los «verdaderos resultados» del 29N? Lo comprobamos.",
+   "archivo": "voz/escena-01-fb582e3c6c58.mp3",
+   "audio_s": 5.02,
+   "pantalla_s": 5.73
+  },
+  {
+   "tipo": "clave",
+   "texto": "Es un mapa de las elecciones europeas de 2019. En los resultados oficiales del 29N, el partido más votado fue el PP.",
+   "archivo": "voz/escena-02-eb3eccdbb133.mp3",
+   "audio_s": 7.93,
+   "pantalla_s": 8.83
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien te pase «resultados de verdad». Enlace en la biografía.",
+   "archivo": "voz/escena-03-cb14f18a0c1f.mp3",
+   "audio_s": 4.22,
+   "pantalla_s": 4.9
+  }
+ ]
+}
