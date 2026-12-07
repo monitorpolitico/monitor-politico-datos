@@ -50,6 +50,8 @@ h2{font-size:76px;line-height:1.08;font-weight:800;letter-spacing:-.015em;text-w
 .desliza{font-size:32px;font-weight:700;color:#0a6f69;position:relative}
 .port.con-graf .cuerpo{flex:0 0 auto;padding-top:56px}
 .port.con-graf .pie{margin-top:28px}
+.port.con-img .cuerpo{padding-top:36px}.port.con-img h1{font-size:72px}.port.con-img .fecha{margin-bottom:24px}
+.port.con-img .sub{font-size:36px;margin-top:20px}
 .port.con-fondo{--bg:#fff}.port.con-fondo.v-color{--bg:#e0f4f1}.port.con-fondo.v-oscuro{--bg:#17191f}
 .port.con-fondo .top,.port.con-fondo .cuerpo,.port.con-fondo .pie{position:relative;z-index:1}
 .port.con-fondo .cuerpo{justify-content:flex-end;padding-top:0}
@@ -84,7 +86,7 @@ def pagina(d):
     if fondo:
         g = None
     deco = GR.grafico(g, var) if g else "" if fondo else (f'''<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="{arcos[0]}" stroke-width="3.6" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="{arcos[1]}" stroke-width="3.6" stroke-linecap="round"/></svg>''')
-    out = [f'''<section class="s port v-{var}{" con-graf" if g else ""}{" con-fondo" if fondo else ""}">{fondo}{top(1, total, var == "oscuro")}<div class="cuerpo"><span class="fecha">{e(d["fecha"])}</span>
+    out = [f'''<section class="s port v-{var}{" con-graf" if g else ""}{" con-img" if g and g.get("tipo") == "imagen" else ""}{" con-fondo" if fondo else ""}">{fondo}{top(1, total, var == "oscuro")}<div class="cuerpo"><span class="fecha">{e(d["fecha"])}</span>
 <h1>{e(p["titular"])}</h1><p class="sub">{e(p["sub"])}</p></div>
 {deco}
 <div class="pie"><span class="desliza">Desliza para verlo</span></div></section>''']

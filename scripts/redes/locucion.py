@@ -8,6 +8,7 @@ lo que sale escrito en la pantalla), alarga o acorta la pantalla para que dure l
 
 Deja en docs/redes/<carpeta>/:
   voz/escena-NN-<huella>.mp3   audio de cada pantalla; si el texto no cambia se reutiliza y no se gastan créditos
+«tempo» en locucion.json acelera la voz sin cambiar el tono (1.1 = un 10 % más rápida); se aplica al montar la pista.
   voz.json                     estado (ok, desactivada, sin_clave o error), textos, duraciones y caracteres gastados
 Si algo falla, prepara() devuelve None y el vídeo sale sin voz, como antes.
 """
@@ -63,7 +64,9 @@ def pista(piezas, duraciones, carpeta, cfg):
     for i, (p, dur) in enumerate(zip(piezas, duraciones)):
         t = tmp / f"voz-{i + 1:02d}.wav"
         retraso = int(round(video.PRE[p["tipo"]] * 1000))
+        tempo = cfg.get("tempo", 1.0)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(carpeta / p["archivo"]), "-af",
+                        (f"atempo={tempo}," if tempo != 1 else "") +
                         f"aresample={SR},aformat=sample_fmts=s16:channel_layouts=mono,adelay={retraso}:all=1,"
                         f"apad,atrim=end_sample={round(dur * SR)}", "-c:a", "pcm_s16le", str(t)], check=True)
         trozos.append(t)
@@ -109,7 +112,7 @@ def prepara(d, carpeta):
                 despues = textos[i + 1] if i + 1 < len(textos) else None
                 f.write_bytes(pide(texto, antes, despues, cfg, clave))
                 gastados += len(texto)
-            a = dur_audio(f)
+            a = dur_audio(f) / cfg.get("tempo", 1.0)
             fotogramas = math.ceil(round(max(video.MIN_VOZ[tipo], video.PRE[tipo] + a + video.POST) * video.FPS, 6))
             duraciones.append(fotogramas / video.FPS)
             piezas.append({"tipo": tipo, "texto": texto, "archivo": f"voz/{f.name}", "audio_s": round(a, 2),

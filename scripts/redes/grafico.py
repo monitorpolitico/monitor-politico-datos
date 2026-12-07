@@ -5,8 +5,11 @@ grafico(g, variante) devuelve el HTML del gráfico. g es portada.grafico del spe
   {"tipo": "mapa", "ccaa": "galicia"}
   {"tipo": "cifra", "valor": "20", "unidad": "céntimos por litro", "texto": "Rebaja hasta el 31 de diciembre"}
   {"tipo": "retrato", "id": "abascal"}   (ilustración hecha con IA de scripts/redes/retratos.json, ampliada como fondo)
+  {"tipo": "imagen", "url": "https://…", "fuente": "Maldita.es", "sello": "Falso"}
+      la imagen concreta de la que se habla (por ejemplo, el mapa o la captura de un bulo), con su fuente debajo
+      y, si se quiere, un sello («Falso», «Engañoso»…) encima. render.py la descarga antes de generar (prepara()).
 """
-import html, json, math, pathlib, re
+import html, json, math, pathlib, re, subprocess, urllib.request
 
 AQUI = pathlib.Path(__file__).resolve().parent
 MAPA = json.load(open(AQUI.parent.parent / "docs" / "mapa-ccaa.json"))
@@ -29,6 +32,11 @@ CSS = """
 .graf .valor{font-size:250px;line-height:.9;font-weight:800;letter-spacing:-.04em}
 .graf .unidad{font-size:46px;font-weight:700;margin-top:14px}
 .graf .ctexto{font-size:34px;margin-top:12px}
+.graf.img figure{position:absolute;inset:0 0 54px 0;margin:0;container-type:size}
+.graf.img .marco{position:absolute;left:0;bottom:0;width:min(100cqw,calc(100cqh * var(--r)));aspect-ratio:var(--r)}
+.graf.img .marco img{display:block;width:100%;height:100%;object-fit:cover;border-radius:22px;box-shadow:0 14px 44px rgba(23,25,31,.25)}
+.graf.img .sello{position:absolute;left:24px;top:24px;transform:rotate(-5deg);background:#c92a2a;color:#fff;font-size:44px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:8px 26px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.graf.img .pie-img{position:absolute;left:0;bottom:0;font-size:28px}
 .fondo{position:absolute;left:0;top:0;width:100%;aspect-ratio:1;overflow:hidden}
 .fondo img{display:block;width:100%;height:100%;object-fit:cover}
 .fondo::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,var(--bg,#fff) 0%,transparent 19%,transparent 48%,var(--bg,#fff) 86%)}
@@ -106,6 +114,45 @@ def cifra(g, p):
             f'<p class="unidad">{e(g["unidad"])}</p>{texto}</div>')
 
 
+LOCALES = {}   # url -> (uri del archivo descargado, ancho, alto); lo rellena prepara()
+TIPOS_IMG = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "image/gif": ".gif", "image/avif": ".avif"}
+
+
+def prepara(g, carpeta):
+    """Descarga a la carpeta del día la imagen de un gráfico «imagen» (lo llama render.py; en GitHub hay internet)."""
+    if not g or g.get("tipo") != "imagen":
+        return
+    carpeta = pathlib.Path(carpeta)
+    req = urllib.request.Request(g["url"], headers={"User-Agent": "Mozilla/5.0 (compatible; MonitorPolitico/1.0)"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            tipo, datos = r.headers.get_content_type(), r.read(15_000_001)
+    except Exception as x:
+        raise SystemExit(f"grafico: no se ha podido descargar la imagen ({x})")
+    if tipo not in TIPOS_IMG or len(datos) > 15_000_000:
+        raise SystemExit(f"grafico: la url no es una imagen jpg, png, webp, gif o avif de menos de 15 MB ({tipo})")
+    for viejo in carpeta.glob("imagen-portada.*"):
+        viejo.unlink()
+    f = carpeta / ("imagen-portada" + TIPOS_IMG[tipo])
+    f.write_bytes(datos)
+    ancho, alto = 4, 3
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                              "-of", "csv=p=0", str(f)], capture_output=True, text=True, timeout=30).stdout.split(",")
+        ancho, alto = int(out[0]), int(out[1])
+    except Exception:
+        pass
+    LOCALES[g["url"]] = (f.resolve().as_uri(), ancho, alto)
+
+
+def imagen(g, p):
+    src, ancho, alto = LOCALES.get(g["url"], (g["url"], 4, 3))
+    r = max(0.5, min(2.5, ancho / alto))
+    sello = f'<span class="sello">{e(g["sello"])}</span>' if g.get("sello") else ""
+    return (f'<div class="graf img"><figure style="--r:{r:.4f}"><div class="marco"><img src="{e(src)}" alt="">{sello}</div></figure>'
+            f'<p class="pie-img" style="color:{p["txt"]}">Imagen: {e(g["fuente"])}</p></div>')
+
+
 def fondo(g):
     """Retrato ampliado como fondo de la portada (lo usan carrusel.py y video.py)."""
     r = RETRATOS[g["id"]]
@@ -123,7 +170,7 @@ def grafico(g, variante="claro"):
     p = PALETA.get(variante, PALETA["claro"])
     if es_fondo(g):
         return fondo(g)
-    return {"hemiciclo": hemiciclo, "mapa": mapa, "cifra": cifra}[g["tipo"]](g, p)
+    return {"hemiciclo": hemiciclo, "mapa": mapa, "cifra": cifra, "imagen": imagen}[g["tipo"]](g, p)
 
 
 def valida(g):
@@ -152,4 +199,13 @@ def valida(g):
         if not r:
             return [f"grafico: id de retrato debe ser uno de {sorted(RETRATOS)}"]
         return [] if (AQUI / "retratos" / r["archivo"]).exists() else [f"grafico: falta el archivo {r['archivo']}"]
-    return ["grafico: tipo debe ser hemiciclo, mapa, cifra o retrato"]
+    if t == "imagen":
+        err = []
+        if not str(g.get("url", "")).startswith("https://"):
+            err.append("grafico: imagen necesita url (https://…) que apunte directamente al archivo de imagen")
+        if not g.get("fuente") or len(g["fuente"]) > 40:
+            err.append("grafico: imagen necesita fuente (de dónde sale la imagen, 40 caracteres como mucho)")
+        if len(g.get("sello", "")) > 14:
+            err.append("grafico: sello de 14 caracteres como mucho")
+        return err
+    return ["grafico: tipo debe ser hemiciclo, mapa, cifra, retrato o imagen"]

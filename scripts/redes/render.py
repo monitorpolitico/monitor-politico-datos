@@ -157,6 +157,7 @@ def main(args):
             errores += e
             continue
         try:
+            GR.prepara(d["portada"].get("grafico"), c)   # descarga la imagen si el gráfico es de tipo «imagen»
             asyncio.run(carrusel.render(str(c / "spec.json"), str(c), prefijo="carrusel"))
             (c / "carrusel.html").unlink(missing_ok=True)
             voz = locucion.prepara(d, c)   # nunca falla: si no hay voz, devuelve None y el vídeo sale sin sonido

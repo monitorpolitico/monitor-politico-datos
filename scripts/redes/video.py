@@ -34,7 +34,7 @@ OBJETIVO = 25.0    # duración máxima recomendada (s)
 MAXIMO = 28.0      # por encima, se quitan claves del final
 DUR_CIERRE = 3.5
 VOZ = json.load(open(pathlib.Path(__file__).resolve().parent / "locucion.json"))
-HABLA = VOZ.get("palabras_por_segundo", 2.7)   # palabras por segundo de la voz, para estimar
+HABLA = VOZ.get("palabras_por_segundo", 2.4) * VOZ.get("tempo", 1.0)   # palabras por segundo de la voz, para estimar
 PRE = {"portada": 0.2, "clave": 0.4, "cierre": 0.15}   # silencio antes de que empiece a hablar (s)
 POST = 0.5                                             # silencio al terminar cada pantalla (s)
 MIN_VOZ = {"portada": 2.5, "clave": 3.0, "cierre": 3.0}
@@ -76,6 +76,8 @@ h2{font-size:92px;line-height:1.06;font-weight:800;letter-spacing:-.015em;text-w
 .arcos{position:absolute;right:-170px;bottom:120px;width:860px;height:556px;opacity:0;animation:aparece 1.2s ease-out .6s both}
 .vgraf{position:relative;flex:0 0 360px;margin-top:64px;opacity:0;animation:aparece 1s ease-out 1.4s both}
 .vgraf .graf{position:absolute;inset:0;margin:0;min-height:0}
+h1.h1img{font-size:84px}
+.vgraf.vimg{flex:1 1 0;min-height:340px;margin-top:48px;margin-bottom:330px;animation-delay:.3s}
 .s.con-fondo{--bg:#fff}
 .s.con-fondo .barras,.s.con-fondo .marca,.s.con-fondo .cuerpo{position:relative;z-index:1}
 .s.con-fondo .fondo{z-index:0;top:230px}
@@ -201,10 +203,12 @@ def escena(d, i, lista=None):
         # Lo primero que se ve está ya en pantalla en el primer fotograma: sin animación de entrada.
         busca = (f'<span class="busca"><svg viewBox="0 0 24 24">{IC["lupa"]}</svg>{e(v["busqueda"])}</span>' if v.get("busqueda")
                  else f'<span class="fecha">{e(d["fecha"])}</span>')
+        con_img = (p.get("grafico") or {}).get("tipo") == "imagen"   # con imagen, el título más pequeño y sin subtítulo
+        h1 = '<h1 class="h1img">' if con_img else "<h1>"
         cuerpo = (f'<div class="cuerpo">{busca}'
-                  f'<h1>{e(v.get("gancho") or p["titular"])}</h1>'
-                  f'<p class="sub a" style="animation-delay:.9s">{e(v.get("sub") or p["sub"])}</p></div>'
-                  + ("" if GR.es_fondo(p.get("grafico")) else f'<div class="vgraf">{GR.grafico(p["grafico"], "claro")}</div>' if p.get("grafico") else
+                  f'{h1}{e(v.get("gancho") or p["titular"])}</h1>'
+                  + ("" if con_img else f'<p class="sub a" style="animation-delay:.9s">{e(v.get("sub") or p["sub"])}</p>') + '</div>'
+                  + ("" if GR.es_fondo(p.get("grafico")) else f'<div class="vgraf{" vimg" if p["grafico"].get("tipo") == "imagen" else ""}">{GR.grafico(p["grafico"], "claro")}</div>' if p.get("grafico") else
                   '<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#c8ebe6" stroke-width="3.6" stroke-linecap="round"/>'
                   '<path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#dddcf9" stroke-width="3.6" stroke-linecap="round"/></svg>'))
         clase = ""
