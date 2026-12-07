@@ -28,14 +28,22 @@
    "txt": "Era el primer paso: decidir si el Congreso la empezaba a tramitar. Se perdió por dos votos.",
    "claro_t": "Sus razones",
    "claro": "El PP dijo que a España le faltan resultados, no diagnósticos. Vox la llamó “fraude” a los jóvenes.",
-   "fuente": "Diario de Sesiones del Congreso; Europa Press"
+   "fuente": "Diario de Sesiones del Congreso; Europa Press",
+   "visual": {
+    "tipo": "votos",
+    "id": "160-1"
+   }
   },
   {
    "icono": "balance",
    "etq": "Ocho meses después",
    "titular": "Feijóo: el Gobierno “le ha robado a los jóvenes el futuro”",
    "txt": "Lo dijo el 21 de octubre de 2026 en Sevilla, al prometer “la mayor ayuda de la historia” para que los jóvenes compren vivienda.",
-   "fuente": "RTVC; Europa Press"
+   "fuente": "RTVC; Europa Press",
+   "visual": {
+    "tipo": "retrato",
+    "id": "feijoo"
+   }
   }
  ],
  "cierre": {

@@ -11,14 +11,22 @@
    "etq": "Lo que se votaba",
    "titular": "No desahuciar ni cortar la luz a familias vulnerables",
    "txt": "El decreto alargaba la suspensión de desahucios de familias vulnerables sin otra casa y prohibía cortarles la luz, el agua y el gas.",
-   "fuente": "BOE; Ministerio de Justicia"
+   "fuente": "BOE; Ministerio de Justicia",
+   "visual": {
+    "tipo": "icono",
+    "id": "vivienda"
+   }
   },
   {
    "icono": "congreso",
    "etq": "Febrero de 2025",
    "titular": "El PP votó sí a esa misma suspensión",
    "txt": "Iba en el decreto 1/2025, junto a la subida de las pensiones. Salió por 315 votos a 33: solo Vox votó en contra.",
-   "fuente": "Congreso, datos abiertos; Ministerio de Justicia"
+   "fuente": "Congreso, datos abiertos; Ministerio de Justicia",
+   "visual": {
+    "tipo": "votos",
+    "id": "91-12"
+   }
   },
   {
    "icono": "balance",
@@ -27,7 +35,15 @@
    "txt": "27 de enero: 178 votos en contra (también UPN) y 171 a favor. 26 de febrero: 177 en contra y 172 a favor.",
    "claro_t": "Su razón",
    "claro": "Dicen que la suspensión favorece la okupación. Junts dijo que sin esa parte habría votado sí.",
-   "fuente": "Congreso, datos abiertos; Europa Press; Ara"
+   "fuente": "Congreso, datos abiertos; Europa Press; Ara",
+   "visual": {
+    "tipo": "cambio",
+    "antes": "Sí",
+    "despues": "No",
+    "antes_t": "El PP en 2025",
+    "despues_t": "El PP en 2026",
+    "tachar": true
+   }
   }
  ],
  "cierre": {
@@ -40,7 +56,6 @@
   "busqueda": "escudo social",
   "claves": "todas",
   "maximo": 45,
-  "completo": true,
   "sub": "Desahucios y cortes de luz a familias vulnerables: así se votó.",
   "compartir": "Mándaselo a quien vive de alquiler",
   "narracion": [

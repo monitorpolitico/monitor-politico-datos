@@ -17,7 +17,15 @@
    "etq": "Lo que se votaba",
    "titular": "Bajar la jornada máxima de 40 a 37,5 horas",
    "txt": "Una ley del Gobierno: menos horas a la semana sin bajar el sueldo, para unos 12 millones de personas. Era la primera rebaja desde 1983.",
-   "fuente": "Congreso; El Salto"
+   "fuente": "Congreso; El Salto",
+   "visual": {
+    "tipo": "cambio",
+    "antes": "40 h",
+    "despues": "37,5 h",
+    "antes_t": "Ahora",
+    "despues_t": "Con la ley",
+    "nota": "A la semana, cobrando lo mismo."
+   }
   },
   {
    "icono": "congreso",
@@ -26,14 +34,28 @@
    "txt": "Aprobaron sus enmiendas a la totalidad y la ley volvió al Gobierno sin llegar a debatirse artículo por artículo.",
    "claro_t": "Sus razones",
    "claro": "El PP pidió pactarla también con la patronal. Vox dijo que el problema de verdad es la precariedad.",
-   "fuente": "Congreso, datos abiertos; The Objective; El Cronista"
+   "fuente": "Congreso, datos abiertos; The Objective; El Cronista",
+   "visual": {
+    "tipo": "votos",
+    "id": "130-10",
+    "lado": "si",
+    "rotulos": {
+     "si": "Para tumbarla",
+     "no": "Para seguir"
+    },
+    "quien": "Votaron tumbarla"
+   }
   },
   {
    "icono": "balance",
    "etq": "Lo que proponen ahora",
    "titular": "El programa del PP para el 29N no baja la jornada",
    "txt": "Su responsable de Economía ha defendido subir el límite de horas extra. Feijóo promete subir el salario mínimo y el medio.",
-   "fuente": "El Folio; Telecinco, 10 de noviembre de 2026"
+   "fuente": "El Folio; Telecinco, 10 de noviembre de 2026",
+   "visual": {
+    "tipo": "retrato",
+    "id": "feijoo"
+   }
   }
  ],
  "cierre": {

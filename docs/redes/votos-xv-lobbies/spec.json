@@ -24,14 +24,27 @@
    "txt": "Era un decreto del Gobierno y necesitaba el sí del Congreso. Hubo además 12 abstenciones.",
    "claro_t": "Su razón",
    "claro": "El PP dijo estar a favor de regularlos, pero no con un decreto repentino que trataba como lobbies a sindicatos y patronal.",
-   "fuente": "Congreso, datos abiertos; Europa Press"
+   "fuente": "Congreso, datos abiertos; Europa Press",
+   "visual": {
+    "tipo": "votos",
+    "id": "198-16"
+   }
   },
   {
    "icono": "balance",
    "etq": "Antes y después",
    "titular": "Dos meses antes, Feijóo prometió regularlos",
    "txt": "Iba en su Plan de Limpieza Institucional del 17 de julio. Y su programa del 29N promete un registro público y obligatorio de lobbies.",
-   "fuente": "Moncloa.com; programa del PP, punto 90"
+   "fuente": "Moncloa.com; programa del PP, punto 90",
+   "visual": {
+    "tipo": "cambio",
+    "antes": "Lo promete",
+    "despues": "Vota no",
+    "antes_t": "17 de julio",
+    "despues_t": "16 de septiembre",
+    "tachar": false,
+    "nota": "Feijóo y el PP, con la regulación de los lobbies."
+   }
   }
  ],
  "cierre": {
@@ -44,7 +57,6 @@
   "busqueda": "ley de lobbies",
   "claves": "todas",
   "maximo": 45,
-  "completo": true,
   "sub": "Lo que se votó, la razón del no y lo que promete ahora.",
   "compartir": "Mándaselo a quien le importa la transparencia",
   "narracion": [

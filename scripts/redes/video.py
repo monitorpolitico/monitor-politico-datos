@@ -24,6 +24,7 @@ CHROME = "/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") el
 IC = json.load(open(AQUI / "iconos.json"))
 sys.path.insert(0, str(AQUI))
 import grafico as GR
+import visuales as VS
 LOGO = ('<svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" '
         'stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" '
         'stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="{c}"/></svg>')
@@ -204,6 +205,14 @@ def duracion(d):
     return round(sum(x[2] for x in escenas(d)), 1)
 
 
+def grafico_portada(g):
+    """Gráfico de la portada del vídeo; el hemiciclo se llena escaño a escaño."""
+    html_g = GR.grafico(g, "claro")
+    if g.get("tipo") == "hemiciclo":
+        return f'<div class="vgraf" style="animation-delay:.3s">{VS.hemiciclo_animado(html_g, 0.6, 1.6)}</div>'
+    return f'<div class="vgraf{" vimg" if g.get("tipo") == "imagen" else ""}">{html_g}</div>'
+
+
 def escena(d, i, lista=None):
     """Devuelve (html, duración) de la escena i del vídeo."""
     lista = lista or escenas(d)
@@ -220,32 +229,36 @@ def escena(d, i, lista=None):
         cuerpo = (f'<div class="cuerpo">{busca}'
                   f'{h1}{e(v.get("gancho") or p["titular"])}</h1>'
                   + ("" if con_img else f'<p class="sub a" style="animation-delay:.9s">{e(v.get("sub") or p["sub"])}</p>') + '</div>'
-                  + ("" if GR.es_fondo(p.get("grafico")) else f'<div class="vgraf{" vimg" if p["grafico"].get("tipo") == "imagen" else ""}">{GR.grafico(p["grafico"], "claro")}</div>' if p.get("grafico") else
-                  '<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#c8ebe6" stroke-width="3.6" stroke-linecap="round"/>'
-                  '<path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#dddcf9" stroke-width="3.6" stroke-linecap="round"/></svg>'))
+                  + ("" if GR.es_fondo(p.get("grafico")) else grafico_portada(p["grafico"]) if p.get("grafico") else
+                  '<svg class="arcos traza" viewBox="0 0 34 22"><path pathLength="1" style="animation-delay:.5s" d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#c8ebe6" stroke-width="3.6" stroke-linecap="round"/>'
+                  '<path pathLength="1" style="animation-delay:.9s" d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#dddcf9" stroke-width="3.6" stroke-linecap="round"/></svg>'))
         clase = ""
         if GR.es_fondo(p.get("grafico")):
             cuerpo = GR.fondo(p["grafico"]) + cuerpo
             clase = "con-fondo"
     elif tipo == "clave":
         txt, lista_c, claro = textos_clave(c, v)
+        # El texto aparece entero pero apagado y se va encendiendo palabra a palabra mientras habla la voz.
+        n_txt, n_claro = palabras(txt), palabras(claro)
+        ini, fin = 0.9, max(1.7, dur - 1.2)
+        corte = ini + (fin - ini) * n_txt / max(1, n_txt + n_claro)
         t = 0.9
         html_txt = ""
         if txt:
-            html_txt += f'<p class="txt a" style="animation-delay:{t:.2f}s">{e(txt)}</p>'
+            html_txt += f'<p class="txt a" style="animation-delay:.7s">{VS.palabras(txt, ini, corte)}</p>'
             t += 0.8
         if lista_c:
             html_txt += '<ul class="lista">' + "".join(f'<li class="a" style="animation-delay:{t+0.45*k:.2f}s">{e(x)}</li>' for k, x in enumerate(lista_c)) + "</ul>"
             t += 0.45 * len(lista_c) + 0.4
         if claro:
-            html_txt += f'<p class="claro a" style="animation-delay:{t:.2f}s"><b>{e(c.get("claro_t","Qué significa"))}</b>{e(claro)}</p>'
-            t += 0.4
+            html_txt += (f'<p class="claro a" style="animation-delay:{max(0.7, corte - 0.3):.2f}s"><b>{e(c.get("claro_t","Qué significa"))}</b>'
+                         f'{VS.palabras(claro, corte, fin)}</p>')
         fuente = f'<p class="fuente a" style="animation-delay:{t:.2f}s">Fuente: {e(c["fuente"])}</p>' if c.get("fuente") else ""
-        cuerpo = (f'<div class="cuerpo"><div class="ico a" style="animation-delay:.05s"><svg viewBox="0 0 24 24">{IC.get(c["icono"], IC["documento"])}</svg></div>'
-                  f'<p class="etq a" style="animation-delay:.2s">{e(c["etq"])}</p>'
-                  f'<h2 class="a" style="animation-delay:.35s">{e(c["titular"])}</h2>'
-                  f'{html_txt}{fuente}</div>')
-        clase = ""
+        cuerpo = (f'<div class="cuerpo">'
+                  f'<p class="etq a" style="animation-delay:.05s">{e(c["etq"])}</p>'
+                  f'<h2 class="a" style="animation-delay:.2s">{e(c["titular"])}</h2>'
+                  f'{html_txt}{fuente}</div>{VS.visual(c)}')
+        clase = "con-vis"
     else:
         ci = d["cierre"]
         cuerpo = (f'<div class="cuerpo"><h2 class="a" style="animation-delay:.1s">{e(v.get("compartir") or ci["titular"])}</h2>'
@@ -253,8 +266,8 @@ def escena(d, i, lista=None):
                   f'<p class="aviso a" style="animation-delay:.9s">{e(d["fecha"])} · {e(ci["aviso"])}</p></div>')
         clase = "osc"
     color = "#ffffff" if clase == "osc" else "#17191f"
-    page = (f'<!doctype html><html lang="es"><meta charset="utf-8"><style>{CSS.replace("FUENTE", FUENTE)}{GR.CSS}</style><body class="{clase}">'
-            f'<section class="s {clase}">{barras(i, total, dur)}<div class="marca">{LOGO.format(c=color)}Monitor político</div>{cuerpo}</section></body></html>')
+    page = (f'<!doctype html><html lang="es"><meta charset="utf-8"><style>{CSS.replace("FUENTE", FUENTE)}{GR.CSS}{VS.CSS}</style><body class="{clase}">'
+            f'<section class="s {clase}"><div class="amb"><i></i><i></i></div>{barras(i, total, dur)}<div class="marca">{LOGO.format(c=color)}Monitor político</div>{cuerpo}</section></body></html>')
     return page, dur
 
 

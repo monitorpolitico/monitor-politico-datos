@@ -28,14 +28,22 @@
    "txt": "Era el primer paso: decidir si el Congreso empezaba a tramitar la ley, que había propuesto Sumar.",
    "claro_t": "Sus razones",
    "claro": "El PP dijo que Sumar no tenía credibilidad por estar en un Gobierno que llama corrupto. Junts la vio recentralizadora.",
-   "fuente": "elDiario.es; Congreso, datos abiertos"
+   "fuente": "elDiario.es; Congreso, datos abiertos",
+   "visual": {
+    "tipo": "votos",
+    "id": "131-2"
+   }
   },
   {
    "icono": "balance",
    "etq": "Diez meses después",
    "titular": "Feijóo: “La corrupción se irá cuando se vaya Sánchez”",
    "txt": "Lo dijo el 17 de julio de 2026, al presentar su Plan de Limpieza Institucional, que llamó el eje de su proyecto electoral.",
-   "fuente": "Demócrata; Moncloa.com"
+   "fuente": "Demócrata; Moncloa.com",
+   "visual": {
+    "tipo": "retrato",
+    "id": "feijoo"
+   }
   }
  ],
  "cierre": {
@@ -48,7 +56,6 @@
   "busqueda": "oficina anticorrupción",
   "claves": "todas",
   "maximo": 45,
-  "completo": true,
   "sub": "Lo que se votó, las razones del no y lo que se dijo después.",
   "compartir": "Mándaselo a quien quiere menos corrupción",
   "narracion": [

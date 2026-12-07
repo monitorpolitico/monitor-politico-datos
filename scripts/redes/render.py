@@ -110,6 +110,9 @@ def valida(d, nombre):
     for i, c in enumerate(d["claves"], 1):
         if c.get("icono") not in IC:
             err.append(f"clave {i}: icono no existe ({c.get('icono')})")
+        if c.get("visual"):
+            import visuales
+            err += visuales.valida(c["visual"], i)
         for k in ("etq", "titular"):
             if not c.get(k):
                 err.append(f"clave {i}: falta “{k}”")
