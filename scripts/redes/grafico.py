@@ -35,7 +35,7 @@ CSS = """
 .graf.img figure{position:absolute;inset:0 0 54px 0;margin:0;container-type:size}
 .graf.img .marco{position:absolute;left:0;bottom:0;width:min(100cqw,calc(100cqh * var(--r)));aspect-ratio:var(--r)}
 .graf.img .marco img{display:block;width:100%;height:100%;object-fit:cover;border-radius:22px;box-shadow:0 14px 44px rgba(23,25,31,.25)}
-.graf.img .sello{position:absolute;left:24px;top:24px;transform:rotate(-5deg);background:#c92a2a;color:#fff;font-size:44px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:8px 26px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.graf.img .sello{position:absolute;left:24px;bottom:24px;transform:rotate(-5deg);background:#c92a2a;color:#fff;font-size:44px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:8px 26px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .graf.img .pie-img{position:absolute;left:0;bottom:0;font-size:28px}
 .fondo{position:absolute;left:0;top:0;width:100%;aspect-ratio:1;overflow:hidden}
 .fondo img{display:block;width:100%;height:100%;object-fit:cover}
