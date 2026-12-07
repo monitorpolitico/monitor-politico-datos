@@ -10,6 +10,9 @@ El bloque opcional «video» del spec decide qué sale (ver README, «Redes soci
   breve      true: de cada clave solo el titular y la fuente (para series de cifras)
   completo   true: de cada clave, txt y «Qué significa» (por defecto solo «Qué significa», o txt si no lo hay)
   compartir  frase final para animar a compartir («Mándaselo a quien vive de alquiler»)
+  voz        false: vídeo sin locución aunque esté activada en locucion.json
+  narracion  lista opcional con lo que dice la voz en cada pantalla (portada, cada clave, cierre); si no está, se lee lo que sale escrito
+Con locución (scripts/redes/locucion.py), cada pantalla dura lo que dura su audio.
 """
 import asyncio, html, json, os, pathlib, subprocess, sys
 
@@ -30,6 +33,11 @@ LECTURA = 4.0      # palabras por segundo que da tiempo a leer en pantalla
 OBJETIVO = 25.0    # duración máxima recomendada (s)
 MAXIMO = 28.0      # por encima, se quitan claves del final
 DUR_CIERRE = 3.5
+VOZ = json.load(open(pathlib.Path(__file__).resolve().parent / "locucion.json"))
+HABLA = VOZ.get("palabras_por_segundo", 2.7)   # palabras por segundo de la voz, para estimar
+PRE = {"portada": 0.2, "clave": 0.4, "cierre": 0.15}   # silencio antes de que empiece a hablar (s)
+POST = 0.5                                             # silencio al terminar cada pantalla (s)
+MIN_VOZ = {"portada": 2.5, "clave": 3.0, "cierre": 3.0}
 
 CSS = """
 @font-face{font-family:'Atkinson Hyperlegible Next';src:url('FUENTE') format('truetype');font-weight:200 800}
@@ -118,13 +126,58 @@ def dur_clave(c, v):
     return round(min(8.5, max(3.0, 1.0 + extra + palabras(c["titular"], txt, claro, *(lista or [])) / LECTURA)), 2)
 
 
-def escenas(d):
-    """Lista de escenas del vídeo [(tipo, clave, duración)], recortada para no pasar de MAXIMO segundos."""
+def con_voz(d):
+    """¿Lleva locución este vídeo? (locucion.json activa y el spec no la quita con video.voz = false)."""
+    return bool(VOZ.get("activa")) and opciones(d).get("voz", True) is not False
+
+
+def frase(t):
+    t = str(t).strip()
+    return t if not t or t[-1] in ".!?…" else t + "."
+
+
+def texto_escena(d, tipo, c):
+    """Lo que dice la voz en una pantalla si el spec no trae «narracion»: lo mismo que sale escrito, sin la fuente."""
+    v = opciones(d)
+    if tipo == "portada":
+        return frase(v.get("gancho") or d["portada"]["titular"])
+    if tipo == "clave":
+        txt, lista, claro = textos_clave(c, v)
+        return " ".join(frase(x) for x in [c["titular"], txt, *(lista or []), claro] if x)
+    ci = d["cierre"]
+    partes = [v.get("compartir") or ci["titular"]]
+    if " " in ci.get("web", ""):   # «Enlace en la biografía» se lee; una dirección web, no
+        partes.append(ci["web"])
+    return " ".join(frase(x) for x in partes)
+
+
+def narracion(d, lista):
+    """Texto de la voz para cada escena de lista (sin recortar o recortada por el final, como hace escenas())."""
+    pedida = opciones(d).get("narracion")
+    usar = isinstance(pedida, list) and len(pedida) == len(seleccion(d)) + 2
+    return [(pedida[-1] if t == "cierre" else pedida[i]) if usar else texto_escena(d, t, c)
+            for i, (t, c, *_) in enumerate(lista)]
+
+
+def dur_voz(tipo, texto):
+    """Duración estimada de una pantalla con locución (la real la da el audio)."""
+    return round(max(MIN_VOZ[tipo], PRE[tipo] + palabras(texto) / HABLA + POST), 2)
+
+
+def escenas(d, voz=None):
+    """Lista de escenas del vídeo [(tipo, clave, duración)], recortada para no pasar de MAXIMO segundos.
+    voz: True/False para estimar con o sin locución; por defecto, según con_voz(d)."""
+    if voz is None:
+        voz = con_voz(d)
     v, p = opciones(d), d["portada"]
     portada = ("portada", None, round(min(5.0, max(3.0, 1.0 + palabras(v.get("gancho") or p["titular"], v.get("sub") or p["sub"]) / LECTURA)), 2))
     claves = [("clave", d["claves"][i - 1], dur_clave(d["claves"][i - 1], v)) for i in seleccion(d)]
     cierre = ("cierre", None, DUR_CIERRE)
-    while len(claves) > 1 and portada[2] + sum(x[2] for x in claves) + DUR_CIERRE > MAXIMO:
+    if voz:
+        todo = [portada] + claves + [cierre]
+        todo = [(t, c, dur_voz(t, x)) for (t, c, _), x in zip(todo, narracion(d, todo))]
+        portada, claves, cierre = todo[0], todo[1:-1], todo[-1]
+    while len(claves) > 1 and portada[2] + sum(x[2] for x in claves) + cierre[2] > MAXIMO:
         claves.pop()
     lista = [portada] + claves + [cierre]
     fijas = d.get("duraciones")
@@ -140,7 +193,7 @@ def duracion(d):
 def escena(d, i, lista=None):
     """Devuelve (html, duración) de la escena i del vídeo."""
     lista = lista or escenas(d)
-    tipo, c, dur = lista[i]
+    tipo, c, dur = lista[i][:3]
     total = len(lista)
     v = opciones(d)
     if tipo == "portada":
@@ -189,12 +242,15 @@ def escena(d, i, lista=None):
     return page, dur
 
 
-async def render(entrada, salida, muestras=False):
+async def render(entrada, salida, muestras=False, voz=None):
+    """voz: None (vídeo sin sonido) o lo que devuelve locucion.prepara(): duraciones reales de cada escena y la pista de audio."""
     from playwright.async_api import async_playwright  # aquí, para poder validar sin tener playwright
     d = json.load(open(entrada))
-    lista = escenas(d)
+    lista = escenas(d, voz=bool(voz))
+    if voz:
+        lista = [(t, c, f) for (t, c, _), f in zip(lista, voz["duraciones"])]
     n = len(lista)
-    print(f"vídeo: {n} escenas, {duracion(d)} s", flush=True)
+    print(f"vídeo: {n} escenas, {round(sum(x[2] for x in lista), 1)} s, {'con' if voz else 'sin'} voz", flush=True)
     tmp = pathlib.Path(salida).with_suffix("")
     tmp.mkdir(parents=True, exist_ok=True)
     async with async_playwright() as p:
@@ -237,6 +293,11 @@ async def render(entrada, salida, muestras=False):
     temp = pathlib.Path(salida).with_name(pathlib.Path(salida).stem + ".tmp.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy",
                     "-movflags", "+faststart", str(temp)], check=True)
+    if voz:
+        con = temp.with_name(temp.stem + ".voz.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(temp), "-i", str(voz["audio"]), "-map", "0:v:0", "-map", "1:a:0",
+                        "-c", "copy", "-movflags", "+faststart", str(con)], check=True)
+        os.replace(con, temp)
     os.replace(temp, salida)
     print("vídeo:", salida)
 

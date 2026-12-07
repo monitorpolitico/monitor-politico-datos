@@ -1,0 +1,11 @@
+{
+ "activa": true,
+ "voz": "hFeIFfaOsIqH1YpJJFS0",
+ "nombre_voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "idioma": "es",
+ "formato": "mp3_44100_128",
+ "ajustes": null,
+ "palabras_por_segundo": 2.7,
+ "volumen_lufs": -14
+}

@@ -6,6 +6,11 @@ on:
     paths:
       - docs/redes/*/spec.json
   workflow_dispatch:
+    inputs:
+      carpetas:
+        description: "Carpetas de docs/redes que se vuelven a generar, separadas por espacios (por ejemplo 2026-12-08)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -31,8 +36,12 @@ jobs:
           which google-chrome || python -m playwright install --with-deps chromium
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Generar
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          PEDIDAS: ${{ inputs.carpetas }}
         run: |
           CAMBIADAS=$(git diff --name-only HEAD~1 HEAD -- 'docs/redes/*/spec.json' | xargs -r -n1 dirname | xargs -r -n1 basename)
+          if [ -n "$PEDIDAS" ]; then CAMBIADAS="$PEDIDAS"; fi
           echo "Carpetas: $CAMBIADAS"
           python scripts/redes/render.py $CAMBIADAS
       - name: Guardar

@@ -2,7 +2,8 @@
 
 Uso: python scripts/redes/render.py [carpeta ...]   (sin argumentos: todas las pendientes)
      python scripts/redes/render.py --validar carpeta   (solo comprueba el spec, sin generar nada)
-Crea carrusel-01.png ... y video.mp4 junto a spec.json.
+Crea carrusel-01.png ... y video.mp4 junto a spec.json. Si la locución está activa (scripts/redes/locucion.json)
+y hay clave de ElevenLabs, el vídeo lleva voz; el resultado de la locución queda en voz.json.
 """
 import asyncio, json, pathlib, re, shutil, sys, unicodedata
 AQUI = pathlib.Path(__file__).resolve().parent
@@ -49,6 +50,15 @@ def valida_video(d):
         err.append("tiktok.texto: la frase de video.busqueda tiene que estar al principio (en los primeros 150 caracteres)")
     if "hecho con ia" in plano(texto):
         err.append("tiktok.texto: sin «Hecho con IA» (TikTok ya pone su etiqueta de contenido con IA)")
+    if "voz" in v and not isinstance(v["voz"], bool):
+        err.append("video.voz: true o false")
+    nar = v.get("narracion")
+    if nar is not None:
+        esperadas = (n if sel == "todas" else len(sel) if isinstance(sel, list) else 0) + 2
+        if not isinstance(nar, list) or len(nar) != esperadas:
+            err.append(f"video.narracion: una lista con {esperadas} textos (portada, cada clave del vídeo y cierre)")
+        elif not all(isinstance(x, str) and 3 <= len(x) <= 400 for x in nar):
+            err.append("video.narracion: cada texto entre 3 y 400 caracteres")
     tags = [plano(x) for x in re.findall(r"#(\w+)", texto)]
     malos = sorted({x for x in tags if x in GENERICOS})
     if malos:
@@ -64,7 +74,8 @@ def avisos(d, nombre):
     v = d.get("video") or {}
     dur = video.duracion(d)
     pedidas, salen = len(video.seleccion(d)), len(video.escenas(d)) - 2
-    av = [f"vídeo de {dur} s con {salen} clave(s)"]
+    av = [f"vídeo de {dur} s con {salen} clave(s)" + (f" (estimado con la voz de {video.VOZ.get('nombre_voz', 'ElevenLabs')}; "
+                                                       "la duración real la da el audio)" if video.con_voz(d) else "")]
     if salen < pedidas:
         av.append(f"aviso: el vídeo pasaba de {video.MAXIMO:.0f} s; se quedan {salen} de las {pedidas} claves pedidas")
     elif dur > video.OBJETIVO:
@@ -137,7 +148,7 @@ def main(args):
                 print("\n".join(avisos(d, a)))
         print("\n".join(errores) if errores else "OK")
         sys.exit(1 if errores else 0)
-    import carrusel, video
+    import carrusel, locucion, video
     errores = []
     for c in pendientes(args):
         d = json.load(open(c / "spec.json"))
@@ -148,7 +159,8 @@ def main(args):
         try:
             asyncio.run(carrusel.render(str(c / "spec.json"), str(c), prefijo="carrusel"))
             (c / "carrusel.html").unlink(missing_ok=True)
-            asyncio.run(video.render(str(c / "spec.json"), str(c / "video.mp4")))
+            voz = locucion.prepara(d, c)   # nunca falla: si no hay voz, devuelve None y el vídeo sale sin sonido
+            asyncio.run(video.render(str(c / "spec.json"), str(c / "video.mp4"), voz=voz))
             shutil.rmtree(c / "video", ignore_errors=True)
         except SystemExit as x:
             errores.append(f"{c.name}: {x}")
