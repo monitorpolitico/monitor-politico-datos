@@ -1,0 +1,44 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 35.7,
+ "caracteres": 476,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Feijóo prometió regular los lobbies. ¿Qué votó el PP?",
+   "archivo": "voz/escena-01-e7303c2792b5.mp3",
+   "audio_s": 3.35,
+   "pantalla_s": 4.07
+  },
+  {
+   "tipo": "clave",
+   "texto": "Un registro obligatorio de lobbies, con sanciones, para saber quién influye en cada norma.",
+   "archivo": "voz/escena-02-0efe0afc244e.mp3",
+   "audio_s": 5.24,
+   "pantalla_s": 6.17
+  },
+  {
+   "tipo": "clave",
+   "texto": "PP, Vox, Junts y UPN lo tumbaron: 179 votos a 155. El PP dijo estar a favor de regularlos, pero no con un decreto repentino que trataba como lobbies a sindicatos y patronal.",
+   "archivo": "voz/escena-03-dbf8c17ae77f.mp3",
+   "audio_s": 13.16,
+   "pantalla_s": 14.07
+  },
+  {
+   "tipo": "clave",
+   "texto": "Dos meses antes, Feijóo había prometido regularlos. Y su programa lo vuelve a prometer.",
+   "archivo": "voz/escena-04-a0cbcec7c984.mp3",
+   "audio_s": 5.53,
+   "pantalla_s": 6.43
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien le importa la transparencia. Más votaciones, en la web.",
+   "archivo": "voz/escena-05-517e4989aa94.mp3",
+   "audio_s": 4.29,
+   "pantalla_s": 4.97
+  }
+ ]
+}

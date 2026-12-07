@@ -1,0 +1,44 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 36.5,
+ "caracteres": 516,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Quién frenó la semana de treinta y siete horas y media?",
+   "archivo": "voz/escena-01-a0d4960bef0a.mp3",
+   "audio_s": 2.76,
+   "pantalla_s": 3.47
+  },
+  {
+   "tipo": "clave",
+   "texto": "Una ley para trabajar treinta y siete horas y media en vez de cuarenta, sin bajar el sueldo. Para unos doce millones de personas.",
+   "archivo": "voz/escena-02-6bb9f3c66d9b.mp3",
+   "audio_s": 7.2,
+   "pantalla_s": 8.1
+  },
+  {
+   "tipo": "clave",
+   "texto": "PP, Vox, Junts y UPN la tumbaron: 178 votos a 170. El PP quería pactarla también con la patronal. Vox dijo que el problema es la precariedad.",
+   "archivo": "voz/escena-03-07767016b31c.mp3",
+   "audio_s": 11.2,
+   "pantalla_s": 12.1
+  },
+  {
+   "tipo": "clave",
+   "texto": "¿Y ahora? El programa del PP no baja la jornada, y su responsable de Economía ha defendido subir el límite de horas extra.",
+   "archivo": "voz/escena-04-3d0a063ba220.mp3",
+   "audio_s": 6.91,
+   "pantalla_s": 7.83
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien trabaja cuarenta horas. Más votaciones, en la web.",
+   "archivo": "voz/escena-05-c5484ad65df0.mp3",
+   "audio_s": 4.29,
+   "pantalla_s": 4.97
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 34.4,
+ "caracteres": 445,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Una ley para medir cómo te afecta cada ley. ¿Quién votó que no?",
+   "archivo": "voz/escena-01-8aa798738239.mp3",
+   "audio_s": 3.85,
+   "pantalla_s": 4.57
+  },
+  {
+   "tipo": "clave",
+   "texto": "El test joven: estudiar cómo afecta a la gente joven cada política, como el salario mínimo o la reforma laboral.",
+   "archivo": "voz/escena-02-b4d95ef94cf7.mp3",
+   "audio_s": 6.55,
+   "pantalla_s": 7.47
+  },
+  {
+   "tipo": "clave",
+   "texto": "PP, Vox y Junts la frenaron por dos votos: 174 a 172. El PP dijo que faltan resultados, no diagnósticos. Vox la llamó fraude.",
+   "archivo": "voz/escena-03-b0af87f7ecf9.mp3",
+   "audio_s": 11.13,
+   "pantalla_s": 12.03
+  },
+  {
+   "tipo": "clave",
+   "texto": "Ocho meses después, Feijóo acusó al Gobierno de haberle robado a los jóvenes el futuro.",
+   "archivo": "voz/escena-04-575a0fe33012.mp3",
+   "audio_s": 5.09,
+   "pantalla_s": 6.0
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a alguien de tu edad. Más votaciones, en la web.",
+   "archivo": "voz/escena-05-7b9787afafaa.mp3",
+   "audio_s": 3.64,
+   "pantalla_s": 4.3
+  }
+ ]
+}

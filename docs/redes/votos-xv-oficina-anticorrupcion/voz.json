@@ -1,0 +1,44 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 35.8,
+ "caracteres": 497,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Quién tumbó la oficina contra la corrupción?",
+   "archivo": "voz/escena-01-ebad74aeaf86.mp3",
+   "audio_s": 2.18,
+   "pantalla_s": 2.9
+  },
+  {
+   "tipo": "clave",
+   "texto": "Una oficina independiente para prevenir la corrupción, con inspecciones y capacidad de sancionar.",
+   "archivo": "voz/escena-02-b8a076e3dbcd.mp3",
+   "audio_s": 5.6,
+   "pantalla_s": 6.5
+  },
+  {
+   "tipo": "clave",
+   "texto": "PP, Vox y Junts la frenaron: 176 votos a 170. El PP dijo que Sumar no tenía credibilidad, por estar en un Gobierno que llama corrupto. Junts la vio recentralizadora.",
+   "archivo": "voz/escena-03-671e365987d4.mp3",
+   "audio_s": 12.58,
+   "pantalla_s": 13.5
+  },
+  {
+   "tipo": "clave",
+   "texto": "Diez meses después, Feijóo presentó su plan de limpieza institucional: la corrupción se irá cuando se vaya Sánchez, dijo.",
+   "archivo": "voz/escena-04-109ef0192bbe.mp3",
+   "audio_s": 7.13,
+   "pantalla_s": 8.03
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien quiere menos corrupción. Más votaciones, en la web.",
+   "archivo": "voz/escena-05-737381a592d2.mp3",
+   "audio_s": 4.22,
+   "pantalla_s": 4.9
+  }
+ ]
+}

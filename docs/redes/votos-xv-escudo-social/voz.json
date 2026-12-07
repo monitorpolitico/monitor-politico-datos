@@ -1,0 +1,44 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 39.9,
+ "caracteres": 486,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "El PP votó sí al escudo social en 2025. ¿Y en 2026?",
+   "archivo": "voz/escena-01-08ef1fd1b1bb.mp3",
+   "audio_s": 4.8,
+   "pantalla_s": 5.5
+  },
+  {
+   "tipo": "clave",
+   "texto": "Frenaba los desahucios de familias vulnerables sin otra casa, y prohibía cortarles la luz, el agua y el gas.",
+   "archivo": "voz/escena-02-f95462e2e0c9.mp3",
+   "audio_s": 6.55,
+   "pantalla_s": 7.47
+  },
+  {
+   "tipo": "clave",
+   "texto": "En febrero de 2025, el PP votó sí a esa suspensión, que iba junto a la subida de las pensiones. 315 votos a 33. Solo Vox votó en contra.",
+   "archivo": "voz/escena-03-a95feb0d531d.mp3",
+   "audio_s": 10.47,
+   "pantalla_s": 11.4
+  },
+  {
+   "tipo": "clave",
+   "texto": "En 2026, PP, Vox y Junts lo tumbaron dos veces. Dicen que favorece la okupación. Junts dijo que, sin esa parte, habría votado sí.",
+   "archivo": "voz/escena-04-0d21885ee3e3.mp3",
+   "audio_s": 10.04,
+   "pantalla_s": 10.97
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien vive de alquiler. Más votaciones, en la web.",
+   "archivo": "voz/escena-05-faf5f90d0919.mp3",
+   "audio_s": 3.85,
+   "pantalla_s": 4.53
+  }
+ ]
+}
