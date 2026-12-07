@@ -1,0 +1,76 @@
+{
+ "fecha": "Lunes, 7 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "¿Este mapa muestra los «verdaderos resultados» de las elecciones del 29N?",
+  "sub": "El bulo de la semana, explicado en un minuto.",
+  "grafico": {
+   "tipo": "imagen",
+   "url": "https://files.maldita.es/uploads/2026/12/6b12e09d85aaadiseno-sin-titulo-4-webp.webp",
+   "fuente": "Maldita.es",
+   "sello": "Falso"
+  }
+ },
+ "claves": [
+  {
+   "icono": "bulo",
+   "etq": "Lo que circula",
+   "titular": "Un mapa de España casi entero del color del PSOE",
+   "txt": "Circula en X como los «verdaderos resultados» del 29 de noviembre, que según el mensaje se estarían ocultando. Pide repetir las elecciones.",
+   "fuente": "Maldita.es"
+  },
+  {
+   "icono": "lupa",
+   "etq": "Veredicto: falso",
+   "titular": "Es un mapa de las elecciones europeas de 2019",
+   "txt": "Lo publicó La Vanguardia en 2019. Los mapas del 29N que han sacado varios medios tienen otros colores.",
+   "claro": "En los resultados oficiales del 29N, el partido más votado fue el PP.",
+   "fuente": "Maldita.es"
+  },
+  {
+   "icono": "documento",
+   "etq": "Los datos",
+   "titular": "Los resultados que valen salen de las actas",
+   "txt": "Las firma cada mesa. Las juntas electorales las suman en el recuento oficial, que termina hoy, y la Junta Electoral Central publica el resultado en el BOE.",
+   "fuente": "Ley electoral (LOREG), artículo 108"
+  },
+  {
+   "icono": "aprende",
+   "etq": "Cómo darte cuenta",
+   "titular": "Busca la imagen y compárala con los resultados",
+   "txt": "Si alguien dice tener los «resultados de verdad», haz una búsqueda inversa, por ejemplo con Google Lens: a menudo es un mapa de otras elecciones.",
+   "fuente": "Maldita.es"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "resultados elecciones 29N",
+  "gancho": "¿Este mapa muestra los «verdaderos resultados» del 29N? Lo comprobamos",
+  "sub": "El bulo de la semana, explicado en un minuto.",
+  "claves": [
+   2,
+   4
+  ],
+  "compartir": "Mándaselo a quien te pase «resultados de verdad»"
+ },
+ "instagram": {
+  "texto": "Resultados de las elecciones del 29N: circula un mapa que dice mostrar los «verdaderos resultados», con el PSOE ganando en casi toda España. Es falso, según Maldita.es: es un mapa de las elecciones europeas de 2019 que publicó La Vanguardia.\n\nLos resultados que valen salen de las actas que firma cada mesa electoral. Las juntas electorales las suman en el recuento oficial, que termina hoy. En los resultados oficiales del 29N, el partido más votado fue el PP.\n\nCómo darte cuenta: si alguien dice tener los «resultados de verdad», compáralos con los oficiales y busca la imagen con Google Lens. Muchas veces es un mapa de otras elecciones.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#bulo #desinformación #elecciones #29N #política #España",
+  "alt": [
+   "Portada: ¿Este mapa muestra los «verdaderos resultados» de las elecciones del 29N? El bulo de la semana, explicado en un minuto. Lunes, 7 de diciembre. Debajo, captura del mapa que circula, con el sello «Falso».",
+   "Lo que circula: un mapa de España casi entero del color del PSOE, compartido en X como los «verdaderos resultados» del 29 de noviembre que se estarían ocultando. El mensaje pide repetir las elecciones.",
+   "Veredicto: falso. Es un mapa de las elecciones europeas de 2019, que publicó La Vanguardia. Los mapas del 29N de varios medios tienen otros colores. En los resultados oficiales, el partido más votado fue el PP. Fuente: Maldita.es.",
+   "Los datos: los resultados que valen salen de las actas que firma cada mesa. Las juntas electorales las suman en el recuento oficial, que termina hoy, y la Junta Electoral Central publica el resultado en el BOE. Fuente: ley electoral, artículo 108.",
+   "Cómo darte cuenta: si alguien dice tener los «resultados de verdad», haz una búsqueda inversa de la imagen, por ejemplo con Google Lens. A menudo es un mapa de otras elecciones.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Resultados elecciones 29N: ¿es real el mapa de los «verdaderos resultados»?",
+  "texto": "Resultados elecciones 29N: el mapa que circula como «verdaderos resultados» es de las europeas de 2019, según Maldita.es. Los resultados que valen salen de las actas de cada mesa. Fuentes en la web (enlace en la biografía). #bulo #desinformación #elecciones #29N"
+ }
+}
