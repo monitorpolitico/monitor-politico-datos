@@ -1,78 +1,73 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-07",
  "criterio": "Solo recogemos bulos que ya han revisado verificadores independientes: Maldita.es, Newtral, EFE Verifica y Verificat, miembros de la red internacional de verificadores (IFCN). Lo contamos con nuestras palabras y enlazamos su verificación completa. Elegimos los que más han circulado, sin mirar a qué partido benefician o perjudican.",
  "semana": {
-  "titulo": "Elecciones del 29 de noviembre",
+  "titulo": "La semana después de las elecciones",
   "items": [
    {
-    "id": "encuesta-gad3",
-    "fecha": "2026-11-27",
+    "id": "mapa-29n-2019",
+    "fecha": "2026-12-04",
     "veredicto": "falso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261127/esta-imagen-afirma-que-un-sondeo-de-gad3-para-okdiario-da-243-escanos-a-diputados-de-la-derecha/",
-    "circula": "Una imagen con el nombre de OKDIARIO y de la empresa GAD3 decía que una encuesta daba 243 escaños a los partidos de derecha.",
-    "explica": "OKDIARIO no había publicado ninguna encuesta con esas cifras y el presidente de GAD3 lo negó. La imagen salió de un perfil de humor que se presenta como sátira política. Al día siguiente circuló otra encuesta falsa, atribuida al diario francés Le Monde, que daba ganador al PSOE.",
-    "datos": "La ley electoral prohíbe publicar encuestas en los cinco días anteriores a la votación. Las encuestas de verdad se publican en la web del medio que las encarga.",
+    "url": "https://maldita.es/desinfo/20261204/no-este-mapa-no-muestra-los-verdaderos-resultados-de-las-elecciones-del-29n-con-el-psoe-como-ganador-este-las-europeas-de-2019/",
+    "circula": "Un mapa de España casi entero del color del PSOE, presentado en X como los «verdaderos resultados» del 29 de noviembre que se estarían ocultando. El mensaje pedía repetir las elecciones.",
+    "explica": "El mapa no es de estas elecciones: es de las europeas de 2019 y lo publicó entonces La Vanguardia. Los mapas por municipios del 29N que han publicado varios medios tienen otros colores, y en los resultados oficiales el partido más votado fue el PP.",
+    "datos": "Los resultados oficiales salen de las actas que firma cada mesa. Las juntas electorales los suman en el escrutinio, que termina el 7 de diciembre, y la Junta Electoral Central los publica en el BOE.",
     "fdatos": {
-     "t": "Ley Orgánica del Régimen Electoral General, artículo 69.7",
-     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a69"
+     "t": "Ley Orgánica del Régimen Electoral General, artículo 108",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a108"
     },
-    "pista": "Busca la encuesta en la web del medio y en la de la empresa que supuestamente la hizo. Si solo existe como captura de pantalla, desconfía."
+    "pista": "Si alguien dice tener los «resultados de verdad», compáralos con los oficiales y busca la imagen con una búsqueda inversa, por ejemplo con Google Lens: a menudo es un mapa de otras elecciones."
    },
    {
-    "id": "moviles-dni",
-    "fecha": "2026-11-24",
-    "veredicto": "enganoso",
-    "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261124/el-gobierno-prepara-un-pucherazo-poniendo-telefonos-moviles-con-conexion-a-internet-y-capacidad-de-control-remoto-para-verificar-el-dni-digital-en-las-mesas-electorales-del-29n/",
-    "circula": "Mensajes que aseguraban que el Gobierno preparaba un fraude electoral con los móviles que se iban a poner en las mesas para leer el DNI digital, porque tenían internet y se podían manejar a distancia.",
-    "explica": "Interior contrató unos 61.600 móviles que solo sirven para leer el código QR de la aplicación MiDNI y comprobar la identidad de quien vota, sin conexión a otras redes. Los expertos consultados explican que poder gestionar a distancia los aparatos de una organización es lo habitual.",
-    "datos": "Los votos se cuentan a mano en cada mesa, en público y delante de interventores de los partidos. El resultado oficial sale de las actas firmadas por la mesa, no de ningún aparato.",
-    "fdatos": {
-     "t": "Ley Orgánica del Régimen Electoral General, artículos 95 y siguientes",
-     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a95"
-    },
-    "pista": "Pregúntate qué hace de verdad el aparato. Comprobar quién eres no cambia tu voto, que sigue siendo una papeleta dentro de una urna."
-   },
-   {
-    "id": "residencias",
-    "fecha": "2026-11-25",
-    "veredicto": "sinpruebas",
-    "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261125/trabajadores-de-residencias-de-mayores-y-comedores-sociales-alertan-del-reparto-de-papeletas-del-pp-y-vox-acompanado-de-regalos-electorales-a-personas-vulnerables/",
-    "circula": "Un mensaje, atribuido a trabajadores de residencias y comedores sociales de Sevilla, denunciaba que PP y Vox repartían papeletas con regalos a personas mayores y vulnerables.",
-    "explica": "La Junta Electoral Provincial no tenía ninguna denuncia y la foto que acompañaba el mensaje era de una visita de 2023.",
-    "datos": "Pagar, regalar algo o presionar a alguien para que vote a un partido es delito según la ley electoral. Quien lo vea puede denunciarlo ante la Junta Electoral o la policía.",
-    "fdatos": {
-     "t": "Ley Orgánica del Régimen Electoral General, artículo 146",
-     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a146"
-    },
-    "pista": "Una foto real puede ser antigua. Haz una búsqueda inversa de la imagen, por ejemplo con Google Lens, para ver cuándo apareció por primera vez."
-   },
-   {
-    "id": "audio-linares",
-    "fecha": "2026-11-21",
+    "id": "ayuso-concierto",
+    "fecha": "2026-12-04",
     "veredicto": "manipulado",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261121/cazan-al-secretario-general-del-psoe-en-linares-yendo-a-mezquitas-en-busca-del-voto-marroqui-e-instruyendoles-sobre-los-mecanismos-para-acceder-a-ayudas-sociales/",
-    "circula": "Un vídeo en el que, supuestamente, el secretario general del PSOE de Linares (Jaén) iba a mezquitas a pedir el voto de personas marroquíes a cambio de ayudas sociales.",
-    "explica": "El audio tiene cortes y frases repetidas. El propio político explicó que se había reunido con la comunidad pakistaní de la ciudad.",
-    "datos": "En unas elecciones generales solo votan las personas con nacionalidad española. Un extranjero que vive en España no puede votar en ellas.",
-    "fdatos": {
-     "t": "Ley Orgánica del Régimen Electoral General, artículo 2",
-     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a2"
-    },
-    "pista": "Escucha con atención: los cortes, los saltos o las frases que se repiten son señales de un audio montado."
+    "url": "https://maldita.es/desinfo/20261204/video-de-una-sala-de-conciertos-coreando-ayuso-facha-putisima-borracha/",
+    "circula": "Un vídeo de un concierto en el que el público parece corear insultos contra Isabel Díaz Ayuso, compartido en X con una etiqueta contra la presidenta madrileña.",
+    "explica": "El vídeo es de un concierto del cantante Cielbleu en la sala La Cigale de París, a finales de noviembre. En otras grabaciones el público canta una canción del artista en francés, y la sala dice que nadie habló de Ayuso. El sonido se cambió con una aplicación de edición, cuya marca de agua aparece en el vídeo que circula.",
+    "pista": "Busca otras grabaciones del mismo momento. Si el sonido no cuadra o el vídeo lleva la marca de una aplicación de edición, desconfía."
    },
    {
-    "id": "lona-ia",
-    "fecha": "2026-11-22",
-    "veredicto": "ia",
+    "id": "ceuta-video-septiembre",
+    "fecha": "2026-12-02",
+    "veredicto": "falso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261122/vox-cuelga-una-lona-electoral-en-valencia-con-el-mensaje-que-espana-quieres-que-regrese-el-miedo-o-que-nos-invada-la-alegria/",
-    "circula": "La foto de una supuesta lona electoral de Vox colgada en Valencia con un mensaje sobre el miedo.",
-    "explica": "La imagen está hecha con inteligencia artificial: una herramienta de detección encontró su marca y hay letras incompletas.",
-    "pista": "Fíjate en los textos dentro de la imagen. La inteligencia artificial suele dejar letras deformes, incompletas o sin sentido."
+    "url": "https://maldita.es/desinfo/20261202/este-video-muestra-a-migrantes-siendo-desalojados-de-los-centros-temporales-de-acogida-tras-las-elecciones-generales-del-29n/",
+    "circula": "Un vídeo de migrantes en Ceuta presentado como una «deportación masiva» a Marruecos que habría ordenado Feijóo como nuevo presidente, justo después de las elecciones.",
+    "explica": "El vídeo circula desde el 18 de septiembre. Muestra el traslado a los campamentos del puerto de personas que entraron en la ciudad a finales de julio, y otros medios grabaron la misma escena entonces. Además, Feijóo no es presidente: todavía no ha habido investidura.",
+    "datos": "Hasta que el nuevo presidente elegido por el Congreso tome posesión, sigue el Gobierno de Pedro Sánchez en funciones.",
+    "fdatos": {
+     "t": "Constitución Española, artículo 101",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a101"
+    },
+    "pista": "Que algo se comparta hoy no quiere decir que haya pasado hoy. Busca el vídeo con Google Lens o en las webs de los medios para saber cuándo se grabó."
+   },
+   {
+    "id": "manos-limpias-2024",
+    "fecha": "2026-12-02",
+    "veredicto": "enganoso",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261202/manos-limpias-admite-la-posibilidad-de-que-su-denuncia-contra-begona-gomez-se-base-en-noticias-falsas-un-dia-despues-de-que-sanchez-pierda-las-elecciones/",
+    "circula": "Una imagen con un titular según el cual Manos Limpias habría admitido, justo después de las elecciones, que su denuncia contra Begoña Gómez podía basarse en noticias falsas.",
+    "explica": "El titular existe, pero es de abril de 2024. Lo publicó la Cadena SER a partir de un comunicado de Manos Limpias que decía que su denuncia se apoyaba en informaciones de prensa y que el juez tendría que comprobarlas. No tiene relación con las elecciones del 29N.",
+    "pista": "Si un titular te llega en una captura, búscalo en la web del medio: la fecha de publicación te dirá si es de ahora."
+   },
+   {
+    "id": "botin-timo",
+    "fecha": "2026-12-04",
+    "veredicto": "falso",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261204/ana-botin-anima-en-directo-a-invertir-en-una-plataforma-de-inversion-con-la-que-se-puede-ganar-1-100-euros-en-un-dia-y-hasta-35-000-euros-en-un-mes/",
+    "circula": "Un supuesto directo de Facebook en el que Ana Botín, presidenta del Banco Santander, anima a meter 250 euros en un «programa gubernamental» con el que se ganarían más de 1.100 euros al día.",
+    "explica": "Es un timo. Botín no ha promocionado ese programa, que no aparece en ningún sitio fuera del vídeo. El vídeo tiene señales de estar hecho con inteligencia artificial: voz metálica, labios que no van a la vez que el sonido y parpadeos raros.",
+    "datos": "Para ofrecer inversiones en España hay que estar autorizado por la Comisión Nacional del Mercado de Valores (CNMV), que tiene un buscador público de entidades.",
+    "fdatos": {
+     "t": "Comisión Nacional del Mercado de Valores (CNMV)",
+     "url": "https://www.cnmv.es/"
+    },
+    "pista": "Nadie regala dinero con prisas. Si te meten urgencia («hoy es el último día») y te prometen ganancias enormes, es un timo. Comprueba en la CNMV si la empresa está autorizada."
    }
   ]
  },

@@ -1,31 +1,31 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-07",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,471",
+   "valor": "1,467",
    "u": "€ por litro",
-   "fecha": "2026-12-03",
-   "cambio": "Un 2,4% menos que una semana antes y un 14,4% menos que hace un mes: lo más bajo desde junio",
+   "fecha": "2026-12-05",
+   "cambio": "24 céntimos menos que hace un mes",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica, vía Infobae",
-    "url": "https://www.infobae.com/espana/2026/12/04/la-gasolina-se-desploma-en-la-operacion-salida-del-puente-de-diciembre-llenar-el-deposito-cuesta-casi-20-euros-menos-que-hace-un-mes/"
+    "t": "Ministerio para la Transición Ecológica, vía Surtidor.es",
+    "url": "https://www.surtidor.es/"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,703",
+   "valor": "1,697",
    "u": "€ por litro",
-   "fecha": "2026-12-03",
-   "cambio": "Un 2,1% menos que una semana antes y un 10,1% menos que hace un mes: lo más bajo desde julio",
+   "fecha": "2026-12-05",
+   "cambio": "19 céntimos menos que hace un mes",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica, vía Infobae",
-    "url": "https://www.infobae.com/espana/2026/12/04/la-gasolina-se-desploma-en-la-operacion-salida-del-puente-de-diciembre-llenar-el-deposito-cuesta-casi-20-euros-menos-que-hace-un-mes/"
+    "t": "Ministerio para la Transición Ecológica, vía Surtidor.es",
+    "url": "https://www.surtidor.es/"
    }
   },
   {

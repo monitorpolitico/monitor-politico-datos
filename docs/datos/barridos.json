@@ -1,5 +1,173 @@
 [
  {
+  "fecha": "2026-12-07",
+  "titular": "Termina el recuento oficial de votos: por ahora solo cambia un escaño, que en A Coruña pasa del BNG al PSOE. Feijóo apuesta por un Gobierno de coalición con Vox.",
+  "resumen": [
+   "Hoy acaba el recuento oficial de las elecciones del 29 de noviembre, que suma el voto de quienes viven fuera de España. Por ahora solo cambia un escaño: en A Coruña pasa del BNG al PSOE, que tendría 117 diputados.",
+   "PP y Vox siguen sumando 184 de los 350 diputados. Tras el recuento hay un día para reclamar y otro para resolver; después se proclama a los elegidos.",
+   "Alberto Núñez Feijóo apostó el domingo por un Gobierno de coalición con Vox. Ve posible un acuerdo sobre el programa antes de Nochebuena y la investidura después de Reyes, según EFE.",
+   "Hoy es festivo en nueve comunidades y en Melilla. Mañana, martes 8, lo es en toda España.",
+   "El BOE publica los requisitos que tendrán que cumplir los grados universitarios que dan acceso a las profesiones de dentista y de farmacéutico."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El Ministerio de Ciencia, Innovación y Universidades publica en el BOE dos órdenes con los requisitos que tienen que cumplir los planes de estudios de los grados universitarios que permiten trabajar como dentista y como farmacéutico.",
+      "claro": "Son las reglas que se revisan antes de aprobar un grado de Odontología o de Farmacia que dé acceso a la profesión. Si estudias o quieres estudiar una de estas carreras, el detalle de lo que deben incluir está en cada orden.",
+      "src": "BOE, Órdenes CNU/1341/2026 y CNU/1342/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25633",
+      "tipo": "oficial",
+      "temas": [
+       "educacion",
+       "salud"
+      ]
+     },
+     {
+      "txt": "La Agencia Estatal de Meteorología (Aemet) prevé para hoy lluvias fuertes en la Comunidad Valenciana, Murcia, Málaga y la zona del Estrecho, por una dana. Puede nevar en las montañas del sureste por encima de 1.700 a 1.900 metros.",
+      "claro": "Si vives o viajas por esas zonas en estos días de puente, mira los avisos de Aemet antes de salir. Según la previsión, la lluvia irá a menos por la tarde.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/06/hoy-sera-noticia-lunes-7-de-diciembre/",
+      "tipo": "prensa",
+      "temas": [
+       "medioambiente"
+      ],
+      "ccaa": [
+       "valenciana",
+       "murcia",
+       "andalucia"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Hoy termina en las juntas electorales el recuento oficial de las elecciones del 29 de noviembre, que suma el voto de quienes viven fuera de España (voto CERA). Hasta ahora solo cambia un escaño: en A Coruña, el último pasa del BNG al PSOE; entra Ana Alvite y sale Rosana Pérez. En Almería, Cuenca, Burgos y Asturias, donde algún escaño estaba muy ajustado, no hay cambios.",
+      "claro": "Con ese cambio, el PSOE tendría 117 diputados y el BNG, 2. PP (132) y Vox (52) siguen sumando 184 de 350. Tras el recuento hay un día para reclamar y otro para resolver; después se proclama a los elegidos y hay tres días para recurrir ante el Tribunal Supremo.",
+      "src": "Estrella Digital y La Región",
+      "url": "https://www.estrelladigital.es/espana/voto-exterior-29n-escrutinio-general-recursos-proclamacion-diputados-burgos-asturias/20261204061500454582.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "galicia",
+       "andalucia",
+       "castillalamancha",
+       "castillayleon",
+       "asturias"
+      ]
+     },
+     {
+      "txt": "El PSOE ha sido el partido más votado desde el extranjero en 34 de las 42 provincias ya contadas, con 106.057 votos frente a 97.168 del PP, según El Español. Casi duplica el voto exterior que tuvo en 2023. Este año estaban llamados a votar desde fuera 2.663.407 españoles.",
+      "claro": "El voto desde el extranjero es una parte pequeña del total. Contando los votos emitidos en España, el más votado fue el PP, con 9,2 millones (32,5%), frente a 8,1 millones del PSOE (28,87%).",
+      "src": "El Español",
+      "url": "https://www.elespanol.com/espana/20261207/psoe-consolida-victoria-voto-cera-subida-respecto-gana-provincias-escrutadas/1003744485902_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Alberto Núñez Feijóo apostó el domingo por un Gobierno de coalición con Vox. No descarta cerrar un acuerdo sobre el programa antes de Nochebuena y ve posible la investidura después de Reyes, según EFE. PP y Vox siguen negociando sin dar detalles en público.",
+      "claro": "Un Gobierno de coalición tiene ministros de los dos partidos. Vox, por boca de su secretario general, Ignacio Garriga, ha dicho que la negociación debe empezar por las propuestas. El nuevo Congreso empieza el 23 de diciembre; después, el Rey hablará con los partidos y propondrá un candidato.",
+      "src": "EFE (Infobae) y Moncloa.com",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/06/hoy-sera-noticia-lunes-7-de-diciembre/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Hoy, lunes 7, es festivo en Andalucía, Aragón, Asturias, Cantabria, Castilla y León, Madrid, Murcia, Extremadura, La Rioja y Melilla. En Baleares, Canarias, Castilla-La Mancha, Cataluña, la Comunidad Valenciana, Galicia, Navarra, el País Vasco y Ceuta es laborable.",
+      "claro": "Mañana, martes 8, día de la Inmaculada, es festivo en toda España.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/06/hoy-sera-noticia-lunes-7-de-diciembre/",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo"
+      ],
+      "ccaa": [
+       "andalucia",
+       "aragon",
+       "asturias",
+       "cantabria",
+       "castillayleon",
+       "madrid",
+       "murcia",
+       "extremadura",
+       "larioja",
+       "melilla"
+      ]
+     },
+     {
+      "txt": "Cataluña: el BOE publica el convenio entre el Ministerio de Vivienda y la Generalitat para aplicar en Cataluña el Plan Estatal de Vivienda 2026-2030.",
+      "claro": "Las ayudas del plan estatal de vivienda las convoca y gestiona cada comunidad con dinero del Estado. Este convenio fija cómo se hará en Cataluña; las ayudas concretas saldrán en las convocatorias de la Generalitat.",
+      "src": "BOE, Convenio del Plan Estatal de Vivienda con Cataluña",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25717",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     },
+     {
+      "txt": "Cataluña: el president de la Generalitat, Salvador Illa, empieza una visita oficial de cinco días a Estados Unidos, con paradas en Nueva York y Boston. Hoy tiene un encuentro con empresas organizado por la Cámara de Comercio de Barcelona y reuniones con la empresa tecnológica Salesforce y con un alto cargo de Naciones Unidas.",
+      "claro": "Por la noche interviene antes de un concierto en la sede de la ONU en homenaje al músico Pau Casals y se reúne con catalanes que viven en Nueva York.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/06/hoy-sera-noticia-lunes-7-de-diciembre/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "El Español publica que el PP ha enviado a la Moncloa un documento de diez folios con casi un centenar de peticiones para que el Gobierno en funciones no tome decisiones durante el traspaso de poder, y que en el Gobierno hay malestar por el tono. Feijóo pidió que el traspaso se haga con «neutralidad institucional».",
+      "claro": "Ni el PP ni el Gobierno han hecho público ese documento. Lo que sí está en la ley: un Gobierno en funciones se limita al día a día y a lo urgente; no puede, por ejemplo, presentar unos presupuestos.",
+      "src": "El Español",
+      "url": "https://www.elespanol.com/espana/politica/20261207/ultima-hora-politica-directo-pp-vox-continuan-negociando-feijoo-pide-neutralidad-institucional-psoe-traspaso-poder/1003744486001_10.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El PSOE pidió a la Junta Electoral Central que localice y envíe a A Coruña más de 350 sobres del voto exterior que, según denuncia, llegaron por error a la junta de Ourense. En Melilla, la junta electoral admitió una protesta del PP sobre el recuento, que está pendiente de resolver.",
+      "claro": "No hemos encontrado todavía qué han decidido las juntas. Son reclamaciones que se resuelven antes de proclamar a los elegidos.",
+      "src": "La Región y Demócrata",
+      "url": "https://www.laregion.es/galicia/voto-cera-da-psdeg-octavo-diputado-a-coruna-bng-reclamacion_1_20261204-4521209.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "galicia",
+       "melilla"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-06",
   "titular": "La Constitución cumple 48 años con el primer acto que reúne a Sánchez y Feijóo tras las elecciones. Esta semana acaba el recuento oficial y se proclama a los diputados elegidos.",
   "resumen": [
