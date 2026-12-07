@@ -24,11 +24,11 @@ def plano(t):
 
 
 def valida_video(d):
-    """Bloque «video» y texto de TikTok: el vídeo corto de un solo tema y las reglas de búsqueda."""
+    """Bloque “video” y texto de TikTok: el vídeo corto de un solo tema y las reglas de búsqueda."""
     err = []
     v = d.get("video")
     if not isinstance(v, dict):
-        return ["falta «video» (al menos con «busqueda»)"]
+        return ["falta “video” (al menos con “busqueda”)"]
     b = v.get("busqueda", "")
     if not 3 <= len(b) <= LIM["busqueda"]:
         err.append(f"video.busqueda: entre 3 y {LIM['busqueda']} caracteres")
@@ -39,7 +39,7 @@ def valida_video(d):
     n = len(d["claves"])
     if sel != "todas" and (not isinstance(sel, list) or not sel or len(set(sel)) != len(sel)
                            or not all(isinstance(i, int) and 1 <= i <= n for i in sel)):
-        err.append(f"video.claves: «todas» o una lista de números entre 1 y {n} sin repetir")
+        err.append(f"video.claves: “todas” o una lista de números entre 1 y {n} sin repetir")
     tt = d["tiktok"]
     if len(tt.get("titulo", "")) > LIM["tiktok_titulo"]:
         err.append(f"tiktok.titulo demasiado largo ({len(tt['titulo'])} > {LIM['tiktok_titulo']})")
@@ -49,7 +49,7 @@ def valida_video(d):
     if b and plano(b) not in plano(texto[:150]):
         err.append("tiktok.texto: la frase de video.busqueda tiene que estar al principio (en los primeros 150 caracteres)")
     if "hecho con ia" in plano(texto):
-        err.append("tiktok.texto: sin «Hecho con IA» (TikTok ya pone su etiqueta de contenido con IA)")
+        err.append("tiktok.texto: sin “Hecho con IA” (TikTok ya pone su etiqueta de contenido con IA)")
     if "voz" in v and not isinstance(v["voz"], bool):
         err.append("video.voz: true o false")
     nar = v.get("narracion")
@@ -79,7 +79,7 @@ def avisos(d, nombre):
     if salen < pedidas:
         av.append(f"aviso: el vídeo pasaba de {video.MAXIMO:.0f} s; se quedan {salen} de las {pedidas} claves pedidas")
     elif dur > video.OBJETIVO:
-        av.append("aviso: mejor entre 15 y 25 s; quita una clave o usa «breve»")
+        av.append("aviso: mejor entre 15 y 25 s; quita una clave o usa “breve”")
     texto = d["tiktok"].get("texto", "")
     n = len(re.findall(r"#\w+", texto))
     if n < 3:
@@ -95,7 +95,7 @@ def valida(d, nombre):
     err = []
     for k in ("fecha", "portada", "claves", "cierre", "instagram", "tiktok"):
         if k not in d:
-            err.append(f"falta «{k}»")
+            err.append(f"falta “{k}”")
     if err:
         return err
     if d.get("variante", "claro") not in ("claro", "color", "oscuro"):
@@ -110,15 +110,17 @@ def valida(d, nombre):
             err.append(f"clave {i}: icono no existe ({c.get('icono')})")
         for k in ("etq", "titular"):
             if not c.get(k):
-                err.append(f"clave {i}: falta «{k}»")
+                err.append(f"clave {i}: falta “{k}”")
         if not (c.get("txt") or c.get("lista")):
             err.append(f"clave {i}: falta txt o lista")
         for k in ("titular", "txt", "claro"):
             if len(c.get(k, "")) > LIM[k]:
-                err.append(f"clave {i}: «{k}» demasiado largo ({len(c[k])} > {LIM[k]})")
+                err.append(f"clave {i}: “{k}” demasiado largo ({len(c[k])} > {LIM[k]})")
         for x in c.get("lista", []):
             if len(x) > LIM["lista"]:
                 err.append(f"clave {i}: elemento de lista demasiado largo")
+    if "«" in json.dumps(d, ensure_ascii=False) or "»" in json.dumps(d, ensure_ascii=False):
+        err.append("usa comillas “ ” en vez de « » en todos los textos")
     n = len(d["claves"]) + 2
     alt = d["instagram"].get("alt", [])
     if len(alt) != n:
@@ -157,7 +159,7 @@ def main(args):
             errores += e
             continue
         try:
-            GR.prepara(d["portada"].get("grafico"), c)   # descarga la imagen si el gráfico es de tipo «imagen»
+            GR.prepara(d["portada"].get("grafico"), c)   # descarga la imagen si el gráfico es de tipo “imagen”
             asyncio.run(carrusel.render(str(c / "spec.json"), str(c), prefijo="carrusel"))
             (c / "carrusel.html").unlink(missing_ok=True)
             voz = locucion.prepara(d, c)   # nunca falla: si no hay voz, devuelve None y el vídeo sale sin sonido

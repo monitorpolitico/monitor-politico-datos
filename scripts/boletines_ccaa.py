@@ -90,7 +90,7 @@ def leer_rss(datos, fuente):
         f = fecha_de(hijo(e, "pubdate", "date", "updated", "published"))
         titulo = arregla(hijo(e, "title"))
         resumen = arregla(re.sub(r"<[^>]+>", " ", hijo(e, "description", "summary", "content")))
-        # algunos boletines (BOCM) titulan «Orden Nº 1 / Boletín Nº 287»: el texto útil va en la descripción
+        # algunos boletines (BOCM) titulan “Orden Nº 1 / Boletín Nº 287”: el texto útil va en la descripción
         if resumen and (not titulo or re.match(fuente.get("titulo_generico", r"^$"), titulo)):
             titulo = resumen
         out.append({

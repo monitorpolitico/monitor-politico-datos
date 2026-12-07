@@ -12,8 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* AUDIENCIA gente que no sigue la política: entender qué pasa hoy en un minuto, también en el móvil
-   IDEA portada de un medio explicativo: arriba, en una banda de color, el resumen del día (titular y «En pocas
-        palabras»); debajo, en blanco, todas las noticias en apartados plegados. El resto, en «Más secciones»
+   IDEA portada de un medio explicativo: arriba, en una banda de color, el resumen del día (titular y “En pocas
+        palabras”); debajo, en blanco, todas las noticias en apartados plegados. El resto, en “Más secciones”
    COLOR dos colores análogos fríos, turquesa #13a89e y añil #4c4acf, elegidos porque no se asocian a
          ningún partido (rojo, azul, verde, morado, naranja y amarillo sí). Turquesa para explicaciones y
          estados; añil para lo que se toca (enlaces, menús). Tinta #17191f sobre blanco.
@@ -1065,7 +1065,7 @@ document.getElementById("bul-guia").innerHTML=gu.length?`<h2>Cómo detectar un b
 }
 
 /* blog: una entrada al día, la más reciente arriba */
-function postHTML(b,u,abierto){return `<article class="post"${abierto?` id="blog-${esc(b.fecha)}"`:""}><p class="meta"><span class="etq-op">Análisis y opinión</span><time datetime="${esc(b.fecha)}">${esc(fechaLarga(b.fecha))}</time></p><h2>${esc(b.titulo)}</h2><p class="entradilla blk">${L(b.entradilla,u)}</p>${(b.secciones||[]).map(x=>`${x.h?`<h3>${esc(x.h)}</h3>`:""}${(x.p||[]).map(t=>`<p class="blk">${L(t,u)}</p>`).join("")}`).join("")}${(b.fuentes||[]).length?`<div class="fuentes"><h4>Fuentes</h4><ul>${b.fuentes.map(f=>`<li>${enlace(f.t,f.url)}</li>`).join("")}</ul></div>`:""}<p class="aviso">Análisis y opinión desde la línea progresista de esta web. Elaborado con IA a partir de fuentes públicas. Si ves un error, puedes avisar abriendo una incidencia en GitHub (enlace en «Aprende»).</p></article>`}
+function postHTML(b,u,abierto){return `<article class="post"${abierto?` id="blog-${esc(b.fecha)}"`:""}><p class="meta"><span class="etq-op">Análisis y opinión</span><time datetime="${esc(b.fecha)}">${esc(fechaLarga(b.fecha))}</time></p><h2>${esc(b.titulo)}</h2><p class="entradilla blk">${L(b.entradilla,u)}</p>${(b.secciones||[]).map(x=>`${x.h?`<h3>${esc(x.h)}</h3>`:""}${(x.p||[]).map(t=>`<p class="blk">${L(t,u)}</p>`).join("")}`).join("")}${(b.fuentes||[]).length?`<div class="fuentes"><h4>Fuentes</h4><ul>${b.fuentes.map(f=>`<li>${enlace(f.t,f.url)}</li>`).join("")}</ul></div>`:""}<p class="aviso">Análisis y opinión desde la línea progresista de esta web. Elaborado con IA a partir de fuentes públicas. Si ves un error, puedes avisar abriendo una incidencia en GitHub (enlace en “Aprende”).</p></article>`}
 function pintaBLOG(){const c=document.getElementById("blog-cuerpo"),hb=document.getElementById("hblog");cabezaSec("cab-blog","pluma","Blog");
 const P=Array.isArray(BLOG)?[...BLOG].sort((a,b)=>b.fecha.localeCompare(a.fecha)):[];
 if(!P.length){c.innerHTML=`<p class="vacio">Todavía no hay entradas.</p>`;hb.hidden=true;return}
@@ -1178,7 +1178,7 @@ if(S.precios){const i=S.precios.s.ipc,l=ultimo(i),mx=maxP(i);
 bloque("Precios",[`Cuánto subieron de media los precios cada año: es la inflación, medida con el IPC armonizado, el que usa toda la UE.`,`En ${l[0]} subieron un ${pc(l[1])}. El año de más subida fue ${mx[0]}, con un ${pc(mx[1])}.`],{series:[{n:"Subida de los precios",c:"var(--tqv)",tipo:"barras",pts:i}],fv:v=>pc(v),fy:v=>pc(v,0)},S.precios)}
 /* sueldos */
 if(S.sueldos){const m=ultimo(S.sueldos.s.minimo_mes12);const sw=`<div class="seg" role="group" aria-label="Cómo ver los sueldos"><button type="button" class="btn" data-ecoreal="0" aria-pressed="${!ecoReal}">En euros de cada año</button><button type="button" class="btn" data-ecoreal="1" aria-pressed="${ecoReal}">Descontando la subida de precios</button></div>`;
-bloque("Sueldos",[`Salario mínimo y sueldo medio al año, brutos. El sueldo medio es lo que se paga de media por un empleo a jornada completa; el salario mínimo, lo menos que se puede cobrar.`,`En ${m[0]} el salario mínimo es de ${eur(m[1])} al mes repartido en 12 pagas, que son ${eur(m[1]*12/14)} en 14 pagas. Con «Descontando la subida de precios» se ve si el sueldo alcanza para más o para menos que antes.`],grafSueldos(),S.sueldos,sw)}
+bloque("Sueldos",[`Salario mínimo y sueldo medio al año, brutos. El sueldo medio es lo que se paga de media por un empleo a jornada completa; el salario mínimo, lo menos que se puede cobrar.`,`En ${m[0]} el salario mínimo es de ${eur(m[1])} al mes repartido en 12 pagas, que son ${eur(m[1]*12/14)} en 14 pagas. Con “Descontando la subida de precios” se ve si el sueldo alcanza para más o para menos que antes.`],grafSueldos(),S.sueldos,sw)}
 /* deuda y déficit */
 if(S.cuentas){const c=S.cuentas.s,d=ultimo(c.deuda_es),du=c.deuda_ue.find(p=>p[0]===d[0]),s=ultimo(c.saldo_es),su=c.saldo_ue.find(p=>p[0]===s[0]);
 bloque("Deuda pública",[`Lo que deben todas las administraciones, comparado con lo que produce el país en un año (el PIB).`,`En ${d[0]} la deuda pública de España era el ${pc(d[1])} del PIB${du?`; la media de la UE, el ${pc(du[1])}`:""}.`],{series:[{n:"España",c:"var(--tq)",pts:c.deuda_es},{n:"Media de la UE",c:"var(--an)",dash:true,pts:c.deuda_ue}],fv:v=>pc(v),fy:v=>pc(v,0)},S.cuentas);
@@ -1368,7 +1368,7 @@ c.innerHTML=`<div class="auto blk lectura"><p class="intro">Todas las votaciones
 <label>Año<select id="vxanio"><option value="">Todos</option>${anios.map(a=>`<option${a===vxAnio?" selected":""}>${a}</option>`).join("")}</select></label></div>
 <p class="sugs">Prueba con: ${["amnistía","vivienda","presupuestos","pensiones","Palestina","financiación autonómica"].map(x=>`<button type="button" data-vxs="${esc(x)}">${esc(x)}</button>`).join("")}</p>
 <p class="vxn" id="vx-n" aria-live="polite"></p><ul class="vxl" id="vx-lista"></ul><div id="vx-mas"></div>
-<p class="nota-pie"><span class="blk">${L(`${VX.votos.filter(v=>v.ll===1).length} votaciones fueron por llamamiento (las investiduras, la amnistía y algunas más): para esas, los datos abiertos del Congreso solo dan el total, no el voto de cada diputado. En las votaciones secretas, como los suplicatorios, solo se publica el total, y las elecciones de cargos por papeleta no se incluyen. Los diputados del Grupo Mixto aparecen con su partido. «Aprobada» o «rechazada» se calcula con los votos: más síes que noes, o 176 síes cuando una ley orgánica exige mayoría absoluta.`,new Set())}</span> Fuente: ${enlace(VX.fuente.t,VX.fuente.url)}, descargado el ${esc(fechaLarga(VX.descargado))}.</p>`;
+<p class="nota-pie"><span class="blk">${L(`${VX.votos.filter(v=>v.ll===1).length} votaciones fueron por llamamiento (las investiduras, la amnistía y algunas más): para esas, los datos abiertos del Congreso solo dan el total, no el voto de cada diputado. En las votaciones secretas, como los suplicatorios, solo se publica el total, y las elecciones de cargos por papeleta no se incluyen. Los diputados del Grupo Mixto aparecen con su partido. “Aprobada” o “rechazada” se calcula con los votos: más síes que noes, o 176 síes cuando una ley orgánica exige mayoría absoluta.`,new Set())}</span> Fuente: ${enlace(VX.fuente.t,VX.fuente.url)}, descargado el ${esc(fechaLarga(VX.descargado))}.</p>`;
 pintaListaVX();
 }
 function filtraVX(){if(vxSolo)return VX.votos.filter(v=>v.id===vxSolo);const w=norm(vxQ).split(/\s+/).filter(Boolean);
@@ -1408,7 +1408,7 @@ function pintaGlosario(filtro=""){
 const f=filtro.trim().toLocaleLowerCase("es");
 const lista=GL.filter(g=>!f||[g.t,...(g.alias||[]),g.def].join(" ").toLocaleLowerCase("es").includes(f));
 const gruposG=[...new Set([...ORDEN,...lista.map(g=>g.g||"Otros")])].filter(k=>lista.some(g=>(g.g||"Otros")===k));
-document.getElementById("gloss").innerHTML=gruposG.length?gruposG.map(k=>`<div><h3>${esc(k)}</h3><dl>${lista.filter(g=>(g.g||"Otros")===k).sort((a,b)=>a.t.localeCompare(b.t,"es",{sensitivity:"base"})).map(g=>`<div class="gterm" id="g-${esc(g.id)}"><dt>${esc(cap(g.t))}</dt><dd>${esc(g.def)}</dd></div>`).join("")}</dl></div>`).join(""):`<p class="vacio">No hay ninguna palabra con «${esc(filtro)}». Prueba con otra.</p>`;
+document.getElementById("gloss").innerHTML=gruposG.length?gruposG.map(k=>`<div><h3>${esc(k)}</h3><dl>${lista.filter(g=>(g.g||"Otros")===k).sort((a,b)=>a.t.localeCompare(b.t,"es",{sensitivity:"base"})).map(g=>`<div class="gterm" id="g-${esc(g.id)}"><dt>${esc(cap(g.t))}</dt><dd>${esc(g.def)}</dd></div>`).join("")}</dl></div>`).join(""):`<p class="vacio">No hay ninguna palabra con “${esc(filtro)}”. Prueba con otra.</p>`;
 }
 
 /* archivo */
@@ -1424,7 +1424,7 @@ const hl=(t,w)=>{const e=esc(t);if(!w)return e;const k=esc(w).replace(/[.*+?^${}
 q.addEventListener("input",()=>{const w=q.value.trim();const pastEl=document.getElementById("past");if(w.length<3){res.innerHTML="";pastEl.hidden=false;return}
 const lw=w.toLocaleLowerCase("es");const hits=todas.filter(({s,it})=>[it.txt,it.claro,s.t,it.src].join(" ").toLocaleLowerCase("es").includes(lw));
 pastEl.hidden=true;
-res.innerHTML=hits.length?grupo("Resultados","lupa",hits.length,hits.map(h=>`<article class="nota"><div class="pict">${icono(temasDe(h.it)[0]||"documento")}</div><div><p class="que"><span class="dia-it">${esc(cap(corto(h.b.fecha)))}.</span> ${hl(h.it.txt,w)}</p>${h.it.claro?`<p class="claro"><b>Qué significa:</b> ${hl(h.it.claro,w)}</p>`:""}${fuente(h.it)}</div></article>`).join("")):`<p class="vacio">No hay noticias con «${esc(w)}». Prueba con otra palabra.</p>`});
+res.innerHTML=hits.length?grupo("Resultados","lupa",hits.length,hits.map(h=>`<article class="nota"><div class="pict">${icono(temasDe(h.it)[0]||"documento")}</div><div><p class="que"><span class="dia-it">${esc(cap(corto(h.b.fecha)))}.</span> ${hl(h.it.txt,w)}</p>${h.it.claro?`<p class="claro"><b>Qué significa:</b> ${hl(h.it.claro,w)}</p>`:""}${fuente(h.it)}</div></article>`).join("")):`<p class="vacio">No hay noticias con “${esc(w)}”. Prueba con otra palabra.</p>`});
 
 /* textos fijos con términos del glosario */
 document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelectorAll("p:not(.who)").forEach(p=>{if(!p.querySelector("a"))p.innerHTML=L(p.textContent,u)})});

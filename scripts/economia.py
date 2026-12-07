@@ -1,4 +1,4 @@
-"""Descarga las series económicas de la sección «La economía en gráficos».
+"""Descarga las series económicas de la sección “La economía en gráficos”.
 
 Fuentes oficiales y abiertas, sin claves:
   - Eurostat (API de difusión, JSON-stat): PIB, renta por habitante, precios, alquiler en el IPC,
@@ -6,7 +6,7 @@ Fuentes oficiales y abiertas, sin claves:
   - INE (API Tempus): paro de la EPA e índice de precios de vivienda en alquiler (IPVA).
 
 Escribe docs/datos/economia.json. Si una fuente falla, conserva la serie que ya había
-y lo anota en «avisos», para que un fallo puntual no borre ningún gráfico.
+y lo anota en “avisos”, para que un fallo puntual no borre ningún gráfico.
 
     python scripts/economia.py
 """

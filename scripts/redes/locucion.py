@@ -8,7 +8,7 @@ lo que sale escrito en la pantalla), alarga o acorta la pantalla para que dure l
 
 Deja en docs/redes/<carpeta>/:
   voz/escena-NN-<huella>.mp3   audio de cada pantalla; si el texto no cambia se reutiliza y no se gastan créditos
-«tempo» en locucion.json acelera la voz sin cambiar el tono (1.1 = un 10 % más rápida); se aplica al montar la pista.
+“tempo” en locucion.json acelera la voz sin cambiar el tono (1.1 = un 10 % más rápida); se aplica al montar la pista.
   voz.json                     estado (ok, desactivada, sin_clave o error), textos, duraciones y caracteres gastados
 Si algo falla, prepara() devuelve None y el vídeo sale sin voz, como antes.
 """

@@ -43,6 +43,19 @@ def texto(v, donde):
         err(f"{donde}: no uses < ni > en los textos")
 
 
+def comillas(v, donde):
+    """En toda la web se usan comillas “ ”, nunca « » (también al copiar títulos oficiales)."""
+    if isinstance(v, str):
+        if "«" in v or "»" in v:
+            err(f"{donde}: usa comillas “ ” en vez de « »")
+    elif isinstance(v, dict):
+        for k, x in v.items():
+            comillas(x, f"{donde}.{k}")
+    elif isinstance(v, list):
+        for i, x in enumerate(v):
+            comillas(x, f"{donde}[{i}]")
+
+
 def url_ok(u, donde, vacia=False):
     if vacia and u == "":
         return
@@ -72,20 +85,20 @@ def validar_barridos(bs):
         texto(b.get("titular"), f"{d}.titular")
         res = b.get("resumen")
         if not res:
-            aviso(f"{d}: falta el resumen «En pocas palabras»")
+            aviso(f"{d}: falta el resumen “En pocas palabras”")
         else:
             for j, r in enumerate(res):
                 texto(r, f"{d}.resumen[{j}]")
         for s in b.get("secciones", []):
             if s.get("t") not in SECCIONES:
-                aviso(f"{d}: sección no prevista «{s.get('t')}»")
+                aviso(f"{d}: sección no prevista “{s.get('t')}”")
             for j, it in enumerate(s.get("items", [])):
                 w = f"{d}.{s.get('t')}[{j}]"
                 texto(it.get("txt"), w + ".txt")
                 if "claro" in it:
                     texto(it.get("claro"), w + ".claro")
                 else:
-                    aviso(f"{w}: falta «Qué significa» (claro)")
+                    aviso(f"{w}: falta “Qué significa” (claro)")
                 texto(it.get("src"), w + ".src")
                 url_ok(it.get("url"), w)
                 etiquetas(it, w)
@@ -222,7 +235,7 @@ def validar_glosario(gs):
         if not isinstance(g.get("alias", []), list):
             err(f"{d}: alias debe ser una lista")
         if g.get("g") not in GRUPOS:
-            aviso(f"{d}: grupo no previsto «{g.get('g')}»")
+            aviso(f"{d}: grupo no previsto “{g.get('g')}”")
 
 
 FORMULAS = {"mayoria", "coalicion", "minoria"}
@@ -243,7 +256,7 @@ def validar_gobiernos(g):
         d = f"gobiernos[{c.get('id')}]"
         texto(c.get("presidencia"), d + ".presidencia")
         if c.get("partido") not in par:
-            err(f"{d}: partido «{c.get('partido')}» no está en partidos")
+            err(f"{d}: partido “{c.get('partido')}” no está en partidos")
         if c.get("formula") not in FORMULAS:
             err(f"{d}: formula debe ser {sorted(FORMULAS)}")
         socios = c.get("socios", [])
@@ -381,12 +394,12 @@ def validar_internacional(d):
     if d is None:
         return
     if not FECHA.match(d.get("actualizado", "")):
-        err("internacional: «actualizado» con fecha AAAA-MM-DD")
+        err("internacional: “actualizado” con fecha AAAA-MM-DD")
     for x in d.get("indicadores", []):
         n = f"internacional.indicadores[{x.get('id')}]"
         for k in ("id", "n", "valor", "u", "fecha"):
             if not x.get(k):
-                err(f"{n}: falta «{k}»")
+                err(f"{n}: falta “{k}”")
         if x.get("fecha") and not FECHA.match(x["fecha"]):
             err(f"{n}: fecha AAAA-MM-DD")
         if x.get("tend", "igual") not in TENDENCIAS:
@@ -401,11 +414,11 @@ def validar_internacional(d):
         ids.add(x.get("id"))
         for k in ("id", "fecha", "tema", "titular", "txt", "claro", "src", "url"):
             if not x.get(k):
-                err(f"{n}: falta «{k}»")
+                err(f"{n}: falta “{k}”")
         if x.get("fecha") and not FECHA.match(x["fecha"]):
             err(f"{n}: fecha AAAA-MM-DD")
         if x.get("tema") not in TEMAS_I:
-            err(f"{n}: tema no previsto «{x.get('tema')}»")
+            err(f"{n}: tema no previsto “{x.get('tema')}”")
         if x.get("tipo") not in ("oficial", "prensa"):
             err(f"{n}: tipo oficial o prensa")
         if x.get("url") and not x["url"].startswith("http"):
@@ -590,6 +603,10 @@ def main():
             validar_blog(cargar("blog"))
         if (DATOS / "ceutamelilla.json").exists():
             validar_ceutamelilla(cargar("ceutamelilla"))
+    for nombre in ["barridos", "presupuestos", "fechas", "glosario", "pendientes", "congreso", "gobiernos", "bulos",
+                   "balance", "internacional", "blog", "ceutamelilla"]:
+        if datos.get(nombre) is not None or (DATOS / f"{nombre}.json").exists():
+            comillas(datos[nombre] if datos.get(nombre) is not None else cargar(nombre), nombre)
     for a in avisos:
         print("AVISO:", a)
     for e in errores:

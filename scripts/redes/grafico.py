@@ -7,7 +7,7 @@ grafico(g, variante) devuelve el HTML del gráfico. g es portada.grafico del spe
   {"tipo": "retrato", "id": "abascal"}   (ilustración hecha con IA de scripts/redes/retratos.json, ampliada como fondo)
   {"tipo": "imagen", "url": "https://…", "fuente": "Maldita.es", "sello": "Falso"}
       la imagen concreta de la que se habla (por ejemplo, el mapa o la captura de un bulo), con su fuente debajo
-      y, si se quiere, un sello («Falso», «Engañoso»…) encima. render.py la descarga antes de generar (prepara()).
+      y, si se quiere, un sello (“Falso”, “Engañoso”…) encima. render.py la descarga antes de generar (prepara()).
 """
 import html, json, math, pathlib, re, subprocess, urllib.request
 
@@ -119,7 +119,7 @@ TIPOS_IMG = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "
 
 
 def prepara(g, carpeta):
-    """Descarga a la carpeta del día la imagen de un gráfico «imagen» (lo llama render.py; en GitHub hay internet)."""
+    """Descarga a la carpeta del día la imagen de un gráfico “imagen” (lo llama render.py; en GitHub hay internet)."""
     if not g or g.get("tipo") != "imagen":
         return
     carpeta = pathlib.Path(carpeta)

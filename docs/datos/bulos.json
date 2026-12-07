@@ -10,14 +10,14 @@
     "veredicto": "falso",
     "verificador": "Maldita.es",
     "url": "https://maldita.es/desinfo/20261204/no-este-mapa-no-muestra-los-verdaderos-resultados-de-las-elecciones-del-29n-con-el-psoe-como-ganador-este-las-europeas-de-2019/",
-    "circula": "Un mapa de España casi entero del color del PSOE, presentado en X como los «verdaderos resultados» del 29 de noviembre que se estarían ocultando. El mensaje pedía repetir las elecciones.",
+    "circula": "Un mapa de España casi entero del color del PSOE, presentado en X como los “verdaderos resultados” del 29 de noviembre que se estarían ocultando. El mensaje pedía repetir las elecciones.",
     "explica": "El mapa no es de estas elecciones: es de las europeas de 2019 y lo publicó entonces La Vanguardia. Los mapas por municipios del 29N que han publicado varios medios tienen otros colores, y en los resultados oficiales el partido más votado fue el PP.",
     "datos": "Los resultados oficiales salen de las actas que firma cada mesa. Las juntas electorales los suman en el escrutinio, que termina el 7 de diciembre, y la Junta Electoral Central los publica en el BOE.",
     "fdatos": {
      "t": "Ley Orgánica del Régimen Electoral General, artículo 108",
      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a108"
     },
-    "pista": "Si alguien dice tener los «resultados de verdad», compáralos con los oficiales y busca la imagen con una búsqueda inversa, por ejemplo con Google Lens: a menudo es un mapa de otras elecciones."
+    "pista": "Si alguien dice tener los “resultados de verdad”, compáralos con los oficiales y busca la imagen con una búsqueda inversa, por ejemplo con Google Lens: a menudo es un mapa de otras elecciones."
    },
    {
     "id": "ayuso-concierto",
@@ -35,7 +35,7 @@
     "veredicto": "falso",
     "verificador": "Maldita.es",
     "url": "https://maldita.es/desinfo/20261202/este-video-muestra-a-migrantes-siendo-desalojados-de-los-centros-temporales-de-acogida-tras-las-elecciones-generales-del-29n/",
-    "circula": "Un vídeo de migrantes en Ceuta presentado como una «deportación masiva» a Marruecos que habría ordenado Feijóo como nuevo presidente, justo después de las elecciones.",
+    "circula": "Un vídeo de migrantes en Ceuta presentado como una “deportación masiva” a Marruecos que habría ordenado Feijóo como nuevo presidente, justo después de las elecciones.",
     "explica": "El vídeo circula desde el 18 de septiembre. Muestra el traslado a los campamentos del puerto de personas que entraron en la ciudad a finales de julio, y otros medios grabaron la misma escena entonces. Además, Feijóo no es presidente: todavía no ha habido investidura.",
     "datos": "Hasta que el nuevo presidente elegido por el Congreso tome posesión, sigue el Gobierno de Pedro Sánchez en funciones.",
     "fdatos": {
@@ -60,14 +60,14 @@
     "veredicto": "falso",
     "verificador": "Maldita.es",
     "url": "https://maldita.es/desinfo/20261204/ana-botin-anima-en-directo-a-invertir-en-una-plataforma-de-inversion-con-la-que-se-puede-ganar-1-100-euros-en-un-dia-y-hasta-35-000-euros-en-un-mes/",
-    "circula": "Un supuesto directo de Facebook en el que Ana Botín, presidenta del Banco Santander, anima a meter 250 euros en un «programa gubernamental» con el que se ganarían más de 1.100 euros al día.",
+    "circula": "Un supuesto directo de Facebook en el que Ana Botín, presidenta del Banco Santander, anima a meter 250 euros en un “programa gubernamental” con el que se ganarían más de 1.100 euros al día.",
     "explica": "Es un timo. Botín no ha promocionado ese programa, que no aparece en ningún sitio fuera del vídeo. El vídeo tiene señales de estar hecho con inteligencia artificial: voz metálica, labios que no van a la vez que el sonido y parpadeos raros.",
     "datos": "Para ofrecer inversiones en España hay que estar autorizado por la Comisión Nacional del Mercado de Valores (CNMV), que tiene un buscador público de entidades.",
     "fdatos": {
      "t": "Comisión Nacional del Mercado de Valores (CNMV)",
      "url": "https://www.cnmv.es/"
     },
-    "pista": "Nadie regala dinero con prisas. Si te meten urgencia («hoy es el último día») y te prometen ganancias enormes, es un timo. Comprueba en la CNMV si la empresa está autorizada."
+    "pista": "Nadie regala dinero con prisas. Si te meten urgencia (“hoy es el último día”) y te prometen ganancias enormes, es un timo. Comprueba en la CNMV si la empresa está autorizada."
    }
   ]
  },
@@ -77,7 +77,7 @@
    "veredicto": "falso",
    "verificador": "Maldita.es",
    "url": "https://maldita.es/desinfo/20261006/para-asegurar-el-voto-por-correo-hay-que-ir-a-votar-a-la-mesa-electoral-tambien/",
-   "circula": "«Si has votado por correo, ve también a tu mesa para asegurarte de que tu voto cuenta». Vuelve en cada elección.",
+   "circula": "“Si has votado por correo, ve también a tu mesa para asegurarte de que tu voto cuenta”. Vuelve en cada elección.",
    "explica": "Si pediste el voto por correo y te llegó la documentación, ya no puedes votar en tu mesa, aunque no lo hayas enviado. La mesa tiene anotado que lo solicitaste.",
    "datos": "Lo fija la ley electoral: quien pide el voto por correo vota por esa vía.",
    "fdatos": {
@@ -91,8 +91,8 @@
    "veredicto": "falso",
    "verificador": "Maldita.es",
    "url": "https://maldita.es/malditobulo/20230726/bulos-pucherazo-campana-electoral-23-j",
-   "circula": "«Faltan votos», «una empresa cuenta los votos y los cambia», «es un pucherazo». Aparece después de cada noche electoral.",
-   "explica": "Los verificadores han desmentido decenas de versiones. Las cuentas de «votos que faltan» suelen olvidar el voto de quienes viven en el extranjero, que se suma días después, y la empresa contratada solo difunde los datos provisionales.",
+   "circula": "“Faltan votos”, “una empresa cuenta los votos y los cambia”, “es un pucherazo”. Aparece después de cada noche electoral.",
+   "explica": "Los verificadores han desmentido decenas de versiones. Las cuentas de “votos que faltan” suelen olvidar el voto de quienes viven en el extranjero, que se suma días después, y la empresa contratada solo difunde los datos provisionales.",
    "datos": "Los votos se cuentan en cada mesa, en público y con interventores de los partidos. El resultado oficial lo fijan las juntas electorales con las actas, en el escrutinio general, que empieza cinco días después de la votación.",
    "fdatos": {
     "t": "Ley Orgánica del Régimen Electoral General, artículo 103",
@@ -105,7 +105,7 @@
    "veredicto": "falso",
    "verificador": "Maldita.es",
    "url": "https://maldita.es/malditobulo/20191113/un-rastreo-de-las-ayudas-sociales-desmonta-el-discurso-de-que-los-inmigrantes-tienen-mas-facilidades-de-acceso-que-los-espanoles-3/",
-   "circula": "«Los inmigrantes tienen más facilidades para cobrar ayudas que los españoles» o «vienen a vivir de las paguitas».",
+   "circula": "“Los inmigrantes tienen más facilidades para cobrar ayudas que los españoles” o “vienen a vivir de las paguitas”.",
    "explica": "Maldita.es preguntó a las consejerías de servicios sociales de todas las comunidades y al ministerio: las ayudas dependen de los ingresos y la situación de cada persona, no de su origen.",
    "datos": "Más del 80% de quienes cobran el Ingreso Mínimo Vital son españoles. Un extranjero necesita al menos un año de residencia legal para pedirlo.",
    "fdatos": {

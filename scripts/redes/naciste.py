@@ -1,4 +1,4 @@
-"""Prepara la publicación de la serie «Si naciste en…» con los datos de docs/datos/economia.json.
+"""Prepara la publicación de la serie “Si naciste en…” con los datos de docs/datos/economia.json.
 
 Calcula lo mismo que la calculadora de la sección de economía de la web y escribe
 docs/redes/AAAA-MM-DD/spec.json. Todas las cifras salen de los datos: no se escriben a mano.

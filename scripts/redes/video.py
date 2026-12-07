@@ -2,14 +2,14 @@
 
 Uso: python video.py entrada.json salida.mp4 [--muestras]
 Usa el mismo JSON que el carrusel. El vídeo es más corto que el carrusel: un solo tema, entre 15 y 25 segundos.
-El bloque opcional «video» del spec decide qué sale (ver README, «Redes sociales»):
+El bloque opcional “video” del spec decide qué sale (ver README, “Redes sociales”):
   busqueda   frase que alguien escribiría en el buscador; va en la primera pantalla, visible desde el primer fotograma
   gancho     sustituye a portada.titular en el vídeo
   sub        sustituye a portada.sub en el vídeo
   claves     lista de claves (1 = la primera) o "todas"; por defecto [1]
   breve      true: de cada clave solo el titular y la fuente (para series de cifras)
-  completo   true: de cada clave, txt y «Qué significa» (por defecto solo «Qué significa», o txt si no lo hay)
-  compartir  frase final para animar a compartir («Mándaselo a quien vive de alquiler»)
+  completo   true: de cada clave, txt y “Qué significa” (por defecto solo “Qué significa”, o txt si no lo hay)
+  compartir  frase final para animar a compartir (“Mándaselo a quien vive de alquiler”)
   voz        false: vídeo sin locución aunque esté activada en locucion.json
   narracion  lista opcional con lo que dice la voz en cada pantalla (portada, cada clave, cierre); si no está, se lee lo que sale escrito
 Con locución (scripts/redes/locucion.py), cada pantalla dura lo que dura su audio.
@@ -139,7 +139,7 @@ def frase(t):
 
 
 def texto_escena(d, tipo, c):
-    """Lo que dice la voz en una pantalla si el spec no trae «narracion»: lo mismo que sale escrito, sin la fuente."""
+    """Lo que dice la voz en una pantalla si el spec no trae “narracion”: lo mismo que sale escrito, sin la fuente."""
     v = opciones(d)
     if tipo == "portada":
         return frase(v.get("gancho") or d["portada"]["titular"])
@@ -148,7 +148,7 @@ def texto_escena(d, tipo, c):
         return " ".join(frase(x) for x in [c["titular"], txt, *(lista or []), claro] if x)
     ci = d["cierre"]
     partes = [v.get("compartir") or ci["titular"]]
-    if " " in ci.get("web", ""):   # «Enlace en la biografía» se lee; una dirección web, no
+    if " " in ci.get("web", ""):   # “Enlace en la biografía” se lee; una dirección web, no
         partes.append(ci["web"])
     return " ".join(frase(x) for x in partes)
 

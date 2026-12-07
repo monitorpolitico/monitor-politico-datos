@@ -8,7 +8,7 @@
    "t": "Diario de León (EFE): Sánchez convoca elecciones para el 29 de noviembre",
    "url": "https://www.diariodeleon.es/nacional/261005/2099307/ultima-hora-sanchez-convoca-elecciones-generales-29-noviembre-crisis-decretos-vivienda_amp.html"
   },
-  "metodo": "Repasamos los compromisos más conocidos del acuerdo de coalición PSOE–Sumar, de los pactos de investidura y del programa del PSOE, no la lista completa: solo el acuerdo de coalición tenía 234 puntos. «Cumplida» quiere decir que se aprobó lo prometido; «a medias», que se aprobó una parte o algo menor; «sin cumplir», que no llegó a aprobarse.",
+  "metodo": "Repasamos los compromisos más conocidos del acuerdo de coalición PSOE–Sumar, de los pactos de investidura y del programa del PSOE, no la lista completa: solo el acuerdo de coalición tenía 234 puntos. “Cumplida” quiere decir que se aprobó lo prometido; “a medias”, que se aprobó una parte o algo menor; “sin cumplir”, que no llegó a aprobarse.",
   "medidas": [
    {
     "id": "smi",
@@ -18,7 +18,7 @@
     "estado": "cumplida",
     "que": "Subió cada año: 1.134 euros al mes en 2024, 1.184 en 2025 y 1.221 en 2026, en 14 pagas.",
     "fuente": {
-     "t": "Gobierno de España, informe «Cumpliendo», julio de 2026",
+     "t": "Gobierno de España, informe “Cumpliendo”, julio de 2026",
      "url": "https://www.lamoncloa.gob.es/Documents/2026/resumen-ejecutivo-cumpliendo-julio.pdf"
     }
    },
@@ -49,7 +49,7 @@
    {
     "id": "art49",
     "tema": "igualdad",
-    "medida": "Cambiar «disminuidos» por «personas con discapacidad» en la Constitución",
+    "medida": "Cambiar “disminuidos” por “personas con discapacidad” en la Constitución",
     "origen": "Pactos de investidura",
     "estado": "cumplida",
     "que": "Reforma del artículo 49 aprobada en enero de 2024 con el apoyo de casi todo el Congreso.",
@@ -297,12 +297,12 @@
   "programas": [
    {
     "partido": "pp",
-    "t": "PP: «La reconstrucción nacional», 249 medidas",
+    "t": "PP: “La reconstrucción nacional”, 249 medidas",
     "url": "https://www.elindependiente.com/wp-content/uploads/2026/11/LA-RECONSTRUCCION-NACIONAL.pdf"
    },
    {
     "partido": "vox",
-    "t": "Vox: «Es sentido común», 115 medidas",
+    "t": "Vox: “Es sentido común”, 115 medidas",
     "url": "https://www.elindependiente.com/wp-content/uploads/2026/11/programa-elecct-vox.pdf"
    }
   ],
@@ -361,7 +361,7 @@
     ],
     "vox": [
      {
-      "txt": "Bajada «masiva» del IRPF, el IVA y el impuesto de sociedades, sin fijar los tipos."
+      "txt": "Bajada “masiva” del IRPF, el IVA y el impuesto de sociedades, sin fijar los tipos."
      },
      {
       "txt": "Un impuesto a las remesas que los inmigrantes envían a sus países."
@@ -384,7 +384,7 @@
     ],
     "vox": [
      {
-      "txt": "Derogar «la legislación laboral de Sánchez»."
+      "txt": "Derogar “la legislación laboral de Sánchez”."
      },
      {
       "txt": "Cuota cero para los autónomos que ganen menos del salario mínimo."
@@ -497,7 +497,7 @@
       "txt": "Prohibir las regularizaciones masivas y suprimir el arraigo."
      },
      {
-      "txt": "Repatriar a quienes estén en situación irregular y un plan de «remigración»."
+      "txt": "Repatriar a quienes estén en situación irregular y un plan de “remigración”."
      },
      {
       "txt": "Prioridad para los españoles en ayudas y servicios públicos."
@@ -506,7 +506,7 @@
       "txt": "Prohibir el burka y el niqab en espacios públicos."
      }
     ],
-    "coinciden": "Los dos endurecen la entrada y la nacionalidad y quieren prohibir el burka y el niqab. Vox propone además un plan de «remigración»."
+    "coinciden": "Los dos endurecen la entrada y la nacionalidad y quieren prohibir el burka y el niqab. Vox propone además un plan de “remigración”."
    },
    {
     "tema": "instituciones",
@@ -581,16 +581,16 @@
     ],
     "vox": [
      {
-      "txt": "Derogar las «leyes de género» y aprobar otras de protección a las víctimas."
+      "txt": "Derogar las “leyes de género” y aprobar otras de protección a las víctimas."
      },
      {
-      "txt": "Que el deporte femenino se rija por «criterios biológicos»."
+      "txt": "Que el deporte femenino se rija por “criterios biológicos”."
      },
      {
       "txt": "Un plan nacional de natalidad."
      }
     ],
-    "coinciden": "Los dos quieren cambiar leyes de igualdad de los últimos años: el PP, la Ley Trans; Vox, las que llama «leyes de género»."
+    "coinciden": "Los dos quieren cambiar leyes de igualdad de los últimos años: el PP, la Ley Trans; Vox, las que llama “leyes de género”."
    },
    {
     "tema": "territorio",
