@@ -1,0 +1,44 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 25.3,
+ "caracteres": 249,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Cuánto cuestan hoy cien euros de cuando naciste?",
+   "archivo": "voz/escena-01-8adc64eb11b7.mp3",
+   "audio_s": 2.47,
+   "pantalla_s": 3.2
+  },
+  {
+   "tipo": "clave",
+   "texto": "Si naciste en 1998, lo que entonces costaba 100 euros, en 2025 ya costaba 188.",
+   "archivo": "voz/escena-02-846f30065757.mp3",
+   "audio_s": 7.85,
+   "pantalla_s": 8.77
+  },
+  {
+   "tipo": "clave",
+   "texto": "Si naciste en 2002: 167 euros.",
+   "archivo": "voz/escena-03-0aa368433fd3.mp3",
+   "audio_s": 3.85,
+   "pantalla_s": 4.77
+  },
+  {
+   "tipo": "clave",
+   "texto": "Y si naciste en 2006: 147.",
+   "archivo": "voz/escena-04-b52c931fd63b.mp3",
+   "audio_s": 3.42,
+   "pantalla_s": 4.33
+  },
+  {
+   "tipo": "cierre",
+   "texto": "¿Y el tuyo? Búscalo en la web. Y mándaselo a alguien de tu quinta.",
+   "archivo": "voz/escena-05-11e9d3de5a61.mp3",
+   "audio_s": 3.56,
+   "pantalla_s": 4.23
+  }
+ ]
+}
