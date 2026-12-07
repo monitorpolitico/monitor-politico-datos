@@ -60,5 +60,5 @@ Para descargar un día concreto: pestaña *Actions* → *Sumario diario del BOE*
 - `docs/redes/publicaciones.json`: registro de lo publicado (fecha, tipo y variante), para alternar las portadas. `tipo` es `diario`, `semana` (sábados), `bulo` (con el id del bulo en `bulo`) o `naciste` (con el año en `anio`).
 - Calendario: de martes a viernes, el resumen del día; los sábados, el de la semana; los lunes, una serie que alterna “El bulo de la semana” (de `docs/datos/bulos.json`) y “Si naciste en…”.
 - `python scripts/redes/naciste.py --fecha AAAA-MM-DD --variante claro|color` escribe el spec de “Si naciste en…” con los datos de `docs/datos/economia.json` (los mismos cálculos que la calculadora de la web) y elige el siguiente año de la rotación.
-- En Instagram se publican el carrusel (10:00) y el vídeo como Reel (19:30, sin aparecer en la cuadrícula para no romper el damero). En TikTok, el vídeo llega a la app de Metricool para añadirle música a mano (si lleva voz, con la música baja para que se entienda).
+- En Instagram se publican el carrusel (10:00) y el vídeo como Reel (19:30, sin aparecer en la cuadrícula para no romper el damero). En TikTok, el vídeo se publica solo a las 10:00, con la voz y sin música. Si el vídeo ha salido sin voz (`voz.json` sin “ok”), llega a la app de Metricool para ponerle música a mano.
 
