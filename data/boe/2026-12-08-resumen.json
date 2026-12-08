@@ -1,0 +1,14 @@
+{
+ "fecha": "2026-12-08",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261208",
+ "formato": "json",
+ "total_items": 83,
+ "seccion_I": [],
+ "secciones": [
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "T.C. Sección del Tribunal Constitucional"
+ ],
+ "generado": "2026-12-08T09:33+01:00"
+}

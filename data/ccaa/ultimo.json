@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-08",
- "generado": "2026-12-08T06:31:09+00:00",
+ "generado": "2026-12-08T08:33:07+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -25,8 +25,16 @@
   "baleares": {
    "boletin": "BOIB",
    "portada": "https://www.caib.es/eboibfront/es",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "BOIB Núm 157/2026",
+     "url": "https://www.caib.es/eboibfront/es/2026/12371",
+     "fecha": "2026-12-08",
+     "seccion": "Boletines publicados",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "canarias": {
    "boletin": "BOC",
@@ -421,8 +429,121 @@
   "madrid": {
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "Convenio ayuda infraestructuras – Adenda de 18 de noviembre de 2026, al convenio entre Canal de Isabel II y el Ayuntamiento de Ambite, por el que se instrumenta la concesión directa de una ayuda en especie de Canal de Isabel II por valor de 3.288.214,26 euros para la renovación de las infraestructuras hidráulicas de alcantarillado en el municipio de Ambite Orden Nº 1 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-1 publicado el Martes, Diciembre 8, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261208-1",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 6 de noviembre de 2026, entre la Comunidad de Madrid (Consejería De Educación, Ciencia y Universidades) y la Universidad Politécnica de Madrid, para la colaboración en el programa de doctorado en “Música y Su Ciencia y Tecnología” Orden Nº 2 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-2 publicado el Martes, Diciembre 8, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261208-2",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 12 de noviembre de 2026, para el curso escolar 2026-2027 al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Fundación Educación Marianista Domingo Lázaro, para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 3 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-3 public",
+     "url": "https://www.bocm.es/bocm-20261208-3",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 12 de noviembre de 2026, para el curso escolar 2026-2027 al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y Centro Cultural Palomeras, Sdad. Coop. Lda., para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 4 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-4 publicado e",
+     "url": "https://www.bocm.es/bocm-20261208-4",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 12 de noviembre de 2026, para el curso escolar 2026-2027, al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y Colegio Inte. Kolbe, S. L. y Cía., Soc. en Comandita por Acciones, para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 5 del Boletín Nº 294 / año 2026 con CVE BOCM",
+     "url": "https://www.bocm.es/bocm-20261208-5",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 13 de noviembre de 2026, para el curso escolar 2026-2027 al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Fundación Escuelas Feliciana Viertola, para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 6 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-6 publicado el M",
+     "url": "https://www.bocm.es/bocm-20261208-6",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 13 de noviembre de 2026, para el curso escolar 2026-2027, al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Fundación Arenales, para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 7 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-7 publicado el Martes, Diciembre 8",
+     "url": "https://www.bocm.es/bocm-20261208-7",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 13 de noviembre de 2026, para el curso escolar 2026-2027, al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) e Instituto Hispanoamericano de la Palabra, Sdad. Coop. Madrileña, para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 8 del Boletín Nº 294 / año 2026 con CVE BOCM-2",
+     "url": "https://www.bocm.es/bocm-20261208-8",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 13 de noviembre de 2026, para el curso escolar 2026/2027, al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y Colegio Edith Stein, S. L., para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo Plus (FSE+) Orden Nº 9 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-9 publicado el Martes, Diciem",
+     "url": "https://www.bocm.es/bocm-20261208-9",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 13 de noviembre de 2026, para el curso escolar 2026/2027, al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y SECULSA (Enseñanza y Cultura, S. A.), para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 10 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-10 publicado el Ma",
+     "url": "https://www.bocm.es/bocm-20261208-10",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 16 de noviembre de 2026, para el curso escolar 2026/2027 al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Fundación Educativa Amor de Dios, para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 11 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-11 publicado el Mart",
+     "url": "https://www.bocm.es/bocm-20261208-11",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 16 de noviembre de 2026, para el curso escolar 2026-2027, al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y Colegio Chesterton Meco, S. L., para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 12 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-12 publicado el Martes, ",
+     "url": "https://www.bocm.es/bocm-20261208-12",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 16 de noviembre de 2026, para el curso escolar 2026-2027, al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Fundación Colegio Alborada, para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA+) en el marco del Fondo Social Europeo plus (FSE+) Orden Nº 13 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-13 publicado el Martes, D",
+     "url": "https://www.bocm.es/bocm-20261208-13",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 16 de noviembre de 2026, para el curso escolar 2026-2027, al convenio-subvención entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Fundación Escuela de los Oficios, para el desarrollo del Programa de Cooperación Territorial del Ministerio de Educación, Formación Profesional y Deportes para la Orientación, Avance y Enriquecimiento Educativo en centros de especial complejidad educativa (Programa PROA + en el marco del Fondo Social Europeo plus (FSE +) Orden Nº 14 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-14 publicado el Ma",
+     "url": "https://www.bocm.es/bocm-20261208-14",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 13 de noviembre de 2026, entre el Instituto de Mayores y Servicios Sociales y la Comunidad de Madrid para el desarrollo del Marco de cooperación interadministrativa previsto en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia y para el establecimiento y financiación del nivel de protección acordado para el ejercicio 2026 Orden Nº 15 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-15 publicado el Martes, Diciembre 8, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261208-15",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 4 de noviembre de 2026, entre la Comunidad de Madrid y el Ayuntamiento de Miraflores de la Sierra, para el fomento y el desarrollo de los servicios bibliotecarios del municipio en el marco de la Red de Servicios Públicos de Lectura de la Comunidad de Madrid Orden Nº 16 del Boletín Nº 294 / año 2026 con CVE BOCM-20261208-16 publicado el Martes, Diciembre 8, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261208-16",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "murcia": {
    "boletin": "BORM",

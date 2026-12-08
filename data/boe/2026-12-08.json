@@ -1,0 +1,1473 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20261208"
+   },
+   "diario": [
+    {
+     "numero": "304",
+     "sumario_diario": {
+      "identificador": "BOE-S-2026-304",
+      "url_pdf": {
+       "szBytes": "274288",
+       "szKBytes": "268",
+       "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-S-2026-304.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "1820",
+         "nombre": "CONSEJO GENERAL DEL PODER JUDICIAL",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-25750",
+            "control": "2026/19165",
+            "titulo": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se resuelve el concurso, convocado por Acuerdo de 22 de septiembre de 2026, en la Secretaría General.",
+            "url_pdf": {
+             "szBytes": "193117",
+             "szKBytes": "189",
+             "pagina_inicial": "167380",
+             "pagina_final": "167380",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25750.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25750",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25750"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9562",
+         "nombre": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-25751",
+            "control": "2026/19168",
+            "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 15 de septiembre de 2026.",
+            "url_pdf": {
+             "szBytes": "204209",
+             "szKBytes": "199",
+             "pagina_inicial": "167381",
+             "pagina_final": "167382",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25751.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25751",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25751"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Situaciones",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25752",
+             "control": "2026/19169",
+             "titulo": "Resolución de 26 de noviembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de doña Berta Fernández Busta, Fiscal con destino en la Fiscalía de Área de Gijón.",
+             "url_pdf": {
+              "szBytes": "192460",
+              "szKBytes": "188",
+              "pagina_inicial": "167383",
+              "pagina_final": "167383",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25752.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25752",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25752"
+            },
+            {
+             "identificador": "BOE-A-2026-25753",
+             "control": "2026/19170",
+             "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de don Juan Carrau Mellado, Fiscal con destino en la Fiscalía de la Comunidad Autónoma de las Illes Balears.",
+             "url_pdf": {
+              "szBytes": "192509",
+              "szKBytes": "188",
+              "pagina_inicial": "167384",
+              "pagina_final": "167384",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25753.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25753",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25753"
+            },
+            {
+             "identificador": "BOE-A-2026-25754",
+             "control": "2026/19171",
+             "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de doña María Alicia Seco Berciano, Fiscal con destino en la Fiscalía de la Comunidad Autónoma del Principado de Asturias.",
+             "url_pdf": {
+              "szBytes": "192656",
+              "szKBytes": "188",
+              "pagina_inicial": "167385",
+              "pagina_final": "167385",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25754.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25754",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25754"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": {
+            "identificador": "BOE-A-2026-25755",
+            "control": "2026/19123",
+            "titulo": "Resolución 430/38477/2026, de 30 de noviembre, de la Subsecretaría, por la que se nombra personal estatutario en la categoría de Técnico/a Medio Sanitario: Cuidados Auxiliares de Enfermería, y se modifica la Resolución 430/38406/2026, de 29 de septiembre.",
+            "url_pdf": {
+             "szBytes": "237108",
+             "szKBytes": "232",
+             "pagina_inicial": "167386",
+             "pagina_final": "167391",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25755.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25755",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25755"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9587",
+         "nombre": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-25756",
+            "control": "2026/19173",
+            "titulo": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 21 de octubre de 2026.",
+            "url_pdf": {
+             "szBytes": "232006",
+             "szKBytes": "227",
+             "pagina_inicial": "167392",
+             "pagina_final": "167394",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25756.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25756",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25756"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4110",
+         "nombre": "MINISTERIO DE CULTURA",
+         "epigrafe": [
+          {
+           "nombre": "Ceses y nombramientos",
+           "item": {
+            "identificador": "BOE-A-2026-25757",
+            "control": "2026/19049",
+            "titulo": "Orden CLT/1346/2026, de 23 de noviembre, por la que se dispone el cese y nombramiento de vocal del Real Patronato del Museo Nacional Centro de Arte Reina Sofía.",
+            "url_pdf": {
+             "szBytes": "196230",
+             "szKBytes": "192",
+             "pagina_inicial": "167395",
+             "pagina_final": "167396",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25757.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25757",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25757"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9579",
+         "nombre": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-25758",
+            "control": "2026/19050",
+            "titulo": "Resolución de 27 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 23 de octubre de 2026.",
+            "url_pdf": {
+             "szBytes": "212698",
+             "szKBytes": "208",
+             "pagina_inicial": "167397",
+             "pagina_final": "167398",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25758.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25758",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25758"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": {
+            "identificador": "BOE-A-2026-25759",
+            "control": "2026/19051",
+            "titulo": "Resolución de 20 de octubre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se nombra Vocal del Consejo Social a doña Ana Cristina Tirado Blanco.",
+            "url_pdf": {
+             "szBytes": "190075",
+             "szKBytes": "186",
+             "pagina_inicial": "167399",
+             "pagina_final": "167399",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25759.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25759",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25759"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2B",
+       "nombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Procedimientos de libre designación",
+           "item": {
+            "identificador": "BOE-A-2026-25760",
+            "control": "2026/19266",
+            "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+            "url_pdf": {
+             "szBytes": "338294",
+             "szKBytes": "330",
+             "pagina_inicial": "167400",
+             "pagina_final": "167403",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25760.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25760",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25760"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo de la Guardia Civil",
+           "item": {
+            "identificador": "BOE-A-2026-25761",
+            "control": "2026/19063",
+            "titulo": "Resolución 160/38476/2026, de 30 de noviembre, de la Jefatura de Enseñanza de la Guardia Civil, por la que se modifica la Resolución 160/38417/2026, de 6 de octubre, por la que se publica la relación de aspirantes propuestos/as para ingresar como alumnos y alumnas de la convocatoria de pruebas selectivas para el ingreso en los centros docentes de formación, para la incorporación a la Escala de Cabos y Guardias del Cuerpo de la Guardia Civil.",
+            "url_pdf": {
+             "szBytes": "211751",
+             "szKBytes": "207",
+             "pagina_inicial": "167404",
+             "pagina_final": "167405",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25761.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25761",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25761"
+           }
+          },
+          {
+           "nombre": "Escala de Científicos Superiores de la Defensa",
+           "item": {
+            "identificador": "BOE-A-2026-25762",
+            "control": "2026/19186",
+            "titulo": "Resolución 430/38479/2026, de 1 de diciembre, de la Subsecretaría, por la que se publica la relación de aspirantes que han aprobado el proceso selectivo para el ingreso, por promoción interna, en la Escala de Científicos Superiores de la Defensa, convocado por Resolución 400/38550/2025, de 23 de diciembre.",
+            "url_pdf": {
+             "szBytes": "221937",
+             "szKBytes": "217",
+             "pagina_inicial": "167406",
+             "pagina_final": "167409",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25762.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25762",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25762"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9525",
+         "nombre": "ADMINISTRACIÓN LOCAL",
+         "epigrafe": [
+          {
+           "nombre": "Personal funcionario",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25763",
+             "control": "2026/106588",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Xàbia/Jávea (Alicante/Alacant), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+             "url_pdf": {
+              "szBytes": "191019",
+              "szKBytes": "187",
+              "pagina_inicial": "167410",
+              "pagina_final": "167410",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25763.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25763",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25763"
+            },
+            {
+             "identificador": "BOE-A-2026-25764",
+             "control": "2026/106589",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Cangas (Pontevedra), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+             "url_pdf": {
+              "szBytes": "190585",
+              "szKBytes": "186",
+              "pagina_inicial": "167411",
+              "pagina_final": "167411",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25764.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25764",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25764"
+            }
+           ]
+          },
+          {
+           "nombre": "Personal funcionario y laboral",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25765",
+             "control": "2026/106653",
+             "titulo": "Resolución de 3 de noviembre de 2026, del Ayuntamiento de Cambre (A Coruña), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190392",
+              "szKBytes": "186",
+              "pagina_inicial": "167412",
+              "pagina_final": "167412",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25765.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25765",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25765"
+            },
+            {
+             "identificador": "BOE-A-2026-25766",
+             "control": "2026/106608",
+             "titulo": "Resolución de 13 de noviembre de 2026, del Ayuntamiento de Moaña (Pontevedra), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191738",
+              "szKBytes": "187",
+              "pagina_inicial": "167413",
+              "pagina_final": "167413",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25766.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25766",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25766"
+            },
+            {
+             "identificador": "BOE-A-2026-25767",
+             "control": "2026/106593",
+             "titulo": "Resolución de 25 de noviembre de 2026, de la Diputación Provincial de Guadalajara, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190309",
+              "szKBytes": "186",
+              "pagina_inicial": "167414",
+              "pagina_final": "167414",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25767.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25767",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25767"
+            },
+            {
+             "identificador": "BOE-A-2026-25768",
+             "control": "2026/106594",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Esparreguera (Barcelona), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191057",
+              "szKBytes": "187",
+              "pagina_inicial": "167415",
+              "pagina_final": "167415",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25768.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25768",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25768"
+            },
+            {
+             "identificador": "BOE-A-2026-25769",
+             "control": "2026/106597",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Cabildo Insular de Gran Canaria (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191176",
+              "szKBytes": "187",
+              "pagina_inicial": "167416",
+              "pagina_final": "167416",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25769.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25769",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25769"
+            },
+            {
+             "identificador": "BOE-A-2026-25770",
+             "control": "2026/106598",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Bocairent (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190741",
+              "szKBytes": "186",
+              "pagina_inicial": "167417",
+              "pagina_final": "167417",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25770.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25770",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25770"
+            },
+            {
+             "identificador": "BOE-A-2026-25771",
+             "control": "2026/106600",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Requena (Valencia/València), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190671",
+              "szKBytes": "186",
+              "pagina_inicial": "167418",
+              "pagina_final": "167418",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25771.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25771",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25771"
+            },
+            {
+             "identificador": "BOE-A-2026-25772",
+             "control": "2026/106591",
+             "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Lora del Río (Sevilla), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190319",
+              "szKBytes": "186",
+              "pagina_inicial": "167419",
+              "pagina_final": "167419",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25772.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25772"
+            },
+            {
+             "identificador": "BOE-A-2026-25773",
+             "control": "2026/106592",
+             "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Potries (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190206",
+              "szKBytes": "186",
+              "pagina_inicial": "167420",
+              "pagina_final": "167420",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25773.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25773",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25773"
+            },
+            {
+             "identificador": "BOE-A-2026-25774",
+             "control": "2026/106595",
+             "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de La Vall d'Uixó (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190631",
+              "szKBytes": "186",
+              "pagina_inicial": "167421",
+              "pagina_final": "167421",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25774.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25774",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25774"
+            },
+            {
+             "identificador": "BOE-A-2026-25775",
+             "control": "2026/106596",
+             "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Sant Feliu de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191600",
+              "szKBytes": "187",
+              "pagina_inicial": "167422",
+              "pagina_final": "167422",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25775.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25775",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25775"
+            },
+            {
+             "identificador": "BOE-A-2026-25776",
+             "control": "2026/106599",
+             "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Elda, Instituto Municipal de Servicios Sociales de Elda (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191070",
+              "szKBytes": "187",
+              "pagina_inicial": "167423",
+              "pagina_final": "167423",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25776.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25776",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25776"
+            },
+            {
+             "identificador": "BOE-A-2026-25777",
+             "control": "2026/106602",
+             "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Rivas-Vaciamadrid (Madrid), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190252",
+              "szKBytes": "186",
+              "pagina_inicial": "167424",
+              "pagina_final": "167424",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25777.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25777",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25777"
+            },
+            {
+             "identificador": "BOE-A-2026-25778",
+             "control": "2026/106607",
+             "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Los Silos (Santa Cruz de Tenerife), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190766",
+              "szKBytes": "186",
+              "pagina_inicial": "167425",
+              "pagina_final": "167425",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25778.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25778",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25778"
+            },
+            {
+             "identificador": "BOE-A-2026-25779",
+             "control": "2026/106601",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Parla (Madrid), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190097",
+              "szKBytes": "186",
+              "pagina_inicial": "167426",
+              "pagina_final": "167426",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25779.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25779",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25779"
+            },
+            {
+             "identificador": "BOE-A-2026-25780",
+             "control": "2026/106603",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Anglès (Girona), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191147",
+              "szKBytes": "187",
+              "pagina_inicial": "167427",
+              "pagina_final": "167427",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25780.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25780",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25780"
+            },
+            {
+             "identificador": "BOE-A-2026-25781",
+             "control": "2026/106604",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Cangas (Pontevedra), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190658",
+              "szKBytes": "186",
+              "pagina_inicial": "167428",
+              "pagina_final": "167428",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25781.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25781",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25781"
+            },
+            {
+             "identificador": "BOE-A-2026-25782",
+             "control": "2026/106605",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190782",
+              "szKBytes": "186",
+              "pagina_inicial": "167429",
+              "pagina_final": "167429",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25782.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25782",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25782"
+            },
+            {
+             "identificador": "BOE-A-2026-25783",
+             "control": "2026/106606",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190749",
+              "szKBytes": "186",
+              "pagina_inicial": "167430",
+              "pagina_final": "167430",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25783.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25783",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25783"
+            },
+            {
+             "identificador": "BOE-A-2026-25784",
+             "control": "2026/106609",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Posadas (Córdoba), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190089",
+              "szKBytes": "186",
+              "pagina_inicial": "167431",
+              "pagina_final": "167431",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25784.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25784",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25784"
+            },
+            {
+             "identificador": "BOE-A-2026-25785",
+             "control": "2026/106610",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Manresa (Barcelona), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "192219",
+              "szKBytes": "188",
+              "pagina_inicial": "167432",
+              "pagina_final": "167432",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25785.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25785",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25785"
+            },
+            {
+             "identificador": "BOE-A-2026-25786",
+             "control": "2026/106611",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Gironella (Barcelona), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190342",
+              "szKBytes": "186",
+              "pagina_inicial": "167433",
+              "pagina_final": "167433",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25786.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25786",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25786"
+            },
+            {
+             "identificador": "BOE-A-2026-25787",
+             "control": "2026/106612",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Puebla de Don Rodrigo (Ciudad Real), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190522",
+              "szKBytes": "186",
+              "pagina_inicial": "167434",
+              "pagina_final": "167434",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25787.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25787",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25787"
+            },
+            {
+             "identificador": "BOE-A-2026-25788",
+             "control": "2026/106613",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Villaralbo (Zamora), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190058",
+              "szKBytes": "186",
+              "pagina_inicial": "167435",
+              "pagina_final": "167435",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25788.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25788",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25788"
+            },
+            {
+             "identificador": "BOE-A-2026-25789",
+             "control": "2026/106614",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190573",
+              "szKBytes": "186",
+              "pagina_inicial": "167436",
+              "pagina_final": "167436",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25789.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25789",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25789"
+            },
+            {
+             "identificador": "BOE-A-2026-25790",
+             "control": "2026/106615",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Ferrol (A Coruña), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190425",
+              "szKBytes": "186",
+              "pagina_inicial": "167437",
+              "pagina_final": "167437",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25790.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25790",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25790"
+            },
+            {
+             "identificador": "BOE-A-2026-25791",
+             "control": "2026/106617",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Castelló de la Plana (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191502",
+              "szKBytes": "187",
+              "pagina_inicial": "167438",
+              "pagina_final": "167438",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25791.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25791",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25791"
+            },
+            {
+             "identificador": "BOE-A-2026-25792",
+             "control": "2026/106654",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Valladolid, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190232",
+              "szKBytes": "186",
+              "pagina_inicial": "167439",
+              "pagina_final": "167439",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25792.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25792",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25792"
+            },
+            {
+             "identificador": "BOE-A-2026-25793",
+             "control": "2026/106655",
+             "titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Yaiza (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190592",
+              "szKBytes": "186",
+              "pagina_inicial": "167440",
+              "pagina_final": "167440",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25793.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25793",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25793"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpos docentes universitarios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25794",
+             "control": "2026/19194",
+             "titulo": "Resolución de 18 de noviembre de 2026, conjunta de la Universidad de Cantabria y la Consejería de Salud del Gobierno de Cantabria, por la que se convoca concurso de acceso a plazas vinculadas de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "374468",
+              "szKBytes": "366",
+              "pagina_inicial": "167441",
+              "pagina_final": "167458",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25794.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25794",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25794"
+            },
+            {
+             "identificador": "BOE-A-2026-25795",
+             "control": "2026/19196",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad de Burgos, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "337797",
+              "szKBytes": "330",
+              "pagina_inicial": "167459",
+              "pagina_final": "167470",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25795.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25795",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25795"
+            },
+            {
+             "identificador": "BOE-A-2026-25796",
+             "control": "2026/19197",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad de Burgos, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "335952",
+              "szKBytes": "328",
+              "pagina_inicial": "167471",
+              "pagina_final": "167483",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25796.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25796",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25796"
+            },
+            {
+             "identificador": "BOE-A-2026-25797",
+             "control": "2026/19198",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Universidad Autónoma de Madrid, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "278152",
+              "szKBytes": "272",
+              "pagina_inicial": "167484",
+              "pagina_final": "167492",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25797.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25797",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25797"
+            },
+            {
+             "identificador": "BOE-A-2026-25798",
+             "control": "2026/19199",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Universidad de Huelva, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "332281",
+              "szKBytes": "324",
+              "pagina_inicial": "167493",
+              "pagina_final": "167508",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25798.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25798",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25798"
+            },
+            {
+             "identificador": "BOE-A-2026-25799",
+             "control": "2026/19200",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Universidad de Huelva, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "453936",
+              "szKBytes": "443",
+              "pagina_inicial": "167509",
+              "pagina_final": "167528",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25799.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25799",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25799"
+            },
+            {
+             "identificador": "BOE-A-2026-25800",
+             "control": "2026/19269",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Universitat de València, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "274972",
+              "szKBytes": "269",
+              "pagina_inicial": "167529",
+              "pagina_final": "167541",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25800.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25800",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25800"
+            },
+            {
+             "identificador": "BOE-A-2026-25801",
+             "control": "2026/19271",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Universidad Rey Juan Carlos, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "332287",
+              "szKBytes": "324",
+              "pagina_inicial": "167542",
+              "pagina_final": "167558",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25801.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25801",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25801"
+            },
+            {
+             "identificador": "BOE-A-2026-25802",
+             "control": "2026/19272",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Universidad Rey Juan Carlos, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "326823",
+              "szKBytes": "319",
+              "pagina_inicial": "167559",
+              "pagina_final": "167577",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25802.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25802",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25802"
+            }
+           ]
+          },
+          {
+           "nombre": "Personal técnico, de gestión y de administración y servicios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25803",
+             "control": "2026/19268",
+             "titulo": "Resolución de 24 de noviembre de 2026, de la Universidad Carlos III de Madrid, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral.",
+             "url_pdf": {
+              "szBytes": "341458",
+              "szKBytes": "333",
+              "pagina_inicial": "167578",
+              "pagina_final": "167595",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25803.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25803",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25803"
+            },
+            {
+             "identificador": "BOE-A-2026-25804",
+             "control": "2026/19202",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Universidad de Granada, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala Básica de Apoyo a la Docencia y a la Investigación, para personas con discapacidad intelectual.",
+             "url_pdf": {
+              "szBytes": "251051",
+              "szKBytes": "245",
+              "pagina_inicial": "167596",
+              "pagina_final": "167605",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25804.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25804",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25804"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "3",
+       "nombre": "III. Otras disposiciones",
+       "departamento": [
+        {
+         "codigo": "9562",
+         "nombre": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-25805",
+            "control": "2026/18997",
+            "titulo": "Resolución de 27 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre el Instituto Cervantes y la Federación de la Música de España, para el desarrollo del programa de actividades de apoyo a la internacionalización del sector musical en el marco de la iniciativa «Music by Spain».",
+            "url_pdf": {
+             "szBytes": "240868",
+             "szKBytes": "235",
+             "pagina_inicial": "167606",
+             "pagina_final": "167613",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25805.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25805",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25805"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad de Madrid. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-25806",
+            "control": "2026/19137",
+            "titulo": "Resolución de 17 de septiembre de 2026, de la Entidad Pública Empresarial ENAIRE, por la que se publica el Convenio con la Universidad de Alcalá, para el desarrollo de programas de cooperación educativa.",
+            "url_pdf": {
+             "szBytes": "281576",
+             "szKBytes": "275",
+             "pagina_inicial": "167614",
+             "pagina_final": "167625",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25806.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25806",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25806"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9590",
+         "nombre": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-25807",
+            "control": "2026/19002",
+            "titulo": "Resolución de 27 de noviembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado matriculado en el Centro Integrado de Formación Profesional Reina Victoria Eugenia de Melilla.",
+            "url_pdf": {
+             "szBytes": "727165",
+             "szKBytes": "710",
+             "pagina_inicial": "167626",
+             "pagina_final": "167706",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25807.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25807",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25807"
+           }
+          },
+          {
+           "nombre": "Enseñanzas artísticas",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25808",
+             "control": "2026/19000",
+             "titulo": "Orden EFD/1347/2026, de 27 de noviembre, por la que se homologa el plan de estudios del título de Máster en Enseñanzas Artísticas en Interpretación Musical Avanzada, de la Escuela Superior de Música Reina Sofía de Madrid.",
+             "url_pdf": {
+              "szBytes": "193043",
+              "szKBytes": "189",
+              "pagina_inicial": "167707",
+              "pagina_final": "167707",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25808.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25808",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25808"
+            },
+            {
+             "identificador": "BOE-A-2026-25809",
+             "control": "2026/19001",
+             "titulo": "Orden EFD/1348/2026, de 27 de noviembre, por la que se homologa el plan de estudios del título de Máster en Enseñanzas Artísticas en Práctica Coral: Interpretación e Investigación, de la Escuela Superior de Canto de Madrid.",
+             "url_pdf": {
+              "szBytes": "193373",
+              "szKBytes": "189",
+              "pagina_inicial": "167708",
+              "pagina_final": "167708",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25809.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25809",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25809"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-25810",
+            "control": "2026/19290",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Confederación Hidrográfica del Guadiana, por la que se publica el Convenio con el Consorcio para la Gestión de Servicios Medioambientales Promedio, para la gestión de infraestructuras hidráulicas declaradas de interés general para el saneamiento y depuración de aguas en La Morera y La Parra (Badajoz).",
+            "url_pdf": {
+             "szBytes": "248671",
+             "szKBytes": "243",
+             "pagina_inicial": "167709",
+             "pagina_final": "167717",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25810.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25810",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25810"
+           }
+          },
+          {
+           "nombre": "Dominio público hidráulico",
+           "item": {
+            "identificador": "BOE-A-2026-25811",
+            "control": "2026/19284",
+            "titulo": "Resolución de 20 de noviembre de 2026, de la Confederación Hidrográfica del Tajo, O.A., sobre revisión de los cánones de ocupación, utilización y aprovechamiento de los bienes del dominio público hidráulico.",
+            "url_pdf": {
+             "szBytes": "277079",
+             "szKBytes": "271",
+             "pagina_inicial": "167718",
+             "pagina_final": "167724",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25811.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25811",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25811"
+           }
+          },
+          {
+           "nombre": "Impacto ambiental",
+           "item": {
+            "identificador": "BOE-A-2026-25812",
+            "control": "2026/19292",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de generación fotovoltaica FV Lucero Fotovoltaicas I, FV Lucero Fotovoltaicas II y FV Lucero Fotovoltaicas III, en la provincia de Toledo y en la Comunidad de Madrid».",
+            "url_pdf": {
+             "szBytes": "1000662",
+             "szKBytes": "977",
+             "pagina_inicial": "167725",
+             "pagina_final": "167735",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25812.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25812",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25812"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4110",
+         "nombre": "MINISTERIO DE CULTURA",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-25813",
+            "control": "2026/19010",
+            "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General del Libro, del Cómic y de la Lectura, por la que se publica el Convenio con la Sociedad Mercantil Estatal de Acción Cultural, SA, para la colaboración en el proyecto «España País Invitado de Honor en la 51 Feria Internacional del Libro de Buenos Aires de 2027».",
+            "url_pdf": {
+             "szBytes": "234008",
+             "szKBytes": "229",
+             "pagina_inicial": "167736",
+             "pagina_final": "167742",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25813.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25813",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25813"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma del País Vasco. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-25814",
+            "control": "2026/19297",
+            "titulo": "Resolución de 1 de diciembre de 2026, del Instituto Nacional de Estadística, por la que se publica el Convenio con el Eustat-Instituto Vasco de Estadística, para la realización de la Encuesta sobre la Estructura de las Explotaciones Agrícolas y colaborar en la recogida de información necesaria para la Estadística sobre Generación de Residuos en la Agricultura.",
+            "url_pdf": {
+             "szBytes": "232624",
+             "szKBytes": "227",
+             "pagina_inicial": "167743",
+             "pagina_final": "167749",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25814.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25814",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25814"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9588",
+         "nombre": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma de Cantabria. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-25815",
+            "control": "2026/19016",
+            "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General de Ordenación del Juego, por la que se publica la Adenda de prórroga al Convenio con la Comunidad Autónoma de Cantabria, para la interconexión automatizada de los correspondientes registros de interdicción de acceso al juego a través de una integración funcional y organizativa.",
+            "url_pdf": {
+             "szBytes": "201954",
+             "szKBytes": "197",
+             "pagina_inicial": "167750",
+             "pagina_final": "167751",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25815.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25815",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25815"
+           }
+          },
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-25816",
+            "control": "2026/19094",
+            "titulo": "Resolución de 27 de noviembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con London School of Economics and Political Science, para la participación en el Observatorio Español de Cuidados de Larga Duración.",
+            "url_pdf": {
+             "szBytes": "533824",
+             "szKBytes": "521",
+             "pagina_inicial": "167752",
+             "pagina_final": "167790",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25816.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25816",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25816"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9565",
+         "nombre": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad de Madrid. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-25817",
+            "control": "2026/19157",
+            "titulo": "Resolución de 30 de noviembre de 2026, del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., por la que se publica el Convenio con la Comunidad de Madrid, para la realización de la fase de formación en empresa u organismo equiparado de los alumnos de los grados D y E de Formación Profesional.",
+            "url_pdf": {
+             "szBytes": "409631",
+             "szKBytes": "400",
+             "pagina_inicial": "167791",
+             "pagina_final": "167809",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25817.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25817",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25817"
+           }
+          },
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-25818",
+            "control": "2026/19156",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio con la Fundación Francisco Luzón y la Fundación «La Caixa», en el marco de la convocatoria «Health Research Call 2026».",
+            "url_pdf": {
+             "szBytes": "288277",
+             "szKBytes": "282",
+             "pagina_inicial": "167810",
+             "pagina_final": "167824",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25818.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25818",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25818"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4620",
+         "nombre": "MINISTERIO DE IGUALDAD",
+         "epigrafe": [
+          {
+           "nombre": "Recursos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25819",
+             "control": "2026/19022",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 1113/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+             "url_pdf": {
+              "szBytes": "192172",
+              "szKBytes": "188",
+              "pagina_inicial": "167825",
+              "pagina_final": "167825",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25819.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25819",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25819"
+            },
+            {
+             "identificador": "BOE-A-2026-25820",
+             "control": "2026/19023",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 826/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+             "url_pdf": {
+              "szBytes": "192217",
+              "szKBytes": "188",
+              "pagina_inicial": "167826",
+              "pagina_final": "167826",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25820.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25820",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25820"
+            },
+            {
+             "identificador": "BOE-A-2026-25821",
+             "control": "2026/19024",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 820/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+             "url_pdf": {
+              "szBytes": "192027",
+              "szKBytes": "188",
+              "pagina_inicial": "167827",
+              "pagina_final": "167827",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25821.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25821",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25821"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "1840",
+         "nombre": "CONSEJO DE SEGURIDAD NUCLEAR",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma de Andalucía. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-25822",
+            "control": "2026/19100",
+            "titulo": "Resolución de 30 de noviembre de 2026, del Consejo de Seguridad Nuclear, por la que se publica la Adenda de modificación y prórroga del Convenio con el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., Enusa Industrias Avanzadas, Universidad de Sevilla y Tecnatom, para el desarrollo del proyecto de I+D «Estudio de Técnicas Analíticas para la determinación de emisores alfa por espectrometría de masas y otros métodos de ensayo. Aplicación a la dosimetría de la exposición interna mediante bioensayos y a la vigilancia de área en el lugar de trabajo» (ALMAS).",
+            "url_pdf": {
+             "szBytes": "260247",
+             "szKBytes": "254",
+             "pagina_inicial": "167828",
+             "pagina_final": "167834",
+             "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25822.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25822",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25822"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Planes de estudios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25823",
+             "control": "2026/19101",
+             "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Análisis de Negocios/Master in Business Analytics.",
+             "url_pdf": {
+              "szBytes": "222425",
+              "szKBytes": "217",
+              "pagina_inicial": "167835",
+              "pagina_final": "167836",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25823.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25823",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25823"
+            },
+            {
+             "identificador": "BOE-A-2026-25824",
+             "control": "2026/19102",
+             "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Desarrollo del Lenguaje y Dificultades de la Comunicación.",
+             "url_pdf": {
+              "szBytes": "216936",
+              "szKBytes": "212",
+              "pagina_inicial": "167837",
+              "pagina_final": "167838",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25824.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25824",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25824"
+            },
+            {
+             "identificador": "BOE-A-2026-25825",
+             "control": "2026/19103",
+             "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Estudios Avanzados en Altas Capacidades y Desarrollo del Talento.",
+             "url_pdf": {
+              "szBytes": "212160",
+              "szKBytes": "207",
+              "pagina_inicial": "167839",
+              "pagina_final": "167840",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25825.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25825",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25825"
+            },
+            {
+             "identificador": "BOE-A-2026-25826",
+             "control": "2026/19104",
+             "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Gestión, Planificación y Liderazgo Educativo.",
+             "url_pdf": {
+              "szBytes": "222566",
+              "szKBytes": "217",
+              "pagina_inicial": "167841",
+              "pagina_final": "167842",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25826.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25826",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25826"
+            },
+            {
+             "identificador": "BOE-A-2026-25827",
+             "control": "2026/19105",
+             "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Lingüística Computacional.",
+             "url_pdf": {
+              "szBytes": "230890",
+              "szKBytes": "225",
+              "pagina_inicial": "167843",
+              "pagina_final": "167844",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25827.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25827",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25827"
+            },
+            {
+             "identificador": "BOE-A-2026-25828",
+             "control": "2026/19106",
+             "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Organización y Dirección de Eventos.",
+             "url_pdf": {
+              "szBytes": "225392",
+              "szKBytes": "220",
+              "pagina_inicial": "167845",
+              "pagina_final": "167846",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25828.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25828",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25828"
+            },
+            {
+             "identificador": "BOE-A-2026-25829",
+             "control": "2026/19107",
+             "titulo": "Resolución de 13 de noviembre de 2026, de la Universidad Antonio de Nebrija, por la que se publica el plan de estudios de Máster Universitario en Perfilación de Víctimas y Agresores.",
+             "url_pdf": {
+              "szBytes": "217806",
+              "szKBytes": "213",
+              "pagina_inicial": "167847",
+              "pagina_final": "167848",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25829.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25829",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25829"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "T",
+       "nombre": "T.C. Sección del Tribunal Constitucional",
+       "departamento": {
+        "codigo": "1410",
+        "nombre": "TRIBUNAL CONSTITUCIONAL",
+        "texto": {
+         "epigrafe": [
+          {
+           "nombre": "Sentencias",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25830",
+             "control": "2026/18938",
+             "titulo": "Pleno. Sentencia 72/2026, de 3 de noviembre de 2026. Recurso de amparo 7762-2024. Promovido por don Jordi Turull i Negre en relación con los autos dictados por la Sala de lo Penal del Tribunal Supremo denegando el archivo definitivo de la ejecutoria de la sentencia dictada en causa especial. Alegada vulneración de los derechos a la participación y representación políticas, a la tutela judicial efectiva, a un proceso con todas las garantías y a la legalidad penal: extinción del recurso de amparo por pérdida sobrevenida de su objeto.",
+             "url_pdf": {
+              "szBytes": "335564",
+              "szKBytes": "328",
+              "pagina_inicial": "167849",
+              "pagina_final": "167873",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25830.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25830",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25830"
+            },
+            {
+             "identificador": "BOE-A-2026-25831",
+             "control": "2026/18939",
+             "titulo": "Pleno. Sentencia 73/2026, de 3 de noviembre de 2026. Recurso de amparo 8514-2024. Promovido por don Oriol Junqueras Vies y don Raül Romeva Rueda en relación con los autos dictados por la Sala de lo Penal del Tribunal Supremo denegando el archivo definitivo de la ejecutoria de la sentencia dictada en causa especial. Alegada vulneración de los derechos a la participación y representación políticas, a la tutela judicial efectiva, de defensa y a la legalidad penal: extinción del recurso de amparo por pérdida sobrevenida de su objeto.",
+             "url_pdf": {
+              "szBytes": "309936",
+              "szKBytes": "303",
+              "pagina_inicial": "167874",
+              "pagina_final": "167893",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25831.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25831",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25831"
+            },
+            {
+             "identificador": "BOE-A-2026-25832",
+             "control": "2026/18940",
+             "titulo": "Pleno. Sentencia 74/2026, de 3 de noviembre de 2026. Recurso de amparo 1894-2025. Promovido por la Unión Sindical Obrera respecto de la sentencia de la Sección Cuarta de la Sala de lo Contencioso-Administrativo del Tribunal Supremo que confirmó en casación la legalidad de la resolución de la Secretaría de Estado de Transportes, Movilidad y Agenda Urbana en la que se fijaron los servicios mínimos esenciales de prestación obligatoria en el marco de una huelga del personal de servicios de asistencia en tierra de dos compañías aéreas. Vulneración del derecho de huelga: resolución administrativa carente de la concreción necesaria de los criterios aplicables para la determinación del personal encargado de cubrir los servicios mínimos (STC 62/2026). Voto particular.",
+             "url_pdf": {
+              "szBytes": "294161",
+              "szKBytes": "287",
+              "pagina_inicial": "167894",
+              "pagina_final": "167912",
+              "texto": "https://www.boe.es/boe/dias/2026/12/08/pdfs/BOE-A-2026-25832.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25832",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25832"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

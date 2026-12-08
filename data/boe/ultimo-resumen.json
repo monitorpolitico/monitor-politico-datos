@@ -1,60 +1,14 @@
 {
- "fecha": "2026-12-07",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261207",
+ "fecha": "2026-12-08",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261208",
  "formato": "json",
- "total_items": 120,
- "seccion_I": [
-  {
-   "id": "BOE-A-2026-25630",
-   "titulo": "Entrada en vigor del Acuerdo entre el Gobierno del Reino de España y el Gobierno de Granada sobre supresión recíproca de visados para titulares de pasaportes diplomáticos, hecho en Nueva York el 22 de septiembre de 2014.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "epigrafe": "Tratados internacionales",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25630.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25630"
-  },
-  {
-   "id": "BOE-A-2026-25631",
-   "titulo": "Corrección de errores de la Orden TRM/1034/2026, de 1 de octubre, por la que se establecen adaptaciones y concreciones relativas a las ayudas a los sectores del transporte terrestre por ferrocarril contempladas en el artículo 3 del Real Decreto-ley 9/2026, de 14 de abril, de medidas urgentes en materia de transporte, y en el artículo 28 del Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio, en materia de adecuación al régimen de ayudas de Estado.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
-   "epigrafe": "Transporte de mercancías por ferrocarril",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25631.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25631"
-  },
-  {
-   "id": "BOE-A-2026-25632",
-   "titulo": "Orden CNU/1340/2026, de 27 de noviembre, por la que se crean y regulan el Consejo Asesor y la Alianza de la Estrategia Deep Tech España 2026-2030, y se establecen sus funciones, su composición y su régimen de funcionamiento.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-   "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25632.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25632"
-  },
-  {
-   "id": "BOE-A-2026-25633",
-   "titulo": "Orden CNU/1341/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Dentista.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-   "epigrafe": "Planes de estudios",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25633.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25633"
-  },
-  {
-   "id": "BOE-A-2026-25634",
-   "titulo": "Orden CNU/1342/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Farmacéutico o Farmacéutica.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-   "epigrafe": "Planes de estudios",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25634.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25634"
-  }
- ],
+ "total_items": 83,
+ "seccion_I": [],
  "secciones": [
-  "I. Disposiciones generales",
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
-  "III. Otras disposiciones"
+  "III. Otras disposiciones",
+  "T.C. Sección del Tribunal Constitucional"
  ],
- "generado": "2026-12-07T11:58+01:00"
+ "generado": "2026-12-08T09:33+01:00"
 }
