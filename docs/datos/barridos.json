@@ -1,5 +1,153 @@
 [
  {
+  "fecha": "2026-12-08",
+  "titular": "Primer acuerdo de PP y Vox: impugnarán el resultado de Melilla y quieren investigar en el Congreso el censo y el voto desde el extranjero. Marlaska no recogerá su escaño.",
+  "resumen": [
+   "PP y Vox anuncian su primer acuerdo tras las elecciones: impugnarán ante la Junta Electoral Central el resultado de Melilla, donde ganó el PSOE, y propondrán en el nuevo Congreso una comisión de investigación sobre el censo y el voto desde el extranjero.",
+   "Las juntas electorales de Melilla y de A Coruña ya rechazaron sus reclamaciones. Con el recuento oficial terminado, solo cambia un escaño, en A Coruña, del BNG al PSOE: PP (132) y Vox (52) suman 184 de 350.",
+   "El PP ha pedido al Gobierno en funciones 93 cosas para el traspaso de poder, entre ellas que no conceda indultos. La Moncloa responde que cumplirá la ley y no dejará que se recorten sus competencias.",
+   "Fernando Grande-Marlaska, ministro del Interior en funciones, no recogerá su acta de diputado y volverá a la carrera judicial.",
+   "Una comisión del Parlamento Europeo avala a Pablo Hernández de Cos para presidir el Banco Central Europeo. Sería el primer español en el cargo."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El PP ha enviado al equipo de Pedro Sánchez una lista de 93 peticiones para el traspaso de poder al próximo Gobierno, según publican varios medios. Pide información, ministerio por ministerio, sobre fondos europeos, cuentas públicas, contratos, nombramientos y compromisos con las comunidades, y que el Gobierno en funciones no conceda indultos ni tome decisiones discrecionales.",
+      "claro": "Un Gobierno en funciones solo se ocupa del día a día y de lo urgente. Fuentes de la Moncloa responden que respetarán “escrupulosamente” lo que dice la ley, que no permitirán que se recorten sus competencias “de forma arbitraria” y que entregarán al nuevo Gobierno un informe con los asuntos abiertos.",
+      "src": "OKDIARIO y portadas de El País y El Mundo (Europa Press)",
+      "url": "https://okdiario.com/espana/moncloa-dice-que-no-permitira-que-feijoo-recorte-competencias-del-gobierno-funciones-21356424",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "PP y Vox han anunciado su primer acuerdo tras las elecciones, en dos notas casi iguales. Impugnarán ante la Junta Electoral Central el resultado de Melilla, donde ganó el PSOE. Y al empezar la legislatura propondrán en el Congreso una comisión de investigación sobre el censo electoral, la inscripción de votantes y la custodia del voto desde el extranjero.",
+      "claro": "No es el acuerdo para formar Gobierno, que siguen negociando. Para crear la comisión hace falta que la apruebe el Pleno del Congreso, donde PP y Vox suman mayoría. Según El Español, el texto firmado no habla de cambiar la ley electoral.",
+      "src": "EFE (elDiario.es)",
+      "url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     },
+     {
+      "txt": "La Junta Electoral de Zona de Melilla rechazó el domingo las reclamaciones de PP y Vox sobre la votación del 29 de noviembre. Vox pedía anular al menos cinco mesas y repetir allí la votación; el PP denunciaba incidencias anotadas por sus interventores. La Junta respondió que anular mesas no le corresponde en esta fase y que no ve datos suficientes para enviar el caso a la Fiscalía.",
+      "claro": "El PSOE ganó el escaño de Melilla con más de 4.700 votos de ventaja sobre el PP. Alberto Núñez Feijóo pidió investigar porque, según él, la participación llegó al 98% en algunas mesas. Sabrina Moh, del PSOE de Melilla, dice que PP y Vox cuestionan el sistema cuando el resultado no les favorece. Quien vea delitos puede denunciarlos ante los tribunales.",
+      "src": "Infobae y Demócrata",
+      "url": "https://www.infobae.com/espana/2026/12/06/la-junta-electoral-rechaza-las-reclamaciones-de-pp-y-vox-por-supuestas-irregularidades-en-las-elecciones-del-29-n-en-melilla/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     },
+     {
+      "txt": "La Junta Electoral Provincial de A Coruña rechazó el lunes, por unanimidad, un recurso de Vox contra el recuento del voto desde el extranjero. Vox pedía revisar, entre otras cosas, los más de 350 sobres que llegaron por error a Ourense. La Junta responde que esas incidencias no constan en el acta, que firmó la propia representante de Vox, y que se respetaron “a rajatabla” las garantías.",
+      "claro": "El último escaño de A Coruña sigue siendo del PSOE (Ana Alvite) y no del BNG, como parecía la noche electoral. Es el único que cambia en toda España con el recuento oficial: el PSOE queda con 117 diputados y el BNG, con 2.",
+      "src": "Demócrata",
+      "url": "https://www.democrata.es/politica/la-junta-electoral-tumba-el-recurso-de-vox-contra-el-voto-cera-en-a-coruna-y-avala-que-respeto-a-rajatabla-el-sistema/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Fernando Grande-Marlaska, ministro del Interior en funciones, no recogerá el acta de diputado por Madrid que ganó el 29 de noviembre. Vuelve a la carrera judicial: pasará dos años en el Tribunal Supremo sin juzgar y después regresará a la Audiencia Nacional.",
+      "claro": "Sigue siendo ministro hasta que haya Gobierno nuevo. Su escaño será para la siguiente de la lista del PSOE, Elena Arafat. Según El Constitucional, Pedro Sánchez tampoco recogerá su acta y entra Vicente Montávez. Desde 2024, los jueces que dejan un cargo político esperan dos años antes de volver a juzgar.",
+      "src": "EFE (Infobae) y El Constitucional",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/07/la-abogada-elena-arafat-sera-la-diputada-que-sustituya-a-marlaska-en-el-congreso/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "justicia"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "País Vasco: el boletín oficial publica las tarifas de la ITV para 2027 y el decreto que regula el programa Juventud Vasca Cooperante.",
+      "claro": "Si tienes coche en Euskadi, lo que costará la inspección el año que viene está en la resolución de tarifas. Las condiciones del programa de cooperación para jóvenes están en el decreto.",
+      "src": "Boletín Oficial del País Vasco, 7 de diciembre",
+      "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605218a.shtml",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
+     },
+     {
+      "txt": "Galicia: la Xunta archiva la tramitación de cuatro parques eólicos en Oia (Pontevedra): Nao 19, Cote 25, Galera 25 y Margarita 18.",
+      "claro": "Archivar el expediente cierra su tramitación: esos proyectos no siguen adelante con este procedimiento. El motivo está en cada resolución del Diario Oficial de Galicia.",
+      "src": "Diario Oficial de Galicia, 7 de diciembre",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261207/AnuncioG0760-251126-0007_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "energia",
+       "medioambiente"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Canarias: el Gobierno canario aprueba las bases de las ayudas para poner en marcha planes de movilidad urbana sostenible, pagadas con fondos europeos (FEDER).",
+      "claro": "Son planes para organizar cómo nos movemos por las ciudades: transporte público, bici, zonas a pie. Las ayudas concretas saldrán en convocatorias.",
+      "src": "Boletín Oficial de Canarias, 7 de diciembre",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/245/001.html",
+      "tipo": "oficial",
+      "temas": [
+       "transporte",
+       "medioambiente"
+      ],
+      "ccaa": [
+       "canarias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "OKDIARIO publica que el Gobierno podría llevar al Consejo de Ministros del 9 o del 15 de diciembre el indulto del exfiscal general del Estado Álvaro García Ortiz, condenado por revelación de secretos. El Gobierno no lo ha confirmado.",
+      "claro": "Es la información de un solo medio, sin confirmación oficial. No conceder indultos es una de las peticiones del PP al Gobierno en funciones.",
+      "src": "OKDIARIO",
+      "url": "https://okdiario.com/espana/moncloa-dice-que-no-permitira-que-feijoo-recorte-competencias-del-gobierno-funciones-21356424",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-07",
   "titular": "Termina el recuento oficial de votos: por ahora solo cambia un escaño, que en A Coruña pasa del BNG al PSOE. Feijóo apuesta por un Gobierno de coalición con Vox.",
   "resumen": [

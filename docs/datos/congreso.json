@@ -1,9 +1,9 @@
 {
  "composicion": {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-07",
   "total": 350,
   "provisional": true,
-  "nota": "Resultado provisional de las elecciones del 29 de noviembre, con el 99,99% de los votos contados. El escrutinio oficial, del 4 al 7 de diciembre, puede mover algún escaño. Son escaños por partido; los grupos parlamentarios se forman cuando se constituye el Congreso.",
+  "nota": "Resultado del escrutinio oficial, que terminó el 7 de diciembre y suma el voto desde el extranjero: solo cambia un escaño de A Coruña, del BNG al PSOE. Falta proclamar a los elegidos y todavía caben recursos (PP y Vox impugnarán el resultado de Melilla). Son escaños por partido; los grupos parlamentarios se forman cuando se constituye el Congreso.",
   "grupos": [
    {
     "id": "bildu",
@@ -21,7 +21,7 @@
    {
     "id": "bng",
     "nombre": "BNG",
-    "escanos": 3,
+    "escanos": 2,
     "color": "#7ab3dc",
     "completo": "Bloque Nacionalista Galego"
    },
@@ -47,7 +47,7 @@
    {
     "id": "psoe",
     "nombre": "PSOE",
-    "escanos": 116,
+    "escanos": 117,
     "color": "#e1251b",
     "completo": "Partido Socialista Obrero Español"
    },
@@ -92,8 +92,8 @@
     "color": "#5aae2e"
    }
   ],
-  "src": "El Constitucional",
-  "url": "https://www.elconstitucional.es/es/ecm/encuentra/resultados-elecciones-generales-2026-queda-congreso-escano-escano_10919_102.html"
+  "src": "Demócrata",
+  "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
  },
  "votaciones": []
 }

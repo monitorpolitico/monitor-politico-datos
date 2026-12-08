@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,467",
+   "valor": "1,463",
    "u": "€ por litro",
-   "fecha": "2026-12-05",
-   "cambio": "24 céntimos menos que hace un mes",
+   "fecha": "2026-12-07",
+   "cambio": "22 céntimos menos que hace un mes",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica, vía Surtidor.es",
@@ -18,10 +18,10 @@
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,697",
+   "valor": "1,690",
    "u": "€ por litro",
-   "fecha": "2026-12-05",
-   "cambio": "19 céntimos menos que hace un mes",
+   "fecha": "2026-12-07",
+   "cambio": "18 céntimos menos que hace un mes",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica, vía Surtidor.es",
@@ -31,14 +31,14 @@
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "91,63",
+   "valor": "89,55",
    "u": "dólares por barril",
-   "fecha": "2026-12-04",
-   "cambio": "Un 1,41% menos que el día antes: se espera más oferta y China compra menos",
+   "fecha": "2026-12-07",
+   "cambio": "Por debajo del cierre del viernes. La Agencia Internacional de la Energía prevé más oferta que demanda",
    "tend": "baja",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/04/el-barril-de-brent-cae-un-141-y-cierra-la-semana-en-9163-dolares/"
+    "url": "https://www.infobae.com/america/agencias/2026/12/07/el-barril-de-petroleo-brent-baja-el-038-y-se-cambia-a-8955-dolares/"
    }
   },
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "bce-hernandez-de-cos",
+   "fecha": "2026-12-07",
+   "region": "Unión Europea",
+   "tema": "ue",
+   "titular": "Un español, más cerca de presidir el Banco Central Europeo",
+   "txt": "La comisión de Asuntos Económicos del Parlamento Europeo avaló el lunes a Pablo Hernández de Cos, exgobernador del Banco de España, para presidir el Banco Central Europeo (BCE): 41 votos a favor, 1 en contra y 4 abstenciones. Falta la votación del pleno del Parlamento, del 14 al 17 de diciembre, y la decisión de los líderes de la UE en la cumbre del 17 y 18 de diciembre. Sustituiría a Christine Lagarde en febrero de 2027.",
+   "claro": "Cómo afecta a España: el BCE fija los tipos de interés del euro, que marcan lo que se paga por las hipotecas variables y los préstamos. Sería el primer español al frente. Dijo que su prioridad es controlar la inflación, que en la zona euro fue del 3,7% en noviembre, sobre todo por la energía. PP y PSOE apoyan su candidatura.",
+   "src": "Europa Press (Infobae) y Estrella Digital",
+   "url": "https://www.infobae.com/america/agencias/2026/12/07/la-eurocamara-avala-a-hernandez-de-cos-para-presidir-el-bce/",
+   "tipo": "prensa"
+  },
   {
    "id": "ocde-previsiones-dic-2026",
    "fecha": "2026-12-04",
@@ -286,6 +298,10 @@
   {
    "fecha": "",
    "txt": "Próxima ronda de negociaciones sobre Ucrania, la primera con la Unión Europea en la mesa. Aún no tiene fecha."
+  },
+  {
+   "fecha": "2026-12-17",
+   "txt": "Cumbre europea del 17 y 18 de diciembre: los líderes de la UE deciden si nombran a Pablo Hernández de Cos presidente del Banco Central Europeo."
   }
  ]
 }
