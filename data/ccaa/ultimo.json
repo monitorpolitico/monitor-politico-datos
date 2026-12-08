@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-07",
- "generado": "2026-12-07T10:58:09+00:00",
+ "fecha": "2026-12-08",
+ "generado": "2026-12-08T06:31:09+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -25,16 +25,8 @@
   "baleares": {
    "boletin": "BOIB",
    "portada": "https://www.caib.es/eboibfront/es",
-   "items": [
-    {
-     "titulo": "BOIB Núm 156/2026",
-     "url": "https://www.caib.es/eboibfront/es/2026/12370",
-     "fecha": "2026-12-05",
-     "seccion": "Boletines publicados",
-     "disposicion": false
-    }
-   ],
-   "estado": "ok"
+   "items": [],
+   "estado": "vacio"
   },
   "canarias": {
    "boletin": "BOC",
@@ -429,128 +421,8 @@
   "madrid": {
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
-   "items": [
-    {
-     "titulo": "Convenio colectivo – Resolución de 13 de noviembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del convenio colectivo de la Empresa Flex Equipos de Descanso, S. A. U. (Factoría de Getafe) (Código n.o 28011881012002) Orden Nº 1 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-1 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-1",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio colectivo – Resolución de 13 de noviembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del convenio colectivo de la empresa Plus Ultra Líneas Aéreas, S. A., Personal de Tierra (Código número 28104481012026) Orden Nº 2 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-2 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-2",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio ayuda infraestructuras – Adenda de 18 de noviembre de 2026, al convenio de ejecución de infraestructuras de alcantarillado Plan Sanea en el municipio de Ambite, con cargo a cuota suplementaria, entre el Ayuntamiento de Ambite, Canal de Isabel II y Canal de Isabel II, S .A., M. P. Orden Nº 3 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-3 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-3",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Adenda de 12 de noviembre de 2026, de prórroga del convenio de colaboración de 14 de noviembre de 2023, entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y la Universidad Carlos III de Madrid, para la constitución de la “Cátedra para I + D + i sobre dinamismo territorial en la Comunidad de Madrid con el uso de datos abiertos y enlazados” Orden Nº 4 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-4 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-4",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 16 de septiembre de 2026, entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Universidad a Distancia de Madrid (UDIMA), para el desarrollo del prácticum de los alumnos de la formación equivalente a la formación pedagógica y didáctica exigida para aquellas personas que, estando en posesión de una titulación declarada equivalente a efectos de docencia, no pueden realizar los estudios de máster durante el curso escolar 2026-2027 en centros educativos no universitarios de la Comunidad de Madrid Orden Nº 5 del Boletín Nº 293 /",
-     "url": "https://www.bocm.es/bocm-20261207-5",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 29 de septiembre de 2026, entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Universidad Internacional Valenciana para el desarrollo del prácticum de los alumnos de los grados de Magisterio, Pedagogía y Psicología durante el curso escolar 2026-2027 en centros educativos no universitarios de la Comunidad de Madrid Orden Nº 6 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-6 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-6",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 1 de octubre de 2026, entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Universidad Politécnica de Cartagena, para el desarrollo del prácticum de los alumnos de la formación equivalente a la Formación Pedagógica y Didáctica exigida para aquellas personas que estando en posesión de una titulación declarada equivalente a efectos de docencia no pueden realizar los estudios de máster durante el curso escolar 2026-2027 en centros educativos no universitarios de la Comunidad de Madrid Orden Nº 7 del Boletín Nº 293 / año 2026 c",
-     "url": "https://www.bocm.es/bocm-20261207-7",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 1 de octubre de 2026, entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Universidad Católica San Antonio de Murcia para el desarrollo del prácticum de los alumnos de los Grados de Magisterio, Pedagogía y Psicología durante el curso escolar 2026-2027 en centros educativos no universitarios de la Comunidad de Madrid Orden Nº 8 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-8 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-8",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Universidad a Distancia de Madrid (UDIMA), para el desarrollo del prácticum del máster universitario en formación del profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanza de Idiomas durante el curso escolar 2026-2027 en centros educativos no universitarios de la Comunidad de Madrid Orden Nº 9 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-9 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la",
-     "url": "https://www.bocm.es/bocm-20261207-9",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Universidad a Distancia de Madrid (UDIMA), para el desarrollo del prácticum de los alumnos de los grados de Magisterio, Pedagogía y Psicología durante el curso escolar 2026-2027 en centros educativos no universitarios de la Comunidad de Madrid Orden Nº 10 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-10 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-10",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 6 de octubre de 2026, entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y la Universidad Católica San Antonio de Murcia, para el desarrollo del prácticum del máster Universitario en Formación del Profesorado de Educación Secundaria Obligatoria y Bachillerato, Formación Profesional y Enseñanza de Idiomas durante el curso escolar 2026-2027 en centros educativos no universitarios de la Comunidad de Madrid Orden Nº 11 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-11 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de",
-     "url": "https://www.bocm.es/bocm-20261207-11",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de 5 de noviembre de 2026, entre la Comunidad de Madrid (Consejería de Educación, Ciencia y Universidades) y el Consejo Superior de Deportes, para la impartición de enseñanzas en aulas del Centro de Alto Rendimiento de Madrid Orden Nº 12 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-12 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-12",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de 6 de noviembre de 2026, entre el Ministerio de Cultura, a través de la Dirección General de Artes Escénicas y Música y la Comunidad de Madrid, a través de la Consejería de Educación, Ciencia y Universidades, para la realización de prácticas externas del alumnado de la Real Escuela Superior de Arte Dramático Orden Nº 13 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-13 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-13",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Adenda de 13 de noviembre de 2026, de cuarta prórroga del Convenio de Colaboración entre la Comunidad de Madrid a través de la Consejería de Familia, Juventud y Asuntos Sociales, y la Empresa Glovoapp Spain Platform, S. L. U., para la puesta a disposición de una Plataforma para envíos y entregas de productos a través de la Página Web Glovo Orden Nº 14 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-14 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-14",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 9 de noviembre de 2026, entre la Comunidad de Madrid y el Ayuntamiento de El Boalo, para el fomento y el desarrollo de los servicios bibliotecarios del municipio en el marco de la Red de Servicios Públicos de Lectura de la Comunidad de Madrid Orden Nº 15 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-15 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-15",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de 12 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Cultura, Turismo y Deporte, y la Real Federación Madrileña de Vela, para el desarrollo del Programa Madrid Azul 2027 Orden Nº 16 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-16 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-16",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de 12 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Cultura, Turismo y Deporte, y la Real Federación Española de Ciclismo, para la colaboración en la organización del Campeonato de España de Ciclismo en Carretera 2027 Orden Nº 17 del Boletín Nº 293 / año 2026 con CVE BOCM-20261207-17 publicado el Lunes, Diciembre 7, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261207-17",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    }
-   ],
-   "estado": "ok"
+   "items": [],
+   "estado": "vacio"
   },
   "murcia": {
    "boletin": "BORM",
