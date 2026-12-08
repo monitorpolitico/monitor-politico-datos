@@ -1,0 +1,30 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 19.8,
+ "caracteres": 301,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Un español, más cerca de presidir el BCE, el banco que fija los tipos de interés.",
+   "archivo": "voz/escena-01-a3572b872a93.mp3",
+   "audio_s": 5.02,
+   "pantalla_s": 5.73
+  },
+  {
+   "tipo": "clave",
+   "texto": "Primer sí de la Eurocámara a Hernández de Cos. El BCE fija los tipos de interés del euro, que marcan lo que se paga por las hipotecas variables y los préstamos.",
+   "archivo": "voz/escena-02-23807ac8e428.mp3",
+   "audio_s": 8.95,
+   "pantalla_s": 9.87
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien paga una hipoteca. Enlace en la biografía.",
+   "archivo": "voz/escena-03-85de03a4569a.mp3",
+   "audio_s": 3.49,
+   "pantalla_s": 4.17
+  }
+ ]
+}
