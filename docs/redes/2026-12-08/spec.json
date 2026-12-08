@@ -1,0 +1,84 @@
+{
+ "fecha": "Martes, 8 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "Un español, más cerca de presidir el BCE, el banco que fija los tipos de interés",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "ue",
+   "etq": "Europa",
+   "titular": "Primer sí de la Eurocámara a Hernández de Cos para el BCE",
+   "txt": "Una comisión del Parlamento Europeo lo apoya: 41 votos a favor, 1 en contra y 4 abstenciones. Faltan el pleno y la cumbre europea del 17 y 18 de diciembre.",
+   "claro": "El BCE fija los tipos de interés del euro, que marcan lo que se paga por las hipotecas variables y los préstamos.",
+   "fuente": "Europa Press"
+  },
+  {
+   "icono": "congreso",
+   "etq": "PP y Vox",
+   "titular": "Primer acuerdo: impugnar el resultado de Melilla",
+   "txt": "Lo llevarán a la Junta Electoral Central. Y pedirán en el Congreso investigar el censo y el voto desde el extranjero. En Melilla ganó el PSOE.",
+   "claro": "No es todavía el acuerdo para formar Gobierno, que siguen negociando.",
+   "fuente": "EFE"
+  },
+  {
+   "icono": "lupa",
+   "etq": "Elecciones",
+   "titular": "Las juntas rechazan las quejas en Melilla y A Coruña",
+   "txt": "En Melilla no ven datos suficientes para anular mesas. En A Coruña dicen que el recuento respetó las garantías.",
+   "claro": "Con el recuento oficial solo cambia un escaño, del BNG al PSOE. PP y Vox suman 184 de 350.",
+   "fuente": "Infobae y Demócrata"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Congreso",
+   "titular": "Marlaska no recogerá su escaño",
+   "txt": "El ministro del Interior en funciones vuelve a ser juez. Su sitio en el Congreso será para Elena Arafat, la siguiente de la lista del PSOE.",
+   "claro": "Sigue siendo ministro hasta que haya un Gobierno nuevo.",
+   "fuente": "EFE"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Traspaso de poder",
+   "titular": "El PP pide 93 cosas al Gobierno en funciones",
+   "txt": "Entre ellas, información sobre fondos europeos y contratos, y que no conceda indultos.",
+   "claro": "La Moncloa responde que cumplirá la ley y no dejará que se recorten sus competencias.",
+   "fuente": "OKDIARIO"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "Hernández de Cos BCE",
+  "claves": [
+   1
+  ],
+  "compartir": "Mándaselo a quien paga una hipoteca",
+  "narracion": [
+   "Un español, más cerca de presidir el BCE, el banco que fija los tipos de interés.",
+   "Primer sí de la Eurocámara a Hernández de Cos. El BCE fija los tipos de interés del euro, que marcan lo que se paga por las hipotecas variables y los préstamos.",
+   "Mándaselo a quien paga una hipoteca. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "BCE y tipos de interés: Pablo Hernández de Cos, exgobernador del Banco de España, está más cerca de presidir el Banco Central Europeo. Una comisión del Parlamento Europeo le dio su apoyo el lunes; faltan el pleno y la cumbre europea del 17 y 18 de diciembre. El BCE fija los tipos de interés del euro, que marcan lo que se paga por las hipotecas variables y los préstamos.\n\nEn España, PP y Vox anuncian su primer acuerdo: impugnar el resultado de Melilla, donde ganó el PSOE, e investigar en el Congreso el censo y el voto desde el extranjero. Las juntas electorales de Melilla y A Coruña ya rechazaron las quejas. Fernando Grande-Marlaska no recogerá su escaño, y el PP pide 93 cosas al Gobierno en funciones para el traspaso de poder.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#BCE #tiposdeinterés #hipotecas #política #España",
+  "alt": [
+   "Portada: Un español, más cerca de presidir el BCE, el banco que fija los tipos de interés. Lo que ha pasado hoy en política, explicado en un minuto. Martes, 8 de diciembre.",
+   "Primer sí de la Eurocámara a Hernández de Cos para el BCE: una comisión del Parlamento Europeo lo apoya con 41 votos a favor, 1 en contra y 4 abstenciones. Faltan el pleno y la cumbre europea del 17 y 18 de diciembre. El BCE fija los tipos de interés del euro, que marcan lo que se paga por las hipotecas variables y los préstamos.",
+   "Primer acuerdo de PP y Vox: impugnar ante la Junta Electoral Central el resultado de Melilla, donde ganó el PSOE, y pedir en el Congreso investigar el censo y el voto desde el extranjero. No es todavía el acuerdo para formar Gobierno.",
+   "Las juntas electorales rechazan las quejas en Melilla y A Coruña. Con el recuento oficial solo cambia un escaño, del BNG al PSOE. PP y Vox suman 184 de 350.",
+   "Marlaska no recogerá su escaño: el ministro del Interior en funciones vuelve a ser juez. Su sitio en el Congreso será para Elena Arafat. Sigue siendo ministro hasta que haya un Gobierno nuevo.",
+   "El PP pide 93 cosas al Gobierno en funciones para el traspaso de poder, entre ellas información sobre fondos europeos y contratos, y que no conceda indultos. La Moncloa responde que cumplirá la ley y no dejará que se recorten sus competencias.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Hernández de Cos BCE: un español, más cerca de presidir el banco de los tipos de interés",
+  "texto": "Hernández de Cos BCE: una comisión del Parlamento Europeo apoya al exgobernador del Banco de España para presidir el Banco Central Europeo. Faltan dos votaciones en diciembre. El BCE fija los tipos de interés, que marcan las hipotecas variables. #BCE #tiposdeinteres #hipoteca #HernandezdeCos"
+ }
+}
