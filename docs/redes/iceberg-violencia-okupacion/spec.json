@@ -1,0 +1,57 @@
+{
+ "fecha": "Miércoles, 9 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "¿Okupaciones y asesinatos machistas son igual de “pocos”?",
+  "sub": "Comparamos bien los datos de 2025."
+ },
+ "claves": [
+  {
+   "icono": "igualdad",
+   "etq": "El caso más extremo",
+   "titular": "46 mujeres asesinadas en 2025",
+   "txt": "Por su pareja o expareja. Es la cifra más baja desde 2003, pero es solo la punta del iceberg.",
+   "fuente": "Delegación del Gobierno contra la Violencia de Género"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Debajo del agua",
+   "titular": "204.342 denuncias por violencia de género",
+   "txt": "En 2025, y 32.840 órdenes de protección. Una de cada ocho mujeres ha sufrido violencia física o sexual de su pareja; solo una de cada seis víctimas la denuncia.",
+   "fuente": "CGPJ y Macroencuesta 2024"
+  },
+  {
+   "icono": "vivienda",
+   "etq": "Denuncias con denuncias",
+   "titular": "14.875 denuncias por okupación en 2025",
+   "txt": "Allanamiento y usurpación juntos. Las denuncias por violencia de género son casi 14 veces más.",
+   "fuente": "Ministerio del Interior"
+  }
+ ],
+ "cierre": {
+  "titular": "Compara lo comparable",
+  "txt": "Que las muertes sean “pocas” no quiere decir que la violencia lo sea.",
+  "web": "Enlace en la biografía",
+  "aviso": "Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "violencia de género y okupación",
+  "claves": "todas",
+  "maximo": 60,
+  "narracion": [
+   "¿Las okupaciones y los asesinatos machistas son igual de “pocos”? Vamos a comparar bien.",
+   "En dos mil veinticinco, cuarenta y seis mujeres fueron asesinadas por su pareja o expareja. Es el caso más extremo. La cifra de okupación, en cambio, cuenta todas las denuncias.",
+   "Las muertes son la punta del iceberg. Debajo hay más de treinta y dos mil órdenes de protección y más de doscientas mil denuncias en un solo año. Y más hondo: una de cada ocho mujeres ha sufrido violencia física o sexual de su pareja, y solo una de cada seis víctimas la denuncia.",
+   "Si comparamos lo mismo, denuncias con denuncias: doscientas cuatro mil frente a casi quince mil. Casi catorce veces más.",
+   "Que las muertes sean “pocas” no quiere decir que la violencia lo sea. Compara siempre lo comparable."
+  ]
+ },
+ "instagram": {
+  "texto": "x",
+  "alt": ["x", "x", "x", "x", "x"]
+ },
+ "tiktok": {
+  "titulo": "Violencia de género y okupación: ¿son igual de “pocos”?",
+  "texto": "violencia de género y okupación: compara lo comparable. #violenciadegenero #okupacion #datos"
+ }
+}
