@@ -9,47 +9,47 @@ body{font-family:A,sans-serif;color:#17191f}
 .esc{position:absolute;inset:0;overflow:hidden;visibility:hidden;opacity:0}
 .mancha{position:absolute;border-radius:50%;filter:blur(30px)}
 /* HUD */
-.hud{position:absolute;left:90px;right:150px;top:196px;z-index:30}
+.hud{position:absolute;left:90px;right:90px;top:196px;z-index:30}
 .prog{height:9px;border-radius:5px;background:rgba(23,25,31,.12);overflow:hidden}
 .prog i{display:block;height:100%;background:var(--tq);transform-origin:left;transform:scaleX(0)}
-.marca{margin-top:22px;display:flex;align-items:center;gap:14px;font-size:34px;font-weight:700}
+.marca{margin-top:22px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:34px;font-weight:700}
 .marca svg{width:58px;height:38px}
 body.osc .prog{background:rgba(255,255,255,.18)} body.osc .prog i{background:var(--tqc)} body.osc .marca{color:#fff}
 /* subtítulos */
-.subs{position:absolute;left:70px;right:150px;top:1290px;height:150px;z-index:30;display:flex;align-items:flex-end;justify-content:center}
-.linea{position:absolute;bottom:0;display:none;max-width:860px;text-align:center;font-size:50px;line-height:1.16;font-weight:800;color:#fff;
+.subs{position:absolute;left:130px;right:130px;top:1290px;height:150px;z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.linea{position:absolute;bottom:0;display:none;max-width:820px;text-align:center;font-size:50px;line-height:1.16;font-weight:800;color:#fff;
  background:rgba(23,25,31,.9);border-radius:26px;padding:14px 26px 18px}
 .linea span{display:inline-block}
 /* cortina */
 .cortina{position:absolute;left:-40px;width:1160px;height:2300px;top:1920px;border-radius:220px;z-index:25}
 /* textos comunes */
 .etq{display:inline-block;font-size:40px;font-weight:800;color:var(--tqo);background:#fff;border-radius:99px;padding:10px 28px;box-shadow:0 6px 24px rgba(23,25,31,.08)}
-.fuente{position:absolute;left:90px;right:150px;font-size:30px;color:#5a5f6b}
+.fuente{position:absolute;left:130px;right:130px;font-size:30px;color:#5a5f6b;text-align:center}
 .num{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.03em}
 /* escena 1 */
 #s1{background:#f4f2ff}
-#s1 h1{position:absolute;left:90px;right:150px;top:330px;font-size:90px;line-height:1.04;font-weight:800;letter-spacing:-.02em}
+#s1 h1{position:absolute;left:90px;right:90px;top:330px;text-align:center;font-size:90px;line-height:1.04;font-weight:800;letter-spacing:-.02em}
 #s1 h1 .pocos{position:relative;display:inline-block;color:var(--mo)}
 #s1 h1 .pocos svg{position:absolute;left:-14px;right:-14px;bottom:-22px;width:calc(100% + 28px);height:40px;overflow:visible}
-.insignia{position:absolute;top:780px;width:360px;height:360px;border-radius:50%;display:grid;place-items:center;box-shadow:0 30px 60px rgba(23,25,31,.15)}
-.insignia svg{width:170px;height:170px}
-.insignia b{position:absolute;bottom:-80px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:40px;font-weight:800}
-#ins-ok{left:60px;background:var(--tq)} #ins-ok b{color:var(--tqo)}
-#ins-vg{left:560px;background:var(--mo)} #ins-vg b{color:var(--mo)}
-#vs{position:absolute;left:400px;top:850px;width:220px;height:220px;border-radius:50%;background:var(--tinta);color:#fff;display:grid;place-items:center;font-size:96px;font-weight:800;z-index:3;border:10px solid #f4f2ff}
+.insignia{position:absolute;top:800px;width:340px;height:340px;border-radius:50%;display:grid;place-items:center;box-shadow:0 30px 60px rgba(23,25,31,.15)}
+.insignia svg{width:160px;height:160px}
+.insignia b{position:absolute;bottom:-80px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:38px;font-weight:800}
+#ins-ok{left:150px;background:var(--tq)} #ins-ok b{color:var(--tqo)}
+#ins-vg{left:590px;background:var(--mo)} #ins-vg b{color:var(--mo)}
+#vs{position:absolute;left:430px;top:860px;width:220px;height:220px;border-radius:50%;background:var(--tinta);color:#fff;display:grid;place-items:center;font-size:96px;font-weight:800;z-index:3;border:10px solid #f4f2ff}
 /* escena 2 */
 #s2{background:#fff}
-#s2 .etq{position:absolute;left:90px;top:330px}
-#s2 h2{position:absolute;left:90px;right:150px;top:420px;font-size:64px;line-height:1.08;font-weight:800}
-#balanza{position:absolute;left:0;top:560px;width:1080px;height:760px;overflow:visible}
-.plato{position:absolute;width:380px;text-align:center;background:#fff;border-radius:26px;padding:12px 10px 16px;box-shadow:0 14px 34px rgba(23,25,31,.14)}
-.plato .num{display:block;font-size:100px;line-height:1}
+#s2 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:330px}
+#s2 h2{position:absolute;left:90px;right:90px;top:420px;text-align:center;font-size:64px;line-height:1.08;font-weight:800}
+#balanza{position:absolute;left:0;top:480px;width:1080px;height:760px;overflow:visible}
+.plato{position:absolute;width:340px;text-align:center;background:#fff;border-radius:26px;padding:12px 10px 16px;box-shadow:0 14px 34px rgba(23,25,31,.14)}
+.plato .num{display:block;font-size:92px;line-height:1}
 .plato .q{display:block;font-size:36px;line-height:1.15;font-weight:700;margin-top:6px;color:#2b2f3a}
-#pl-vg{left:60px} #pl-vg .num{color:var(--mo)}
-#pl-ok{left:560px} #pl-ok .num{color:var(--tq)}
-.pegatina{position:absolute;font-size:40px;font-weight:800;padding:14px 26px;border-radius:18px;white-space:nowrap;box-shadow:0 12px 30px rgba(23,25,31,.14)}
-#peg-vg{left:60px;top:1160px;background:var(--moc);color:var(--mo)}
-#peg-ok{left:530px;top:1160px;background:#dff4f1;color:var(--tqo)}
+#pl-vg{left:130px} #pl-vg .num{color:var(--mo)}
+#pl-ok{left:610px} #pl-ok .num{color:var(--tq)}
+.pegatina{position:absolute;width:300px;text-align:center;font-size:36px;line-height:1.1;font-weight:800;padding:14px 22px;border-radius:18px;box-shadow:0 12px 30px rgba(23,25,31,.14)}
+#peg-vg{left:150px;top:1030px;background:var(--moc);color:var(--mo)}
+#peg-ok{left:630px;top:1030px;background:#dff4f1;color:var(--tqo)}
 #distinto{position:absolute;left:300px;top:560px;width:400px;text-align:center}
 #distinto .s{font-size:200px;line-height:1;font-weight:800;color:var(--tinta)}
 #distinto .t{font-size:40px;font-weight:800;color:var(--tinta);background:#ffd84a;display:inline-block;padding:6px 18px;border-radius:12px;transform:rotate(-3deg)}
@@ -57,36 +57,37 @@ body.osc .prog{background:rgba(255,255,255,.18)} body.osc .prog i{background:var
 #s3{background:#0b2345}
 #mundo{position:absolute;left:0;top:0;width:1080px;height:4500px}
 #mundo svg.fondo{position:absolute;left:0;top:0}
-.capa{position:absolute;left:70px;width:600px;background:rgba(255,255,255,.96);border-radius:30px;padding:26px 32px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.capa{position:absolute;left:160px;width:760px;text-align:center;background:rgba(255,255,255,.96);border-radius:30px;padding:26px 32px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
 .capa .num{display:block;font-size:96px;line-height:1;color:var(--mo);white-space:nowrap}
 .capa .q{display:block;font-size:38px;line-height:1.22;font-weight:700;margin-top:10px;color:#22252e}
 .capa .f{display:block;font-size:26px;color:#6a6f7b;margin-top:12px}
-.gente{display:flex;gap:10px;margin-top:18px}
+.gente{display:flex;justify-content:center;gap:10px;margin-top:18px}
+#cap-punta::before{content:'';position:absolute;left:50%;top:-24px;margin-left:-26px;border:26px solid transparent;border-top:0;border-bottom-color:rgba(255,255,255,.96);border-bottom-width:24px}
 .gente svg{width:56px;height:84px}
-#punta-txt{position:absolute;left:90px;top:330px;font-size:64px;font-weight:800;color:#0b2345;line-height:1.05}
+#punta-txt{position:absolute;left:90px;right:90px;top:300px;text-align:center;font-size:72px;font-weight:800;color:#0b2345;line-height:1.05}
 #punta-txt i{font-style:normal;color:var(--tq)}
 #velo{position:absolute;left:0;right:0;top:0;height:380px;background:linear-gradient(#0a1c3a 0,#0a1c3a 45%,rgba(10,28,58,0));opacity:0}
 /* escena 4: puntos */
 #s4{background:#f4f2ff}
-#s4 .etq{position:absolute;left:90px;top:330px}
-#s4 .ley{position:absolute;left:90px;top:420px;font-size:36px;font-weight:700;color:#2b2f3a;display:flex;align-items:center;gap:14px}
+#s4 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:330px}
+#s4 .ley{position:absolute;left:0;right:0;justify-content:center;top:420px;font-size:36px;font-weight:700;color:#2b2f3a;display:flex;align-items:center;gap:14px}
 #s4 .ley i{width:30px;height:30px;border-radius:50%;background:var(--tinta);display:inline-block}
-.col{position:absolute;top:500px}
+.col{position:absolute;top:500px;text-align:center}
 .col h3{font-size:40px;font-weight:800;line-height:1.1}
-.col .num{display:block;font-size:84px;line-height:1.05;margin:4px 0 18px}
-#c-vg{left:90px;width:560px} #c-vg h3,#c-vg .num{color:var(--mo)}
-#c-ok{left:690px;width:250px} #c-ok h3,#c-ok .num{color:var(--tq)}
-.rejilla{position:relative}
+.col .num{display:block;font-size:80px;line-height:1.05;margin:4px 0 18px}
+#c-vg{left:135px;width:476px} #c-vg h3,#c-vg .num{color:var(--mo)}
+#c-ok{left:655px;width:290px} #c-ok h3,#c-ok .num{color:var(--tq)}
+.rejilla{position:relative;margin:0 auto}
 .rejilla i{position:absolute;width:28px;height:28px;border-radius:50%}
 #c-vg .rejilla i{background:var(--mo)} #c-ok .rejilla i{background:var(--tq)}
-#veces{position:absolute;left:645px;top:880px;width:285px;height:285px;border-radius:50%;background:#ffd84a;display:grid;place-items:center;text-align:center;box-shadow:0 20px 50px rgba(23,25,31,.2)}
-#veces b{display:block;font-size:44px;font-weight:800;line-height:1}
-#veces .num{display:block;font-size:112px;line-height:.95}
+#veces{position:absolute;left:675px;top:870px;width:250px;height:250px;border-radius:50%;background:#ffd84a;display:grid;place-items:center;text-align:center;box-shadow:0 20px 50px rgba(23,25,31,.2)}
+#veces b{display:block;font-size:40px;font-weight:800;line-height:1}
+#veces .num{display:block;font-size:100px;line-height:.95}
 /* escena 5 */
 #s5{background:#17191f;color:#fff}
-#s5 .a{position:absolute;left:90px;right:150px;top:360px;font-size:76px;line-height:1.08;font-weight:800}
-#s5 .b{position:absolute;left:90px;right:150px;top:560px;font-size:76px;line-height:1.08;font-weight:800;color:var(--tqc)}
-#s5 .c{position:absolute;left:90px;right:150px;top:850px;font-size:110px;line-height:1;font-weight:800;color:#fff}
+#s5 .a{position:absolute;left:90px;right:90px;text-align:center;top:360px;font-size:76px;line-height:1.08;font-weight:800}
+#s5 .b{position:absolute;left:90px;right:90px;text-align:center;top:560px;font-size:76px;line-height:1.08;font-weight:800;color:var(--tqc)}
+#s5 .c{position:absolute;left:90px;right:90px;text-align:center;top:850px;font-size:110px;line-height:1;font-weight:800;color:#fff}
 #s5 .c u{text-decoration:none;background:linear-gradient(transparent 62%,var(--mo) 62%,var(--mo) 92%,transparent 92%)}
 #s5 .fuente{top:1150px;color:#a3a9b6;font-size:28px;line-height:1.35}
 </style>
@@ -96,7 +97,7 @@ body.osc .prog{background:rgba(255,255,255,.18)} body.osc .prog i{background:var
 <section class="esc" id="s1">
  <div class="mancha" style="width:700px;height:700px;left:-260px;top:1100px;background:#c8f0ea"></div>
  <div class="mancha" style="width:640px;height:640px;right:-240px;top:520px;background:#e3d6ff"></div>
- <h1>¿Okupaciones y asesinatos machistas son igual de <span class="pocos">“pocos”<svg viewBox="0 0 300 40" preserveAspectRatio="none"><path id="raya" d="M4 26 C 70 8, 150 36, 296 14" fill="none" stroke="#ffd84a" stroke-width="12" stroke-linecap="round"/></svg></span>?</h1>
+ <h1>¿Okupaciones y asesinatos machistas son igual de <span style="white-space:nowrap"><span class="pocos">“pocos”<svg viewBox="0 0 300 40" preserveAspectRatio="none"><path id="raya" d="M4 26 C 70 8, 150 36, 296 14" fill="none" stroke="#ffd84a" stroke-width="12" stroke-linecap="round"/></svg></span>?</span></h1>
  <div class="insignia" id="ins-ok"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30 32 10l24 20"/><path d="M15 25v29h34V25"/><path d="M27 54V39h10v15"/></svg><b>Okupaciones</b></div>
  <div class="insignia" id="ins-vg"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><circle cx="32" cy="24" r="15"/><path d="M32 39v19M23 50h18"/></svg><b>Violencia machista</b></div>
  <div id="vs">VS</div>
@@ -108,14 +109,14 @@ body.osc .prog{background:rgba(255,255,255,.18)} body.osc .prog i{background:var
  <h2 id="h2a">¿Pesan lo mismo?</h2>
  <h2 id="h2b"><span style="color:#7b3fe4">≠</span> No miden lo mismo</h2>
  <svg id="balanza" viewBox="0 0 1080 760">
-  <rect id="pie" x="475" y="300" width="50" height="420" rx="18" fill="#17191f"/>
-  <rect x="340" y="700" width="320" height="40" rx="20" fill="#17191f"/>
-  <g id="brazo"><rect x="200" y="280" width="600" height="26" rx="13" fill="#17191f"/><circle cx="500" cy="293" r="30" fill="#ffd84a" stroke="#17191f" stroke-width="10"/></g>
-  <g id="g-vg"><path d="M250 300 L180 470 M250 300 L320 470" stroke="#17191f" stroke-width="6"/><path d="M145 470 h210 a105 50 0 0 1 -210 0z" fill="#efe7ff" stroke="#7b3fe4" stroke-width="8"/></g>
-  <g id="g-ok"><path d="M750 300 L680 470 M750 300 L820 470" stroke="#17191f" stroke-width="6"/><path d="M645 470 h210 a105 50 0 0 1 -210 0z" fill="#dff4f1" stroke="#13a89e" stroke-width="8"/></g>
+  <rect id="pie" x="515" y="300" width="50" height="420" rx="18" fill="#17191f"/>
+  <rect x="380" y="700" width="320" height="40" rx="20" fill="#17191f"/>
+  <g id="brazo"><rect x="240" y="280" width="600" height="26" rx="13" fill="#17191f"/><circle cx="540" cy="293" r="30" fill="#ffd84a" stroke="#17191f" stroke-width="10"/></g>
+  <g id="g-vg"><path d="M300 300 L230 470 M300 300 L370 470" stroke="#17191f" stroke-width="6"/><path d="M195 470 h210 a105 50 0 0 1 -210 0z" fill="#efe7ff" stroke="#7b3fe4" stroke-width="8"/></g>
+  <g id="g-ok"><path d="M780 300 L710 470 M780 300 L850 470" stroke="#17191f" stroke-width="6"/><path d="M675 470 h210 a105 50 0 0 1 -210 0z" fill="#dff4f1" stroke="#13a89e" stroke-width="8"/></g>
  </svg>
- <div class="plato" id="pl-vg" style="top:822px"><span class="num" id="n46">0</span><span class="q">mujeres asesinadas</span></div>
- <div class="plato" id="pl-ok" style="top:822px"><span class="num" id="n14875">0</span><span class="q">okupaciones denunciadas</span></div>
+ <div class="plato" id="pl-vg" style="top:742px"><span class="num" id="n46">0</span><span class="q">mujeres asesinadas</span></div>
+ <div class="plato" id="pl-ok" style="top:742px"><span class="num" id="n14875">0</span><span class="q">okupaciones denunciadas</span></div>
  <div class="pegatina" id="peg-vg">El caso más extremo</div>
  <div class="pegatina" id="peg-ok">Todas las denuncias</div>
  <div class="fuente" style="top:1100px;display:none">.</div>
@@ -133,27 +134,27 @@ body.osc .prog{background:rgba(255,255,255,.18)} body.osc .prog i{background:var
    <rect width="1080" height="800" fill="url(#cielo)"/>
    <rect y="800" width="1080" height="3700" fill="url(#agua)"/>
    <!-- iceberg: punta sobre el agua -->
-   <path d="M700 560 L760 640 L800 800 L600 800 L640 650 Z" fill="#ffffff"/>
-   <path d="M700 560 L760 640 L800 800 L720 800 Z" fill="#cdeef7"/>
+   <path d="M540 560 L595 650 L640 800 L440 800 L485 660 Z" fill="#ffffff"/>
+   <path d="M540 560 L595 650 L640 800 L560 800 Z" fill="#cdeef7"/>
    <!-- iceberg bajo el agua -->
    <g opacity=".78">
-    <path d="M600 800 L800 800 L900 1100 L1010 1700 L1060 2500 L1000 3300 L860 3900 L620 4250 L420 3950 L300 3300 L250 2500 L330 1700 L470 1150 Z" fill="url(#hielo)"/>
-    <path d="M800 800 L900 1100 L1010 1700 L1060 2500 L1000 3300 L860 3900 L620 4250 L700 3200 L760 2100 L760 1200 Z" fill="#8fd0e3" opacity=".7"/>
-    <path d="M600 800 L470 1150 L330 1700 L520 1500 Z" fill="#ffffff" opacity=".45"/>
+    <path d="M440 800 L640 800 L760 1100 L880 1700 L940 2500 L880 3300 L740 3900 L540 4250 L340 3950 L200 3300 L140 2500 L200 1700 L320 1100 Z" fill="url(#hielo)"/>
+    <path d="M640 800 L760 1100 L880 1700 L940 2500 L880 3300 L740 3900 L540 4250 L610 3200 L650 2100 L640 1200 Z" fill="#8fd0e3" opacity=".7"/>
+    <path d="M440 800 L320 1100 L200 1700 L410 1500 Z" fill="#ffffff" opacity=".45"/>
    </g>
    <!-- línea de agua -->
    <path id="ola" d="M-200 800 q 60 -18 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 V 840 H -200 Z" fill="#1fa9b8"/>
    <g id="rayos" opacity=".16" fill="#ffffff"><path d="M100 800 L180 800 L60 2000 L-40 2000Z"/><path d="M420 800 L470 800 L400 1800 L330 1800Z"/><path d="M880 800 L940 800 L1040 1900 L960 1900Z"/></g>
    <g id="burbujas" fill="none" stroke="#bff3ff" stroke-width="3" opacity=".7"></g>
   </svg>
-  <div class="capa" id="cap-punta" style="top:520px;left:70px;width:480px"><span class="num" id="n46b">46</span><span class="q">mujeres asesinadas por su pareja o expareja</span><span class="f">Delegación del Gobierno contra la Violencia de Género</span></div>
+  <div class="capa" id="cap-punta" style="top:850px;left:240px;width:600px"><span class="num" id="n46b">46</span><span class="q">mujeres asesinadas por su pareja o expareja</span><span class="f">Delegación del Gobierno contra la Violencia de Género</span></div>
   <div class="capa" id="cap-a" style="top:1300px"><span class="num" id="n32840">0</span><span class="q">órdenes de protección</span><span class="f">CGPJ · 2025</span></div>
   <div class="capa" id="cap-b" style="top:1950px"><span class="num" id="n204342">0</span><span class="q">denuncias por violencia de género</span><span class="f">CGPJ · 2025</span></div>
-  <div class="capa" id="cap-c" style="top:2700px;width:740px"><span class="num">1 de cada 8</span><span class="q">mujeres ha sufrido violencia física o sexual de su pareja</span><div class="gente" id="gente8"></div><span class="f">Macroencuesta 2024 (12,7 %)</span></div>
-  <div class="capa" id="cap-d" style="top:3420px;width:740px"><span class="num">1 de cada 6</span><span class="q">víctimas de su pareja la denuncia</span><div class="gente" id="gente6"></div><span class="f">Macroencuesta 2024 (16,8 %)</span></div>
+  <div class="capa" id="cap-c" style="top:2700px"><span class="num">1 de cada 8</span><span class="q">mujeres ha sufrido violencia física o sexual de su pareja</span><div class="gente" id="gente8"></div><span class="f">Macroencuesta 2024 (12,7 %)</span></div>
+  <div class="capa" id="cap-d" style="top:3420px"><span class="num">1 de cada 6</span><span class="q">víctimas de su pareja la denuncia</span><div class="gente" id="gente6"></div><span class="f">Macroencuesta 2024 (16,8 %)</span></div>
  </div>
  <div id="velo"></div>
- <div id="punta-txt">La punta<br>del <i>iceberg</i></div>
+ <div id="punta-txt">La punta del <i>iceberg</i></div>
 </section>
 
 <!-- 4. Denuncias con denuncias -->
@@ -257,7 +258,7 @@ tl.fromTo('#s2 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease
 tl.fromTo('#h2a', {y:30, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4}, s2 + .25);
 gsap.set('#h2b', {autoAlpha:0});
 tl.fromTo('#pie', {scaleY:0, transformOrigin:'50% 100%'}, {scaleY:1, duration:.45, ease:'back.out(1.5)'}, s2 + .15);
-tl.fromTo('#brazo', {scaleX:0, svgOrigin:'500 293'}, {scaleX:1, duration:.5, ease:'back.out(1.4)'}, s2 + .35);
+tl.fromTo('#brazo', {scaleX:0, svgOrigin:'540 293'}, {scaleX:1, duration:.5, ease:'back.out(1.4)'}, s2 + .35);
 tl.fromTo(['#g-vg','#g-ok'], {autoAlpha:0, y:-60}, {autoAlpha:1, y:0, duration:.4, stagger:.08, ease:'back.out(2)'}, s2 + .6);
 const t46 = T(1,'cuarenta', 1, s2 + 1.2);
 tl.fromTo('#pl-vg', {y:-500, autoAlpha:0}, {y:0, autoAlpha:1, duration:.55, ease:'bounce.out'}, t46 - .2);
@@ -266,11 +267,11 @@ const tOk = T(1,'okupacion', 1, s2 + 5);
 tl.fromTo('#pl-ok', {y:-500, autoAlpha:0}, {y:0, autoAlpha:1, duration:.55, ease:'bounce.out'}, tOk - .2);
 cuenta('#n14875', 14875, tOk, 1.1);
 // la balanza cae del lado de la okupación
-tl.to('#brazo', {rotation:9, svgOrigin:'500 293', duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
-tl.to('#g-vg', {y:-47, duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
-tl.to('#g-ok', {y:47, duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
-tl.to('#pl-vg', {y:-47, duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
-tl.to('#pl-ok', {y:47, duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
+tl.to('#brazo', {rotation:9, svgOrigin:'540 293', duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
+tl.to('#g-vg', {y:-38, duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
+tl.to('#g-ok', {y:38, duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
+tl.to('#pl-vg', {y:-38, duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
+tl.to('#pl-ok', {y:38, duration:.9, ease:'elastic.out(1,.5)'}, tOk + .3);
 tl.fromTo('#peg-vg', {scale:2.2, rotation:-14, autoAlpha:0}, {scale:1, rotation:-4, autoAlpha:1, duration:.35, ease:'back.out(2)'}, T(1,'extremo', 1, s2 + 4));
 tl.fromTo('#peg-ok', {scale:2.2, rotation:14, autoAlpha:0}, {scale:1, rotation:4, autoAlpha:1, duration:.35, ease:'back.out(2)'}, T(1,'todas', 1, s2 + 7));
 const tNo = T(1,'todas', 1, ini(1) + 9) + .45;
@@ -327,10 +328,10 @@ const s4 = ini(3);
 hud(false, s4);
 tl.fromTo('#s4 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease:'back.out(2)'}, s4 + .1);
 tl.fromTo('#s4 .ley', {autoAlpha:0}, {autoAlpha:1, duration:.4}, s4 + .3);
-function rejilla(id, n, cols){ const r = document.getElementById(id), puntos = [];
-  for (let k = 0; k < n; k++){ const i = document.createElement('i'); i.style.left = (k % cols) * 36 + 'px'; i.style.top = Math.floor(k / cols) * 36 + 'px'; r.appendChild(i); puntos.push(i); }
-  r.style.height = Math.ceil(n / cols) * 36 + 'px'; return puntos; }
-const pVg = rejilla('rej-vg', 204, 15), pOk = rejilla('rej-ok', 15, 3);
+function rejilla(id, n, cols){ const r = document.getElementById(id), puntos = [], sp = 34;
+  for (let k = 0; k < n; k++){ const i = document.createElement('i'); i.style.left = (k % cols) * sp + 'px'; i.style.top = Math.floor(k / cols) * sp + 'px'; r.appendChild(i); puntos.push(i); }
+  r.style.width = (cols - 1) * sp + 28 + 'px'; r.style.height = Math.ceil(n / cols) * sp + 'px'; return puntos; }
+const pVg = rejilla('rej-vg', 204, 14), pOk = rejilla('rej-ok', 15, 3);
 tl.fromTo(['#c-vg h3','#c-ok h3'], {autoAlpha:0, y:20}, {autoAlpha:1, y:0, duration:.35, stagger:.15}, s4 + .35);
 const tV = T(3,'doscientas', 1, s4 + 2.5), tO = T(3,'quince', 1, tV + 1.5);
 cuenta('#n204342b', 204342, tV, 1.2);
