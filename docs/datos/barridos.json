@@ -1,5 +1,190 @@
 [
  {
+  "fecha": "2026-12-09",
+  "titular": "PP y Vox llevan a la Junta Electoral Central su recurso contra el resultado de Melilla. Los diputados elegidos empiezan a entregar sus credenciales en el Congreso.",
+  "resumen": [
+   "PP y Vox han recurrido el resultado de Melilla, donde ganó el PSOE. Ahora decide la Junta Electoral Central, que tiene pocos días para resolver; después se proclama a los elegidos.",
+   "Desde hoy y hasta el 22 de diciembre, los diputados elegidos el 29 de noviembre pueden entregar sus credenciales en el Congreso. El nuevo Congreso se reúne por primera vez el 23.",
+   "El Gobierno en funciones celebra hoy su segundo Consejo de Ministros desde las elecciones. PP y Vox siguen negociando con discreción para formar Gobierno.",
+   "Francina Armengol preside hoy la primera reunión de la gestora que dirige el PSOE tras la salida de Pedro Sánchez.",
+   "En Madrid, la huelga indefinida del profesorado de la enseñanza pública cumple su novena semana. Carles Puigdemont se despide hoy de Bruselas y vuelve a Cataluña el sábado."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El Gobierno en funciones celebra hoy, a las 9.30, su segundo Consejo de Ministros desde las elecciones del 29 de noviembre. Es el primero desde que el PP le pidió 93 cosas para el traspaso de poder, entre ellas que no conceda indultos.",
+      "claro": "Un Gobierno en funciones solo se ocupa del día a día y de lo urgente: no puede presentar proyectos de ley ni presupuestos, pero sí aprobar decretos. Lo que se apruebe hoy saldrá en la referencia del Consejo de Ministros, en la web de la Moncloa.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "PP y Vox presentaron ayer recursos contra la decisión de la Junta Electoral de Zona de Melilla, que el domingo rechazó sus reclamaciones sobre el recuento del 29 de noviembre. La junta de Melilla ya ha enviado los expedientes a la Junta Electoral Central, que es quien decide ahora.",
+      "claro": "Según la ley electoral, los partidos tienen un día para presentarse ante la Junta Electoral Central, que los escucha como mucho dos días y resuelve al día siguiente. Después se proclama al elegido, y aún se puede recurrir a los tribunales. La junta de Melilla dijo que anular las mesas que pedía Vox no cambiaría el reparto del escaño: el PSOE sacó 4.781 votos más que el PP.",
+      "src": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/08/pp-y-vox-presentan-sus-recursos-a-la-junta-electoral-para-impugnar-el-29n-en-melilla/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     },
+     {
+      "txt": "Desde hoy y hasta el 22 de diciembre, los diputados elegidos el 29 de noviembre pueden entregar sus credenciales en el Congreso, el paso previo para obtener su acta de diputado.",
+      "claro": "La credencial es el documento de la junta electoral que acredita quién ha ganado cada escaño. Para ser diputado de pleno derecho hay que entregarla, presentar una declaración de actividades y jurar o prometer la Constitución. El nuevo Congreso se reúne por primera vez el 23 de diciembre.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen negociando con discreción para que Alberto Núñez Feijóo pueda formar Gobierno. Feijóo ha pedido a Pedro Sánchez que le comunique las decisiones que tome mientras esté en funciones.",
+      "claro": "Juntos suman 184 de los 350 diputados. Todavía no han presentado un acuerdo de Gobierno: lo único que han anunciado juntos es impugnar el resultado de Melilla y pedir que se investigue el voto desde el extranjero.",
+      "src": "EFE (Infobae) y El Español",
+      "url": "https://www.elespanol.com/espana/politica/20261209/ultima-hora-politica-directo-pp-vox-mantienen-contactos-negociar-pacto-permita-formar-nuevo-gobierno/1003744487312_10.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Francina Armengol, presidenta del Congreso y líder del PSOE en Baleares, preside hoy la primera reunión de la gestora que dirige el PSOE desde la salida de Pedro Sánchez. No está previsto que elija todavía a los portavoces del partido en el Congreso y el Senado.",
+      "claro": "La gestora es la dirección provisional del partido hasta que elija nuevo líder. Con 117 diputados, el PSOE es el segundo partido del nuevo Congreso.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/08/temas-del-dia-de-efe-espana-del-miercoles-9-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Madrid: el profesorado de la enseñanza pública no universitaria cumple su novena semana de huelga indefinida, que empezó el 14 de octubre. El comité de huelga se concentra hoy a las 12.00 en la Puerta del Sol. Además, los médicos de la sanidad pública madrileña empiezan otra tanda de tres días de huelga.",
+      "claro": "Los sindicatos de la huelga educativa piden, entre otras cosas, menos horas de clase por docente, menos alumnos por aula y 600 euros más al mes. La Comunidad de Madrid dice que esa subida costaría 665 millones al año y ofrece una carrera profesional con complementos de hasta 400 euros al mes. Tampoco coinciden en cuánta gente sigue la huelga.",
+      "src": "Europa Press (Última Hora) y agenda de EFE",
+      "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/05/2764343/mas-dias-huelga-educativa-madrid-reivindicaciones-posturas-enfrentadas-falta-negociacion.html",
+      "tipo": "prensa",
+      "temas": [
+       "educacion",
+       "trabajo",
+       "salud"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     },
+     {
+      "txt": "Cataluña: Carles Puigdemont se despide hoy de Bruselas con un acto público y vuelve a Cataluña el sábado 12 de diciembre. Vivía en Bélgica desde octubre de 2017.",
+      "claro": "Según El Nacional, ya ha sido amnistiado. El sábado le recibirán en el Parlament; la reunión con el president Salvador Illa sería la semana del 21 de diciembre, sin fecha cerrada.",
+      "src": "El Nacional y Demócrata",
+      "url": "https://www.elnacional.cat/es/politica/esta-es-agenda-puigdemont-su-regreso-primeros-dias-catalunya_1734948_102.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "justicia"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     },
+     {
+      "txt": "Aragón: el Gobierno aragonés aprueba la oferta de empleo público de 2026 para el profesorado no universitario: colegios, institutos y otros centros que no son universidades.",
+      "claro": "Fija cuántas plazas de profesor fijo se podrán sacar a oposición. El número de plazas de cada cuerpo está en el decreto; las oposiciones se convocan después.",
+      "src": "Boletín Oficial de Aragón, 9 de diciembre",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478220500707",
+      "tipo": "oficial",
+      "temas": [
+       "educacion",
+       "trabajo"
+      ],
+      "ccaa": [
+       "aragon"
+      ]
+     },
+     {
+      "txt": "Galicia: la Xunta publica a quién concede las ayudas para pagar la matrícula de un máster oficial en una universidad gallega este curso 2026/27, pensadas para personas con título universitario que están en paro.",
+      "claro": "Si la pediste, la lista de personas con ayuda está en la resolución del Diario Oficial de Galicia.",
+      "src": "Diario Oficial de Galicia, 9 de diciembre",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261209/AnuncioG0761-011226-0001_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "educacion",
+       "trabajo"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Navarra: el BOE publica la Ley Foral 17/2026, que da a varios departamentos del Gobierno de Navarra 346.333 euros más (suplemento de crédito) y un crédito extraordinario de 5.271.250 euros en el presupuesto de 2026.",
+      "claro": "Es dinero para gastos de este año que no estaban previstos en el presupuesto, o no lo bastante. El Parlamento de Navarra ya la aprobó; el BOE la publica ahora para toda España.",
+      "src": "BOE, Ley Foral 17/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25834",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "navarra"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Cantabria: los presupuestos de 2027, de 4.136,5 millones de euros, superaron el 2 de diciembre el debate de totalidad en el Parlamento cántabro. No salió adelante ninguna de las enmiendas a la totalidad de PRC, PSOE y Vox, porque esos grupos no se apoyaron entre sí.",
+      "claro": "El proyecto sigue su camino: hasta el 11 de diciembre se pueden presentar cambios parciales, y el calendario de la Cámara prevé votarlos en el pleno del 23 de diciembre.",
+      "src": "Demócrata",
+      "url": "https://www.democrata.es/cantabria/ampliacion-los-presupuestos-de-2027-superan-las-enmiendas-a-la-totalidad-de-prc-psoe-y-vox-y-siguen-adelante-en-el-parlamento-cantabro/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "cantabria"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "OKDIARIO publica que el Consejo de Ministros de hoy aprobará un real decreto para que los impuestos que RTVE no ha podido descontarse, también los de años anteriores, cuenten como coste de su servicio público y puedan pagarse con dinero público.",
+      "claro": "El Gobierno no lo ha confirmado. OKDIARIO dice haber visto el proyecto, que no fija ninguna cantidad. Si se aprueba, saldrá en la referencia del Consejo de Ministros de hoy.",
+      "src": "OKDIARIO",
+      "url": "https://okdiario.com/economia/empresas/gobierno-compensara-deuda-fiscal-rtve-antes-dejar-poder-blindar-consejo-21345436",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "dinero"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-08",
   "titular": "Primer acuerdo de PP y Vox: impugnarán el resultado de Melilla y quieren investigar en el Congreso el censo y el voto desde el extranjero. Marlaska no recogerá su escaño.",
   "resumen": [
