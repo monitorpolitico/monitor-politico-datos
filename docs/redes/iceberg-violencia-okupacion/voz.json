@@ -1,0 +1,49 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 49.9,
+ "caracteres": 765,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Las okupaciones y los asesinatos machistas son igual de “pocos”? Vamos a comparar bien.",
+   "archivo": "voz/escena-01-55ba125157b1.mp3",
+   "audio_s": 5.6,
+   "pantalla_s": 6.3,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "En dos mil veinticinco, cuarenta y seis mujeres fueron asesinadas por su pareja o expareja. Es el caso más extremo. La cifra de okupación, en cambio, cuenta todas las denuncias.",
+   "archivo": "voz/escena-02-83b8a2a21583.mp3",
+   "audio_s": 10.25,
+   "pantalla_s": 11.17,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Las muertes son la punta del iceberg. Debajo hay más de treinta y dos mil órdenes de protección y más de doscientas mil denuncias en un solo año. Y más hondo: una de cada ocho mujeres ha sufrido violencia física o sexual de su pareja, y solo una de cada seis víctimas la denuncia.",
+   "archivo": "voz/escena-03-754f79d30720.mp3",
+   "audio_s": 16.22,
+   "pantalla_s": 17.13,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Si comparamos lo mismo, denuncias con denuncias: doscientas cuatro mil frente a casi quince mil. Casi catorce veces más.",
+   "archivo": "voz/escena-04-be81778158d2.mp3",
+   "audio_s": 7.64,
+   "pantalla_s": 8.57,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Que las muertes sean “pocas” no quiere decir que la violencia lo sea. Compara siempre lo comparable.",
+   "archivo": "voz/escena-05-e706945c1b66.mp3",
+   "audio_s": 6.04,
+   "pantalla_s": 6.7,
+   "sincronia": "tts"
+  }
+ ]
+}
