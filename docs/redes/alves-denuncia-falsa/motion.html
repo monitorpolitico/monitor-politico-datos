@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<style>
+@font-face{font-family:A;src:url('{{FUENTE}}') format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f4f2ff}
+body{font-family:A,sans-serif;color:#17191f}
+:root{--tq:#13a89e;--tqo:#0a6f69;--tqc:#4fd6cb;--mo:#7b3fe4;--moc:#efe7ff;--tinta:#17191f;--rojo:#d63b2f;--am:#ffd84a}
+.esc{position:absolute;inset:0;overflow:hidden;visibility:hidden;opacity:0}
+.mancha{position:absolute;border-radius:50%;filter:blur(30px)}
+.c{position:absolute;left:0;right:0;margin:0 auto;width:fit-content}
+.hud{position:absolute;left:90px;right:90px;top:196px;z-index:30}
+.prog{height:9px;border-radius:5px;background:rgba(23,25,31,.12);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--tq);transform-origin:left;transform:scaleX(0)}
+.marca{margin-top:22px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:34px;font-weight:700}
+.marca svg{width:58px;height:38px}
+.subs{position:absolute;left:130px;right:130px;top:1290px;height:150px;z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.linea{position:absolute;bottom:0;display:none;max-width:820px;text-align:center;font-size:50px;line-height:1.16;font-weight:800;color:#fff;
+ background:rgba(23,25,31,.9);border-radius:26px;padding:14px 26px 18px}
+.linea span{display:inline-block}
+.cortina{position:absolute;left:-40px;width:1160px;height:2300px;top:1920px;border-radius:220px;z-index:25}
+.etq{display:inline-block;font-size:40px;font-weight:800;color:var(--tqo);background:#fff;border-radius:99px;padding:10px 28px;box-shadow:0 6px 24px rgba(23,25,31,.08)}
+.fuente{position:absolute;left:130px;right:130px;font-size:30px;color:#5a5f6b;text-align:center}
+.num{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.03em}
+/* 1 */
+#s1{background:#f4f2ff}
+#titular{position:absolute;left:150px;right:150px;top:330px;background:#fff;border-radius:26px;padding:20px 28px;box-shadow:0 14px 34px rgba(23,25,31,.12)}
+#titular span{display:inline-block;font-size:28px;font-weight:800;color:#fff;background:var(--rojo);border-radius:8px;padding:4px 12px;letter-spacing:.05em}
+#titular b{display:block;font-size:62px;line-height:1.05;font-weight:800;margin-top:10px}
+.bur{position:absolute;left:150px;width:780px;background:#fff;border-radius:30px;padding:22px 28px;box-shadow:0 14px 34px rgba(23,25,31,.12);display:flex;gap:20px;align-items:center}
+.bur .av{flex:0 0 64px;height:64px;border-radius:50%;background:#d8d4e6}
+.bur b{font-size:44px;line-height:1.1;font-weight:800}
+.bur .lk{position:absolute;right:24px;bottom:-22px;background:var(--mo);color:#fff;font-size:26px;font-weight:800;border-radius:99px;padding:4px 14px}
+#bu1{top:540px;left:130px} #bu2{top:710px;left:170px} #bu3{top:880px;left:150px}
+#lupa1{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:1080px;display:flex;align-items:center;gap:16px;font-size:44px;font-weight:800;background:var(--tinta);color:#fff;border-radius:24px;padding:16px 28px}
+#lupa1 svg{width:58px;height:58px}
+/* 2 */
+#s2{background:#fff}
+#doc{position:absolute;left:150px;width:780px;top:330px;height:620px;background:#fbfbfd;border:3px solid #e2e4ea;border-radius:24px;padding:34px 40px;box-shadow:0 14px 34px rgba(23,25,31,.1)}
+#doc h4{font-size:32px;font-weight:800;color:#5a5f6b;letter-spacing:.04em}
+#doc h5{font-size:28px;font-weight:700;color:#8a8f9b;margin-top:4px}
+#doc .l{height:16px;border-radius:5px;background:#e3e5eb;margin:16px 0}
+#cita{position:relative;margin:22px 0 10px;font-size:46px;line-height:1.18;font-weight:800}
+#cita mark{background:linear-gradient(var(--am),var(--am)) no-repeat 0 85%/0% 45%;color:inherit}
+#sello2{position:absolute;right:-20px;bottom:-26px;font-size:36px;font-weight:800;color:#fff;background:var(--tinta);border-radius:14px;padding:10px 18px;transform:rotate(4deg)}
+.chips2{position:absolute;left:0;right:0;top:990px;display:flex;justify-content:center;gap:16px}
+.chip{display:inline-flex;align-items:center;gap:12px;font-size:34px;font-weight:800;background:#fff;border-radius:20px;padding:12px 20px;box-shadow:0 10px 26px rgba(23,25,31,.12)}
+.chip svg{width:44px;height:44px}
+/* 3 */
+#s3{background:#f4f2ff}
+.defs{position:absolute;left:0;right:0;top:320px;display:flex;justify-content:center;gap:20px}
+.def{width:380px;border-radius:26px;padding:20px 24px;color:#fff}
+.def b{display:block;font-size:44px;font-weight:800}
+.def span{display:block;font-size:32px;font-weight:700;line-height:1.15;margin-top:6px}
+#df1{background:var(--tq)} #df2{background:var(--rojo)}
+.cifras{position:absolute;left:0;right:0;top:560px;display:flex;justify-content:center;gap:30px;text-align:center}
+.cifras div{width:390px}
+.cifras .num{display:block;font-size:84px;line-height:1}
+.cifras small{display:block;font-size:30px;font-weight:700;color:#5a5f6b;margin-top:6px}
+#cf1 .num{color:#3d3ab8} #cf2 .num{color:var(--rojo)}
+#estadio{position:absolute;left:180px;top:760px;width:720px;height:330px}
+#pie3{position:absolute;left:0;right:0;top:1110px;text-align:center;font-size:34px;font-weight:800}
+#pie3 em{font-style:normal;color:var(--rojo)}
+/* 4 */
+#s4{background:#fff}
+#s4 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:330px}
+.mujeres{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:470px;display:grid;grid-template-columns:repeat(10,70px);gap:14px 10px}
+.mujeres svg{width:70px;height:108px}
+#q4{position:absolute;left:0;right:0;top:770px;text-align:center}
+#q4 .num{display:block;font-size:130px;line-height:1;color:var(--mo)}
+#q4 span{display:block;font-size:40px;font-weight:800;margin-top:8px}
+#q4 small{display:block;font-size:28px;font-weight:700;color:#6a6f7b;margin-top:10px}
+/* 5 */
+#s5{background:#f4f2ff}
+.caso{position:absolute;top:340px;width:380px;height:660px;background:#fff;border-radius:30px;padding:26px 26px;box-shadow:0 14px 34px rgba(23,25,31,.12);text-align:center}
+#el{left:150px} #ella{left:550px}
+.caso h3{font-size:48px;font-weight:800}
+.caso p{font-size:34px;line-height:1.18;font-weight:700;margin-top:12px;color:#2b2f3a}
+.meses{display:grid;grid-template-columns:repeat(7,36px);gap:8px;justify-content:center;margin:26px 0 10px}
+.meses i{width:36px;height:36px;border-radius:8px;background:#c9cdd6}
+.sello5{display:inline-block;margin-top:26px;font-size:38px;font-weight:800;color:var(--tqo);border:5px solid var(--tqo);border-radius:14px;padding:8px 16px}
+#movil5{position:relative;width:170px;height:260px;margin:24px auto 0;border:8px solid var(--tinta);border-radius:30px;background:#fbfbfd}
+#movil5 .ficha{position:absolute;left:14px;right:14px;top:30px;height:120px;border-radius:12px;background:#e3e5eb}
+#movil5 .ficha:before{content:'';position:absolute;left:12px;top:18px;width:44px;height:44px;border-radius:50%;background:#c4c8d2}
+.flecha{position:absolute;width:56px;height:56px}
+/* 6 */
+#s6{background:#17191f;color:#fff}
+#s6 .a{position:absolute;left:90px;right:90px;top:340px;text-align:center;font-size:84px;line-height:1.06;font-weight:800}
+#s6 .a i{font-style:normal;color:var(--am)}
+#s6 .b{position:absolute;left:90px;right:90px;top:640px;text-align:center;font-size:64px;line-height:1.1;font-weight:800;color:var(--tqc)}
+#s6 .b u{text-decoration:none;color:#fff;background:linear-gradient(transparent 62%,var(--mo) 62%,var(--mo) 92%,transparent 92%)}
+#ayuda{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:920px;background:#fff;color:var(--tinta);border-radius:22px;padding:14px 26px;font-size:34px;font-weight:800;text-align:center}
+#ayuda b{color:var(--mo);font-size:44px}
+#s6 .fuente{top:1080px;color:#a3a9b6;font-size:27px;line-height:1.35}
+</style>
+<body>
+
+<!-- 1. Gancho -->
+<section class="esc" id="s1">
+ <div class="mancha" style="width:700px;height:700px;left:-260px;top:1100px;background:#e3d6ff"></div>
+ <div id="titular"><span>9 DE DICIEMBRE · TRIBUNAL SUPREMO</span><b>Dani Alves, absuelto</b></div>
+ <div class="bur" id="bu1"><div class="av"></div><b>“Una denuncia falsa te arruina la vida”</b><span class="lk" id="lk1">0</span></div>
+ <div class="bur" id="bu2"><div class="av"></div><b>“Una denuncia falsa te arruina la vida”</b><span class="lk" id="lk2">0</span></div>
+ <div class="bur" id="bu3"><div class="av"></div><b>“Una denuncia falsa te arruina la vida”</b><span class="lk" id="lk3">0</span></div>
+ <div id="lupa1"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>¿Qué dice la sentencia?</div>
+</section>
+
+<!-- 2. El Supremo -->
+<section class="esc" id="s2">
+ <div id="doc"><span id="sello2">Absolución confirmada</span>
+  <h4>TRIBUNAL SUPREMO · SALA DE LO PENAL</h4><h5>Sentencia del 9 de diciembre de 2026</h5>
+  <div class="l" style="width:92%"></div><div class="l" style="width:80%"></div><div class="l" style="width:88%"></div>
+  <div id="cita"><mark>“En ningún momento se dice […] que la denunciante haya mentido en los hechos”</mark></div>
+  <div class="l" style="width:70%"></div><div class="l" style="width:84%"></div>
+ </div>
+ <div class="chips2">
+  <span class="chip" id="ch1"><svg viewBox="0 0 24 24" fill="none" stroke="#13a89e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Falta prueba suficiente</span>
+  <span class="chip" id="ch2"><svg viewBox="0 0 24 24" fill="none" stroke="#d63b2f" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>No dice que mintiera</span>
+ </div>
+</section>
+
+<!-- 3. Denuncias falsas -->
+<section class="esc" id="s3">
+ <div class="defs">
+  <div class="def" id="df1"><b>Absuelto</b><span>No se pudo probar</span></div>
+  <div class="def" id="df2"><b>Denuncia falsa</b><span>Un delito, que también hay que probar</span></div>
+ </div>
+ <div class="cifras">
+  <div id="cf1"><span class="num" id="nden">0</span><small>denuncias por violencia de género (2009-2025)</small></div>
+  <div id="cf2"><span class="num" id="n191">0</span><small>condenas por denuncia falsa</small></div>
+ </div>
+ <svg id="estadio" viewBox="0 0 720 330">
+  <defs><pattern id="gente" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.8" fill="#8f86bd"/></pattern></defs>
+  <ellipse cx="360" cy="165" rx="352" ry="158" fill="#e7e3f7" stroke="#c9c2ea" stroke-width="6"/>
+  <ellipse id="grada" cx="360" cy="165" rx="330" ry="140" fill="url(#gente)"/>
+  <ellipse cx="360" cy="165" rx="190" ry="66" fill="#3f9b57" stroke="#fff" stroke-width="5"/>
+  <g id="siete" fill="#d63b2f" stroke="#fff" stroke-width="3"></g>
+ </svg>
+ <div id="pie3">0,007 %: como <em>7 personas</em> en un estadio de 100.000</div>
+</section>
+
+<!-- 4. Lo que sí pasa -->
+<section class="esc" id="s4">
+ <span class="etq">Violencia sexual fuera de la pareja</span>
+ <div class="mujeres" id="mujeres"></div>
+ <div id="q4"><span class="num">4,9 %</span><span>lo denuncia: menos de 1 de cada 20</span><small>Macroencuesta de Violencia contra la Mujer 2024</small></div>
+</section>
+
+<!-- 5. En este caso -->
+<section class="esc" id="s5">
+ <div class="caso" id="el"><h3>Él</h3><p>14 meses en prisión preventiva</p>
+  <div class="meses" id="meses"></div>
+  <span class="sello5" id="sello5">Absuelto y libre</span></div>
+ <div class="caso" id="ella"><h3>Ella</h3><p>Su identidad, difundida en redes por la madre del futbolista</p>
+  <div id="movil5"><div class="ficha"></div></div>
+  <svg class="flecha" id="f1" style="left:40px;top:470px" viewBox="0 0 24 24" fill="none" stroke="#d63b2f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M9 4h11v11"/></svg>
+  <svg class="flecha" id="f2" style="right:36px;top:450px" viewBox="0 0 24 24" fill="none" stroke="#d63b2f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M9 4h11v11"/></svg>
+  <svg class="flecha" id="f3" style="left:160px;top:590px" viewBox="0 0 24 24" fill="none" stroke="#d63b2f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M9 4h11v11"/></svg>
+ </div>
+</section>
+
+<!-- 6. Cierre -->
+<section class="esc" id="s6">
+ <div class="mancha" style="width:760px;height:760px;left:-300px;top:1050px;background:rgba(79,214,203,.22)"></div>
+ <div class="mancha" style="width:700px;height:700px;right:-280px;top:200px;background:rgba(123,63,228,.3)"></div>
+ <div class="a">Absuelto <i>≠</i> denuncia falsa</div>
+ <div class="b">Una denuncia no condena a nadie: <u>hacen falta pruebas</u>.</div>
+ <div id="ayuda">¿Te ha pasado? <b>016</b><br>Gratuito, 24 horas, no aparece en la factura</div>
+ <div class="fuente">Fuentes: Tribunal Supremo (9-12-2026), Memoria de la Fiscalía General del Estado 2026, Macroencuesta de Violencia contra la Mujer 2024 y EFE.</div>
+</section>
+
+<div class="cortina" id="cortina"></div>
+<div class="hud"><div class="prog"><i id="prog"></i></div><div class="marca"><svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="currentColor"/></svg>Monitor político</div></div>
+<div class="subs" id="subs"></div>
+
+<script>window.DATOS = {{DATOS}};</script>
+<script src="{{GSAP}}"></script>
+<script>
+(function(){
+const D = window.DATOS, E = D.escenas;
+window.__faltan = [];
+const norm = w => String(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ]/g,'');
+function T(s, palabra, n, fb){ n = n||1; let c = 0;
+  for (const w of E[s].palabras){ if (norm(w.p) === norm(palabra) && ++c === n) return w.i; }
+  window.__faltan.push(s+':'+palabra); return fb !== undefined ? fb : E[s].inicio + 0.5; }
+const ini = s => E[s].inicio, fin = s => E[s].inicio + E[s].dur;
+const fmt = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const tl = gsap.timeline({paused:true}); window.__tl = tl;
+function cuenta(sel, hasta, t, dur, txt){ const el = document.querySelector(sel), o = {v:0}; el.textContent = '0';
+  tl.to(o, {v:hasta, duration:dur||1, ease:'power2.out', onUpdate:()=>{ el.textContent = fmt(o.v) + (txt||''); }}, t); }
+let semilla = 5; const azar = () => (semilla = (semilla*16807) % 2147483647) / 2147483647;
+
+tl.to('#prog', {scaleX:1, ease:'none', duration:D.total}, 0);
+function hud(osc, t){ tl.set('.marca', {color: osc ? '#ffffff' : '#17191f'}, t)
+  .set('.prog', {backgroundColor: osc ? 'rgba(255,255,255,.18)' : 'rgba(23,25,31,.12)'}, t)
+  .set('#prog', {backgroundColor: osc ? '#4fd6cb' : '#13a89e'}, t); }
+const ESC = ['#s1','#s2','#s3','#s4','#s5','#s6'];
+gsap.set(ESC[0], {autoAlpha:1});
+const COLORES = ['#17191f','#7b3fe4','#13a89e','#3d3ab8','#17191f'];
+for (let k = 1; k < ESC.length; k++){
+  const B = ini(k);
+  tl.fromTo('#cortina', {y:0, backgroundColor:COLORES[k-1]}, {y:-1920-190, duration:.34, ease:'power2.in', immediateRender:false}, B-.34);
+  tl.set(ESC[k-1], {autoAlpha:0}, B).set(ESC[k], {autoAlpha:1}, B);
+  tl.to('#cortina', {y:-1920-2300-200, duration:.34, ease:'power2.out'}, B);
+}
+
+const subs = document.getElementById('subs');
+E.forEach((e, s) => {
+  let trozo = [];
+  const cierra = () => { if (!trozo.length) return;
+    const div = document.createElement('div'); div.className = 'linea';
+    trozo.forEach((w, k) => { const sp = document.createElement('span'); sp.textContent = w.p; div.appendChild(sp);
+      if (k < trozo.length - 1) div.appendChild(document.createTextNode(' ')); w.el = sp; });
+    subs.appendChild(div); div._ws = trozo.slice(); trozo = []; };
+  e.palabras.forEach(w => { trozo.push(w); const largo = trozo.map(x => x.p).join(' ').length;
+    if (/[.?!:,…]$/.test(w.p) && trozo.length >= 3 || trozo.length >= 5 || largo > 24) cierra(); });
+  cierra();
+});
+const lineas = [...subs.children];
+lineas.forEach((div, k) => {
+  const ws = div._ws, a = ws[0].i - .05, sig = lineas[k+1] ? lineas[k+1]._ws[0].i - .05 : D.total;
+  const b = Math.min(sig, ws[ws.length-1].f + .7);
+  tl.set(div, {display:'block'}, a).set(div, {display:'none'}, b);
+  tl.fromTo(div, {scale:.92}, {scale:1, duration:.18, ease:'back.out(3)', immediateRender:false}, a);
+  ws.forEach(w => { tl.fromTo(w.el, {color:'#ffffff'}, {color:'#4fd6cb', duration:.06, immediateRender:false}, w.i)
+                      .to(w.el, {color:'#ffffff', duration:.2}, Math.max(w.f, w.i + .15)); });
+});
+
+// ---------- 1. Gancho ----------
+gsap.set(['.bur','#lupa1'], {autoAlpha:0});
+tl.fromTo('#titular', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.4, ease:'back.out(2)'}, .05);
+const tRe = T(0,'repite',1,2.2);
+['#bu1','#bu2','#bu3'].forEach((id, k) => {
+  tl.fromTo(id, {autoAlpha:0, scale:.85, rotation:(k-1)*3}, {autoAlpha:1, scale:1, rotation:(k-1)*2.5, duration:.35, ease:'back.out(2)', immediateRender:false}, tRe - .2 + k*.35);
+  cuenta('#lk' + (k+1), [12400, 31800, 58900][k], tRe + k*.35, 1.6, ' ♥'); });
+tl.fromTo('#lupa1', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.4, ease:'back.out(2)', immediateRender:false}, T(0,'sentencia',1,fin(0)-1.2) - .5);
+tl.fromTo('#lupa1 svg', {rotation:-30}, {rotation:15, duration:.3, yoyo:true, repeat:3, transformOrigin:'40% 40%', immediateRender:false}, T(0,'sentencia',1,fin(0)-1.2));
+
+// ---------- 2. Supremo ----------
+const s2 = ini(1);
+gsap.set(['#sello2','#cita','.chips2 .chip'], {autoAlpha:0});
+tl.fromTo('#doc', {autoAlpha:0, y:50}, {autoAlpha:1, y:0, duration:.45, ease:'power3.out'}, s2 + .1);
+tl.fromTo('#sello2', {autoAlpha:0, scale:2.2, rotation:-10}, {autoAlpha:1, scale:1, rotation:4, duration:.3, ease:'back.out(2.5)', immediateRender:false}, T(1,'absolucion',1,s2+1) - .1);
+tl.fromTo('#ch1', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.3, ease:'back.out(2)', immediateRender:false}, T(1,'prueba',1,s2+2.3) - .1);
+const tNi = T(1,'ningun',1,s2+4.5);
+tl.fromTo('#cita', {autoAlpha:0}, {autoAlpha:1, duration:.3, immediateRender:false}, tNi - .4);
+tl.to('#cita mark', {backgroundSize:'100% 45%', duration:1.6, ease:'power1.inOut'}, tNi - .1);
+tl.fromTo('#ch2', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.3, ease:'back.out(2)', immediateRender:false}, T(1,'mintiera',1,tNi+2) - .1);
+tl.to('#ch2', {scale:1.08, duration:.2, yoyo:true, repeat:1}, T(1,'corroborado',1,fin(1)-1));
+
+// ---------- 3. Denuncias falsas ----------
+const s3 = ini(2);
+gsap.set(['#df1','#df2','#cf1','#cf2','#estadio','#pie3'], {autoAlpha:0});
+tl.fromTo('#df1', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, s3 + .15);
+tl.fromTo('#df2', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, T(2,'falsa',1,s3+2.5) - .3);
+const tMi = T(2,'millones',1,s3+6);
+tl.fromTo('#cf1', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.3, immediateRender:false}, tMi - .6);
+cuenta('#nden', 2655581, tMi - .5, 1.8);
+tl.fromTo('#estadio', {autoAlpha:0, scale:.85}, {autoAlpha:1, scale:1, duration:.5, ease:'power2.out', immediateRender:false}, tMi + .5);
+const t191 = T(2,'ciento',1,fin(2)-3);
+tl.fromTo('#cf2', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.3, immediateRender:false}, t191 - .3);
+cuenta('#n191', 191, t191 - .2, 1.2);
+const S7 = document.getElementById('siete'), pts = [[150,120],[540,110],[620,200],[250,250],[110,190],[470,262],[330,70]];
+pts.forEach(([x,y]) => { const c = document.createElementNS('http://www.w3.org/2000/svg','circle'); c.setAttribute('cx',x); c.setAttribute('cy',y); c.setAttribute('r',13); S7.appendChild(c); });
+tl.fromTo('#siete circle', {scale:0, transformOrigin:'50% 50%'}, {scale:1, duration:.3, stagger:.12, ease:'back.out(3)', immediateRender:false}, t191 + .6);
+tl.to('#siete circle', {scale:1.5, duration:.3, yoyo:true, repeat:3, stagger:.05, transformOrigin:'50% 50%'}, t191 + 1.6);
+tl.fromTo('#pie3', {autoAlpha:0, y:20}, {autoAlpha:1, y:0, duration:.35, immediateRender:false}, t191 + 1.2);
+
+// ---------- 4. Lo que sí pasa ----------
+const s4 = ini(3);
+const M = document.getElementById('mujeres');
+const fig = c => `<svg viewBox="0 0 28 42"><circle cx="14" cy="8" r="7" fill="${c}"/><path d="M2 40c0-12 5-22 12-22s12 10 12 22z" fill="${c}"/></svg>`;
+for (let k = 0; k < 20; k++){ M.insertAdjacentHTML('beforeend', fig(k === 0 ? '#7b3fe4' : '#c9cdd6')); }
+gsap.set(['#mujeres svg','#q4'], {autoAlpha:0});
+tl.fromTo('#s4 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease:'back.out(2)'}, s4 + .1);
+const tVe = T(3,'veinte',1,s4+2.5);
+tl.fromTo('#mujeres svg', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.25, stagger:.035, ease:'back.out(2)', immediateRender:false}, tVe - .9);
+tl.fromTo('#mujeres svg:first-child', {scale:1}, {scale:1.3, duration:.25, yoyo:true, repeat:1, transformOrigin:'50% 100%', immediateRender:false}, T(3,'denuncia',1,fin(3)-1.2));
+tl.fromTo('#q4', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.4, ease:'back.out(2)', immediateRender:false}, T(3,'denuncia',1,fin(3)-1.2) - .2);
+
+// ---------- 5. En este caso ----------
+const s5 = ini(4);
+const ME = document.getElementById('meses'); for (let k = 0; k < 14; k++){ ME.appendChild(document.createElement('i')); }
+gsap.set(['#sello5','#ella','.flecha'], {autoAlpha:0});
+tl.fromTo('#el', {autoAlpha:0, x:-80}, {autoAlpha:1, x:0, duration:.4, ease:'back.out(1.8)'}, s5 + .1);
+const tMe = T(4,'meses',1,s5+1.5);
+tl.to('#meses i', {backgroundColor:'#3b3a36', duration:.08, stagger:.07}, tMe - .4);
+tl.fromTo('#sello5', {autoAlpha:0, scale:2.2, rotation:-12}, {autoAlpha:1, scale:1, rotation:-4, duration:.3, ease:'back.out(2.5)', immediateRender:false}, T(4,'absuelto',1,tMe+2) - .1);
+const tElla = T(4,'ella',1,fin(4)-4);
+tl.fromTo('#ella', {autoAlpha:0, x:80}, {autoAlpha:1, x:0, duration:.4, ease:'back.out(1.8)', immediateRender:false}, tElla - .2);
+const tDi = T(4,'difundia',1,tElla+2);
+tl.fromTo('.flecha', {autoAlpha:0, scale:0, transformOrigin:'0% 100%'}, {autoAlpha:1, scale:1, duration:.3, stagger:.15, ease:'back.out(3)', immediateRender:false}, tDi - .2);
+tl.to('.flecha', {x:14, y:-14, duration:.4, yoyo:true, repeat:3, ease:'sine.inOut'}, tDi + .4);
+tl.to('#movil5 .ficha', {backgroundColor:'#ffd9d4', duration:.3}, tDi);
+
+// ---------- 6. Cierre ----------
+const s6 = ini(5);
+hud(true, s6);
+gsap.set(['#ayuda'], {autoAlpha:0});
+tl.fromTo('#s6 .a', {autoAlpha:0, scale:.8}, {autoAlpha:1, scale:1, duration:.45, ease:'back.out(2)'}, s6 + .1);
+tl.fromTo('#s6 .b', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.45, ease:'power2.out'}, T(5,'denuncia',2,s6+2.5) - .2);
+tl.fromTo('#ayuda', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.4, immediateRender:false}, T(5,'pruebas',1,fin(5)-1) - .4);
+tl.fromTo('#s6 .fuente', {autoAlpha:0}, {autoAlpha:1, duration:.4}, T(5,'pruebas',1,fin(5)-1));
+
+tl.seek(0, false);
+})();
+</script>
+</body></html>

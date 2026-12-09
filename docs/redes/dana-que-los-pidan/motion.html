@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<style>
+@font-face{font-family:A;src:url('{{FUENTE}}') format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#eef6fb}
+body{font-family:A,sans-serif;color:#17191f}
+:root{--tq:#13a89e;--tqo:#0a6f69;--tqc:#4fd6cb;--mo:#7b3fe4;--moc:#efe7ff;--tinta:#17191f;--agua:#1f8fbf;--mar:#0b2345;--rojo:#d63b2f;--nar:#f39c12;--am:#ffd84a}
+.esc{position:absolute;inset:0;overflow:hidden;visibility:hidden;opacity:0}
+.mancha{position:absolute;border-radius:50%;filter:blur(30px)}
+.c{position:absolute;left:0;right:0;margin:0 auto;width:fit-content}
+.hud{position:absolute;left:90px;right:90px;top:196px;z-index:30}
+.prog{height:9px;border-radius:5px;background:rgba(23,25,31,.12);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--tq);transform-origin:left;transform:scaleX(0)}
+.marca{margin-top:22px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:34px;font-weight:700}
+.marca svg{width:58px;height:38px}
+.subs{position:absolute;left:130px;right:130px;top:1290px;height:150px;z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.linea{position:absolute;bottom:0;display:none;max-width:820px;text-align:center;font-size:50px;line-height:1.16;font-weight:800;color:#fff;
+ background:rgba(23,25,31,.9);border-radius:26px;padding:14px 26px 18px}
+.linea span{display:inline-block}
+.cortina{position:absolute;left:-40px;width:1160px;height:2300px;top:1920px;border-radius:220px;z-index:25}
+.etq{display:inline-block;font-size:40px;font-weight:800;color:var(--tqo);background:#fff;border-radius:99px;padding:10px 28px;box-shadow:0 6px 24px rgba(23,25,31,.08)}
+.fuente{position:absolute;left:130px;right:130px;font-size:30px;color:#5a5f6b;text-align:center}
+.num{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.03em}
+.chip{display:inline-flex;align-items:center;gap:12px;font-size:36px;font-weight:800;background:#fff;border-radius:20px;padding:12px 22px;box-shadow:0 10px 26px rgba(23,25,31,.12)}
+.chip svg{width:48px;height:48px}
+/* 1 */
+#s1{background:#eef6fb}
+#cita{position:absolute;left:150px;top:380px;width:780px;height:440px}
+.trozo{position:absolute;left:0;width:780px;overflow:hidden;background:#fff;box-shadow:0 22px 50px rgba(23,25,31,.16)}
+.trozo .in{position:absolute;left:0;width:780px;height:440px;padding:56px 60px}
+.trozo .in b{display:block;font-size:76px;line-height:1.08;font-weight:800}
+.trozo .in .comp{position:absolute;left:60px;bottom:44px;display:flex;align-items:center;gap:14px;font-size:34px;font-weight:700;color:#6a6f7b}
+.trozo .in .comp svg{width:40px;height:40px}
+#tr1{top:0;height:150px;border-radius:30px 30px 0 0} #tr1 .in{top:0}
+#tr2{top:150px;height:145px} #tr2 .in{top:-150px}
+#tr3{top:295px;height:145px;border-radius:0 0 30px 30px} #tr3 .in{top:-295px}
+#deverdad{position:absolute;left:600px;top:330px;font-size:44px;font-weight:800;background:var(--am);padding:12px 24px;border-radius:16px;transform:rotate(6deg);box-shadow:0 10px 24px rgba(23,25,31,.2);z-index:3}
+#alarma1{top:900px}
+.interr{width:96px;height:52px;border-radius:26px;background:#c9cdd6;position:relative}
+.interr i{position:absolute;left:6px;top:6px;width:40px;height:40px;border-radius:50%;background:#fff}
+/* 2 */
+#s2{background:#fff}
+#s2 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:320px}
+.escalera{position:absolute;left:240px;width:600px;top:420px}
+.paso{height:96px;margin-bottom:12px;border-radius:22px;display:flex;align-items:center;justify-content:space-between;padding:0 30px;font-size:38px;font-weight:800;color:#fff}
+.paso small{font-size:30px;font-weight:700;opacity:.9}
+.p3{background:var(--mo)} .pca{background:var(--tq)}
+#mando{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:880px;display:flex;align-items:center;gap:16px;font-size:44px;font-weight:800;background:var(--mar);color:#fff;border-radius:24px;padding:16px 30px;box-shadow:0 16px 36px rgba(11,35,69,.3)}
+#mando svg{width:60px;height:60px}
+.tareas{position:absolute;left:0;right:0;top:1040px;display:flex;justify-content:center;gap:14px}
+.tareas .chip{font-size:30px;padding:12px 16px;gap:10px}
+.tareas .chip svg{width:38px;height:38px}
+/* 3 */
+#s3{background:#eef6fb}
+#s3 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:320px}
+.eje{position:absolute;left:150px;width:780px;top:520px;height:14px;border-radius:7px;background:#c9d6e2}
+#eje-lleno{position:absolute;left:150px;top:520px;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--rojo),var(--nar));transform-origin:left;transform:scaleX(0)}
+.hora{position:absolute;top:470px;font-size:30px;font-weight:800;color:#6a7a8c;transform:translateX(-50%)}
+.hito{position:absolute;transform:translateX(-50%);text-align:center}
+.hito .pin{width:34px;height:34px;border-radius:50%;margin:0 auto 10px;border:7px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.hito b{display:block;font-size:52px;line-height:1;font-weight:800}
+.hito span{display:block;font-size:30px;font-weight:800;margin-top:6px}
+#h731{left:207px;top:507px} #h731 .pin{background:var(--rojo)} #h731 b{color:var(--rojo)}
+#h2011{left:858px;top:507px} #h2011 .pin{background:var(--nar)} #h2011 b{color:#b06a00}
+#lapso{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:592px;font-size:34px;font-weight:800;color:#b06a00;background:#fff3dc;border-radius:14px;padding:6px 16px}
+#movil{position:absolute;left:0;right:0;margin:0 auto;width:640px;top:720px;background:#fff;border-radius:28px;padding:22px 26px;box-shadow:0 16px 36px rgba(23,25,31,.16);display:flex;gap:20px;align-items:center}
+#movil .ico{flex:0 0 78px;height:78px;border-radius:20px;background:var(--rojo);display:grid;place-items:center}
+#movil .ico svg{width:48px;height:48px}
+#movil b{display:block;font-size:34px;font-weight:800}
+#movil span{display:block;font-size:28px;color:#5a5f6b;font-weight:700}
+#agua3{position:absolute;left:-40px;right:-40px;top:1920px;height:1100px;background:linear-gradient(#2a9fd0,#0b2345 70%)}
+#agua3 svg{position:absolute;left:0;top:-40px;width:2400px;height:60px}
+#paiporta{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:930px;font-size:36px;font-weight:800;color:#fff;background:rgba(11,35,69,.55);border-radius:14px;padding:8px 18px;z-index:2}
+#n234{position:absolute;left:0;right:0;top:1010px;text-align:center;color:#fff;font-size:170px;line-height:1;z-index:2}
+#q234{position:absolute;left:0;right:0;top:1180px;text-align:center;color:#d8ecf7;font-size:40px;font-weight:800;z-index:2}
+/* 4 */
+#s4{background:#fff}
+#s4 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:320px}
+#mapa{position:absolute;left:0;top:400px;width:1080px;height:760px}
+.nodo{position:absolute;transform:translate(-50%,-50%);text-align:center}
+.nodo .p{width:54px;height:54px;border-radius:50%;margin:0 auto;border:8px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.nodo b{display:block;font-size:42px;font-weight:800;margin-top:8px;white-space:nowrap}
+.nodo small{display:block;font-size:30px;font-weight:700;color:#5a5f6b;white-space:nowrap}
+#nb{left:540px;top:470px} #nb .p{background:var(--tqo)} #nb b,#nb small{position:absolute;left:44px;text-align:left} #nb b{top:-14px;margin:0} #nb small{top:30px}
+#nc{left:390px;top:700px} #nc .p{background:#8aa0b5}
+#nu{left:200px;top:860px} #nu .p{background:#8aa0b5}
+#np{left:770px;top:980px} #np .p{background:var(--rojo)}
+#barrera{position:absolute;left:430px;top:520px;width:180px;height:60px}
+#barrera-txt{position:absolute;left:110px;top:432px;font-size:30px;font-weight:800;color:#fff;background:var(--mar);border-radius:14px;padding:8px 16px}
+#camion{position:absolute;left:0;top:0;width:111px;height:75px;z-index:3}
+.badge{position:absolute;font-size:32px;font-weight:800;border-radius:14px;padding:8px 16px;white-space:nowrap;box-shadow:0 8px 20px rgba(23,25,31,.12)}
+#bu{left:150px;top:940px;background:#e6f6f4;color:var(--tqo)}
+#bc{left:120px;top:560px;background:#fff3dc;color:#b06a00}
+#bp{left:640px;top:1060px;background:var(--rojo);color:#fff;font-size:40px}
+/* 5 */
+#s5{background:#eef6fb}
+.dias{position:absolute;left:0;right:0;top:320px;display:flex;justify-content:center;gap:18px}
+.dia{width:250px;background:#fff;border-radius:22px;padding:14px 16px;box-shadow:0 10px 26px rgba(23,25,31,.1);text-align:center}
+.dia b{display:block;font-size:30px;font-weight:800;color:var(--rojo);letter-spacing:.04em}
+.dia span{display:block;font-size:30px;font-weight:800;line-height:1.12;margin-top:4px}
+.soldados{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:516px;display:grid;grid-template-columns:repeat(10,48px);gap:12px}
+.soldados i{width:48px;height:48px;border-radius:50%;background:#3f6b3a;box-shadow:inset 0 -8px 0 rgba(0,0,0,.18)}
+.ley5{position:absolute;left:0;right:0;top:466px;text-align:center;font-size:30px;font-weight:700;color:#5a5f6b}
+#mas10{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:740px;font-size:60px;font-weight:800;background:var(--am);border-radius:22px;padding:10px 26px;z-index:3;box-shadow:0 14px 30px rgba(23,25,31,.2)}
+#mas10 small{font-size:30px;display:block;font-weight:700}
+#frase{position:absolute;left:150px;width:780px;top:900px;background:#fff;border-radius:30px;padding:30px 36px;box-shadow:0 18px 40px rgba(23,25,31,.16)}
+#frase .q{font-size:56px;line-height:1.1;font-weight:800}
+#frase .q em{font-style:normal;background:linear-gradient(transparent 60%,var(--am) 60%,var(--am) 92%,transparent 92%)}
+#frase .w{font-size:28px;font-weight:700;color:#5a5f6b;margin-top:12px}
+/* 6 */
+#s6{background:#fff}
+#s6 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:320px}
+.palanca{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:430px;display:flex;align-items:center;gap:26px;font-size:46px;font-weight:800}
+.palanca .interr{width:170px;height:90px;border-radius:45px}
+.palanca .interr i{width:70px;height:70px;left:10px;top:10px}
+.veredicto{position:absolute;left:0;right:0;top:570px;display:flex;justify-content:center;gap:20px}
+.veredicto .chip{font-size:36px}
+#reloj{position:absolute;left:0;right:0;margin:0 auto;width:300px;height:300px;top:720px}
+#reloj-txt{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:1040px;font-size:44px;font-weight:800;color:#b06a00;background:#fff3dc;border-radius:16px;padding:10px 22px}
+/* 7 */
+#s7{background:#0b2345;color:#fff}
+#s7 .a{position:absolute;left:90px;right:90px;top:400px;text-align:center;font-size:76px;line-height:1.08;font-weight:800}
+#s7 .b{position:absolute;left:90px;right:90px;top:620px;text-align:center;font-size:104px;line-height:1.02;font-weight:800;color:var(--tqc)}
+#s7 .b u{text-decoration:none;color:#fff;background:linear-gradient(transparent 62%,var(--mo) 62%,var(--mo) 92%,transparent 92%)}
+#s7 .fuente{top:1060px;color:#a3b4c8;font-size:27px;line-height:1.35}
+</style>
+<body>
+
+<!-- 1. Gancho -->
+<section class="esc" id="s1">
+ <div class="mancha" style="width:700px;height:700px;left:-280px;top:1050px;background:#bfe6f5"></div>
+ <div class="mancha" style="width:600px;height:600px;right:-240px;top:360px;background:#d9eefa"></div>
+ <div id="cita">
+  <div class="trozo" id="tr1"><div class="in"><b>“Si quieren ayuda, que la pidan”</b><span class="comp"><svg viewBox="0 0 24 24" fill="none" stroke="#6a6f7b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg><span id="nrep">0</span> veces compartido</span></div></div>
+  <div class="trozo" id="tr2"><div class="in"><b>“Si quieren ayuda, que la pidan”</b><span class="comp"><svg viewBox="0 0 24 24" fill="none" stroke="#6a6f7b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg><span class="nrep">0</span> veces compartido</span></div></div>
+  <div class="trozo" id="tr3"><div class="in"><b>“Si quieren ayuda, que la pidan”</b><span class="comp"><svg viewBox="0 0 24 24" fill="none" stroke="#6a6f7b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg><span class="nrep">0</span> veces compartido</span></div></div>
+ </div>
+ <div id="deverdad">¿Seguro?</div>
+ <div class="chip c" id="alarma1"><span class="interr"><i></i></span>Estado de alarma</div>
+</section>
+
+<!-- 2. Quién mandaba -->
+<section class="esc" id="s2">
+ <span class="etq">Ley de Protección Civil (17/2015)</span>
+ <div class="escalera">
+  <div class="paso p3" id="pa3"><span>Nivel 3</span><small>manda el Estado</small></div>
+  <div class="paso pca" id="pa2"><span>Nivel 2</span><small>manda la comunidad</small></div>
+  <div class="paso pca" id="pa1"><span>Nivel 1</span><small>manda la comunidad</small></div>
+  <div class="paso pca" id="pa0"><span>Nivel 0</span><small>manda la comunidad</small></div>
+ </div>
+ <div id="mando"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 56V12l30 10-30 10"/></svg>29 de octubre: manda la Generalitat</div>
+ <div class="tareas">
+  <span class="chip" id="ta1"><svg viewBox="0 0 24 24" fill="none" stroke="#d63b2f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg>Avisos</span>
+  <span class="chip" id="ta2"><svg viewBox="0 0 24 24" fill="none" stroke="#d63b2f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Alertas al móvil</span>
+  <span class="chip" id="ta3"><svg viewBox="0 0 24 24" fill="none" stroke="#d63b2f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M9 21l2-6 3 3v3M7 12l3-4 4 1 2 4M11 15l-1-4"/></svg>Evacuaciones</span>
+ </div>
+</section>
+
+<!-- 3. La alerta -->
+<section class="esc" id="s3">
+ <span class="etq">29 de octubre de 2024</span>
+ <span class="hora" style="left:180px">7:00</span><span class="hora" style="left:540px">14:00</span><span class="hora" style="left:900px">21:00</span>
+ <div class="eje"></div><div id="eje-lleno" style="left:207px;width:651px"></div>
+ <div class="hito" id="h731"><div class="pin"></div><b>7:31</b><span>Aviso rojo<br>de la AEMET</span></div>
+ <div class="hito" id="h2011"><div class="pin"></div><b>20:11</b><span>Alerta<br>al móvil</span></div>
+ <div id="lapso">12 h y 40 min después</div>
+ <div id="movil"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></div><div><b>ES-Alert · 20:11</b><span>“Evite cualquier tipo de desplazamiento…”</span></div></div>
+ <div id="agua3"><svg viewBox="0 0 2400 60" preserveAspectRatio="none"><path id="ola3" d="M0 40 q 60 -34 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 t 120 0 V 60 H 0 Z" fill="#2a9fd0"/></svg></div>
+ <div id="paiporta">Paiporta, ya inundada</div>
+ <div class="num" id="n234">234</div>
+ <div id="q234">personas murieron</div>
+</section>
+
+<!-- 4. La UME -->
+<section class="esc" id="s4">
+ <span class="etq">¿Y la UME?</span>
+ <svg id="mapa" viewBox="0 400 1080 760">
+  <path id="r-bc" d="M540 470 C 500 560, 440 640, 390 700" fill="none" stroke="#c9d6e2" stroke-width="16" stroke-linecap="round"/>
+  <path id="r-cu" d="M390 700 C 330 760, 260 820, 200 860" fill="none" stroke="#c9d6e2" stroke-width="16" stroke-linecap="round"/>
+  <path id="r-bp" d="M540 470 C 640 600, 720 800, 770 980" fill="none" stroke="#c9d6e2" stroke-width="16" stroke-linecap="round" stroke-dasharray="2 22"/>
+  <path id="r-bc2" d="M540 470 C 500 560, 440 640, 390 700" fill="none" stroke="#0a6f69" stroke-width="16" stroke-linecap="round"/>
+  <path id="r-cu2" d="M390 700 C 330 760, 260 820, 200 860" fill="none" stroke="#0a6f69" stroke-width="16" stroke-linecap="round"/>
+  <path id="r-bp2" d="M540 470 C 640 600, 720 800, 770 980" fill="none" stroke="#d63b2f" stroke-width="16" stroke-linecap="round"/>
+  <g id="cortes" stroke="#d63b2f" stroke-width="9" stroke-linecap="round"><path d="M450 600l26 26M476 600l-26 26"/><path d="M300 770l26 26M326 770l-26 26"/><path d="M650 700l26 26M676 700l-26 26"/></g>
+ </svg>
+ <div class="nodo" id="nb"><div class="p"></div><b>Bétera</b><small>base de la UME</small></div>
+ <div class="nodo" id="nc"><div class="p"></div><b>Chiva</b></div>
+ <div class="nodo" id="nu"><div class="p"></div><b>Utiel</b></div>
+ <div class="nodo" id="np"><div class="p"></div><b>Paiporta</b></div>
+ <span id="barrera-txt">Permiso de quien dirige</span>
+ <svg id="barrera" viewBox="0 0 180 60"><rect x="4" y="14" width="16" height="44" rx="4" fill="#0b2345"/><g id="brazo4"><rect x="12" y="18" width="164" height="16" rx="8" fill="#d63b2f"/><rect x="44" y="18" width="22" height="16" fill="#fff"/><rect x="100" y="18" width="22" height="16" fill="#fff"/><rect x="152" y="18" width="22" height="16" fill="#fff"/></g></svg>
+ <svg id="camion" viewBox="0 0 74 50"><rect x="2" y="8" width="44" height="28" rx="5" fill="#3f6b3a"/><path d="M46 16h14l10 12v8H46z" fill="#2f5230"/><circle cx="16" cy="40" r="7" fill="#17191f"/><circle cx="56" cy="40" r="7" fill="#17191f"/></svg>
+ <span class="badge" id="bu">Primero: solo Utiel</span>
+ <span class="badge" id="bc">Casi 2 h hasta Chiva</span>
+ <span class="badge" id="bp">00:28 · día 30</span>
+</section>
+
+<!-- 5. El ejército y la frase -->
+<section class="esc" id="s5">
+ <div class="dias">
+  <div class="dia" id="d1"><b>29 OCT</b><span>La DANA</span></div>
+  <div class="dia" id="d2"><b>31 OCT</b><span>Se piden 500 militares</span></div>
+  <div class="dia" id="d3"><b>2 NOV</b><span>La Generalitat pide 5.000</span></div>
+ </div>
+ <div class="soldados" id="sold"></div>
+ <div class="ley5" id="ley5">● = 100 militares</div>
+ <div id="mas10">+10.000 efectivos<small>5.000 militares y 5.000 policías y guardias civiles</small></div>
+ <div id="frase"><div class="q">“Si necesita más recursos, <em>que los pida</em>”</div><div class="w">Pedro Sánchez, 2 de noviembre de 2024, al anunciar 10.000 efectivos más</div></div>
+</section>
+
+<!-- 6. Estado de alarma -->
+<section class="esc" id="s6">
+ <span class="etq">¿Y el estado de alarma?</span>
+ <div class="palanca"><span class="interr" id="int6"><i></i></span>Estado de alarma</div>
+ <div class="veredicto"><span class="chip" id="ve1"><svg viewBox="0 0 24 24" fill="none" stroke="#13a89e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Podía</span><span class="chip" id="ve2"><svg viewBox="0 0 24 24" fill="none" stroke="#d63b2f" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>No lo hizo</span></div>
+ <svg id="reloj" viewBox="0 0 300 300"><circle cx="150" cy="150" r="138" fill="#fff" stroke="#17191f" stroke-width="10"/>
+  <g stroke="#17191f" stroke-width="6" stroke-linecap="round"><path d="M150 26v20M150 254v20M26 150h20M254 150h20"/></g>
+  <path id="manH" d="M150 150 L150 82" stroke="#17191f" stroke-width="12" stroke-linecap="round"/>
+  <path id="manM" d="M150 150 L150 50" stroke="#d63b2f" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="150" cy="150" r="12" fill="#17191f"/></svg>
+ <div id="reloj-txt">La alerta seguiría a las 20:11</div>
+</section>
+
+<!-- 7. Cierre -->
+<section class="esc" id="s7">
+ <div class="mancha" style="width:760px;height:760px;left:-300px;top:1050px;background:rgba(79,214,203,.22)"></div>
+ <div class="mancha" style="width:700px;height:700px;right:-280px;top:200px;background:rgba(31,143,191,.35)"></div>
+ <div class="a">Antes de repetir una frase,</div>
+ <div class="b">pregunta <u>quién tenía el mando</u>.</div>
+ <div class="fuente">Fuentes: Ley 17/2015 de Protección Civil, Ley Orgánica 4/1981, AEMET, UME (general Javier Marcos), La Moncloa (2-11-2024) y juzgado de Catarroja.</div>
+</section>
+
+<div class="cortina" id="cortina"></div>
+<div class="hud"><div class="prog"><i id="prog"></i></div><div class="marca"><svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="currentColor"/></svg>Monitor político</div></div>
+<div class="subs" id="subs"></div>
+
+<script>window.DATOS = {{DATOS}};</script>
+<script src="{{GSAP}}"></script>
+<script>
+(function(){
+const D = window.DATOS, E = D.escenas;
+window.__faltan = [];
+const norm = w => String(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ]/g,'');
+function T(s, palabra, n, fb){ n = n||1; let c = 0;
+  for (const w of E[s].palabras){ if (norm(w.p) === norm(palabra) && ++c === n) return w.i; }
+  window.__faltan.push(s+':'+palabra); return fb !== undefined ? fb : E[s].inicio + 0.5; }
+const ini = s => E[s].inicio, fin = s => E[s].inicio + E[s].dur;
+const fmt = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const tl = gsap.timeline({paused:true}); window.__tl = tl;
+function cuenta(sel, hasta, t, dur){ document.querySelectorAll(sel).forEach(el => { const o = {v:0}; el.textContent = '0';
+  tl.to(o, {v:hasta, duration:dur||1, ease:'power2.out', onUpdate:()=>{ el.textContent = fmt(o.v); }}, t); }); }
+
+tl.to('#prog', {scaleX:1, ease:'none', duration:D.total}, 0);
+function hud(osc, t){ tl.set('.marca', {color: osc ? '#ffffff' : '#17191f'}, t)
+  .set('.prog', {backgroundColor: osc ? 'rgba(255,255,255,.18)' : 'rgba(23,25,31,.12)'}, t)
+  .set('#prog', {backgroundColor: osc ? '#4fd6cb' : '#13a89e'}, t); }
+const ESC = ['#s1','#s2','#s3','#s4','#s5','#s6','#s7'];
+gsap.set(ESC[0], {autoAlpha:1});
+const COLORES = ['#1f8fbf','#13a89e','#0b2345','#3f6b3a','#7b3fe4','#0b2345'];
+for (let k = 1; k < ESC.length; k++){
+  const B = ini(k);
+  tl.fromTo('#cortina', {y:0, backgroundColor:COLORES[k-1]}, {y:-1920-190, duration:.34, ease:'power2.in', immediateRender:false}, B-.34);
+  tl.set(ESC[k-1], {autoAlpha:0}, B).set(ESC[k], {autoAlpha:1}, B);
+  tl.to('#cortina', {y:-1920-2300-200, duration:.34, ease:'power2.out'}, B);
+}
+
+const subs = document.getElementById('subs');
+E.forEach((e, s) => {
+  let trozo = [];
+  const cierra = () => { if (!trozo.length) return;
+    const div = document.createElement('div'); div.className = 'linea';
+    trozo.forEach((w, k) => { const sp = document.createElement('span'); sp.textContent = w.p; div.appendChild(sp);
+      if (k < trozo.length - 1) div.appendChild(document.createTextNode(' ')); w.el = sp; });
+    subs.appendChild(div); div._ws = trozo.slice(); trozo = []; };
+  e.palabras.forEach(w => { trozo.push(w); const largo = trozo.map(x => x.p).join(' ').length;
+    if (/[.?!:,…]$/.test(w.p) && trozo.length >= 3 || trozo.length >= 5 || largo > 24) cierra(); });
+  cierra();
+});
+const lineas = [...subs.children];
+lineas.forEach((div, k) => {
+  const ws = div._ws, a = ws[0].i - .05, sig = lineas[k+1] ? lineas[k+1]._ws[0].i - .05 : D.total;
+  const b = Math.min(sig, ws[ws.length-1].f + .7);
+  tl.set(div, {display:'block'}, a).set(div, {display:'none'}, b);
+  tl.fromTo(div, {scale:.92}, {scale:1, duration:.18, ease:'back.out(3)', immediateRender:false}, a);
+  ws.forEach(w => { tl.fromTo(w.el, {color:'#ffffff'}, {color:'#4fd6cb', duration:.06, immediateRender:false}, w.i)
+                      .to(w.el, {color:'#ffffff', duration:.2}, Math.max(w.f, w.i + .15)); });
+});
+
+// ---------- 1. Gancho ----------
+gsap.set(['#deverdad','#alarma1'], {autoAlpha:0});
+tl.fromTo('#cita', {autoAlpha:0, scale:.85, rotation:-4}, {autoAlpha:1, scale:1, rotation:-2, duration:.45, ease:'back.out(2)'}, .05);
+cuenta('#nrep, .nrep', 24300, .2, 2.2);
+tl.fromTo('#deverdad', {autoAlpha:0, scale:2.4, rotation:20}, {autoAlpha:1, scale:1, rotation:6, duration:.3, ease:'back.out(2.5)', immediateRender:false}, T(0,'dijo',1,2.4) - .1);
+tl.fromTo('#alarma1', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, T(0,'alarma',1,3.6) - .4);
+const tPa = T(0,'partes',1,fin(0)-.9);
+tl.to('#deverdad', {autoAlpha:0, duration:.2}, tPa - .3);
+tl.to('#cita', {rotation:0, duration:.2}, tPa - .3);
+tl.to('#tr1', {x:-60, rotation:-3, duration:.4, ease:'back.out(2)'}, tPa - .1);
+tl.to('#tr2', {x:60, rotation:2, duration:.4, ease:'back.out(2)'}, tPa - .05);
+tl.to('#tr3', {x:-40, rotation:-2, y:16, duration:.4, ease:'back.out(2)'}, tPa);
+
+// ---------- 2. Quién mandaba ----------
+const s2 = ini(1);
+gsap.set(['#mando','.tareas .chip'], {autoAlpha:0});
+tl.fromTo('#s2 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease:'back.out(2)'}, s2 + .1);
+tl.fromTo('.paso', {autoAlpha:0, x:-120}, {autoAlpha:1, x:0, duration:.35, stagger:{each:.1, from:'end'}, ease:'back.out(1.8)'}, s2 + .25);
+const tCo = T(1,'comunidad',1,s2+2.5);
+tl.to(['#pa0','#pa1','#pa2'], {scale:1.04, duration:.18, yoyo:true, repeat:1, stagger:.08}, tCo - .1);
+const tGe = T(1,'generalitat',1,s2+5);
+tl.to(['#pa3','#pa1','#pa0'], {opacity:.35, duration:.3}, tGe - .3);
+tl.to('#pa2', {scale:1.08, boxShadow:'0 0 0 10px rgba(19,168,158,.25)', duration:.3}, tGe - .3);
+tl.fromTo('#mando', {autoAlpha:0, y:-120}, {autoAlpha:1, y:0, duration:.45, ease:'bounce.out', immediateRender:false}, tGe - .4);
+[['#ta1','avisos'],['#ta2','movil'],['#ta3','evacuaciones']].forEach(([id, w], k) =>
+  tl.fromTo(id, {autoAlpha:0, y:30, scale:.8}, {autoAlpha:1, y:0, scale:1, duration:.3, ease:'back.out(2.5)', immediateRender:false}, T(1, w, 1, tGe + .8 + k*.7) - .15));
+
+// ---------- 3. La alerta ----------
+const s3 = ini(2);
+gsap.set(['#h731','#h2011','#lapso','#movil','#paiporta','#n234','#q234'], {autoAlpha:0});
+tl.fromTo('#s3 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease:'back.out(2)'}, s3 + .1);
+tl.fromTo('#s3 .eje, #s3 .hora', {autoAlpha:0}, {autoAlpha:1, duration:.3}, s3 + .2);
+const tRo = T(2,'rojo',1,s3+1.5);
+tl.fromTo('#h731', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2.5)', immediateRender:false}, tRo - .2);
+const t811 = T(2,'once',1,s3+6);
+tl.to('#eje-lleno', {scaleX:1, duration:Math.max(1, t811 - tRo - .6), ease:'none'}, tRo + .3);
+tl.fromTo('#h2011', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2.5)', immediateRender:false}, t811 - .1);
+tl.fromTo('#lapso', {autoAlpha:0, scale:.7}, {autoAlpha:1, scale:1, duration:.3, ease:'back.out(2)', immediateRender:false}, t811 + .2);
+tl.fromTo('#movil', {autoAlpha:0, y:-40}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, t811 + .1);
+tl.to('#movil', {x:8, duration:.05, yoyo:true, repeat:7}, t811 + .45);
+const tIn = T(2,'inundada',1,t811+1.5);
+tl.to('#agua3', {y:-1000, duration:1.6, ease:'power2.inOut'}, tIn - 1.2);
+tl.fromTo('#ola3', {x:0}, {x:-240, duration:E[2].dur, ease:'none', immediateRender:false}, s3);
+tl.fromTo('#paiporta', {autoAlpha:0}, {autoAlpha:1, duration:.4, immediateRender:false}, tIn - .2);
+const tMu = T(2,'murieron',1,fin(2)-3);
+tl.to('#paiporta', {autoAlpha:0, duration:.3}, tMu - .2);
+tl.to('#agua3', {y:-1120, duration:1, ease:'power1.inOut'}, tMu - .3);
+tl.fromTo(['#n234','#q234'], {autoAlpha:0}, {autoAlpha:1, duration:.9, stagger:.3, ease:'power1.out', immediateRender:false}, tMu);
+
+// ---------- 4. La UME ----------
+const s4 = ini(3);
+gsap.set(['.nodo','#barrera','#barrera-txt','#camion','.badge','#cortes path'], {autoAlpha:0});
+const raya = (sel, t, d) => { const p = document.querySelector(sel), L = p.getTotalLength();
+  gsap.set(p, {strokeDasharray:L, strokeDashoffset:L}); tl.to(p, {strokeDashoffset:0, duration:d, ease:'power1.inOut'}, t); };
+tl.fromTo('#s4 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease:'back.out(2)'}, s4 + .1);
+tl.fromTo('.nodo', {autoAlpha:0, scale:.4}, {autoAlpha:1, scale:1, duration:.3, stagger:.1, ease:'back.out(2.5)', immediateRender:false}, s4 + .3);
+tl.fromTo(['#barrera','#barrera-txt'], {autoAlpha:0}, {autoAlpha:1, duration:.3, immediateRender:false}, T(4-1,'llama',1,s4+1.6) - .3);
+const tUt = T(3,'utiel',1,s4+5);
+tl.fromTo('#brazo4', {rotation:0}, {rotation:-70, svgOrigin:'14 26', duration:.4, ease:'back.out(2)', immediateRender:false}, tUt - .9);
+tl.to('#barrera-txt', {autoAlpha:0, duration:.3}, tUt - .4);
+raya('#r-bc2', tUt - .3, .7); raya('#r-cu2', tUt + .35, .5);
+tl.fromTo('#bu', {autoAlpha:0, x:-30}, {autoAlpha:1, x:0, duration:.3, immediateRender:false}, tUt);
+// camión: Bétera -> Chiva -> Utiel
+const cam = document.getElementById('camion'), rb = document.getElementById('r-bc'), rc = document.getElementById('r-cu');
+const pos = (p, f) => { const L = p.getTotalLength(), a = p.getPointAtLength(f*L); return {x:a.x, y:a.y + 400 - 400}; };
+const oC = {f:0}; const ponC = () => { const f = oC.f, p = f < .6 ? pos(rb, f/.6) : pos(rc, (f-.6)/.4);
+  gsap.set(cam, {x:p.x - 55, y:p.y - 50, autoAlpha: f > 0 ? 1 : 0}); };
+const tCa = T(3,'cortadas',1,tUt+1.5);
+tl.fromTo('#cortes path', {autoAlpha:0, scale:0, transformOrigin:'50% 50%'}, {autoAlpha:1, scale:1, duration:.25, stagger:.12, ease:'back.out(3)', immediateRender:false}, tCa - .2);
+tl.to(oC, {f:.6, duration:1.6, ease:'power1.inOut', onUpdate:ponC}, tCa - .4);
+tl.fromTo('#bc', {autoAlpha:0, x:-30}, {autoAlpha:1, x:0, duration:.3, immediateRender:false}, tCa + .3);
+const tPp = T(3,'paiporta',1,fin(3)-2);
+raya('#r-bp2', tPp - .5, 1);
+tl.fromTo('#bp', {autoAlpha:0, scale:2}, {autoAlpha:1, scale:1, duration:.35, ease:'back.out(2.5)', immediateRender:false}, T(3,'medianoche',1,tPp+1) - .2);
+tl.to('#np .p', {scale:1.4, duration:.25, yoyo:true, repeat:3}, T(3,'medianoche',1,tPp+1));
+
+// ---------- 5. Ejército y frase ----------
+const s5 = ini(4);
+const SO = document.getElementById('sold'); for (let k = 0; k < 50; k++){ SO.appendChild(document.createElement('i')); }
+const sold = [...SO.children];
+gsap.set(['.dia','#ley5','#mas10','#frase'], {autoAlpha:0}); gsap.set(sold, {autoAlpha:0});
+tl.fromTo('#d1', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.3, immediateRender:false}, s5 + .15);
+tl.fromTo('#d2', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.3, ease:'back.out(2)', immediateRender:false}, T(4,'despues',1,s5+1.5) - .3);
+tl.fromTo(sold.slice(0,5), {autoAlpha:0, scale:0}, {autoAlpha:1, scale:1, duration:.25, stagger:.06, ease:'back.out(3)', immediateRender:false}, T(4,'despues',1,s5+1.5));
+tl.fromTo('#ley5', {autoAlpha:0}, {autoAlpha:1, duration:.3, immediateRender:false}, T(4,'despues',1,s5+1.5) + .3);
+const tDo = T(4,'noviembre',1,s5+3);
+tl.fromTo('#d3', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.3, ease:'back.out(2)', immediateRender:false}, tDo - .4);
+tl.fromTo(sold.slice(5), {autoAlpha:0, scale:0}, {autoAlpha:1, scale:1, duration:.2, stagger:.018, ease:'back.out(3)', immediateRender:false}, tDo - .1);
+const tDm = T(4,'diez',1,tDo+1.2);
+tl.fromTo('#mas10', {autoAlpha:0, scale:.5, rotation:-8}, {autoAlpha:1, scale:1, rotation:-3, duration:.4, ease:'back.out(2.5)', immediateRender:false}, tDm - .1);
+const tDi = T(4,'dijo',1,fin(4)-3);
+tl.fromTo('#frase', {autoAlpha:0, y:60}, {autoAlpha:1, y:0, duration:.4, ease:'back.out(1.8)', immediateRender:false}, tDi - .1);
+
+// ---------- 6. Estado de alarma ----------
+const s6 = ini(5);
+gsap.set(['#ve1','#ve2','#reloj','#reloj-txt'], {autoAlpha:0});
+tl.fromTo('#s6 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease:'back.out(2)'}, s6 + .1);
+tl.fromTo('.palanca', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.35}, s6 + .3);
+const tSi = T(5,'si',1,s6+2.8);
+tl.fromTo('#ve1', {autoAlpha:0, scale:.6}, {autoAlpha:1, scale:1, duration:.3, ease:'back.out(2.5)', immediateRender:false}, tSi - .1);
+tl.to('#int6 i', {x:12, duration:.12, yoyo:true, repeat:3}, tSi + .2);
+tl.fromTo('#ve2', {autoAlpha:0, scale:.6}, {autoAlpha:1, scale:1, duration:.3, ease:'back.out(2.5)', immediateRender:false}, T(5,'hizo',1,tSi+1) - .2);
+const tAd = T(5,'adelantado',1,fin(5)-2.6);
+tl.fromTo('#reloj', {autoAlpha:0, scale:.6}, {autoAlpha:1, scale:1, duration:.35, ease:'back.out(2)', immediateRender:false}, tAd - .6);
+gsap.set('#manH', {rotation:245, svgOrigin:'150 150'}); gsap.set('#manM', {rotation:66, svgOrigin:'150 150'});
+tl.to('#manM', {rotation:20, duration:.5, ease:'power2.out', svgOrigin:'150 150'}, tAd);
+tl.to('#manM', {rotation:66, duration:.6, ease:'elastic.out(1,.4)', svgOrigin:'150 150'}, tAd + .55);
+tl.fromTo('#reloj-txt', {autoAlpha:0, y:20}, {autoAlpha:1, y:0, duration:.35, immediateRender:false}, T(5,'once',1,fin(5)-.8) - .3);
+
+// ---------- 7. Cierre ----------
+const s7 = ini(6);
+hud(true, s7);
+tl.fromTo('#s7 .a', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.45, ease:'power2.out'}, s7 + .1);
+tl.fromTo('#s7 .b', {autoAlpha:0, scale:.8}, {autoAlpha:1, scale:1, duration:.5, ease:'back.out(2)'}, T(6,'pregunta',1,s7+1.5) - .1);
+tl.fromTo('#s7 .fuente', {autoAlpha:0}, {autoAlpha:1, duration:.4}, T(6,'pregunta',1,s7+1.5) + .6);
+
+tl.seek(0, false);
+})();
+</script>
+</body></html>

@@ -1,0 +1,72 @@
+{
+ "fecha": "Diciembre de 2026",
+ "variante": "claro",
+ "portada": {
+  "titular": "Alves, absuelto: ¿una denuncia falsa te arruina la vida?",
+  "sub": "Qué dice la sentencia del Supremo, y qué dicen los datos."
+ },
+ "claves": [
+  {
+   "icono": "justicia",
+   "etq": "Lo que dice el Supremo",
+   "titular": "Absuelto por falta de prueba, no porque ella mintiera",
+   "txt": "El Supremo confirma la absolución y aclara que “en ningún momento” se ha dicho “que la denunciante haya mentido en los hechos”.",
+   "fuente": "Tribunal Supremo, 9 de diciembre de 2026"
+  },
+  {
+   "icono": "bulo",
+   "etq": "Denuncias falsas",
+   "titular": "191 condenas en 2,6 millones de denuncias",
+   "txt": "Entre 2009 y 2025 hubo 2.655.581 denuncias por violencia de género y 191 condenas por denuncia falsa: un 0,007 %.",
+   "fuente": "Memoria de la Fiscalía General del Estado 2026"
+  },
+  {
+   "icono": "igualdad",
+   "etq": "Lo que no se denuncia",
+   "titular": "Menos de 1 de cada 20 lo denuncia",
+   "txt": "Solo el 4,9 % de las mujeres que han sufrido violencia sexual fuera de la pareja lo ha denunciado.",
+   "fuente": "Macroencuesta de Violencia contra la Mujer 2024"
+  },
+  {
+   "icono": "balance",
+   "etq": "En este caso",
+   "titular": "Él, absuelto y libre; ella, expuesta en redes",
+   "txt": "Alves pasó 14 meses en prisión preventiva y hoy está absuelto. La madre del futbolista difundió en redes la identidad de la denunciante.",
+   "fuente": "EFE"
+  }
+ ],
+ "cierre": {
+  "titular": "Absuelto no es denuncia falsa",
+  "txt": "Una denuncia no condena a nadie: para eso hacen falta pruebas.",
+  "web": "Enlace en la biografía",
+  "aviso": "Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "Dani Alves absuelto",
+  "claves": "todas",
+  "maximo": 90,
+  "narracion": [
+   "Dani Alves, absuelto. Y en redes ya se repite: “una denuncia falsa te arruina la vida”. ¿Qué dice de verdad la sentencia?",
+   "El Supremo confirma la absolución porque no hay prueba suficiente. Pero lo deja claro: en ningún momento se ha dicho que la denunciante mintiera. Su relato no quedó corroborado.",
+   "Absuelto quiere decir que no se pudo probar. Denuncia falsa es otra cosa, y casi nunca pasa: de más de dos millones y medio de denuncias por violencia de género desde dos mil nueve, solo ciento noventa y una acabaron en condena por denuncia falsa.",
+   "Lo que sí pasa es lo contrario: menos de una de cada veinte mujeres que sufre violencia sexual fuera de la pareja lo denuncia.",
+   "En este caso, él pasó catorce meses en prisión preventiva y hoy está absuelto y libre. Ella vio cómo la madre del futbolista difundía su identidad en redes.",
+   "Absuelto no es lo mismo que denuncia falsa. Y una denuncia no condena a nadie: para eso hacen falta pruebas."
+  ]
+ },
+ "instagram": {
+  "texto": "Dani Alves, absuelto. Y en redes ya se repite: “una denuncia falsa te arruina la vida”. ¿Qué dice de verdad la sentencia?\n\n⚖️ El Supremo confirmó el 9 de diciembre la absolución porque no hay prueba suficiente para condenar. Y aclara que “en ningún momento” se ha dicho “que la denunciante haya mentido en los hechos”: su relato no quedó corroborado.\n\n📊 Absuelto no es lo mismo que denuncia falsa. Entre 2009 y 2025 hubo 2.655.581 denuncias por violencia de género y 191 condenas por denuncia falsa: un 0,007 %.\n\n🔇 Lo que sí pasa es lo contrario: solo el 4,9 % de las mujeres que han sufrido violencia sexual fuera de la pareja lo ha denunciado.\n\nEn este caso, él pasó 14 meses en prisión preventiva y hoy está absuelto y libre. Ella vio cómo la madre del futbolista difundía su identidad en redes.\n\nUna denuncia no condena a nadie: para eso hacen falta pruebas.\n\n¿Te ha pasado? Llama al 016: es gratuito, funciona las 24 horas y no aparece en la factura.\n\nFuentes: Tribunal Supremo, Memoria de la Fiscalía General del Estado 2026, Macroencuesta de Violencia contra la Mujer 2024 y EFE.\n\n#danialves #denunciasfalsas #violenciasexual #feminismo",
+  "alt": [
+   "Portada: Alves, absuelto; ¿una denuncia falsa te arruina la vida?",
+   "El Supremo: absuelto por falta de prueba, y en ningún momento se dice que la denunciante haya mentido.",
+   "Denuncias falsas: 191 condenas por denuncia falsa entre 2.655.581 denuncias de 2009 a 2025, un 0,007 %.",
+   "Solo el 4,9 % de las mujeres que sufren violencia sexual fuera de la pareja lo denuncia.",
+   "En este caso: él, 14 meses en prisión preventiva y hoy absuelto; ella, con su identidad difundida en redes.",
+   "Cierre: absuelto no es denuncia falsa; una denuncia no condena a nadie, hacen falta pruebas."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Dani Alves absuelto: ¿una denuncia falsa te arruina la vida?",
+  "texto": "Dani Alves absuelto: qué dice de verdad la sentencia del Supremo y cuántas denuncias son falsas. #danialves #denunciasfalsas #violenciasexual"
+ }
+}

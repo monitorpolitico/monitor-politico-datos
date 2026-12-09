@@ -50,8 +50,9 @@ def valida_video(d):
         err.append("tiktok.texto: la frase de video.busqueda tiene que estar al principio (en los primeros 150 caracteres)")
     if "hecho con ia" in plano(texto):
         err.append("tiktok.texto: sin “Hecho con IA” (TikTok ya pone su etiqueta de contenido con IA)")
-    if "maximo" in v and not (isinstance(v["maximo"], (int, float)) and 15 <= v["maximo"] <= 60):
-        err.append("video.maximo: un número de segundos entre 15 y 60")
+    tope = 90 if v.get("narracion") else 60
+    if "maximo" in v and not (isinstance(v["maximo"], (int, float)) and 15 <= v["maximo"] <= tope):
+        err.append(f"video.maximo: un número de segundos entre 15 y {tope}")
     if "voz" in v and not isinstance(v["voz"], bool):
         err.append("video.voz: true o false")
     nar = v.get("narracion")

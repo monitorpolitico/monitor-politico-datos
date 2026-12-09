@@ -1,0 +1,72 @@
+{
+ "fecha": "Diciembre de 2026",
+ "variante": "color",
+ "portada": {
+  "titular": "Franco vs. Sánchez: comparamos “dictadores”",
+  "sub": "Con datos. Y con un poco de guasa."
+ },
+ "claves": [
+  {
+   "icono": "congreso",
+   "etq": "Elecciones",
+   "titular": "36 años sin elecciones libres vs. unas perdidas",
+   "txt": "Franco no convocó elecciones libres entre 1939 y 1975. Sánchez adelantó las generales al 29 de noviembre de 2026, las perdió y felicitó a Feijóo.",
+   "fuente": "Ministerio del Interior (29N) y prensa"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Jueces y prensa",
+   "titular": "Con Franco, censura; con Sánchez, juicios a su entorno",
+   "txt": "El Supremo condenó al fiscal general (2025), la Audiencia de Badajoz condenó a su hermano (está recurrido) y su mujer irá a juicio con jurado.",
+   "fuente": "Tribunal Supremo, Audiencia de Badajoz y Audiencia de Madrid"
+  },
+  {
+   "icono": "archivo",
+   "etq": "Represión",
+   "titular": "Más de 114.000 desaparecidos",
+   "txt": "Es la cifra de víctimas desaparecidas de la represión franquista que recogió la Audiencia Nacional en 2008. Los últimos fusilamientos: 27 de septiembre de 1975.",
+   "fuente": "Audiencia Nacional (2008), citada por la ONU"
+  },
+  {
+   "icono": "mundo",
+   "etq": "¿Como Venezuela?",
+   "titular": "España, 91 sobre 100; Venezuela, 13",
+   "txt": "Freedom House 2026: España, “libre”; Venezuela, “no libre”, con 0 de 40 en derechos políticos. The Economist: España 8,2 sobre 10; Venezuela 2,1.",
+   "fuente": "Freedom House 2026 y EIU Democracy Index 2025"
+  }
+ ],
+ "cierre": {
+  "titular": "Criticar al Gobierno es libre",
+  "txt": "Puedes criticar a Sánchez todo lo que quieras. Precisamente por eso, no es una dictadura.",
+  "web": "Enlace en la biografía",
+  "aviso": "Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "¿es Sánchez un dictador?",
+  "claves": "todas",
+  "maximo": 90,
+  "narracion": [
+   "Dicen que Sánchez es un dictador y que estamos como Venezuela. Vale: comparemos dictadores.",
+   "Franco: treinta y seis años sin elecciones libres. Sánchez: convoca elecciones, las pierde… y llama al ganador para felicitarlo. Un dictador rarísimo.",
+   "Con Franco, los partidos estaban prohibidos y la prensa pasaba por el censor. Con Sánchez, condenan a su fiscal general y a su hermano, su mujer irá a juicio, y la prensa lo critica a diario.",
+   "La represión franquista dejó más de ciento catorce mil desaparecidos, y Franco fusiló hasta dos meses antes de morir. Los rivales de Sánchez hacen campaña… y le acaban de ganar las elecciones.",
+   "¿Y Venezuela? Allí, Maduro se proclamó ganador sin enseñar las actas, y su rival acabó exiliado… en España. Freedom House da a España noventa y uno sobre cien. A Venezuela, trece.",
+   "Puedes criticar a Sánchez todo lo que quieras. Precisamente por eso, no es una dictadura."
+  ]
+ },
+ "instagram": {
+  "texto": "¿Es Sánchez un dictador? ¿Estamos como Venezuela? Lo comparamos con datos (y con un poco de guasa).\n\n🗳️ Franco: 36 años sin elecciones libres. Sánchez: adelantó las generales al 29 de noviembre, las perdió y llamó a Feijóo para felicitarlo.\n\n⚖️ Con Franco, partidos prohibidos y censura. Con Sánchez, el Supremo condenó a su fiscal general, la Audiencia de Badajoz condenó a su hermano (está recurrido) y su mujer irá a juicio con jurado. Y la prensa lo critica a diario.\n\n🕯️ La represión franquista dejó más de 114.000 desaparecidos. Los últimos fusilamientos fueron el 27 de septiembre de 1975, dos meses antes de que muriera Franco.\n\n🌎 Venezuela: en 2024, Maduro se proclamó ganador sin enseñar las actas y su rival acabó exiliado en España. Freedom House 2026: España, 91 sobre 100 (“libre”); Venezuela, 13 (“no libre”).\n\nPuedes criticar a Sánchez todo lo que quieras. Precisamente por eso, no es una dictadura.\n\nFuentes: Ministerio del Interior, Tribunal Supremo, Audiencia de Badajoz, Audiencia de Madrid, Audiencia Nacional (2008), Freedom House 2026 y EIU Democracy Index 2025.\n\n#franco #dictadura #democracia #venezuela #pedrosanchez",
+  "alt": [
+   "Portada: Franco contra Sánchez, comparamos “dictadores”.",
+   "Elecciones: Franco, 36 años sin elecciones libres; Sánchez convocó elecciones, las perdió y felicitó al ganador.",
+   "Jueces y prensa: con Franco, censura y partidos prohibidos; con Sánchez, condenas a su fiscal general y a su hermano, y su mujer irá a juicio.",
+   "Represión: más de 114.000 desaparecidos por la represión franquista; últimos fusilamientos el 27 de septiembre de 1975.",
+   "Freedom House 2026: España 91 sobre 100; Venezuela 13.",
+   "Cierre: puedes criticar a Sánchez todo lo que quieras; precisamente por eso, no es una dictadura."
+  ]
+ },
+ "tiktok": {
+  "titulo": "¿Es Sánchez un dictador? Franco vs. Sánchez, con datos",
+  "texto": "¿Es Sánchez un dictador? Comparamos con Franco y con Venezuela, con datos. #franco #dictadura #democracia #venezuela"
+ }
+}

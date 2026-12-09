@@ -10,7 +10,7 @@ El bloque opcional “video” del spec decide qué sale (ver README, “Redes s
   breve      true: de cada clave solo el titular y la fuente (para series de cifras)
   completo   true: de cada clave, txt y “Qué significa” (por defecto solo “Qué significa”, o txt si no lo hay)
   compartir  frase final para animar a compartir (“Mándaselo a quien vive de alquiler”)
-  maximo     segundos como mucho (por defecto 28; hasta 60) para piezas propias más largas que el vídeo diario
+  maximo     segundos como mucho (por defecto 28; hasta 60, o 90 si lleva narracion) para piezas propias más largas que el vídeo diario
   voz        false: vídeo sin locución aunque esté activada en locucion.json
   narracion  lista opcional con lo que dice la voz en cada pantalla (portada, cada clave, cierre); si no está, se lee lo que sale escrito
 Con locución (scripts/redes/locucion.py), cada pantalla dura lo que dura su audio. Si ElevenLabs da los tiempos de cada
@@ -257,9 +257,11 @@ def escenas(d, voz=None):
 
 
 def maximo(d):
-    """Duración máxima del vídeo: MAXIMO, o video.maximo (hasta 60 s) para piezas propias más largas."""
+    """Duración máxima del vídeo: MAXIMO, o video.maximo para piezas propias más largas
+    (hasta 60 s; hasta 90 s si el spec trae su propia narracion, como los vídeos de motion graphics)."""
     m = opciones(d).get("maximo")
-    return min(60.0, float(m)) if isinstance(m, (int, float)) and m > 0 else MAXIMO
+    tope = 90.0 if opciones(d).get("narracion") else 60.0
+    return min(tope, float(m)) if isinstance(m, (int, float)) and m > 0 else MAXIMO
 
 
 def objetivo(d):

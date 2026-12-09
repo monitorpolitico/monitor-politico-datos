@@ -1,0 +1,81 @@
+{
+ "fecha": "Diciembre de 2026",
+ "variante": "claro",
+ "portada": {
+  "titular": "DANA: “si quieren ayuda, que la pidan”, por partes",
+  "sub": "Quién mandaba, qué pasó con la UME y el estado de alarma."
+ },
+ "claves": [
+  {
+   "icono": "ccaa",
+   "etq": "Quién mandaba",
+   "titular": "La Generalitat dirigía la emergencia",
+   "txt": "Con la ley de Protección Civil, en una emergencia de nivel 2 manda la comunidad autónoma: avisos, alertas al móvil y evacuaciones.",
+   "fuente": "Ley 17/2015 del Sistema Nacional de Protección Civil"
+  },
+  {
+   "icono": "documento",
+   "etq": "La alerta",
+   "titular": "Aviso rojo a las 7:31; alerta al móvil a las 20:11",
+   "txt": "La AEMET avisó de peligro extremo por la mañana. El ES-Alert llegó con Paiporta ya inundada. La jueza cifra en 234 las víctimas mortales.",
+   "fuente": "AEMET, Generalitat y juzgado de Catarroja"
+  },
+  {
+   "icono": "escudo",
+   "etq": "La UME",
+   "titular": "Solo entra si la llama quien dirige",
+   "txt": "La Generalitat la pidió primero solo para Utiel (sobre las 15:00). Con las carreteras cortadas, llegó a Paiporta a las 00:28 del día 30.",
+   "fuente": "UME (comparecencia del general Javier Marcos)"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "“Que los pida”",
+   "titular": "La frase, entera y con contexto",
+   "txt": "El 2 de noviembre: “Si necesita más recursos, que los pida”. Lo dijo al anunciar 5.000 militares y 5.000 policías y guardias civiles más.",
+   "fuente": "La Moncloa, 2 de noviembre de 2024"
+  },
+  {
+   "icono": "balance",
+   "etq": "Estado de alarma",
+   "titular": "Era posible, pero no habría adelantado la alerta",
+   "txt": "La ley lo permite para inundaciones y el Gobierno no lo declaró; eso se puede criticar. Pero la alerta de las 20:11 ya había llegado tarde.",
+   "fuente": "Ley Orgánica 4/1981, artículo 4"
+  }
+ ],
+ "cierre": {
+  "titular": "Pregunta quién tenía el mando",
+  "txt": "Antes de repetir una frase, pregunta quién tenía el mando.",
+  "web": "Enlace en la biografía",
+  "aviso": "Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "DANA Valencia",
+  "claves": "todas",
+  "maximo": 90,
+  "narracion": [
+   "“Si quieren ayuda, que la pidan”. ¿Eso dijo Sánchez? ¿Y por qué no hubo estado de alarma? Vamos por partes.",
+   "En una emergencia así, la ley pone al mando a la comunidad autónoma. Ese día mandaba la Generalitat: avisos, alertas al móvil y evacuaciones.",
+   "La AEMET dio aviso rojo a las siete y media de la mañana. La alerta llegó a los móviles a las ocho y once de la tarde, con Paiporta ya inundada. Murieron doscientas treinta y cuatro personas.",
+   "¿Y la UME? Solo entra si la llama quien dirige la emergencia, y la Generalitat la pidió primero solo para Utiel. Con las carreteras cortadas, no llegó a Paiporta hasta pasada la medianoche.",
+   "El resto del ejército se pidió dos días después. Y el dos de noviembre, mientras anunciaba diez mil efectivos más, Sánchez dijo: “Si necesita más recursos, que los pida”.",
+   "¿Podía el Gobierno tomar el mando con el estado de alarma? Sí, y no lo hizo. Pero eso no habría adelantado la alerta de las ocho y once.",
+   "Antes de repetir una frase, pregunta quién tenía el mando."
+  ]
+ },
+ "instagram": {
+  "texto": "“Si quieren ayuda, que la pidan”: ¿lo dijo Sánchez? ¿Por qué no hubo estado de alarma en la DANA? ¿Y por qué tardó la UME? Vamos por partes.\n\n1️⃣ Quién mandaba. Con la ley de Protección Civil, una emergencia de nivel 2 la dirige la comunidad autónoma. El 29 de octubre de 2024 mandaba la Generalitat: avisos, alertas al móvil y evacuaciones.\n\n2️⃣ La alerta. La AEMET dio aviso rojo a las 7:31. El ES-Alert llegó a las 20:11, con Paiporta ya inundada. La jueza cifra en 234 las víctimas mortales.\n\n3️⃣ La UME. Solo entra si la llama quien dirige la emergencia. La Generalitat la pidió primero solo para Utiel. Con las carreteras cortadas, tardó casi dos horas en llegar a Chiva y llegó a Paiporta a las 00:28 del día 30. El resto del ejército se pidió el 31: 500 militares; el 2 de noviembre, 5.000.\n\n4️⃣ La frase. Ese 2 de noviembre, Sánchez dijo: “Si necesita más recursos, que los pida”, mientras anunciaba 5.000 militares y 5.000 policías y guardias civiles más.\n\n5️⃣ El estado de alarma. La ley lo permite para inundaciones y el Gobierno no lo declaró; eso se le puede criticar. Pero no habría adelantado la alerta de las 20:11.\n\nAntes de repetir una frase, pregunta quién tenía el mando.\n\nFuentes: Ley 17/2015 de Protección Civil, Ley Orgánica 4/1981, AEMET, UME (general Javier Marcos), La Moncloa y juzgado de Catarroja.\n\n#dana #valencia #ume #proteccioncivil",
+  "alt": [
+   "Portada: “Si quieren ayuda, que la pidan”, la DANA explicada por partes.",
+   "Quién mandaba: en una emergencia de nivel 2 manda la comunidad autónoma; el 29 de octubre mandaba la Generalitat.",
+   "La alerta: aviso rojo de la AEMET a las 7:31 y alerta al móvil a las 20:11, con Paiporta ya inundada; 234 víctimas mortales.",
+   "La UME: solo entra si la llama quien dirige; la pidieron primero solo para Utiel y llegó a Paiporta a las 00:28.",
+   "La frase: “Si necesita más recursos, que los pida”, dicha al anunciar 10.000 efectivos más.",
+   "Estado de alarma: era posible y no se declaró, pero no habría adelantado la alerta de las 20:11.",
+   "Cierre: antes de repetir una frase, pregunta quién tenía el mando."
+  ]
+ },
+ "tiktok": {
+  "titulo": "DANA Valencia: “que la pidan”, la UME y el estado de alarma",
+  "texto": "DANA Valencia: “si quieren ayuda, que la pidan”, quién mandaba, por qué tardó la UME y el estado de alarma. #dana #valencia #ume #proteccioncivil"
+ }
+}

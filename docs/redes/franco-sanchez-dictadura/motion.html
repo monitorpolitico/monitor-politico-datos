@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<style>
+@font-face{font-family:A;src:url('{{FUENTE}}') format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f4f2ff}
+body{font-family:A,sans-serif;color:#17191f}
+:root{--tq:#13a89e;--tqo:#0a6f69;--tqc:#4fd6cb;--mo:#7b3fe4;--moc:#efe7ff;--tinta:#17191f;--pap:#efe6d2;--papo:#d9cba8;--fr:#3b3a36;--rojo:#c0392b;--am:#ffd84a}
+.esc{position:absolute;inset:0;overflow:hidden;visibility:hidden;opacity:0}
+.mancha{position:absolute;border-radius:50%;filter:blur(30px)}
+.c{position:absolute;left:0;right:0;margin:0 auto;width:fit-content}
+/* HUD */
+.hud{position:absolute;left:90px;right:90px;top:196px;z-index:30}
+.prog{height:9px;border-radius:5px;background:rgba(23,25,31,.12);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--tq);transform-origin:left;transform:scaleX(0)}
+.marca{margin-top:22px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:34px;font-weight:700}
+.marca svg{width:58px;height:38px}
+/* subtítulos */
+.subs{position:absolute;left:130px;right:130px;top:1290px;height:150px;z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.linea{position:absolute;bottom:0;display:none;max-width:820px;text-align:center;font-size:50px;line-height:1.16;font-weight:800;color:#fff;
+ background:rgba(23,25,31,.9);border-radius:26px;padding:14px 26px 18px}
+.linea span{display:inline-block}
+.cortina{position:absolute;left:-40px;width:1160px;height:2300px;top:1920px;border-radius:220px;z-index:25}
+.etq{display:inline-block;font-size:40px;font-weight:800;color:var(--tqo);background:#fff;border-radius:99px;padding:10px 28px;box-shadow:0 6px 24px rgba(23,25,31,.08)}
+.fuente{position:absolute;left:130px;right:130px;font-size:30px;color:#5a5f6b;text-align:center}
+.num{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.03em}
+/* bandas Franco / Sánchez */
+.banda{position:absolute;left:0;right:0;overflow:hidden}
+.banda.fr{top:310px;height:470px;background:var(--pap);background-image:repeating-linear-gradient(0deg,rgba(90,70,30,.035) 0 2px,transparent 2px 6px)}
+.banda.ps{top:800px;height:470px;background:#eaf8f6}
+.tag{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:26px;font-size:34px;font-weight:800;letter-spacing:.06em;padding:8px 26px;border-radius:99px}
+.fr .tag{background:var(--fr);color:var(--pap)}
+.ps .tag{background:var(--tq);color:#fff}
+.fr .tx{color:var(--fr)}
+/* escena 1 */
+#s1{background:#f4f2ff}
+.burbuja{position:absolute;left:120px;right:120px;background:#fff;border-radius:34px;padding:26px 34px;box-shadow:0 18px 44px rgba(23,25,31,.13);display:flex;gap:24px;align-items:center}
+.burbuja .av{flex:0 0 78px;height:78px;border-radius:50%;background:#d8d4e6;display:grid;place-items:center}
+.burbuja .av svg{width:46px;height:46px}
+.burbuja .who{font-size:28px;color:#7a7f8c;font-weight:700}
+.burbuja .dice{font-size:54px;font-weight:800;line-height:1.08}
+#bu1{top:340px} #bu2{top:560px}
+#t1{top:330px;font-size:76px;font-weight:800;line-height:1.05;text-align:center;width:900px}
+#t1 em{font-style:normal;background:linear-gradient(transparent 60%,var(--am) 60%,var(--am) 92%,transparent 92%)}
+.esquina{position:absolute;top:640px;width:330px;height:420px;border-radius:34px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:0 24px 50px rgba(23,25,31,.18)}
+.esquina b{font-size:52px;font-weight:800;letter-spacing:.02em}
+.esquina span{font-size:34px;font-weight:700;opacity:.85}
+.esquina svg{width:130px;height:130px}
+#es-fr{left:140px;background:var(--fr);color:var(--pap)}
+#es-ps{left:610px;background:var(--tq);color:#fff}
+#vs1{position:absolute;left:450px;top:760px;width:180px;height:180px;border-radius:50%;background:var(--am);display:grid;place-items:center;font-size:78px;font-weight:800;z-index:3;border:10px solid #f4f2ff}
+/* escena 2 */
+#s2{background:#fff}
+.cero{position:absolute;left:0;right:0;top:110px;display:flex;justify-content:center;align-items:center;gap:46px}
+.cero .num{font-size:220px;line-height:.9;color:var(--fr)}
+.cero .q{font-size:42px;font-weight:800;line-height:1.1;color:var(--fr)}
+.cero .q small{display:block;font-size:34px;font-weight:700;opacity:.75;margin-top:6px}
+.urna{width:190px;height:190px}
+#cadena{transform-origin:50% 50%}
+.res{position:absolute;left:150px;right:150px;top:110px}
+.fila{display:flex;align-items:center;gap:16px;margin-bottom:16px;font-size:36px;font-weight:800}
+.fila .n{width:120px}
+.fila .bar{height:54px;border-radius:14px;transform-origin:left;display:flex;align-items:center;justify-content:flex-end;padding-right:16px;color:#fff;font-size:34px}
+.tel{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:292px;display:flex;align-items:center;gap:20px;background:var(--moc);border-radius:24px;padding:16px 28px;font-size:40px;font-weight:800;color:var(--mo)}
+.tel svg{width:64px;height:64px}
+.pegatina{position:absolute;font-size:46px;font-weight:800;padding:16px 30px;border-radius:18px;white-space:nowrap;box-shadow:0 12px 30px rgba(23,25,31,.18);background:var(--am);color:var(--tinta)}
+#peg2{left:0;right:0;margin:0 auto;width:fit-content;top:1180px;z-index:5}
+/* escena 3 */
+#s3{background:#fff}
+.periodico{position:absolute;left:150px;top:100px;width:360px;height:330px;background:#fbf7ec;border:3px solid var(--papo);border-radius:10px;padding:22px 24px;box-shadow:0 10px 26px rgba(60,40,10,.15)}
+.periodico h4{font-size:34px;font-weight:800;color:var(--fr);border-bottom:3px solid var(--fr);padding-bottom:8px;margin-bottom:14px;font-family:Georgia,serif;letter-spacing:.02em}
+.periodico .l{height:18px;border-radius:4px;background:#cfc4a8;margin:12px 0;position:relative;overflow:hidden}
+.periodico .l i{position:absolute;inset:0;background:#111;transform-origin:left;transform:scaleX(0)}
+.sello{position:absolute;font-size:46px;font-weight:800;color:var(--rojo);border:6px solid var(--rojo);border-radius:12px;padding:6px 18px;letter-spacing:.08em;background:rgba(255,255,255,.55)}
+#sello3{left:200px;top:220px}
+.partidos{position:absolute;left:570px;top:110px;width:360px;text-align:center}
+.partidos .bolas{display:flex;justify-content:center;gap:18px;margin-bottom:20px}
+.partidos .bola{position:relative;width:88px;height:88px;border-radius:50%;background:#bfb5a0}
+.partidos .bola:after{content:'';position:absolute;left:-8px;right:-8px;top:40px;height:9px;background:var(--rojo);transform:rotate(-35deg) scaleX(var(--x,0));border-radius:5px}
+.partidos b{display:block;font-size:44px;line-height:1.1;font-weight:800;color:var(--fr)}
+.veredictos{position:absolute;left:140px;right:140px;top:98px}
+.ver{display:flex;align-items:center;gap:20px;background:#f4f2ff;border-radius:22px;padding:10px 22px;margin-bottom:10px;font-size:36px;font-weight:800}
+.ver svg{flex:0 0 58px;height:58px}
+.ver span{flex:1}
+.ver em{font-style:normal;font-size:34px;color:#fff;background:var(--mo);border-radius:12px;padding:4px 14px;white-space:nowrap}
+.ver em.j{background:var(--tqo)}
+.ver small{font-size:26px;color:#6a6f7b;font-weight:700}
+.prensa{position:absolute;left:0;right:0;top:384px;display:flex;justify-content:center;gap:22px}
+.mini{width:180px;height:84px;background:#fff;border:3px solid #d6d9e0;border-radius:12px;padding:10px 12px;box-shadow:0 8px 18px rgba(23,25,31,.1)}
+.mini i{display:block;height:12px;border-radius:4px;background:#c9cdd6;margin-bottom:9px}
+.mini i:first-child{background:var(--rojo);width:80%}
+/* escena 4 */
+#s4{background:#fff}
+#n114{position:absolute;left:0;right:0;top:80px;text-align:center;font-size:150px;line-height:1;color:var(--fr)}
+.q4{position:absolute;left:0;right:0;top:232px;text-align:center;font-size:40px;font-weight:800;color:var(--fr)}
+.puntos{position:absolute;left:0;right:0;margin:0 auto;top:292px;width:fit-content;display:grid;grid-template-columns:repeat(19,22px);gap:7px}
+.puntos i{width:22px;height:22px;border-radius:50%;background:#8a8270}
+.fecha4{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:350px;display:flex;gap:16px;align-items:center;font-size:34px;font-weight:800;color:var(--fr)}
+.fecha4 span{background:#fff;border:3px solid var(--fr);border-radius:16px;padding:8px 18px}
+.fecha4 i{width:60px;height:4px;background:var(--fr)}
+.mitin{position:absolute;z-index:2;left:0;right:0;top:100px;display:flex;justify-content:center;gap:60px}
+.mitin div{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:36px;font-weight:800;color:var(--tqo);background:#eaf8f6;border-radius:20px;padding:8px 16px}
+.mitin svg{width:120px;height:120px}
+#copa{position:absolute;z-index:2;left:0;right:0;margin:0 auto;width:fit-content;top:318px;box-shadow:0 12px 30px rgba(23,25,31,.15);display:flex;align-items:center;gap:18px;font-size:44px;font-weight:800;background:var(--am);border-radius:22px;padding:14px 28px}
+#copa svg{width:72px;height:72px}
+.confeti{position:absolute;z-index:1;width:16px;height:26px;border-radius:4px;top:-30px}
+/* escena 5 */
+#s5{background:#f4f2ff}
+#s5 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:320px}
+.actas{position:absolute;left:150px;top:420px;width:380px;height:250px;background:#fff;border-radius:26px;box-shadow:0 14px 34px rgba(23,25,31,.13);padding:22px 26px}
+.actas b{display:block;font-size:34px;font-weight:800;color:#5a5f6b}
+.actas .carp{position:absolute;left:32px;top:84px;width:150px;height:120px}
+.actas .int{position:absolute;right:34px;top:70px;font-size:140px;font-weight:800;color:var(--rojo);line-height:1}
+.exilio{position:absolute;left:560px;top:420px;width:370px;height:250px;background:#fff;border-radius:26px;box-shadow:0 14px 34px rgba(23,25,31,.13);padding:22px 26px;overflow:hidden}
+.exilio b{display:block;font-size:34px;font-weight:800;color:#5a5f6b}
+.exilio .ruta{position:absolute;left:20px;top:80px;width:330px;height:150px}
+.exilio .dest{position:absolute;right:22px;bottom:16px;font-size:36px;font-weight:800;color:var(--tqo)}
+.fh{position:absolute;left:140px;right:140px;top:720px}
+.fh h3{font-size:36px;font-weight:800;margin-bottom:16px;text-align:center}
+.fh h3 small{display:block;font-size:28px;color:#6a6f7b;font-weight:700}
+.barra{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.barra .p{width:200px;font-size:38px;font-weight:800;text-align:right}
+.barra .pista{flex:1;height:84px;border-radius:20px;background:rgba(23,25,31,.07);position:relative;overflow:hidden}
+.barra .lleno{position:absolute;left:0;top:0;bottom:0;border-radius:20px;transform-origin:left;transform:scaleX(0)}
+.barra .num{position:absolute;right:18px;top:8px;font-size:60px;line-height:1.1}
+#b-es .lleno{width:91%;background:var(--tq)} #b-es .num{color:#fff;right:auto;left:calc(91% - 120px)}
+#b-ve .lleno{width:13%;background:var(--rojo)} #b-ve .num{color:var(--rojo);left:calc(13% + 18px);right:auto}
+/* escena 6 */
+#s6{background:#17191f;color:#fff}
+#s6 .a{position:absolute;left:90px;right:90px;top:360px;text-align:center;font-size:70px;line-height:1.1;font-weight:800}
+#s6 .b{position:absolute;left:90px;right:90px;top:640px;text-align:center;font-size:96px;line-height:1.04;font-weight:800;color:var(--tqc)}
+#s6 .b u{text-decoration:none;color:#fff;background:linear-gradient(transparent 62%,var(--mo) 62%,var(--mo) 92%,transparent 92%)}
+#s6 .fuente{top:1080px;color:#a3a9b6;font-size:27px;line-height:1.35}
+</style>
+<body>
+
+<!-- 1. Gancho -->
+<section class="esc" id="s1">
+ <div class="mancha" style="width:700px;height:700px;left:-260px;top:1100px;background:#c8f0ea"></div>
+ <div class="mancha" style="width:640px;height:640px;right:-240px;top:420px;background:#e3d6ff"></div>
+ <div class="burbuja" id="bu1"><div class="av"><svg viewBox="0 0 24 24" fill="#9a95ad"><circle cx="12" cy="8" r="4.5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg></div><div><div class="who">Alguien en redes</div><div class="dice">“Sánchez es un dictador”</div></div></div>
+ <div class="burbuja" id="bu2"><div class="av"><svg viewBox="0 0 24 24" fill="#9a95ad"><circle cx="12" cy="8" r="4.5"/><path d="M3 22c0-5 4-8 9-8s9 3 9 8z"/></svg></div><div><div class="who">Otro alguien</div><div class="dice">“Estamos como Venezuela”</div></div></div>
+ <div id="t1" class="c">Comparemos <em>“dictadores”</em></div>
+ <div class="esquina" id="es-fr"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="26" width="44" height="30" rx="4"/><path d="M20 26V18a12 12 0 0 1 24 0v8"/><path d="M32 38v8"/></svg><b>FRANCO</b><span>1939–1975</span></div>
+ <div class="esquina" id="es-ps"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30h44v26H10z"/><path d="M24 30V12h16v18"/><path d="M27 20h10"/></svg><b>SÁNCHEZ</b><span>2018–2026</span></div>
+ <div id="vs1">VS</div>
+</section>
+
+<!-- 2. Elecciones -->
+<section class="esc" id="s2">
+ <div class="banda fr" id="fr2"><span class="tag">FRANCO · 36 AÑOS</span>
+  <div class="cero"><svg class="urna" viewBox="0 0 64 64" fill="none" stroke="#3b3a36" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28h48v28H8z"/><path d="M22 28V14h20v14"/><g id="cadena" stroke="#c0392b" stroke-width="4"><path d="M4 36 60 50"/><path d="M4 50 60 36"/></g><rect x="26" y="38" width="12" height="11" rx="2" fill="#c0392b" stroke="none"/></svg>
+   <span class="num" id="n0">0</span><span class="q tx">elecciones<br>libres<small>de 1939 a 1975</small></span></div>
+ </div>
+ <div class="banda ps" id="ps2"><span class="tag">SÁNCHEZ · 29 DE NOVIEMBRE</span>
+  <div class="res">
+   <div class="fila"><span class="n">PP</span><span class="bar" id="bpp" style="width:528px;background:#1d6fd1">132</span></div>
+   <div class="fila"><span class="n">PSOE</span><span class="bar" id="bpsoe" style="width:468px;background:#e3262d">117</span></div>
+  </div>
+  <div class="tel" id="tel"><svg viewBox="0 0 24 24" fill="#7b3fe4"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Llama al ganador para felicitarlo</div>
+ </div>
+ <div class="pegatina" id="peg2">Un dictador rarísimo</div>
+</section>
+
+<!-- 3. Jueces y prensa -->
+<section class="esc" id="s3">
+ <div class="banda fr"><span class="tag">FRANCO</span>
+  <div class="periodico"><h4>EL DIARIO</h4><div class="l"><i></i></div><div class="l"><i></i></div><div class="l"><i></i></div><div class="l"><i></i></div><div class="l"><i></i></div><div class="l"><i></i></div></div>
+  <div class="sello" id="sello3">CENSURADO</div>
+  <div class="partidos"><div class="bolas"><span class="bola"></span><span class="bola"></span><span class="bola"></span></div><b>Partidos<br>prohibidos</b></div>
+ </div>
+ <div class="banda ps"><span class="tag">SÁNCHEZ</span>
+  <div class="veredictos">
+   <div class="ver" id="v1"><svg viewBox="0 0 64 64" fill="none" stroke="#17191f" stroke-width="4.5" stroke-linecap="round"><path d="M14 30 30 14M24 40 40 24M19 35l16-16"/><path d="M33 33 52 52"/><path d="M8 56h26"/></svg><span>Su fiscal general</span><em>condenado</em></div>
+   <div class="ver" id="v2"><svg viewBox="0 0 64 64" fill="none" stroke="#17191f" stroke-width="4.5" stroke-linecap="round"><path d="M14 30 30 14M24 40 40 24M19 35l16-16"/><path d="M33 33 52 52"/><path d="M8 56h26"/></svg><span>Su hermano <small>(recurrido)</small></span><em>condenado</em></div>
+   <div class="ver" id="v3"><svg viewBox="0 0 64 64" fill="none" stroke="#17191f" stroke-width="4.5" stroke-linecap="round"><path d="M14 30 30 14M24 40 40 24M19 35l16-16"/><path d="M33 33 52 52"/><path d="M8 56h26"/></svg><span>Su mujer</span><em class="j">irá a juicio</em></div>
+  </div>
+  <div class="prensa"><div class="mini"><i></i><i></i><i></i></div><div class="mini"><i></i><i></i><i></i></div><div class="mini"><i></i><i></i><i></i></div></div>
+ </div>
+</section>
+
+<!-- 4. Represión -->
+<section class="esc" id="s4">
+ <div class="banda fr"><span class="tag">FRANCO</span>
+  <div class="num" id="n114">0</div>
+  <div class="q4">desaparecidos por la represión franquista</div>
+  <div class="puntos" id="puntos"></div>
+  <div class="fecha4" id="fecha4"><span>27 SEP 1975 · últimos fusilamientos</span><i></i><span>20 NOV · muere</span></div>
+ </div>
+ <div class="banda ps" id="ps4"><span class="tag">SÁNCHEZ</span>
+  <div class="mitin">
+   <div id="mi1"><svg viewBox="0 0 64 64" fill="none" stroke="#0a6f69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26h10l24-12v36L20 38H10z"/><path d="M20 38l4 14h8l-3-12"/><path d="M50 26a8 8 0 0 1 0 12"/></svg>Hacen campaña</div>
+   <div id="mi2"><svg viewBox="0 0 64 64" fill="none" stroke="#0a6f69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12v40M14 14h30l-6 9 6 9H14"/></svg>Se manifiestan</div>
+  </div>
+  <div id="copa"><svg viewBox="0 0 64 64" fill="none" stroke="#17191f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10h24v14a12 12 0 0 1-24 0z"/><path d="M20 14H10a8 8 0 0 0 10 12M44 14h10a8 8 0 0 1-10 12"/><path d="M32 36v10M22 54h20M26 46h12v8H26z"/></svg>Y le ganan las elecciones</div>
+ </div>
+</section>
+
+<!-- 5. Venezuela -->
+<section class="esc" id="s5">
+ <span class="etq">¿Como Venezuela? · 2024</span>
+ <div class="actas"><b>Las actas</b>
+  <svg class="carp" viewBox="0 0 64 52" fill="none" stroke="#5a5f6b" stroke-width="3.5" stroke-linejoin="round"><path d="M4 10h20l5 6h31v32H4z"/></svg>
+  <span class="int" id="int">?</span></div>
+ <div class="exilio"><b>Su rival, exiliado</b>
+  <svg class="ruta" viewBox="0 0 330 150"><path id="arco" d="M20 130 C 100 10, 230 10, 310 120" fill="none" stroke="#c9cdd6" stroke-width="5" stroke-dasharray="10 12"/>
+   <g id="avion"><path d="M-16 0 16 0M4 -12 10 0 4 12M-12 -6 -8 0 -12 6" fill="none" stroke="#0a6f69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+  <span class="dest" id="dest">… en España</span></div>
+ <div class="fh"><h3>Libertad, según Freedom House<small>sobre 100 · informe 2026</small></h3>
+  <div class="barra" id="b-es"><span class="p">España</span><span class="pista"><span class="lleno"></span><span class="num" id="n91">0</span></span></div>
+  <div class="barra" id="b-ve"><span class="p">Venezuela</span><span class="pista"><span class="lleno"></span><span class="num" id="n13">0</span></span></div>
+ </div>
+</section>
+
+<!-- 6. Cierre -->
+<section class="esc" id="s6">
+ <div class="mancha" style="width:760px;height:760px;left:-300px;top:1050px;background:rgba(79,214,203,.22)"></div>
+ <div class="mancha" style="width:700px;height:700px;right:-280px;top:200px;background:rgba(123,63,228,.3)"></div>
+ <div class="a">Puedes criticar a Sánchez todo lo que quieras.</div>
+ <div class="b">Precisamente por eso, <u>no es una dictadura</u>.</div>
+ <div class="fuente">Fuentes: Ministerio del Interior (29N), Tribunal Supremo, Audiencia de Badajoz, Audiencia de Madrid, Audiencia Nacional (2008) y Freedom House 2026.</div>
+</section>
+
+<div class="cortina" id="cortina"></div>
+<div class="hud"><div class="prog"><i id="prog"></i></div><div class="marca"><svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="currentColor"/></svg>Monitor político</div></div>
+<div class="subs" id="subs"></div>
+
+<script>window.DATOS = {{DATOS}};</script>
+<script src="{{GSAP}}"></script>
+<script>
+(function(){
+const D = window.DATOS, E = D.escenas;
+window.__faltan = [];
+const norm = w => String(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ]/g,'');
+function T(s, palabra, n, fb){ n = n||1; let c = 0;
+  for (const w of E[s].palabras){ if (norm(w.p) === norm(palabra) && ++c === n) return w.i; }
+  window.__faltan.push(s+':'+palabra); return fb !== undefined ? fb : E[s].inicio + 0.5; }
+const ini = s => E[s].inicio, fin = s => E[s].inicio + E[s].dur;
+const fmt = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const tl = gsap.timeline({paused:true}); window.__tl = tl;
+function cuenta(sel, hasta, t, dur){ const el = document.querySelector(sel), o = {v:0}; el.textContent = '0';
+  tl.to(o, {v:hasta, duration:dur||1, ease:'power2.out', onUpdate:()=>{ el.textContent = fmt(o.v); }}, t); }
+let semilla = 11; const azar = () => (semilla = (semilla*16807) % 2147483647) / 2147483647;
+
+// ---------- progreso, escenas y cortinas ----------
+tl.to('#prog', {scaleX:1, ease:'none', duration:D.total}, 0);
+function hud(osc, t){ tl.set('.marca', {color: osc ? '#ffffff' : '#17191f'}, t)
+  .set('.prog', {backgroundColor: osc ? 'rgba(255,255,255,.18)' : 'rgba(23,25,31,.12)'}, t)
+  .set('#prog', {backgroundColor: osc ? '#4fd6cb' : '#13a89e'}, t); }
+const ESC = ['#s1','#s2','#s3','#s4','#s5','#s6'];
+gsap.set(ESC[0], {autoAlpha:1});
+const COLORES = ['#3b3a36','#13a89e','#3b3a36','#7b3fe4','#17191f'];
+for (let k = 1; k < ESC.length; k++){
+  const B = ini(k);
+  tl.fromTo('#cortina', {y:0, backgroundColor:COLORES[k-1]}, {y:-1920-190, duration:.34, ease:'power2.in', immediateRender:false}, B-.34);
+  tl.set(ESC[k-1], {autoAlpha:0}, B).set(ESC[k], {autoAlpha:1}, B);
+  tl.to('#cortina', {y:-1920-2300-200, duration:.34, ease:'power2.out'}, B);
+}
+
+// ---------- subtítulos ----------
+const subs = document.getElementById('subs');
+E.forEach((e, s) => {
+  let trozo = [];
+  const cierra = () => { if (!trozo.length) return;
+    const div = document.createElement('div'); div.className = 'linea';
+    trozo.forEach((w, k) => { const sp = document.createElement('span'); sp.textContent = w.p; div.appendChild(sp);
+      if (k < trozo.length - 1) div.appendChild(document.createTextNode(' ')); w.el = sp; });
+    subs.appendChild(div); div._ws = trozo.slice(); trozo = []; };
+  e.palabras.forEach(w => { trozo.push(w); const largo = trozo.map(x => x.p).join(' ').length;
+    if (/[.?!:,…]$/.test(w.p) && trozo.length >= 3 || trozo.length >= 5 || largo > 24) cierra(); });
+  cierra();
+});
+const lineas = [...subs.children];
+lineas.forEach((div, k) => {
+  const ws = div._ws, a = ws[0].i - .05, sig = lineas[k+1] ? lineas[k+1]._ws[0].i - .05 : D.total;
+  const b = Math.min(sig, ws[ws.length-1].f + .7);
+  tl.set(div, {display:'block'}, a).set(div, {display:'none'}, b);
+  tl.fromTo(div, {scale:.92}, {scale:1, duration:.18, ease:'back.out(3)', immediateRender:false}, a);
+  ws.forEach(w => { tl.fromTo(w.el, {color:'#ffffff'}, {color:'#4fd6cb', duration:.06, immediateRender:false}, w.i)
+                      .to(w.el, {color:'#ffffff', duration:.2}, Math.max(w.f, w.i + .15)); });
+});
+
+// ---------- 1. Gancho ----------
+gsap.set(['#t1','#es-fr','#es-ps','#vs1'], {autoAlpha:0});
+tl.fromTo('#bu1', {autoAlpha:0, y:40, scale:.9}, {autoAlpha:1, y:0, scale:1, duration:.4, ease:'back.out(2)'}, .1);
+tl.to('#bu1', {rotation:-1.5, duration:.06, yoyo:true, repeat:5}, T(0,'dictador',1,1.2));
+const tVe = T(0,'venezuela',1,2.6);
+tl.fromTo('#bu2', {autoAlpha:0, y:40, scale:.9}, {autoAlpha:1, y:0, scale:1, duration:.4, ease:'back.out(2)'}, tVe - .5);
+const tCo = T(0,'comparemos',1,fin(0)-2);
+tl.to(['#bu1','#bu2'], {autoAlpha:0, y:-60, duration:.3, stagger:.05}, T(0,'vale',1,tCo-.6) - .1);
+tl.fromTo('#t1', {autoAlpha:0, scale:.8}, {autoAlpha:1, scale:1, duration:.4, ease:'back.out(2)', immediateRender:false}, tCo - .2);
+tl.fromTo('#es-fr', {autoAlpha:0, x:-500, rotation:-20}, {autoAlpha:1, x:0, rotation:-4, duration:.5, ease:'back.out(1.6)', immediateRender:false}, tCo - .1);
+tl.fromTo('#es-ps', {autoAlpha:0, x:500, rotation:20}, {autoAlpha:1, x:0, rotation:4, duration:.5, ease:'back.out(1.6)', immediateRender:false}, tCo - .1);
+tl.fromTo('#vs1', {autoAlpha:0, scale:0, rotation:-120}, {autoAlpha:1, scale:1, rotation:0, duration:.4, ease:'back.out(2.5)', immediateRender:false}, tCo + .3);
+tl.to('#s1', {x:12, duration:.05, yoyo:true, repeat:5, ease:'none'}, tCo + .45).set('#s1', {x:0}, tCo + .75);
+
+// ---------- 2. Elecciones ----------
+const s2 = ini(1);
+gsap.set(['#ps2 .fila','#tel','#peg2'], {autoAlpha:0});
+tl.fromTo('#fr2', {x:-1080}, {x:0, duration:.45, ease:'power3.out'}, s2 + .05);
+tl.fromTo('#ps2', {x:1080}, {x:0, duration:.45, ease:'power3.out'}, s2 + .15);
+tl.fromTo('#fr2 .cero', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.4}, T(1,'treinta',1,s2+1) - .2);
+tl.fromTo('#cadena', {scale:0}, {scale:1, duration:.35, ease:'back.out(3)', svgOrigin:'32 43'}, T(1,'libres',1,s2+2.2) - .1);
+tl.fromTo('#n0', {scale:1.6}, {scale:1, duration:.35, ease:'back.out(3)', immediateRender:false}, T(1,'libres',1,s2+2.2));
+const tPi = T(1,'pierde',1,s2+5);
+tl.fromTo('#ps2 .fila', {autoAlpha:0}, {autoAlpha:1, duration:.2, stagger:.12}, T(1,'convoca',1,tPi-1.2));
+tl.fromTo(['#bpp','#bpsoe'], {scaleX:0}, {scaleX:1, duration:.6, ease:'power2.out', stagger:.12, immediateRender:false}, T(1,'convoca',1,tPi-1.2) + .1);
+tl.to('#bpsoe', {opacity:.45, duration:.3}, tPi);
+const tLl = T(1,'llama',1,tPi+1.5);
+tl.fromTo('#tel', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, tLl - .1);
+tl.to('#tel svg', {rotation:14, duration:.06, yoyo:true, repeat:9, transformOrigin:'50% 50%'}, tLl + .2);
+tl.fromTo('#peg2', {autoAlpha:0, scale:2.4, rotation:-16}, {autoAlpha:1, scale:1, rotation:-4, duration:.35, ease:'back.out(2)', immediateRender:false}, T(1,'rarisimo',1,fin(1)-1.4) - .3);
+
+// ---------- 3. Jueces y prensa ----------
+const s3 = ini(2);
+gsap.set(['#sello3','.partidos','.ver','.mini'], {autoAlpha:0}); gsap.set('.partidos .bola', {'--x':0});
+tl.fromTo('#s3 .periodico', {autoAlpha:0, y:-40, rotation:-6}, {autoAlpha:1, y:0, rotation:-2, duration:.45, ease:'back.out(2)'}, s3 + .1);
+tl.fromTo('.partidos', {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:.35, immediateRender:false}, T(2,'partidos',1,s3+1) - .2);
+tl.to('.partidos .bola', {'--x':1, duration:.2, stagger:.12}, T(2,'prohibidos',1,s3+2));
+const tCe = T(2,'censor',1,s3+3.5);
+tl.to('#s3 .periodico .l i', {scaleX:1, duration:.25, stagger:.08, ease:'power1.in'}, tCe - .8);
+tl.fromTo('#sello3', {autoAlpha:0, scale:2.6, rotation:-30}, {autoAlpha:1, scale:1, rotation:-12, duration:.25, ease:'power4.in', immediateRender:false}, tCe);
+tl.to('#s3 .banda.fr', {x:8, duration:.04, yoyo:true, repeat:3}, tCe + .25);
+[['#v1','fiscal',5.5],['#v2','hermano',7],['#v3','mujer',8.3]].forEach(([id, w, fb]) => {
+  const t = T(2, w, 1, s3 + fb);
+  tl.fromTo(id, {autoAlpha:0, x:-80}, {autoAlpha:1, x:0, duration:.35, ease:'back.out(2)', immediateRender:false}, t - .25);
+  tl.fromTo(id + ' svg', {rotation:-40}, {rotation:0, duration:.25, ease:'back.out(4)', transformOrigin:'80% 80%', immediateRender:false}, t + .05);
+});
+tl.fromTo('.mini', {autoAlpha:0, y:60, rotation:i => (i-1)*8}, {autoAlpha:1, y:0, rotation:i => (i-1)*5, duration:.35, stagger:.1, ease:'back.out(2)', immediateRender:false}, T(2,'prensa',2,fin(2)-2) - .1);
+
+// ---------- 4. Represión ----------
+const s4 = ini(3);
+const P = document.getElementById('puntos'); for (let k = 0; k < 114; k++){ P.appendChild(document.createElement('i')); }
+gsap.set(['#fecha4','.mitin > div','#copa'], {autoAlpha:0});
+const tN = T(3,'ciento',1,s4+2);
+tl.fromTo('#n114', {autoAlpha:0}, {autoAlpha:1, duration:.3}, s4 + .2);
+cuenta('#n114', 114226, tN - .3, 1.6);
+tl.fromTo('.q4', {autoAlpha:0}, {autoAlpha:1, duration:.4}, tN);
+tl.fromTo('#puntos i', {autoAlpha:0, scale:0}, {autoAlpha:1, scale:1, duration:.2, stagger:.012}, tN - .2);
+const tFu = T(3,'fusilo',1,s4+4.5);
+tl.to(['#n114','.q4'], {autoAlpha:0, duration:.3}, tFu - .3);
+tl.to('#puntos', {y:-170, duration:.5, ease:'power2.inOut'}, tFu - .3);
+tl.fromTo('#fecha4', {autoAlpha:0, y:20}, {autoAlpha:1, y:0, duration:.45, immediateRender:false}, tFu - .1);
+const tRi = T(3,'rivales',1,s4+7);
+tl.fromTo('#mi1', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, T(3,'campana',1,tRi+1) - .3);
+tl.fromTo('#mi2', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, T(3,'campana',1,tRi+1) + .2);
+const tGa = T(3,'ganar',1,fin(3)-1.5);
+tl.fromTo('#copa', {autoAlpha:0, scale:.4}, {autoAlpha:1, scale:1, duration:.4, ease:'back.out(2.5)', immediateRender:false}, tGa - .3);
+const ps4 = document.getElementById('ps4'), colores = ['#ffd84a','#13a89e','#7b3fe4','#4fd6cb','#e3262d','#1d6fd1'];
+for (let k = 0; k < 40; k++){ const c = document.createElement('i'); c.className = 'confeti'; c.style.left = (140 + azar()*800) + 'px';
+  c.style.background = colores[k % colores.length]; ps4.appendChild(c);
+  tl.fromTo(c, {y:0, rotation:0, autoAlpha:1}, {y:380 + azar()*120, rotation:(azar()-.5)*720, duration:1.4 + azar()*.6, ease:'power1.in', immediateRender:false}, tGa - .1 + azar()*.4); }
+gsap.set('.confeti', {autoAlpha:0});
+
+// ---------- 5. Venezuela ----------
+const s5 = ini(4);
+gsap.set(['.actas','.exilio','#int','#dest','.fh'], {autoAlpha:0});
+tl.fromTo('#s5 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease:'back.out(2)'}, s5 + .1);
+const tAc = T(4,'actas',1,s5+3);
+tl.fromTo('.actas', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, T(4,'maduro',1,tAc-1.5) - .2);
+tl.fromTo('#int', {autoAlpha:0, scale:3}, {autoAlpha:1, scale:1, duration:.3, ease:'back.out(3)', immediateRender:false}, tAc);
+const tEx = T(4,'exiliado',1,tAc+2);
+tl.fromTo('.exilio', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.35, ease:'back.out(2)', immediateRender:false}, tEx - .6);
+const arco = document.getElementById('arco'), L = arco.getTotalLength(), av = document.getElementById('avion'), oA = {t:0};
+const pon = () => { const p = arco.getPointAtLength(oA.t * L), q = arco.getPointAtLength(Math.min(L, oA.t * L + 1));
+  av.setAttribute('transform', `translate(${p.x},${p.y}) rotate(${Math.atan2(q.y-p.y, q.x-p.x)*180/Math.PI})`); };
+pon();
+tl.to(oA, {t:1, duration:1.6, ease:'power1.inOut', onUpdate:pon}, tEx - .3);
+tl.fromTo('#dest', {autoAlpha:0, y:16}, {autoAlpha:1, y:0, duration:.3, immediateRender:false}, T(4,'espana',1,tEx+1.2) - .1);
+const t91 = T(4,'noventa',1,fin(4)-4);
+tl.fromTo('.fh', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.35, immediateRender:false}, T(4,'freedom',1,t91-1.2) - .2);
+tl.to('#b-es .lleno', {scaleX:1, duration:.9, ease:'power2.out'}, t91 - .1);
+cuenta('#n91', 91, t91 - .1, .9);
+const t13 = T(4,'trece',1,fin(4)-1);
+tl.to('#b-ve .lleno', {scaleX:1, duration:.6, ease:'power2.out'}, t13 - .1);
+cuenta('#n13', 13, t13 - .1, .6);
+
+// ---------- 6. Cierre ----------
+const s6 = ini(5);
+hud(true, s6);
+tl.fromTo('#s6 .a', {autoAlpha:0, y:40}, {autoAlpha:1, y:0, duration:.45, ease:'power2.out'}, s6 + .1);
+tl.fromTo('#s6 .b', {autoAlpha:0, scale:.8}, {autoAlpha:1, scale:1, duration:.5, ease:'back.out(2)'}, T(5,'precisamente',1,s6+2.5) - .1);
+tl.fromTo('#s6 .fuente', {autoAlpha:0}, {autoAlpha:1, duration:.4}, T(5,'precisamente',1,s6+2.5) + .6);
+
+tl.seek(0, false);
+})();
+</script>
+</body></html>
