@@ -1,0 +1,88 @@
+{
+ "fecha": "Miércoles, 9 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "Huelga de profesores en Madrid: nueve semanas después, ¿qué piden?",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "mapa",
+   "ccaa": "madrid"
+  }
+ },
+ "claves": [
+  {
+   "icono": "educacion",
+   "etq": "Madrid",
+   "titular": "Nueve semanas de huelga en la enseñanza pública",
+   "txt": "Los sindicatos piden menos horas de clase por docente, menos alumnos por aula y 600 euros más al mes. Hoy se concentran en la Puerta del Sol.",
+   "claro": "La Comunidad de Madrid dice que esa subida costaría 665 millones al año y ofrece complementos de hasta 400 euros al mes.",
+   "fuente": "Europa Press y EFE"
+  },
+  {
+   "icono": "lupa",
+   "etq": "Melilla",
+   "titular": "PP y Vox recurren el resultado de Melilla",
+   "txt": "Ahora decide la Junta Electoral Central, en pocos días. En Melilla, el PSOE sacó 4.781 votos más que el PP.",
+   "claro": "Después se proclama al diputado elegido. Aún se podría recurrir a los tribunales.",
+   "fuente": "Infobae"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Congreso",
+   "titular": "Los diputados ya entregan sus credenciales",
+   "txt": "Desde hoy y hasta el 22 de diciembre. La credencial es el documento que prueba que han ganado su escaño.",
+   "claro": "El nuevo Congreso se reúne por primera vez el 23 de diciembre.",
+   "fuente": "EFE"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Gobierno en funciones",
+   "titular": "Segundo Consejo de Ministros tras las elecciones",
+   "txt": "Un Gobierno en funciones solo se ocupa del día a día y de lo urgente. Mientras, PP y Vox siguen negociando para formar Gobierno.",
+   "fuente": "EFE"
+  },
+  {
+   "icono": "trabajo",
+   "etq": "Galicia y Aragón",
+   "titular": "Ayudas para máster y plazas de profe",
+   "txt": "Galicia publica quién recibe ayuda para pagar un máster oficial si tienes título universitario y estás en paro. Aragón aprueba su oferta de plazas de profesor de 2026.",
+   "fuente": "DOG y BOA"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "huelga profesores Madrid",
+  "claves": [
+   1
+  ],
+  "completo": true,
+  "compartir": "Mándaselo a quien estudia o da clase en Madrid",
+  "narracion": [
+   "¿Qué piden los profesores en huelga en Madrid?",
+   "Nueve semanas de huelga. Piden menos horas de clase, menos alumnos por aula y seiscientos euros más al mes. La Comunidad dice que costaría seiscientos sesenta y cinco millones al año y ofrece hasta cuatrocientos euros.",
+   "Mándaselo a quien estudia o da clase en Madrid."
+  ],
+  "gancho": "¿Qué piden los profesores en huelga en Madrid?"
+ },
+ "instagram": {
+  "texto": "Huelga de profesores en Madrid: el profesorado de la enseñanza pública no universitaria cumple nueve semanas de huelga indefinida. Los sindicatos convocantes piden menos horas de clase por docente, menos alumnos por aula y 600 euros más al mes. La Comunidad de Madrid dice que esa subida costaría 665 millones al año y ofrece una carrera profesional con complementos de hasta 400 euros al mes.\n\nEn el resto del día: PP y Vox recurren ante la Junta Electoral Central el resultado de Melilla, los diputados elegidos empiezan a entregar sus credenciales en el Congreso y el Gobierno en funciones celebra su segundo Consejo de Ministros desde las elecciones. Y si buscas máster o plaza de profe: Galicia publica a quién da ayuda para pagar un máster si tienes título y estás en paro, y Aragón aprueba su oferta de plazas de profesor.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#huelgaeducativa #educaciónpública #Madrid #política #España",
+  "alt": [
+   "Portada: Huelga de profesores en Madrid: nueve semanas después, ¿qué piden? Lo que ha pasado hoy en política, explicado en un minuto. Miércoles, 9 de diciembre. Un mapa de España con la Comunidad de Madrid destacada.",
+   "Nueve semanas de huelga en la enseñanza pública de Madrid. Los sindicatos piden menos horas de clase por docente, menos alumnos por aula y 600 euros más al mes. Hoy se concentran en la Puerta del Sol. La Comunidad de Madrid dice que esa subida costaría 665 millones al año y ofrece complementos de hasta 400 euros al mes.",
+   "PP y Vox recurren el resultado de Melilla. Ahora decide la Junta Electoral Central, en pocos días. En Melilla, el PSOE sacó 4.781 votos más que el PP. Después se proclama al diputado elegido; aún se podría recurrir a los tribunales.",
+   "Los diputados ya entregan sus credenciales en el Congreso, desde hoy y hasta el 22 de diciembre. La credencial es el documento que prueba que han ganado su escaño. El nuevo Congreso se reúne por primera vez el 23 de diciembre.",
+   "Segundo Consejo de Ministros tras las elecciones. Un Gobierno en funciones solo se ocupa del día a día y de lo urgente. Mientras, PP y Vox siguen negociando para formar Gobierno.",
+   "Ayudas para máster y plazas de profe: Galicia publica quién recibe ayuda para pagar un máster oficial si tienes título universitario y estás en paro. Aragón aprueba su oferta de plazas de profesor de 2026.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Huelga profesores Madrid: nueve semanas de huelga en la pública. ¿Qué piden?",
+  "texto": "Huelga profesores Madrid: la enseñanza pública no universitaria cumple nueve semanas de huelga. Piden menos horas de clase, menos alumnos por aula y 600 euros más al mes. La Comunidad dice que costaría 665 millones al año y ofrece hasta 400 euros. #huelgaeducativa #profes #educacionpublica #Madrid"
+ }
+}
