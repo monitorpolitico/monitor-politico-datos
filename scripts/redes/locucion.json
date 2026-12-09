@@ -8,5 +8,6 @@
  "ajustes": null,
  "palabras_por_segundo": 2.4,
  "tempo": 1.1,
- "volumen_lufs": -14
+ "volumen_lufs": -14,
+ "sincronia": true
 }

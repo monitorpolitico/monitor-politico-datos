@@ -1,0 +1,2 @@
+GSAP 3.15.1 (https://gsap.com), sin cambios, copiado del paquete de npm.
+Licencia: Standard "No Charge" GSAP License, https://gsap.com/standard-license (gratis, también para uso comercial).

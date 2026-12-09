@@ -13,13 +13,16 @@ El bloque opcional “video” del spec decide qué sale (ver README, “Redes s
   maximo     segundos como mucho (por defecto 28; hasta 60) para piezas propias más largas que el vídeo diario
   voz        false: vídeo sin locución aunque esté activada en locucion.json
   narracion  lista opcional con lo que dice la voz en cada pantalla (portada, cada clave, cierre); si no está, se lee lo que sale escrito
-Con locución (scripts/redes/locucion.py), cada pantalla dura lo que dura su audio.
+Con locución (scripts/redes/locucion.py), cada pantalla dura lo que dura su audio. Si ElevenLabs da los tiempos de cada
+palabra, el texto se enciende justo cuando la voz lo dice y la palabra que suena se resalta en turquesa; lo anima GSAP
+(scripts/redes/vendor/gsap.min.js) con una línea de tiempo en pausa que se coloca en cada fotograma. Sin tiempos, como antes.
 """
-import asyncio, html, json, os, pathlib, subprocess, sys
+import asyncio, difflib, html, json, os, pathlib, re, subprocess, sys, unicodedata
 
 AQUI = pathlib.Path(__file__).resolve().parent
 FUENTE = (AQUI / "fuentes" / "AtkinsonHyperlegibleNext.ttf").as_uri()
 CHROME = "/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None
+GSAP = (AQUI / "vendor" / "gsap.min.js").as_uri()
 
 IC = json.load(open(AQUI / "iconos.json"))
 sys.path.insert(0, str(AQUI))
@@ -91,7 +94,70 @@ h1.h1img{font-size:84px}
 .osc h2{color:#fff}.osc .txt{color:#dfe1e7}
 .web{margin-top:56px;font-size:52px;font-weight:800;color:#4fd6cb}
 .aviso{margin-top:70px;font-size:36px;line-height:1.4;color:#a3a9b6}
+.ws{opacity:.22}
+.ws,.wk{--act:#0a6f69}
+.osc .ws,.osc .wk{--act:#4fd6cb}
+.osc .web .wk{--act:#ffffff}
 """
+
+# Palabras sincronizadas con la voz: GSAP las enciende (.ws, empiezan apagadas) y resalta la que suena (.ws y .wk).
+SINCRO_JS = """<script src="GSAP"></script><script>
+(function(){var tl=gsap.timeline({paused:true});
+document.querySelectorAll('.ws,.wk').forEach(function(el){
+ var a=+el.dataset.t0,b=+el.dataset.t1,cs=getComputedStyle(el),base=cs.color,act=cs.getPropertyValue('--act').trim()||'#0a6f69';
+ if(el.classList.contains('ws'))tl.fromTo(el,{opacity:.22},{opacity:1,duration:.22,ease:'power1.out'},a);
+ if(el.dataset.h==='0')return;
+ tl.fromTo(el,{color:base},{color:act,duration:.08,ease:'none',immediateRender:false},a);
+ tl.to(el,{color:base,duration:.35,ease:'power1.out'},Math.max(b,a+.18));
+});
+window.__tl=tl;tl.seek(0,false);})();
+</script>"""
+
+
+def _norm(w):
+    w = unicodedata.normalize("NFKD", str(w).lower())
+    w = "".join(ch for ch in w if not unicodedata.combining(ch))
+    return re.sub(r"[^\w%€]", "", w)
+
+
+def tiempos(mostradas, habladas):
+    """(inicio, fin, dicha) en segundos de pantalla de cada palabra que se ve, a partir de las que dice la voz.
+    Las que coinciden toman su tiempo. Si en su lugar la voz dice otras palabras (cifras leídas con letras, narraciones
+    propias), se reparten el tiempo de esas. Si la voz no las dice, se encienden sin resaltarse (dicha = False)."""
+    if not mostradas or not habladas:
+        return None
+    a, b = [_norm(w) for w in mostradas], [_norm(w["p"]) for w in habladas]
+    t = [None] * len(a)
+    for bl in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(bl.size):
+            w = habladas[bl.b + k]
+            t[bl.a + k] = (w["i"], w["f"], True, bl.b + k)
+    n, k = len(t), 0
+    while k < n:
+        if t[k] is not None:
+            k += 1
+            continue
+        j = k
+        while j < n and t[j] is None:
+            j += 1
+        izq = t[k - 1][3] if k > 0 else -1          # índice de la palabra dicha antes del hueco
+        der = t[j][3] if j < n else len(habladas)   # y después
+        if der - izq > 1:   # la voz dice otras palabras en su lugar: se reparten su tiempo
+            ini, fin = habladas[izq + 1]["i"], habladas[der - 1]["f"]
+            paso = (fin - ini) / (j - k)
+            for m in range(k, j):
+                t[m] = (ini + paso * (m - k), ini + paso * (m - k + 1), True, izq)
+        else:               # la voz no las dice: se encienden al pasar por ahí, sin resaltarse
+            cuando = habladas[izq]["f"] if izq >= 0 else habladas[0]["i"]
+            for m in range(k, j):
+                t[m] = (cuando, cuando, False, izq)
+        k = j
+    return [x[:3] for x in t]
+
+
+def spans(ws, ts, clase):
+    return " ".join(f'<span class="{clase}" data-t0="{a:.3f}" data-t1="{b:.3f}"{"" if dicha else ' data-h="0"'}>{e(w)}</span>'
+                    for w, (a, b, dicha) in zip(ws, ts))
 
 
 def barras(i, total, dur):
@@ -213,12 +279,14 @@ def grafico_portada(g):
     return f'<div class="vgraf{" vimg" if g.get("tipo") == "imagen" else ""}">{html_g}</div>'
 
 
-def escena(d, i, lista=None):
-    """Devuelve (html, duración) de la escena i del vídeo."""
+def escena(d, i, lista=None, pal=None):
+    """Devuelve (html, duración) de la escena i del vídeo. pal: tiempos de las palabras que dice la voz en esta pantalla
+    (de locucion.prepara); con ellos, el texto se enciende y se resalta al ritmo de la voz."""
     lista = lista or escenas(d)
     tipo, c, dur = lista[i][:3]
     total = len(lista)
     v = opciones(d)
+    sincro = False
     if tipo == "portada":
         p = d["portada"]
         # Lo primero que se ve está ya en pantalla en el primer fotograma: sin animación de entrada.
@@ -226,8 +294,11 @@ def escena(d, i, lista=None):
                  else f'<span class="fecha">{e(d["fecha"])}</span>')
         con_img = (p.get("grafico") or {}).get("tipo") == "imagen"   # con imagen, el título más pequeño y sin subtítulo
         h1 = '<h1 class="h1img">' if con_img else "<h1>"
+        gancho = v.get("gancho") or p["titular"]
+        ts = tiempos(str(gancho).split(), pal)
+        sincro = bool(ts)
         cuerpo = (f'<div class="cuerpo">{busca}'
-                  f'{h1}{e(v.get("gancho") or p["titular"])}</h1>'
+                  f'{h1}{spans(str(gancho).split(), ts, "wk") if ts else e(gancho)}</h1>'
                   + ("" if con_img else f'<p class="sub a" style="animation-delay:.9s">{e(v.get("sub") or p["sub"])}</p>') + '</div>'
                   + ("" if GR.es_fondo(p.get("grafico")) else grafico_portada(p["grafico"]) if p.get("grafico") else
                   '<svg class="arcos traza" viewBox="0 0 34 22"><path pathLength="1" style="animation-delay:.5s" d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#c8ebe6" stroke-width="3.6" stroke-linecap="round"/>'
@@ -236,6 +307,37 @@ def escena(d, i, lista=None):
         if GR.es_fondo(p.get("grafico")):
             cuerpo = GR.fondo(p["grafico"]) + cuerpo
             clase = "con-fondo"
+    elif tipo == "clave" and pal:
+        txt, lista_c, claro = textos_clave(c, v)
+        grupos = [("tit", c["titular"])] + ([("txt", txt)] if txt else []) + [("li", x) for x in (lista_c or [])] + ([("claro", claro)] if claro else [])
+        ts = tiempos([w for _, x in grupos for w in str(x).split()], pal)
+        sincro = True
+        partes, k = {}, 0
+        for g, x in grupos:
+            ws = str(x).split()
+            partes.setdefault(g, []).append((ws, ts[k:k + len(ws)]))
+            k += len(ws)
+        ws_t, ts_t = partes["tit"][0]
+        html_txt = ""
+        if txt:
+            ws_x, ts_x = partes["txt"][0]
+            html_txt += f'<p class="txt a" style="animation-delay:{min(0.7, max(0.3, ts_x[0][0] - 0.4)):.2f}s">{spans(ws_x, ts_x, "ws")}</p>'
+        if lista_c:
+            html_txt += '<ul class="lista">' + "".join(
+                f'<li class="a" style="animation-delay:{max(0.3, tl_[0][0] - 0.35):.2f}s">{spans(wl, tl_, "ws")}</li>'
+                for wl, tl_ in partes["li"]) + "</ul>"
+        if claro:
+            ws_c, ts_c = partes["claro"][0]
+            html_txt += (f'<p class="claro a" style="animation-delay:{max(0.7, ts_c[0][0] - 0.45):.2f}s"><b>{e(c.get("claro_t","Qué significa"))}</b>'
+                         f'{spans(ws_c, ts_c, "ws")}</p>')
+        fin_voz = ts[-1][1] if ts else 1.5
+        fuente = (f'<p class="fuente a" style="animation-delay:{min(max(1.2, fin_voz - 0.6), max(1.2, dur - 1.2)):.2f}s">Fuente: {e(c["fuente"])}</p>'
+                  if c.get("fuente") else "")
+        cuerpo = (f'<div class="cuerpo">'
+                  f'<p class="etq a" style="animation-delay:.05s">{e(c["etq"])}</p>'
+                  f'<h2 class="a" style="animation-delay:.2s">{spans(ws_t, ts_t, "wk")}</h2>'
+                  f'{html_txt}{fuente}</div>{VS.visual(c)}')
+        clase = "con-vis"
     elif tipo == "clave":
         txt, lista_c, claro = textos_clave(c, v)
         # El texto aparece entero pero apagado y se va encendiendo palabra a palabra mientras habla la voz.
@@ -261,13 +363,20 @@ def escena(d, i, lista=None):
         clase = "con-vis"
     else:
         ci = d["cierre"]
-        cuerpo = (f'<div class="cuerpo"><h2 class="a" style="animation-delay:.1s">{e(v.get("compartir") or ci["titular"])}</h2>'
-                  f'<p class="web a" style="animation-delay:.5s">{e(ci["web"])}</p>'
+        tit_c = str(v.get("compartir") or ci["titular"]).split()
+        web_c = str(ci["web"]).split() if " " in ci.get("web", "") else []   # la web solo se lee si es una frase
+        ts = tiempos(tit_c + web_c, pal)
+        sincro = bool(ts)
+        h2_c = spans(tit_c, ts[:len(tit_c)], "wk") if ts else e(v.get("compartir") or ci["titular"])
+        web_h = spans(web_c, ts[len(tit_c):], "wk") if ts and web_c else e(ci["web"])
+        cuerpo = (f'<div class="cuerpo"><h2 class="a" style="animation-delay:.1s">{h2_c}</h2>'
+                  f'<p class="web a" style="animation-delay:.5s">{web_h}</p>'
                   f'<p class="aviso a" style="animation-delay:.9s">{e(d["fecha"])} · {e(ci["aviso"])}</p></div>')
         clase = "osc"
     color = "#ffffff" if clase == "osc" else "#17191f"
     page = (f'<!doctype html><html lang="es"><meta charset="utf-8"><style>{CSS.replace("FUENTE", FUENTE)}{GR.CSS}{VS.CSS}</style><body class="{clase}">'
-            f'<section class="s {clase}"><div class="amb"><i></i><i></i></div>{barras(i, total, dur)}<div class="marca">{LOGO.format(c=color)}Monitor político</div>{cuerpo}</section></body></html>')
+            f'<section class="s {clase}"><div class="amb"><i></i><i></i></div>{barras(i, total, dur)}<div class="marca">{LOGO.format(c=color)}Monitor político</div>{cuerpo}</section>'
+            + (SINCRO_JS.replace("GSAP", GSAP) if sincro else "") + '</body></html>')
     return page, dur
 
 
@@ -279,7 +388,9 @@ async def render(entrada, salida, muestras=False, voz=None):
     if voz:
         lista = [(t, c, f) for (t, c, _), f in zip(lista, voz["duraciones"])]
     n = len(lista)
-    print(f"vídeo: {n} escenas, {round(sum(x[2] for x in lista), 1)} s, {'con' if voz else 'sin'} voz", flush=True)
+    pals = (voz or {}).get("palabras") or [None] * n
+    print(f"vídeo: {n} escenas, {round(sum(x[2] for x in lista), 1)} s, {'con' if voz else 'sin'} voz"
+          + (f", texto sincronizado en {sum(1 for x in pals if x)} de {n} pantallas" if voz else ""), flush=True)
     tmp = pathlib.Path(salida).with_suffix("")
     tmp.mkdir(parents=True, exist_ok=True)
     async with async_playwright() as p:
@@ -287,7 +398,7 @@ async def render(entrada, salida, muestras=False, voz=None):
         pg = await b.new_page(viewport={"width": W, "height": H})
         partes = []
         for i in range(n):
-            page, dur = escena(d, i, lista)
+            page, dur = escena(d, i, lista, pals[i] if i < len(pals) else None)
             html_f = tmp / f"escena-{i+1:02d}.html"
             html_f.write_text(page)
             await pg.goto(html_f.resolve().as_uri())
@@ -295,7 +406,7 @@ async def render(entrada, salida, muestras=False, voz=None):
             await pg.evaluate("document.getAnimations().forEach(a=>a.pause())")
             frames = int(round(dur * FPS))
             if muestras:
-                await pg.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={dur*1000-1})")
+                await pg.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={dur*1000-1});if(window.__tl)window.__tl.seek({dur-0.001},false);0")
                 await pg.screenshot(path=str(tmp / f"muestra-{i+1:02d}.jpg"), type="jpeg", quality=92)
                 continue
             parte = tmp / f"escena-{i+1:02d}.mp4"
@@ -305,7 +416,7 @@ async def render(entrada, salida, muestras=False, voz=None):
                                    "-r", str(FPS), str(temp)], stdin=subprocess.PIPE)
             for f in range(frames):
                 t = f / FPS * 1000
-                await pg.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={t})")
+                await pg.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={t});if(window.__tl)window.__tl.seek({t/1000},false);0")
                 ff.stdin.write(await pg.screenshot(type="jpeg", quality=92))
             ff.stdin.close()
             if ff.wait() != 0:
