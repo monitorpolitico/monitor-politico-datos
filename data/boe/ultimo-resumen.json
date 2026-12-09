@@ -1,14 +1,36 @@
 {
- "fecha": "2026-12-08",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261208",
+ "fecha": "2026-12-09",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261209",
  "formato": "json",
- "total_items": 83,
- "seccion_I": [],
+ "total_items": 204,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-25833",
+   "titulo": "Enmiendas de 2024 a las prescripciones sobre el mantenimiento, examen minucioso, prueba de funcionamiento, revisión y reparación de los botes salvavidas y los botes de rescate, dispositivos de puesta a flote y aparejos de suelta (Resolución MSC.402(96)), adoptadas mediante la Resolución MSC.559(108).",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "epigrafe": "Tratados internacionales",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25833.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25833"
+  },
+  {
+   "id": "BOE-A-2026-25834",
+   "titulo": "Ley Foral 17/2026, de 5 de noviembre, de concesión de un suplemento de crédito por importe de 346.333,00 euros y de un crédito extraordinario por importe total de 5.271.250,00 euros en varios departamentos del Gobierno de Navarra en el Presupuesto de 2026.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD FORAL DE NAVARRA",
+   "epigrafe": "Suplementos de crédito",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25834.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25834"
+  }
+ ],
  "secciones": [
+  "I. Disposiciones generales",
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
   "III. Otras disposiciones",
-  "T.C. Sección del Tribunal Constitucional"
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
  ],
- "generado": "2026-12-08T09:33+01:00"
+ "generado": "2026-12-09T08:13+01:00"
 }
