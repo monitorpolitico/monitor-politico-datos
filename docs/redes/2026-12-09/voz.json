@@ -1,0 +1,30 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 19.4,
+ "caracteres": 311,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Qué piden los profesores en huelga en Madrid?",
+   "archivo": "voz/escena-01-ee64022e55a5.mp3",
+   "audio_s": 2.25,
+   "pantalla_s": 2.97
+  },
+  {
+   "tipo": "clave",
+   "texto": "Nueve semanas de huelga. Piden menos horas de clase, menos alumnos por aula y seiscientos euros más al mes. La Comunidad dice que costaría seiscientos sesenta y cinco millones al año y ofrece hasta cuatrocientos euros.",
+   "archivo": "voz/escena-02-ae425330db8b.mp3",
+   "audio_s": 12.36,
+   "pantalla_s": 13.27
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien estudia o da clase en Madrid.",
+   "archivo": "voz/escena-03-7d72782a40d8.mp3",
+   "audio_s": 2.55,
+   "pantalla_s": 3.2
+  }
+ ]
+}
