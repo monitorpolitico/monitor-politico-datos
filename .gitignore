@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# temporales de los generadores de vídeo
+docs/redes/*/_motion/
+docs/redes/*/video/
