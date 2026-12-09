@@ -1,0 +1,65 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 63.2,
+ "caracteres": 992,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "“Si quieren ayuda, que la pidan”. ¿Eso dijo Sánchez? ¿Y por qué no hubo estado de alarma? Vamos por partes.",
+   "archivo": "voz/escena-01-4e7d30f22f51.mp3",
+   "audio_s": 6.76,
+   "pantalla_s": 7.47,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "En una emergencia así, la ley pone al mando a la comunidad autónoma. Ese día mandaba la Generalitat: avisos, alertas al móvil y evacuaciones.",
+   "archivo": "voz/escena-02-e7affb1db120.mp3",
+   "audio_s": 8.51,
+   "pantalla_s": 9.43,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "La AEMET dio aviso rojo a las siete y media de la mañana. La alerta llegó a los móviles a las ocho y once de la tarde, con Paiporta ya inundada. Murieron doscientas treinta y cuatro personas.",
+   "archivo": "voz/escena-03-f95ab63ed7a5.mp3",
+   "audio_s": 10.69,
+   "pantalla_s": 11.6,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "¿Y la UME? Solo entra si la llama quien dirige la emergencia, y la Generalitat la pidió primero solo para Utiel. Con las carreteras cortadas, no llegó a Paiporta hasta pasada la medianoche.",
+   "archivo": "voz/escena-04-b0fd4400b17c.mp3",
+   "audio_s": 9.96,
+   "pantalla_s": 10.87,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El resto del ejército se pidió dos días después. Y el dos de noviembre, mientras anunciaba diez mil efectivos más, Sánchez dijo: “Si necesita más recursos, que los pida”.",
+   "archivo": "voz/escena-05-9c39088e3655.mp3",
+   "audio_s": 9.96,
+   "pantalla_s": 10.87,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "¿Podía el Gobierno tomar el mando con el estado de alarma? Sí, y no lo hizo. Pero eso no habría adelantado la alerta de las ocho y once.",
+   "archivo": "voz/escena-06-36400f303824.mp3",
+   "audio_s": 7.93,
+   "pantalla_s": 8.83,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Antes de repetir una frase, pregunta quién tenía el mando.",
+   "archivo": "voz/escena-07-91142e829d56.mp3",
+   "audio_s": 3.42,
+   "pantalla_s": 4.1,
+   "sincronia": "tts"
+  }
+ ]
+}

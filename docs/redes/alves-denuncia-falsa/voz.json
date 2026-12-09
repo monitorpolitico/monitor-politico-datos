@@ -1,0 +1,57 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 61.0,
+ "caracteres": 935,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Dani Alves, absuelto. Y en redes ya se repite: “una denuncia falsa te arruina la vida”. ¿Qué dice de verdad la sentencia?",
+   "archivo": "voz/escena-01-dedcf62a4d49.mp3",
+   "audio_s": 7.64,
+   "pantalla_s": 8.37,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El Supremo confirma la absolución porque no hay prueba suficiente. Pero lo deja claro: en ningún momento se ha dicho que la denunciante mintiera. Su relato no quedó corroborado.",
+   "archivo": "voz/escena-02-8566d6fcbfdc.mp3",
+   "audio_s": 10.18,
+   "pantalla_s": 11.1,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Absuelto quiere decir que no se pudo probar. Denuncia falsa es otra cosa, y casi nunca pasa: de más de dos millones y medio de denuncias por violencia de género desde dos mil nueve, solo ciento noventa y una acabaron en condena por denuncia falsa.",
+   "archivo": "voz/escena-03-888861fe7c6d.mp3",
+   "audio_s": 13.89,
+   "pantalla_s": 14.8,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Lo que sí pasa es lo contrario: menos de una de cada veinte mujeres que sufre violencia sexual fuera de la pareja lo denuncia.",
+   "archivo": "voz/escena-04-f7bef8459b73.mp3",
+   "audio_s": 7.27,
+   "pantalla_s": 8.2,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "En este caso, él pasó catorce meses en prisión preventiva y hoy está absuelto y libre. Ella vio cómo la madre del futbolista difundía su identidad en redes.",
+   "archivo": "voz/escena-05-ab1401fb5547.mp3",
+   "audio_s": 10.11,
+   "pantalla_s": 11.03,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Absuelto no es lo mismo que denuncia falsa. Y una denuncia no condena a nadie: para eso hacen falta pruebas.",
+   "archivo": "voz/escena-06-29e27f0dd146.mp3",
+   "audio_s": 6.84,
+   "pantalla_s": 7.5,
+   "sincronia": "tts"
+  }
+ ]
+}

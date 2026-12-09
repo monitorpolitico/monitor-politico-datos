@@ -1,0 +1,57 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 59.3,
+ "caracteres": 892,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Dicen que Sánchez es un dictador y que estamos como Venezuela. Vale: comparemos dictadores.",
+   "archivo": "voz/escena-01-8bcf2a188786.mp3",
+   "audio_s": 5.53,
+   "pantalla_s": 6.23,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Franco: treinta y seis años sin elecciones libres. Sánchez: convoca elecciones, las pierde… y llama al ganador para felicitarlo. Un dictador rarísimo.",
+   "archivo": "voz/escena-02-922ba718940c.mp3",
+   "audio_s": 9.89,
+   "pantalla_s": 10.8,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Con Franco, los partidos estaban prohibidos y la prensa pasaba por el censor. Con Sánchez, condenan a su fiscal general y a su hermano, su mujer irá a juicio, y la prensa lo critica a diario.",
+   "archivo": "voz/escena-03-7c8676891422.mp3",
+   "audio_s": 11.13,
+   "pantalla_s": 12.03,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "La represión franquista dejó más de ciento catorce mil desaparecidos, y Franco fusiló hasta dos meses antes de morir. Los rivales de Sánchez hacen campaña… y le acaban de ganar las elecciones.",
+   "archivo": "voz/escena-04-6f97eafd762a.mp3",
+   "audio_s": 11.27,
+   "pantalla_s": 12.2,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "¿Y Venezuela? Allí, Maduro se proclamó ganador sin enseñar las actas, y su rival acabó exiliado… en España. Freedom House da a España noventa y uno sobre cien. A Venezuela, trece.",
+   "archivo": "voz/escena-05-98825099eb5b.mp3",
+   "audio_s": 11.56,
+   "pantalla_s": 12.47,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Puedes criticar a Sánchez todo lo que quieras. Precisamente por eso, no es una dictadura.",
+   "archivo": "voz/escena-06-8f273d525a12.mp3",
+   "audio_s": 4.95,
+   "pantalla_s": 5.6,
+   "sincronia": "tts"
+  }
+ ]
+}
