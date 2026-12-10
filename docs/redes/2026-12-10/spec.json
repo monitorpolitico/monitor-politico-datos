@@ -1,0 +1,91 @@
+{
+ "fecha": "Jueves, 10 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Tu primera casa? Castilla y León y Galicia podrán avalar a jóvenes en 2027",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "40",
+   "unidad": "años, como máximo",
+   "texto": "Edad para el aval “Mi primera vivienda” de Castilla y León"
+  }
+ },
+ "claves": [
+  {
+   "icono": "vivienda",
+   "etq": "Vivienda",
+   "titular": "Avales para comprar tu primera casa",
+   "txt": "El Gobierno autoriza a Castilla y León a avalar hipotecas de jóvenes de hasta 40 años, para casas de 240.000 euros o menos. Galicia, a menores de 46.",
+   "claro": "Con el aval, el banco presta una parte mayor del precio: necesitas menos ahorros para la entrada. Se pide en tu comunidad.",
+   "fuente": "La Moncloa y Ministerio de Hacienda"
+  },
+  {
+   "icono": "lupa",
+   "etq": "Elecciones",
+   "titular": "Los diputados esperan su acta unos días más",
+   "txt": "Vox ha recurrido el recuento del voto desde el extranjero. Hasta que la Junta Electoral Central resuelva, entre el viernes y el martes, no se proclama a los elegidos.",
+   "claro": "La prensa no prevé que cambie el primer día del nuevo Congreso, el 23 de diciembre.",
+   "fuente": "El Independiente y EFE"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Traspaso de poderes",
+   "titular": "Sánchez y Feijóo se reúnen el lunes",
+   "txt": "Será el lunes 14 a las 10.00 en La Moncloa, para empezar el relevo entre el Gobierno en funciones y el que venga.",
+   "claro": "Feijóo todavía tiene que ser elegido presidente en una investidura en el Congreso.",
+   "fuente": "Demócrata y La Región"
+  },
+  {
+   "icono": "cultura",
+   "etq": "Cine",
+   "titular": "Las ayudas al cine de Castilla y León, al Constitucional",
+   "txt": "Prohíben usar el dinero en “adoctrinamiento ideológico” o “propaganda partidista”. El Gobierno dice que eso choca con la libertad de expresión y de creación.",
+   "claro": "Ahora decide el Tribunal Constitucional si esa condición es válida.",
+   "fuente": "La Moncloa"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "Sumar",
+   "titular": "Urtasun no recogerá su acta de diputado",
+   "txt": "El ministro de Cultura en funciones seguirá en política, pero no “desde la primera línea”. Su escaño pasa a la siguiente persona de su lista.",
+   "fuente": "The Objective"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "avales primera vivienda jóvenes",
+  "gancho": "¿Tu primera casa? Castilla y León y Galicia podrán avalar a jóvenes en 2027",
+  "claves": [
+   1
+  ],
+  "completo": true,
+  "compartir": "Mándaselo a quien busca su primera casa",
+  "narracion": [
+   "¿Tu primera casa? Castilla y León y Galicia podrán avalar a jóvenes en dos mil veintisiete.",
+   "Castilla y León podrá avalar hipotecas de jóvenes de hasta cuarenta años. Galicia, de menores de cuarenta y seis. Con el aval, necesitas menos ahorros para la entrada.",
+   "Mándaselo a quien busca su primera casa. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Avales para comprar tu primera vivienda si eres joven: el Gobierno en funciones autoriza a Castilla y León a avalar en 2027 hipotecas de jóvenes de hasta 40 años, con su línea “Mi primera vivienda”, para casas de 240.000 euros o menos. Galicia podrá avalar a menores de 46 años que compren su primera vivienda. Con el aval, el banco presta una parte mayor del precio y necesitas menos ahorros para la entrada.\n\nEn el resto del día: los recursos de Vox contra el voto desde el extranjero retrasan unos días la proclamación de los diputados, Sánchez y Feijóo se reúnen el lunes en La Moncloa para empezar el traspaso de poderes, el Gobierno lleva al Constitucional las ayudas al cine de Castilla y León y Ernest Urtasun no recogerá su acta de diputado.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#vivienda #primeravivienda #jóvenes #política #España",
+  "alt": [
+   "Portada: ¿Tu primera casa? Castilla y León y Galicia podrán avalar a jóvenes en 2027. Lo que ha pasado hoy en política, explicado en un minuto. Jueves, 10 de diciembre. Una cifra grande: 40 años, como máximo, la edad para el aval “Mi primera vivienda” de Castilla y León.",
+   "Avales para comprar tu primera casa. El Gobierno autoriza a Castilla y León a avalar hipotecas de jóvenes de hasta 40 años, para casas de 240.000 euros o menos. Galicia, a menores de 46. Con el aval, el banco presta una parte mayor del precio y necesitas menos ahorros para la entrada.",
+   "Los diputados esperan su acta unos días más. Vox ha recurrido el recuento del voto desde el extranjero. Hasta que la Junta Electoral Central resuelva, entre el viernes y el martes, no se proclama a los elegidos. La prensa no prevé que cambie el primer día del nuevo Congreso, el 23 de diciembre.",
+   "Sánchez y Feijóo se reúnen el lunes 14 a las 10.00 en La Moncloa para empezar el traspaso de poderes. Feijóo todavía tiene que ser elegido presidente en una investidura.",
+   "Las ayudas al cine de Castilla y León, al Constitucional. Prohíben usar el dinero en adoctrinamiento ideológico o propaganda partidista; el Gobierno dice que eso choca con la libertad de expresión y de creación.",
+   "Urtasun no recogerá su acta de diputado. El ministro de Cultura en funciones seguirá en política, pero no desde la primera línea.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Avales primera vivienda jóvenes: Castilla y León y Galicia podrán avalarte en 2027",
+  "texto": "Avales primera vivienda jóvenes: Castilla y León podrá avalar en 2027 hipotecas de jóvenes de hasta 40 años, para casas de 240.000 euros o menos. Galicia, a menores de 46. Necesitas menos ahorros para la entrada. #primeravivienda #vivienda #CastillayLeón #Galicia"
+ }
+}
