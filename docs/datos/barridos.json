@@ -1,5 +1,251 @@
 [
  {
+  "fecha": "2026-12-10",
+  "titular": "Los recursos de Vox contra el voto desde el extranjero retrasan unos días la proclamación de los diputados. Sánchez y Feijóo se reúnen el lunes en La Moncloa para empezar el traspaso de poderes.",
+  "resumen": [
+   "Vox ha recurrido en las juntas electorales el recuento del voto de quienes viven en el extranjero. Mientras haya recursos pendientes, no se puede proclamar a los diputados elegidos ni darles su acta.",
+   "La Junta Electoral Central resolverá entre el viernes 11 y el martes 15, también los recursos de PP y Vox contra el resultado de Melilla. Los medios no prevén que cambie el primer día del nuevo Congreso, el 23 de diciembre.",
+   "Pedro Sánchez y Alberto Núñez Feijóo se reunirán el lunes 14, a las 10.00, en La Moncloa para empezar el traspaso de poderes.",
+   "El Gobierno en funciones lleva al Constitucional dos convocatorias de ayudas al cine de Castilla y León y autoriza avales para que jóvenes de Castilla y León y Galicia compren su primera vivienda.",
+   "Ernest Urtasun, ministro de Cultura en funciones, no recogerá su acta de diputado."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "Pedro Sánchez, presidente del Gobierno en funciones, y Alberto Núñez Feijóo, líder del PP, se reunirán el lunes 14 de diciembre a las 10.00 en el Palacio de La Moncloa para empezar el traspaso de poderes. Lo han confirmado fuentes del Gobierno y del PP. Llega tras la polémica por las 93 peticiones que el PP envió al Gobierno para el traspaso, que la portavoz del Gobierno, Elma Saiz, llamó “exigencias inauditas”.",
+      "claro": "Es el primer paso del relevo: el Gobierno que se va da al que llega la información que necesita para empezar a gobernar. Feijóo todavía tiene que ser elegido presidente en una investidura.",
+      "src": "Demócrata y La Región",
+      "url": "https://www.democrata.es/politica/sanchez-y-feijoo-se-veran-el-lunes-14-de-diciembre-en-moncloa-para-iniciar-el-traspaso-de-poderes/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El Consejo de Ministros autorizó ayer a Castilla y León, Galicia y Canarias a dar avales para vivienda. Castilla y León podrá avalar hipotecas por hasta 40 millones de euros en 2027 con su línea “Mi primera vivienda”, para jóvenes de hasta 40 años que compren su primera casa por 240.000 euros o menos. Galicia, hasta 5 millones en 2027, para menores de 46 años que compren su primera vivienda o para quien compre una vivienda protegida. Canarias, hasta 35 millones para comprar suelo para vivienda protegida o asequible.",
+      "claro": "Con el aval de la comunidad, el banco puede prestar una parte mayor del precio de la casa, así que hace falta tener menos ahorrado para la entrada. Se pide en cada comunidad, no al Estado.",
+      "src": "La Moncloa (referencia del Consejo de Ministros) y Ministerio de Hacienda",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261209-referencia-rueda-de-prensa-ministros.aspx",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "castillayleon",
+       "galicia",
+       "canarias"
+      ]
+     },
+     {
+      "txt": "El Consejo de Ministros acordó ayer llevar al Tribunal Constitucional dos convocatorias de ayudas al cine de la Junta de Castilla y León, del 7 de octubre. Esas ayudas, para cortometrajes, largometrajes y pilotos de series, no se pueden usar en “actuaciones que impliquen adoctrinamiento ideológico, propaganda partidista o apoyo expreso a opciones políticas concretas”. El Gobierno sostiene que esa condición choca con cuatro artículos de la Constitución, entre ellos la libertad de expresión y la de creación artística.",
+      "claro": "Ahora decide el Tribunal Constitucional si esa condición es válida. Afecta a quienes piden dinero público para rodar en Castilla y León.",
+      "src": "La Moncloa, rueda de prensa del Consejo de Ministros",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/091226-rueda-prensa-ministros.aspx",
+      "tipo": "oficial",
+      "temas": [
+       "cultura"
+      ],
+      "ccaa": [
+       "castillayleon"
+      ]
+     },
+     {
+      "txt": "El Consejo de Ministros pidió ayer al Consejo de Estado un informe urgente, antes del 17 de diciembre, sobre un real decreto que cambia la forma de calcular el “coste neto” del servicio público de RTVE. Todavía no está aprobado.",
+      "claro": "El Consejo de Estado asesora al Gobierno sobre sus normas antes de aprobarlas. Ayer contamos que OKDIARIO lo daba por aprobado; de momento, el Gobierno solo ha pedido el informe.",
+      "src": "La Moncloa, referencia del Consejo de Ministros",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261209-referencia-rueda-de-prensa-ministros.aspx",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Ceuta: el Gobierno ha dado sus últimos datos, a 7 de diciembre, sobre la llegada de personas desde el 30 de julio. 7.487 adultos han pasado por el control inicial (triaje) y suman 18.793 los retornos, expulsiones y devoluciones. Se ha atendido a 3.896 menores, y 407 han sido trasladados a la península.",
+      "claro": "Son las cifras oficiales más recientes sobre la entrada masiva de personas en Ceuta de este verano.",
+      "src": "La Moncloa, rueda de prensa del Consejo de Ministros",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/091226-rueda-prensa-ministros.aspx",
+      "tipo": "oficial",
+      "temas": [
+       "migracion"
+      ],
+      "ccaa": [
+       "ceuta"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Vox ha recurrido en las juntas electorales el recuento del voto de quienes viven en el extranjero (voto CERA). Dice que el voto exterior del PSOE ha crecido de forma “desproporcionada e injustificada” y pide comprobarlo. Mientras haya recursos pendientes, las juntas no pueden proclamar a los diputados elegidos ni darles el acta. Por eso el Congreso cerró ayer a mediodía la oficina de credenciales.",
+      "claro": "Es un retraso de unos días. Según la prensa, solo cambiaría el primer día del nuevo Congreso, el 23 de diciembre, si el Tribunal Supremo diera la razón a Vox.",
+      "src": "El Independiente, Telecinco y El Español",
+      "url": "https://www.elindependiente.com/espana/2026/12/09/los-recursos-de-vox-por-el-voto-exterior-paraliza-la-entrega-de-actas-a-los-diputados-hasta-que-la-junta-electoral-resuelva/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "La Junta Electoral Central resolverá entre el viernes 11 y el martes 15 los recursos de Vox sobre el voto exterior y los de PP y Vox contra el resultado de Melilla, donde ganó el PSOE, según fuentes de la Junta citadas por EFE. La reunión prevista para hoy se ha pasado al viernes para respetar el plazo de alegaciones. La prensa calcula que la proclamación de los diputados será el martes 15 o el miércoles 16.",
+      "claro": "Después de la proclamación, quien no esté de acuerdo con el resultado puede recurrir al Tribunal Supremo.",
+      "src": "Telecinco (EFE) y El Español",
+      "url": "https://www.telecinco.es/noticias/espana/20261209/junta-electoral-central-resolvera-recursos-vox-voto-exterior-cera_18_020925508.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     },
+     {
+      "txt": "Ernest Urtasun, ministro de Cultura en funciones y portavoz de Sumar, no recogerá el acta de diputado que ganó el 29 de noviembre en las listas de Frente Amplio. Lo explicó en una carta pública: seguirá en política, pero no “desde la primera línea”. Sigue siendo ministro en funciones.",
+      "claro": "Su escaño no se pierde: lo ocupará la siguiente persona de su lista.",
+      "src": "The Objective",
+      "url": "https://theobjective.com/espana/politica/2026-12-09/urtasun-anuncia-recogera-acta-diputado/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen negociando el programa de un futuro Gobierno, sin reuniones públicas. Vox no descarta entrar en él: “Si para garantizar el cumplimiento de ese programa tenemos que entrar, entraremos”, dijo su portavoz de Economía, José María Figaredo.",
+      "claro": "Si se ponen de acuerdo, Feijóo puede ser elegido presidente en la investidura: PP y Vox suman 184 de los 350 diputados.",
+      "src": "Artículo 14",
+      "url": "https://www.articulo14.es/politica/vox-ya-se-ve-dentro-del-gobierno-y-las-negociaciones-avanzan-lentas-lejos-del-50-20261210.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Castilla-La Mancha: hoy empieza en las Cortes regionales el último debate sobre el estado de la región de esta legislatura, con el presidente, Emiliano García-Page.",
+      "claro": "El presidente hace balance y anuncia medidas, y los grupos le responden. Es el último antes de las elecciones autonómicas de mayo de 2027.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/09/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "castillalamancha"
+      ]
+     },
+     {
+      "txt": "Madrid: el comité de huelga de los médicos de la sanidad pública madrileña se concentra hoy a las 10.00 ante el Hospital 12 de Octubre. A las 18.00, la Plataforma de Escuelas Infantiles, en huelga desde el 7 de abril, se concentra en la Puerta del Sol.",
+      "claro": "Son protestas por las condiciones de trabajo en la sanidad y en las escuelas infantiles públicas de Madrid.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/09/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "salud",
+       "educacion"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     },
+     {
+      "txt": "País Vasco: manifestación hoy a las 12.00 en Bilbao por la huelga en Osakidetza, el servicio vasco de salud, para mejorar las condiciones de toda la plantilla.",
+      "claro": "Puede afectar a la atención en los centros de salud y hospitales públicos vascos los días de huelga.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/09/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "salud"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
+     },
+     {
+      "txt": "Madrid: el BOE publica el convenio del Ministerio de Vivienda con el Ayuntamiento de Alcorcón y Casa 47, la empresa pública estatal de vivienda, para destinar a vivienda de alquiler asequible cuatro parcelas del sector Retamar de la Huerta.",
+      "claro": "Son terrenos para pisos de alquiler a precio limitado; las viviendas todavía tienen que construirse.",
+      "src": "BOE, convenio con el Ayuntamiento de Alcorcón y Casa 47",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25991",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     },
+     {
+      "txt": "Castilla y León y Canarias: el Estado les traspasa los aeropuertos, aeródromos y helipuertos que no tienen actividad comercial. Lo publican el BOE (Real Decreto 1082/2026, Castilla y León) y el Boletín Oficial de Canarias (Real Decreto 1083/2026).",
+      "claro": "Pasan a depender de la comunidad. No afecta a los aeropuertos con vuelos comerciales, que siguen siendo del Estado.",
+      "src": "BOE, Real Decreto 1082/2026, y Boletín Oficial de Canarias",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25979",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "castillayleon",
+       "canarias"
+      ]
+     },
+     {
+      "txt": "Extremadura: la Junta crea equipos de orientación educativa especializados en el alumnado con altas capacidades.",
+      "claro": "Son profesionales que ayudan a colegios e institutos a detectar a estos alumnos y adaptar su enseñanza.",
+      "src": "Diario Oficial de Extremadura, 10 de diciembre",
+      "url": "https://doe.juntaex.es/pdfs/doe/2026/2360o/26050142.pdf",
+      "tipo": "oficial",
+      "temas": [
+       "educacion"
+      ],
+      "ccaa": [
+       "extremadura"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "La Rioja: el proyecto de presupuestos de 2027 del Gobierno riojano es de 2.322 millones de euros, un 9,62% más. De ellos, 1.448 millones van a políticas sociales. Se tramita en el Parlamento de La Rioja.",
+      "claro": "Es lo que la comunidad prevé gastar el año que viene. Todavía tiene que aprobarlo el Parlamento.",
+      "src": "Gobierno de La Rioja",
+      "url": "https://www.larioja.org/hacienda/es/presupuestos/proyecto-ley-presupuestos-generales-car-2027",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "larioja"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "Artículo 14 publica que, según fuentes del PP, Santiago Abascal será vicepresidente “si él quiere”, y que fuentes de Vox dicen que la negociación “no ha llegado ni al 50%” de lo que quieren. Ni el PP ni Vox lo han dicho en público.",
+      "claro": "Son informaciones de fuentes sin nombre. Lo contaremos cuando lo confirmen los partidos.",
+      "src": "Artículo 14",
+      "url": "https://www.articulo14.es/politica/vox-ya-se-ve-dentro-del-gobierno-y-las-negociaciones-avanzan-lentas-lejos-del-50-20261210.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-09",
   "titular": "PP y Vox llevan a la Junta Electoral Central su recurso contra el resultado de Melilla. Los diputados elegidos empiezan a entregar sus credenciales en el Congreso.",
   "resumen": [
