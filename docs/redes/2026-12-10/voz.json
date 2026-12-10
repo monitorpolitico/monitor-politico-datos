@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 20.5,
+ "caracteres": 322,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Tu primera casa? Castilla y León y Galicia podrán avalar a jóvenes en dos mil veintisiete.",
+   "archivo": "voz/escena-01-319396eae3f2.mp3",
+   "audio_s": 5.02,
+   "pantalla_s": 5.73,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Castilla y León podrá avalar hipotecas de jóvenes de hasta cuarenta años. Galicia, de menores de cuarenta y seis. Con el aval, necesitas menos ahorros para la entrada.",
+   "archivo": "voz/escena-02-3c75f8a960a3.mp3",
+   "audio_s": 9.38,
+   "pantalla_s": 10.3,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien busca su primera casa. Enlace en la biografía.",
+   "archivo": "voz/escena-03-6a35dfc913f6.mp3",
+   "audio_s": 3.78,
+   "pantalla_s": 4.43,
+   "sincronia": "tts"
+  }
+ ]
+}
