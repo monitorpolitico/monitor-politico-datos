@@ -1,0 +1,3382 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20261211"
+   },
+   "diario": [
+    {
+     "numero": "307",
+     "sumario_diario": {
+      "identificador": "BOE-S-2026-307",
+      "url_pdf": {
+       "szBytes": "433134",
+       "szKBytes": "423",
+       "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-S-2026-307.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "1",
+       "nombre": "I. Disposiciones generales",
+       "departamento": [
+        {
+         "codigo": "1410",
+         "nombre": "TRIBUNAL CONSTITUCIONAL",
+         "epigrafe": [
+          {
+           "nombre": "Conflicto entre órganos constitucionales",
+           "item": {
+            "identificador": "BOE-A-2026-26019",
+            "control": "2026/19364",
+            "titulo": "Conflicto entre órganos constitucionales n.º 7378-2026, contra el Acuerdo del Consejo de Ministros de 6 de octubre de 2026, por el que se rechaza el requerimiento formulado por el Senado, en relación con la falta de celebración de las comparecencias de los ministros de Interior, Defensa y Asuntos Exteriores, Unión Europea y Cooperación, ante las respectivas Comisiones del Senado.",
+            "url_pdf": {
+             "szBytes": "190941",
+             "szKBytes": "186",
+             "pagina_inicial": "168721",
+             "pagina_final": "168721",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26019.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26019",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26019"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Moneda metálica. Acuñación",
+           "item": {
+            "identificador": "BOE-A-2026-26020",
+            "control": "2026/19434",
+            "titulo": "Orden ECM/1352/2026, de 2 de diciembre, por la que se acuerda la emisión, acuñación y puesta en circulación de monedas de 2 euro conmemorativas del Conjunto Arqueológico de Mérida.",
+            "url_pdf": {
+             "szBytes": "211726",
+             "szKBytes": "207",
+             "pagina_inicial": "168722",
+             "pagina_final": "168725",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26020.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26020",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26020"
+           }
+          },
+          {
+           "nombre": "Medidas financieras",
+           "item": {
+            "identificador": "BOE-A-2026-26021",
+            "control": "2026/19573",
+            "titulo": "Resolución de 4 de diciembre de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se actualiza el Anexo 1 incluido en la Resolución de 4 de julio de 2017, de la Secretaría General del Tesoro y Política Financiera, por la que se define el principio de prudencia financiera aplicable a las operaciones de endeudamiento y derivados de las comunidades autónomas y entidades locales.",
+            "url_pdf": {
+             "szBytes": "278854",
+             "szKBytes": "272",
+             "pagina_inicial": "168726",
+             "pagina_final": "168728",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26021.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26021",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26021"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9565",
+         "nombre": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Planes de estudios",
+           "item": {
+            "identificador": "BOE-A-2026-26022",
+            "control": "2026/19365",
+            "titulo": "Resolución de 1 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo del Consejo de Ministros de 24 de noviembre de 2026, por el que se establecen las condiciones a las que deberán adecuarse los planes de estudios conducentes a la obtención de títulos que habiliten para el ejercicio de la profesión regulada de Veterinaria.",
+            "url_pdf": {
+             "szBytes": "206401",
+             "szKBytes": "202",
+             "pagina_inicial": "168729",
+             "pagina_final": "168731",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26022.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26022",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26022"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-26023",
+            "control": "2026/19488",
+            "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se resuelve el concurso ordinario n.º 326 para la provisión de Registros de la Propiedad, Mercantiles y de Bienes Muebles vacantes, convocado por Resolución de 6 de noviembre de 2026, y se dispone su comunicación a las comunidades autónomas para que se proceda a los nombramientos.",
+            "url_pdf": {
+             "szBytes": "275688",
+             "szKBytes": "269",
+             "pagina_inicial": "168732",
+             "pagina_final": "168734",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26023.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26023",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26023"
+           }
+          },
+          {
+           "nombre": "Escalafones",
+           "item": {
+            "identificador": "BOE-A-2026-26024",
+            "control": "2026/19371",
+            "titulo": "Resolución de 1 de diciembre de 2026, de la Secretaría General de la Administración de Justicia, por la que se publica el Escalafón del Cuerpo de Letradas y Letrados de la Administración de Justicia, cerrado a 15 de noviembre de 2026.",
+            "url_pdf": {
+             "szBytes": "190950",
+             "szKBytes": "186",
+             "pagina_inicial": "168735",
+             "pagina_final": "168735",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26024.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26024",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26024"
+           }
+          },
+          {
+           "nombre": "Situaciones",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26025",
+             "control": "2026/19368",
+             "titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación voluntaria del notario de Carmona don Francisco Sánchez Vázquez.",
+             "url_pdf": {
+              "szBytes": "191633",
+              "szKBytes": "187",
+              "pagina_inicial": "168736",
+              "pagina_final": "168736",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26025.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26025",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26025"
+            },
+            {
+             "identificador": "BOE-A-2026-26026",
+             "control": "2026/19369",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara en situación de excedencia por incompatibilidad con el cargo de registrador, al notario de Santa Cruz de La Palma don Alberto Blanco Pulleiro.",
+             "url_pdf": {
+              "szBytes": "192050",
+              "szKBytes": "188",
+              "pagina_inicial": "168737",
+              "pagina_final": "168737",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26026.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26026",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26026"
+            },
+            {
+             "identificador": "BOE-A-2026-26027",
+             "control": "2026/19370",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación de la notaria de Sestao doña María del Pilar del Rey Fernández.",
+             "url_pdf": {
+              "szBytes": "192166",
+              "szKBytes": "188",
+              "pagina_inicial": "168738",
+              "pagina_final": "168738",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26027.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26027",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26027"
+            },
+            {
+             "identificador": "BOE-A-2026-26028",
+             "control": "2026/19372",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación de don Jesús Alberto Goenechea Alcalá-Zamora, registrador del Registro Mercantil y de Bienes Muebles de Gipuzkoa II.",
+             "url_pdf": {
+              "szBytes": "192645",
+              "szKBytes": "188",
+              "pagina_inicial": "168739",
+              "pagina_final": "168739",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26028.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26028",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26028"
+            },
+            {
+             "identificador": "BOE-A-2026-26029",
+             "control": "2026/19374",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación de la notaria de Dos Hermanas doña María Enriqueta Zafra Izquierdo.",
+             "url_pdf": {
+              "szBytes": "192090",
+              "szKBytes": "188",
+              "pagina_inicial": "168740",
+              "pagina_final": "168740",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26029.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26029",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26029"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-26030",
+            "control": "2026/19315",
+            "titulo": "Resolución 430/38483/2026, de 3 de diciembre, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución 430/38422/2026, de 8 de octubre.",
+            "url_pdf": {
+             "szBytes": "210309",
+             "szKBytes": "205",
+             "pagina_inicial": "168741",
+             "pagina_final": "168742",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26030.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26030",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26030"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "7320",
+         "nombre": "MINISTERIO DEL INTERIOR",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26031",
+             "control": "2026/19435",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 8 de octubre de 2026.",
+             "url_pdf": {
+              "szBytes": "213153",
+              "szKBytes": "208",
+              "pagina_inicial": "168743",
+              "pagina_final": "168744",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26031.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26031",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26031"
+            },
+            {
+             "identificador": "BOE-A-2026-26032",
+             "control": "2026/19436",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se resuelve convocatoria de libre designación, efectuada por Resolución de 9 de octubre de 2026.",
+             "url_pdf": {
+              "szBytes": "215678",
+              "szKBytes": "211",
+              "pagina_inicial": "168745",
+              "pagina_final": "168746",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26032.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26032",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26032"
+            },
+            {
+             "identificador": "BOE-A-2026-26033",
+             "control": "2026/19437",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se resuelve el concurso general, convocado por Resolución de 1 de septiembre de 2026, en la Dirección General de la Guardia Civil.",
+             "url_pdf": {
+              "szBytes": "611459",
+              "szKBytes": "597",
+              "pagina_inicial": "168747",
+              "pagina_final": "168757",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26033.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26033",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26033"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9573",
+         "nombre": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-26034",
+            "control": "2026/19377",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 24 de septiembre de 2026.",
+            "url_pdf": {
+             "szBytes": "269155",
+             "szKBytes": "263",
+             "pagina_inicial": "168758",
+             "pagina_final": "168762",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26034.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26034",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26034"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Ceses y nombramientos",
+           "item": {
+            "identificador": "BOE-A-2026-26035",
+            "control": "2026/19438",
+            "titulo": "Orden ECM/1353/2026, de 27 de noviembre, por la que se dispone el cese y nombramiento de vocales titulares y suplentes del Comité de Auditoría de Cuentas del Instituto de Contabilidad y Auditoría de Cuentas.",
+            "url_pdf": {
+             "szBytes": "199400",
+             "szKBytes": "195",
+             "pagina_inicial": "168763",
+             "pagina_final": "168764",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26035.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26035",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26035"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4335",
+         "nombre": "MINISTERIO DE SANIDAD",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26036",
+             "control": "2026/19378",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se nombra personal estatutario fijo de la categoría de Titulado/a Especialista en Ciencias de la Salud: Cardiología.",
+             "url_pdf": {
+              "szBytes": "199373",
+              "szKBytes": "195",
+              "pagina_inicial": "168765",
+              "pagina_final": "168765",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26036.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26036",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26036"
+            },
+            {
+             "identificador": "BOE-A-2026-26037",
+             "control": "2026/19439",
+             "titulo": "Resolución de 2 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se nombra personal estatutario fijo de la categoría de Titulado/a Sanitario: Médico/a de Urgencia Hospitalaria.",
+             "url_pdf": {
+              "szBytes": "206064",
+              "szKBytes": "201",
+              "pagina_inicial": "168766",
+              "pagina_final": "168767",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26037.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26037",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26037"
+            }
+           ]
+          },
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-26038",
+            "control": "2026/19316",
+            "titulo": "Resolución de 3 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 14 de octubre de 2026.",
+            "url_pdf": {
+             "szBytes": "206251",
+             "szKBytes": "201",
+             "pagina_inicial": "168768",
+             "pagina_final": "168769",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26038.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26038",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26038"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9588",
+         "nombre": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-26039",
+            "control": "2026/19317",
+            "titulo": "Resolución de 3 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 15 de octubre de 2026.",
+            "url_pdf": {
+             "szBytes": "225143",
+             "szKBytes": "220",
+             "pagina_inicial": "168770",
+             "pagina_final": "168772",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26039.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26039",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26039"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9565",
+         "nombre": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": {
+            "identificador": "BOE-A-2026-26040",
+            "control": "2026/19572",
+            "titulo": "Real Decreto 1095/2026, de 10 de diciembre, por el que se nombra Rector Magnífico de la Universidad Nacional de Educación a Distancia a don Miguel Ángel Santed Germán.",
+            "url_pdf": {
+             "szBytes": "191977",
+             "szKBytes": "187",
+             "pagina_inicial": "168773",
+             "pagina_final": "168773",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26040.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26040",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26040"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9595",
+         "nombre": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-26041",
+            "control": "2026/19440",
+            "titulo": "Resolución de 3 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 18 de octubre de 2026.",
+            "url_pdf": {
+             "szBytes": "206463",
+             "szKBytes": "202",
+             "pagina_inicial": "168774",
+             "pagina_final": "168775",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26041.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26041",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26041"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "8070",
+         "nombre": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-26042",
+            "control": "2026/19319",
+            "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Derecho, Entidades Jurídicas y Gestión Adecuada de Conflictos, del Departamento de Justicia y Calidad Democrática, por la que se resuelve el concurso para la provisión de Registros de la Propiedad, Mercantiles y de Bienes Muebles n.º 326, convocado por la Resolución de 6 de noviembre de 2026.",
+            "url_pdf": {
+             "szBytes": "197915",
+             "szKBytes": "193",
+             "pagina_inicial": "168776",
+             "pagina_final": "168777",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26042.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26042",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26042"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26043",
+             "control": "2026/19493",
+             "titulo": "Resolución de 26 de noviembre de 2026, de la Universidad de Girona, por la que se nombra Catedrático de Universidad a don Josep Vila Subirós.",
+             "url_pdf": {
+              "szBytes": "192550",
+              "szKBytes": "188",
+              "pagina_inicial": "168778",
+              "pagina_final": "168778",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26043.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26043",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26043"
+            },
+            {
+             "identificador": "BOE-A-2026-26044",
+             "control": "2026/19256",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad de Girona, por la que se nombra Catedrática de Universidad a doña Judit Fullana Noell.",
+             "url_pdf": {
+              "szBytes": "193171",
+              "szKBytes": "189",
+              "pagina_inicial": "168779",
+              "pagina_final": "168779",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26044.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26044",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26044"
+            },
+            {
+             "identificador": "BOE-A-2026-26045",
+             "control": "2026/19257",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad de Girona, por la que se nombra Catedrático de Universidad a don Francesc Xavier Pla i Barbero.",
+             "url_pdf": {
+              "szBytes": "193001",
+              "szKBytes": "188",
+              "pagina_inicial": "168780",
+              "pagina_final": "168780",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26045.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26045",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26045"
+            },
+            {
+             "identificador": "BOE-A-2026-26046",
+             "control": "2026/19258",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Universidad Politécnica de Cartagena, por la que se nombra Profesor Titular de Universidad a don Pedro María Alcover Garau.",
+             "url_pdf": {
+              "szBytes": "195162",
+              "szKBytes": "191",
+              "pagina_inicial": "168781",
+              "pagina_final": "168781",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26046.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26046",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26046"
+            },
+            {
+             "identificador": "BOE-A-2026-26047",
+             "control": "2026/19260",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Universidad Autónoma de Madrid, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+             "url_pdf": {
+              "szBytes": "273545",
+              "szKBytes": "267",
+              "pagina_inicial": "168782",
+              "pagina_final": "168785",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26047.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26047",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26047"
+            },
+            {
+             "identificador": "BOE-A-2026-26048",
+             "control": "2026/19261",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Universidad de Córdoba, por la que se nombra Profesora Titular de Universidad a doña Isabel Ortiz Jaraba.",
+             "url_pdf": {
+              "szBytes": "191833",
+              "szKBytes": "187",
+              "pagina_inicial": "168786",
+              "pagina_final": "168786",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26048.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26048",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26048"
+            },
+            {
+             "identificador": "BOE-A-2026-26049",
+             "control": "2026/19262",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Universidad de Málaga, por la que se nombra Profesora Titular de Universidad a doña Andrea Cívico Ariza.",
+             "url_pdf": {
+              "szBytes": "193465",
+              "szKBytes": "189",
+              "pagina_inicial": "168787",
+              "pagina_final": "168787",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26049.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26049",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26049"
+            },
+            {
+             "identificador": "BOE-A-2026-26050",
+             "control": "2026/19264",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Universidad Pablo de Olavide, por la que se nombran Catedráticas de Universidad.",
+             "url_pdf": {
+              "szBytes": "192370",
+              "szKBytes": "188",
+              "pagina_inicial": "168788",
+              "pagina_final": "168788",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26050.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26050",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26050"
+            },
+            {
+             "identificador": "BOE-A-2026-26051",
+             "control": "2026/19265",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Universidad Pablo de Olavide, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+             "url_pdf": {
+              "szBytes": "194713",
+              "szKBytes": "190",
+              "pagina_inicial": "168789",
+              "pagina_final": "168789",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26051.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26051",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26051"
+            }
+           ]
+          },
+          {
+           "nombre": "Integraciones",
+           "item": {
+            "identificador": "BOE-A-2026-26052",
+            "control": "2026/19259",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Universidad de Jaén, por la que se integra en el Cuerpo de Profesoras y Profesores Titulares de Universidad a don José Luis Mesa Mingorance.",
+            "url_pdf": {
+             "szBytes": "191393",
+             "szKBytes": "187",
+             "pagina_inicial": "168790",
+             "pagina_final": "168790",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26052.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26052",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26052"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2B",
+       "nombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Personal funcionario. Concursos",
+           "item": {
+            "identificador": "BOE-A-2026-26053",
+            "control": "2026/19441",
+            "titulo": "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+            "url_pdf": {
+             "szBytes": "624231",
+             "szKBytes": "610",
+             "pagina_inicial": "168791",
+             "pagina_final": "168817",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26053.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26053",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26053"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "epigrafe": [
+          {
+           "nombre": "Procedimientos de libre designación",
+           "item": {
+            "identificador": "BOE-A-2026-26054",
+            "control": "2026/19379",
+            "titulo": "Resolución 430/38484/2026, de 3 de diciembre, de la Subsecretaría, por la que se declara desierta la convocatoria de libre designación, efectuada por Resolución 430/38410/2026, de 16 de septiembre.",
+            "url_pdf": {
+             "szBytes": "192085",
+             "szKBytes": "188",
+             "pagina_inicial": "168818",
+             "pagina_final": "168818",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26054.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26054",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26054"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "7320",
+         "nombre": "MINISTERIO DEL INTERIOR",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo Facultativo de Sanidad Penitenciaria",
+           "item": {
+            "identificador": "BOE-A-2026-26055",
+            "control": "2026/19443",
+            "titulo": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se aprueba la relación provisional de personas admitidas y excluidas y se anuncia fecha, hora y lugar de celebración del primer ejercicio, del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Facultativo de Sanidad Penitenciaria, convocado por Resolución de 21 de octubre de 2026.",
+            "url_pdf": {
+             "szBytes": "200073",
+             "szKBytes": "195",
+             "pagina_inicial": "168819",
+             "pagina_final": "168820",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26055.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26055",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26055"
+           }
+          },
+          {
+           "nombre": "Personal funcionario. Concursos",
+           "item": {
+            "identificador": "BOE-A-2026-26056",
+            "control": "2026/19445",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+            "url_pdf": {
+             "szBytes": "730404",
+             "szKBytes": "713",
+             "pagina_inicial": "168821",
+             "pagina_final": "168853",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26056.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26056",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26056"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo Especial Facultativo de Marina Civil",
+           "item": {
+            "identificador": "BOE-A-2026-26057",
+            "control": "2026/19189",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Especial Facultativo de Marina Civil.",
+            "url_pdf": {
+             "szBytes": "434893",
+             "szKBytes": "425",
+             "pagina_inicial": "168854",
+             "pagina_final": "168888",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26057.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26057",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26057"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9573",
+         "nombre": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+         "epigrafe": [
+          {
+           "nombre": "Personal funcionario. Concursos",
+           "item": {
+            "identificador": "BOE-A-2026-26058",
+            "control": "2026/19332",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 19 de octubre de 2026, por la que se convoca concurso para la provisión de puestos de trabajo en el Organismo Estatal Inspección de Trabajo y Seguridad Social.",
+            "url_pdf": {
+             "szBytes": "191379",
+             "szKBytes": "187",
+             "pagina_inicial": "168889",
+             "pagina_final": "168889",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26058.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26058",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26058"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "3120",
+         "nombre": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Escala de Técnicos Facultativos Superiores de Organismos Autónomos del Ministerio de Agricultura, Pesca y Alimentación",
+           "item": {
+            "identificador": "BOE-A-2026-26059",
+            "control": "2026/19447",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de personas que han superado las fases de oposición y oposición y concurso del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Técnicos Facultativos Superiores de Organismos Autónomos del Ministerio de Agricultura, Pesca y Alimentación, convocado por Resolución de 29 de diciembre de 2025.",
+            "url_pdf": {
+             "szBytes": "226251",
+             "szKBytes": "221",
+             "pagina_inicial": "168890",
+             "pagina_final": "168892",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26059.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26059",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26059"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9595",
+         "nombre": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+         "epigrafe": [
+          {
+           "nombre": "Procedimientos de libre designación",
+           "item": {
+            "identificador": "BOE-A-2026-26060",
+            "control": "2026/19333",
+            "titulo": "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+            "url_pdf": {
+             "szBytes": "232447",
+             "szKBytes": "227",
+             "pagina_inicial": "168893",
+             "pagina_final": "168896",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26060.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26060",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26060"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "8020",
+         "nombre": "COMUNIDAD AUTÓNOMA DE ARAGÓN",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo de Médicos Forenses",
+           "item": {
+            "identificador": "BOE-A-2026-26061",
+            "control": "2026/19448",
+            "titulo": "Resolución de 30 de noviembre de 2026, de la Dirección General de Justicia, del Departamento de Presidencia, Justicia, Cultura y Deporte, por la que se convoca la provisión de puesto de Director/a del Instituto de Medicina Legal y Ciencias Forenses de Aragón, por el sistema de libre designación.",
+            "url_pdf": {
+             "szBytes": "230998",
+             "szKBytes": "226",
+             "pagina_inicial": "168897",
+             "pagina_final": "168899",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26061.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26061",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26061"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9525",
+         "nombre": "ADMINISTRACIÓN LOCAL",
+         "epigrafe": [
+          {
+           "nombre": "Personal funcionario",
+           "item": {
+            "identificador": "BOE-A-2026-26062",
+            "control": "2026/106659",
+            "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Catarroja (Valencia/València), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+            "url_pdf": {
+             "szBytes": "190408",
+             "szKBytes": "186",
+             "pagina_inicial": "168900",
+             "pagina_final": "168900",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26062.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26062",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26062"
+           }
+          },
+          {
+           "nombre": "Personal funcionario y laboral",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26063",
+             "control": "2026/106673",
+             "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Cortes de la Frontera (Málaga), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190895",
+              "szKBytes": "186",
+              "pagina_inicial": "168901",
+              "pagina_final": "168901",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26063.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26063",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26063"
+            },
+            {
+             "identificador": "BOE-A-2026-26064",
+             "control": "2026/106674",
+             "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de León, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "189984",
+              "szKBytes": "186",
+              "pagina_inicial": "168902",
+              "pagina_final": "168902",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26064.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26064",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26064"
+            },
+            {
+             "identificador": "BOE-A-2026-26065",
+             "control": "2026/106675",
+             "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Miajadas (Cáceres), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190312",
+              "szKBytes": "186",
+              "pagina_inicial": "168903",
+              "pagina_final": "168903",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26065.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26065",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26065"
+            },
+            {
+             "identificador": "BOE-A-2026-26066",
+             "control": "2026/106676",
+             "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Inca (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190169",
+              "szKBytes": "186",
+              "pagina_inicial": "168904",
+              "pagina_final": "168904",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26066.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26066",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26066"
+            },
+            {
+             "identificador": "BOE-A-2026-26067",
+             "control": "2026/106677",
+             "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Silleda (Pontevedra), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190338",
+              "szKBytes": "186",
+              "pagina_inicial": "168905",
+              "pagina_final": "168905",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26067.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26067",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26067"
+            },
+            {
+             "identificador": "BOE-A-2026-26068",
+             "control": "2026/106678",
+             "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Castroverde (Lugo), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190584",
+              "szKBytes": "186",
+              "pagina_inicial": "168906",
+              "pagina_final": "168906",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26068.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26068",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26068"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpos docentes universitarios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26069",
+             "control": "2026/19382",
+             "titulo": "Resolución de 16 de noviembre de 2026, de la Universidad de A Coruña, por la que se corrigen errores en la de 4 de noviembre de 2026, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "199537",
+              "szKBytes": "195",
+              "pagina_inicial": "168907",
+              "pagina_final": "168908",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26069.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26069",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26069"
+            },
+            {
+             "identificador": "BOE-A-2026-26070",
+             "control": "2026/19383",
+             "titulo": "Resolución de 16 de noviembre de 2026, de la Universidad de A Coruña, por la que se corrigen errores en la de 4 de noviembre de 2026, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "321055",
+              "szKBytes": "314",
+              "pagina_inicial": "168909",
+              "pagina_final": "168930",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26070.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26070",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26070"
+            }
+           ]
+          },
+          {
+           "nombre": "Personal técnico, de gestión y de administración y servicios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26071",
+             "control": "2026/18310",
+             "titulo": "Resolución de 16 de noviembre de 2026, de la Universitat Politècnica de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala de Técnico Superior de Prevención de Riesgos Laborales.",
+             "url_pdf": {
+              "szBytes": "440524",
+              "szKBytes": "430",
+              "pagina_inicial": "168931",
+              "pagina_final": "168955",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26071.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26071",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26071"
+            },
+            {
+             "identificador": "BOE-A-2026-26072",
+             "control": "2026/18989",
+             "titulo": "Resolución de 26 de noviembre de 2026, de la Universitat de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala Técnica Superior de Investigación.",
+             "url_pdf": {
+              "szBytes": "348769",
+              "szKBytes": "341",
+              "pagina_inicial": "168956",
+              "pagina_final": "168971",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26072.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26072",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26072"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "3",
+       "nombre": "III. Otras disposiciones",
+       "departamento": [
+        {
+         "codigo": "9562",
+         "nombre": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-26073",
+            "control": "2026/19514",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Dirección de la Agencia Española de Cooperación Internacional para el Desarrollo, por la que se publica el Convenio con la Agence Pour la Promotion et le Développement du Nord, como entidad colaboradora de la Subvención concedida al Conseil Régional de Tanger-Tétouan-Alhoceïma, para financiar la intervención titulada «Economía de los cuidados, escuela inclusiva y empoderamiento de las mujeres en la región de Tánger-Tetuán-Alhucemas».",
+            "url_pdf": {
+             "szBytes": "248806",
+             "szKBytes": "243",
+             "pagina_inicial": "168972",
+             "pagina_final": "168979",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26073.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26073",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26073"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26074",
+             "control": "2026/19336",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Acuerdo interdepartamental de colaboración entre el Ministerio del Interior y el Ministerio de Defensa, para la adquisición de helicópteros.",
+             "url_pdf": {
+              "szBytes": "259214",
+              "szKBytes": "253",
+              "pagina_inicial": "168980",
+              "pagina_final": "168988",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26074.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26074",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26074"
+            },
+            {
+             "identificador": "BOE-A-2026-26075",
+             "control": "2026/19337",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Ministerio de Agricultura, Pesca y Alimentación y el Instituto Social de la Marina, para el fomento de la visibilidad y mejora de las condiciones laborales de los profesionales del sector pesquero, especialmente de las mujeres, el relevo generacional y la lucha contra el fraude.",
+             "url_pdf": {
+              "szBytes": "227390",
+              "szKBytes": "222",
+              "pagina_inicial": "168989",
+              "pagina_final": "168994",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26075.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26075",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26075"
+            },
+            {
+             "identificador": "BOE-A-2026-26076",
+             "control": "2026/19338",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Ministerio de Cultura, el Ministerio de Hacienda y la Fundación The Music Station, para la creación de la Comisión Interadministrativa del Acontecimiento de excepcional interés público «60.º aniversario del Festival Internacional de Jazz de Barcelona».",
+             "url_pdf": {
+              "szBytes": "240316",
+              "szKBytes": "235",
+              "pagina_inicial": "168995",
+              "pagina_final": "169002",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26076.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26076",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26076"
+            },
+            {
+             "identificador": "BOE-A-2026-26077",
+             "control": "2026/19339",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Ministerio de Educación, Formación Profesional y Deportes, el Ministerio de Vivienda y Agenda Urbana y el Organismo Autónomo Parques Nacionales, para el desarrollo del programa de recuperación y utilización educativa de pueblos abandonados, en los pueblos de Umbralejo (Guadalajara) y Granadilla (Cáceres).",
+             "url_pdf": {
+              "szBytes": "275078",
+              "szKBytes": "269",
+              "pagina_inicial": "169003",
+              "pagina_final": "169015",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26077.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26077",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26077"
+            },
+            {
+             "identificador": "BOE-A-2026-26078",
+             "control": "2026/19340",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal Agencia Española de Cooperación Internacional para el Desarrollo y la Organización Nacional de Trasplantes, O.A., para la realización de las programaciones de capacitación técnica e innovación del programa Intercoonecta.",
+             "url_pdf": {
+              "szBytes": "252884",
+              "szKBytes": "247",
+              "pagina_inicial": "169016",
+              "pagina_final": "169024",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26078.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26078",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26078"
+            },
+            {
+             "identificador": "BOE-A-2026-26079",
+             "control": "2026/19341",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal Agencia Española de Cooperación Internacional para el Desarrollo y la Dirección General de Gobernanza Pública del Ministerio para la Transformación Digital y de la Función Pública, para la realización de las programaciones de capacitación técnica e innovación del programa Intercoonecta.",
+             "url_pdf": {
+              "szBytes": "256845",
+              "szKBytes": "251",
+              "pagina_inicial": "169025",
+              "pagina_final": "169034",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26079.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26079",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26079"
+            },
+            {
+             "identificador": "BOE-A-2026-26080",
+             "control": "2026/19342",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Centro Español de Metrología, O.A., para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "270896",
+              "szKBytes": "265",
+              "pagina_inicial": "169035",
+              "pagina_final": "169045",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26080.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26080",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26080"
+            },
+            {
+             "identificador": "BOE-A-2026-26081",
+             "control": "2026/19343",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Instituto de Contabilidad y Auditoría de Cuentas, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "263849",
+              "szKBytes": "258",
+              "pagina_inicial": "169046",
+              "pagina_final": "169056",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26081.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26081",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26081"
+            },
+            {
+             "identificador": "BOE-A-2026-26082",
+             "control": "2026/19344",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Instituto de la Cinematografía y de las Artes Audiovisuales, O.A., para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "266618",
+              "szKBytes": "260",
+              "pagina_inicial": "169057",
+              "pagina_final": "169067",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26082.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26082",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26082"
+            },
+            {
+             "identificador": "BOE-A-2026-26083",
+             "control": "2026/19345",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Instituto para la Transición Justa, O.A., para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "267298",
+              "szKBytes": "261",
+              "pagina_inicial": "169068",
+              "pagina_final": "169079",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26083.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26083",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26083"
+            },
+            {
+             "identificador": "BOE-A-2026-26084",
+             "control": "2026/19346",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Ministerio de Derechos Sociales, Consumo y Agenda 2030, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "269611",
+              "szKBytes": "263",
+              "pagina_inicial": "169080",
+              "pagina_final": "169091",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26084.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26084",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26084"
+            },
+            {
+             "identificador": "BOE-A-2026-26085",
+             "control": "2026/19347",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Ministerio de Igualdad, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "266553",
+              "szKBytes": "260",
+              "pagina_inicial": "169092",
+              "pagina_final": "169102",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26085.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26085",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26085"
+            },
+            {
+             "identificador": "BOE-A-2026-26086",
+             "control": "2026/19348",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Autoridad Independiente de Responsabilidad Fiscal, A.A.I., para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "267458",
+              "szKBytes": "261",
+              "pagina_inicial": "169103",
+              "pagina_final": "169113",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26086.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26086",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26086"
+            },
+            {
+             "identificador": "BOE-A-2026-26087",
+             "control": "2026/19349",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Autoridad Portuaria de Santa Cruz de Tenerife, para la prestación de los servicios asociados a la utilization de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "271819",
+              "szKBytes": "265",
+              "pagina_inicial": "169114",
+              "pagina_final": "169124",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26087.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26087",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26087"
+            },
+            {
+             "identificador": "BOE-A-2026-26088",
+             "control": "2026/19350",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Fábrica Nacional de Moneda y Timbre-Real Casa de la Moneda, Entidad Pública Empresarial, M.P., para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "272563",
+              "szKBytes": "266",
+              "pagina_inicial": "169125",
+              "pagina_final": "169136",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26088.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26088",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26088"
+            },
+            {
+             "identificador": "BOE-A-2026-26089",
+             "control": "2026/19351",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Instituto de las Mujeres, O.A., para la financiación y desarrollo del programa de formación de mujeres directivas «Talentia 360. Mujeres Directivas en las Fuerzas y Cuerpos de Seguridad del Estado».",
+             "url_pdf": {
+              "szBytes": "265568",
+              "szKBytes": "259",
+              "pagina_inicial": "169137",
+              "pagina_final": "169145",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26089.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26089",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26089"
+            },
+            {
+             "identificador": "BOE-A-2026-26090",
+             "control": "2026/19352",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Instituto de Vivienda, Infraestructura y Equipamiento de la Defensa, O.A., para la prestación de servicios en sus dependencias en Madrid y en su estructura periférica.",
+             "url_pdf": {
+              "szBytes": "257354",
+              "szKBytes": "251",
+              "pagina_inicial": "169146",
+              "pagina_final": "169155",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26090.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26090",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26090"
+            },
+            {
+             "identificador": "BOE-A-2026-26091",
+             "control": "2026/19412",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Centro de Estudios Jurídicos, O.A., para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
+             "url_pdf": {
+              "szBytes": "265442",
+              "szKBytes": "259",
+              "pagina_inicial": "169156",
+              "pagina_final": "169166",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26091.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26091",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26091"
+            },
+            {
+             "identificador": "BOE-A-2026-26092",
+             "control": "2026/19413",
+             "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Dirección General del Catastro y el Fondo Español de Garantía Agraria, O.A., para el intercambio de información relativa a parcelas agrícolas y explotaciones agrícolas, ganaderas y de la producción agraria.",
+             "url_pdf": {
+              "szBytes": "259426",
+              "szKBytes": "253",
+              "pagina_inicial": "169167",
+              "pagina_final": "169177",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26092.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26092",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26092"
+            }
+           ]
+          },
+          {
+           "nombre": "Encomienda de gestión",
+           "item": {
+            "identificador": "BOE-A-2026-26093",
+            "control": "2026/19354",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Acuerdo de encomienda de gestión entre la Mutualidad General de Funcionarias y Funcionarios Civiles del Estado, O.A., y el Instituto Nacional de la Seguridad Social.",
+            "url_pdf": {
+             "szBytes": "259599",
+             "szKBytes": "254",
+             "pagina_inicial": "169178",
+             "pagina_final": "169189",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26093.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26093",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26093"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "epigrafe": [
+          {
+           "nombre": "Normas Técnicas de Auditoría",
+           "item": {
+            "identificador": "BOE-A-2026-26094",
+            "control": "2026/19454",
+            "titulo": "Corrección de errores de la Resolución de 12 de noviembre de 2026, de la Intervención General de la Administración del Estado, por la que se aprueba la adaptación y actualización al sector público español de las Normas Internacionales de Auditoría y Normas Internacionales de Gestión de la Calidad y el Glosario de Términos adaptados para su aplicación en España por el Instituto de Contabilidad y Auditoría de Cuentas, tras la actualización y adaptación efectuadas por las Resoluciones de 11 de abril de 2024, de 17 de julio de 2025 y de 22 de enero de 2026 del Instituto de Contabilidad y Auditoría de Cuentas, y se acuerda su publicación.",
+            "url_pdf": {
+             "szBytes": "191649",
+             "szKBytes": "187",
+             "pagina_inicial": "169190",
+             "pagina_final": "169190",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26094.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26094",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26094"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "7320",
+         "nombre": "MINISTERIO DEL INTERIOR",
+         "epigrafe": [
+          {
+           "nombre": "Recursos",
+           "item": {
+            "identificador": "BOE-A-2026-26095",
+            "control": "2026/19209",
+            "titulo": "Resolución de 23 de noviembre de 2026, de la Secretaría General de Instituciones Penitenciarias, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 1673/2026, interpuesto ante el Tribunal Superior de Justicia de Madrid, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+            "url_pdf": {
+             "szBytes": "190906",
+             "szKBytes": "186",
+             "pagina_inicial": "169191",
+             "pagina_final": "169191",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26095.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26095",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26095"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9593",
+         "nombre": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma de Canarias. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-26096",
+            "control": "2026/19147",
+            "titulo": "Resolución de 30 de noviembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se publica el Convenio con la Universidad de La Laguna, para la creación de la «Cátedra de Memoria Democrática».",
+            "url_pdf": {
+             "szBytes": "239631",
+             "szKBytes": "234",
+             "pagina_inicial": "169192",
+             "pagina_final": "169199",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26096.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26096",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26096"
+           }
+          },
+          {
+           "nombre": "Subvenciones",
+           "item": {
+            "identificador": "BOE-A-2026-26097",
+            "control": "2026/19419",
+            "titulo": "Resolución de 3 de diciembre de 2026, de la Secretaría General de Coordinación Territorial, por la que se acuerda la asignación de las subvenciones para la recuperación de daños en infraestructuras municipales y red viaria provincial e insular, previstas en el apartado tercero del Acuerdo del Consejo de Ministros de 25 de noviembre de 2025, en el que se declara zona afectada gravemente por una emergencia de protección civil el territorio afectado por las inundaciones y otros sucesos acaecidos entre el 26 de agosto y el 9 de noviembre de 2025.",
+            "url_pdf": {
+             "szBytes": "467177",
+             "szKBytes": "456",
+             "pagina_inicial": "169200",
+             "pagina_final": "169210",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26097.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26097",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26097"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Foral de Navarra. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-26098",
+            "control": "2026/19535",
+            "titulo": "Resolución de 30 de noviembre de 2026, de la Dirección General del Agua, por la que se publica el segundo Convenio con la Comunidad Foral de Navarra, para la ejecución y financiación del Canal de Navarra.",
+            "url_pdf": {
+             "szBytes": "253674",
+             "szKBytes": "248",
+             "pagina_inicial": "169211",
+             "pagina_final": "169219",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26098.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26098",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26098"
+           }
+          },
+          {
+           "nombre": "Energías renovables",
+           "item": {
+            "identificador": "BOE-A-2026-26099",
+            "control": "2026/19291",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Energía, por la que se modifica la de 15 de julio de 2024, por la que se amplían los plazos aprobados para la tecnología biomasa en la Resolución de 18 de julio de 2022, por la que se convoca la tercera subasta para el otorgamiento del régimen económico de energías renovables al amparo de lo dispuesto en la Orden TED/1161/2020, de 4 de diciembre.",
+            "url_pdf": {
+             "szBytes": "216591",
+             "szKBytes": "212",
+             "pagina_inicial": "169220",
+             "pagina_final": "169223",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26099.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26099",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26099"
+           }
+          },
+          {
+           "nombre": "Homologaciones",
+           "item": {
+            "identificador": "BOE-A-2026-26100",
+            "control": "2026/19286",
+            "titulo": "Resolución de 23 de noviembre de 2026, de la Dirección General de Planificación y Coordinación Energética, por la que se autoriza la modificación de aprobación de tipo de aparato radiactivo de los equipos generadores de rayos X marca Tomra, para incluir la serie Tomra 5X, modelos 1000 y 570.",
+            "url_pdf": {
+             "szBytes": "212643",
+             "szKBytes": "208",
+             "pagina_inicial": "169224",
+             "pagina_final": "169226",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26100.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26100",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26100"
+           }
+          },
+          {
+           "nombre": "Instalaciones eléctricas",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26101",
+             "control": "2026/19287",
+             "titulo": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Harbour Maestrat 3, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para la instalación fotovoltaica Valentia Edetanotum FV5, de 50,4 MW de potencia instalada, y su infraestructura de evacuación, en Llombai y Catadau (Valencia), y la declaración, en concreto, de utilidad pública.",
+             "url_pdf": {
+              "szBytes": "243199",
+              "szKBytes": "237",
+              "pagina_inicial": "169227",
+              "pagina_final": "169235",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26101.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26101",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26101"
+            },
+            {
+             "identificador": "BOE-A-2026-26102",
+             "control": "2026/19289",
+             "titulo": "Resolución de 24 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Filabres Energy, SL, de autorización administrativa previa de las modificaciones y autorización administrativa de construcción para el parque eólico Filabres, de 153 MW de potencia instalada, y su infraestructura de evacuación, en Tabernas, Tahal, Senés y Lucainena de las Torres (Almería).",
+             "url_pdf": {
+              "szBytes": "240462",
+              "szKBytes": "235",
+              "pagina_inicial": "169236",
+              "pagina_final": "169244",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26102.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26102",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26102"
+            }
+           ]
+          },
+          {
+           "nombre": "Procedimientos administrativos. Gestión informatizada",
+           "item": {
+            "identificador": "BOE-A-2026-26103",
+            "control": "2026/19293",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Mancomunidad de los Canales del Taibilla, O.A., por la que se establece el procedimiento para el pago por vía electrónica de diversas tasas.",
+            "url_pdf": {
+             "szBytes": "206957",
+             "szKBytes": "202",
+             "pagina_inicial": "169245",
+             "pagina_final": "169247",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26103.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26103",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26103"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9592",
+         "nombre": "MINISTERIO DE JUVENTUD E INFANCIA",
+         "epigrafe": [
+          {
+           "nombre": "Premios",
+           "item": {
+            "identificador": "BOE-A-2026-26104",
+            "control": "2026/19543",
+            "titulo": "Resolución de 3 de diciembre de 2026, del Instituto de la Juventud, por la que se conceden los Premios Nacionales de Juventud 2026.",
+            "url_pdf": {
+             "szBytes": "198540",
+             "szKBytes": "194",
+             "pagina_inicial": "169248",
+             "pagina_final": "169249",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26104.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26104",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26104"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "1020",
+         "nombre": "BANCO DE ESPAÑA",
+         "epigrafe": [
+          {
+           "nombre": "Mercado de divisas",
+           "item": {
+            "identificador": "BOE-A-2026-26105",
+            "control": "2026/19546",
+            "titulo": "Resolución de 10 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 10 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+            "url_pdf": {
+             "szBytes": "216308",
+             "szKBytes": "211",
+             "pagina_inicial": "169250",
+             "pagina_final": "169251",
+             "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26105.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26105",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26105"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Planes de estudios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-26106",
+             "control": "2026/19303",
+             "titulo": "Resolución de 30 de octubre de 2026, de la Universidad Europea de Valencia, por la que se publica el plan de estudios de Máster Universitario en Análisis de Datos Masivos (Big Data).",
+             "url_pdf": {
+              "szBytes": "213100",
+              "szKBytes": "208",
+              "pagina_inicial": "169252",
+              "pagina_final": "169253",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26106.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26106",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26106"
+            },
+            {
+             "identificador": "BOE-A-2026-26107",
+             "control": "2026/19304",
+             "titulo": "Resolución de 30 de octubre de 2026, de la Universidad Europea de Valencia, por la que se publica el plan de estudios de Máster Universitario en Criminología Aplicada.",
+             "url_pdf": {
+              "szBytes": "208098",
+              "szKBytes": "203",
+              "pagina_inicial": "169254",
+              "pagina_final": "169254",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26107.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26107",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26107"
+            },
+            {
+             "identificador": "BOE-A-2026-26108",
+             "control": "2026/19305",
+             "titulo": "Resolución de 30 de octubre de 2026, de la Universidad Europea de Valencia, por la que se publica el plan de estudios de Máster Universitario en Dirección Logística y Gestión de la Cadena de Suministro/Master in Logistics and Supply Chain Management.",
+             "url_pdf": {
+              "szBytes": "211886",
+              "szKBytes": "207",
+              "pagina_inicial": "169255",
+              "pagina_final": "169256",
+              "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26108.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26108",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26108"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "5A",
+       "nombre": "V. Anuncios. - A. Contratación del Sector Público",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "item": {
+          "identificador": "BOE-B-2026-40501",
+          "titulo": "Anuncio de formalización de contratos de: Consejo de Administración del Patrimonio Nacional. Objeto: Suministro de combustible para calefacción en dependencias del Consejo de Administración del Patrimonio Nacional. Expediente: 202620PA0281.",
+          "url_pdf": {
+           "szBytes": "217230",
+           "szKBytes": "212",
+           "pagina_inicial": "65705",
+           "pagina_final": "65706",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40501.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40501",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40501"
+         }
+        },
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40502",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 26 - Base Aérea de Zaragoza (Agrupación BASE). Objeto: Suministro Gestores de Clave. Expediente: 2026/EA26/00003018E.",
+           "url_pdf": {
+            "szBytes": "215269",
+            "szKBytes": "210",
+            "pagina_inicial": "65707",
+            "pagina_final": "65708",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40502.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40502",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40502"
+          },
+          {
+           "identificador": "BOE-B-2026-40503",
+           "titulo": "Anuncio de formalización de contratos de: Intendencia de Madrid. Objeto: Plataforma virtual de cursos de enseñanza y perfeccionamiento de idiomas para la Armada. Expediente: 2026/AR21U/00001107E.",
+           "url_pdf": {
+            "szBytes": "208412",
+            "szKBytes": "204",
+            "pagina_inicial": "65709",
+            "pagina_final": "65709",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40503.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40503",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40503"
+          },
+          {
+           "identificador": "BOE-B-2026-40504",
+           "titulo": "Anuncio de formalización de contratos de: Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2. Objeto: Apoyo al mantenimiento integral de la familia de vehículos de transporte oruga de montaña (TOM). Expediente: 2026/ETSAE0441/00000366E.",
+           "url_pdf": {
+            "szBytes": "213121",
+            "szKBytes": "208",
+            "pagina_inicial": "65710",
+            "pagina_final": "65711",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40504.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40504",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40504"
+          },
+          {
+           "identificador": "BOE-B-2026-40505",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de Asuntos Económicos del CG de la Comandancia Gral. de Melilla. Objeto: Suministro de material de fibra óptica monomodo destinado a la Compañía de Transmisiones del Batallón del Cuartel General de la Comandancia General de Melilla. Expediente: 2026/ETSAE0287/00001488E.",
+           "url_pdf": {
+            "szBytes": "214903",
+            "szKBytes": "210",
+            "pagina_inicial": "65712",
+            "pagina_final": "65713",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40505.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40505",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40505"
+          },
+          {
+           "identificador": "BOE-B-2026-40506",
+           "titulo": "Anuncio de licitación de: Junta de Contratación del Ministerio de Defensa. Objeto: Acuerdo marco de servicios de seguridad privada para el Ministerio de Defensa y sus organismos autónomos. Expediente: 2026/JCMDEF/00000141E.",
+           "url_pdf": {
+            "szBytes": "212325",
+            "szKBytes": "207",
+            "pagina_inicial": "65714",
+            "pagina_final": "65715",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40506.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40506",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40506"
+          },
+          {
+           "identificador": "BOE-B-2026-40507",
+           "titulo": "Anuncio de licitación de: Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC). Objeto: Adquisición de repuestos para mantenimiento de equipos de Radio y Multiplex en estaciones de anclaje y red terrena de la I3D. Expediente: 2026/SP03032007/00001023E.",
+           "url_pdf": {
+            "szBytes": "225209",
+            "szKBytes": "220",
+            "pagina_inicial": "65716",
+            "pagina_final": "65718",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40507.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40507",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40507"
+          },
+          {
+           "identificador": "BOE-B-2026-40508",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Adquisición de GEMA TIER 3 como sistema de gestión de claves electrónicas. Expediente: 2026/EA41/00002841E.",
+           "url_pdf": {
+            "szBytes": "215461",
+            "szKBytes": "210",
+            "pagina_inicial": "65719",
+            "pagina_final": "65720",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40508.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40508",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40508"
+          },
+          {
+           "identificador": "BOE-B-2026-40509",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Suministro y montaje de la 2ª fase (extensión y finalización) del edificio SOALI para el EZAPAC. Expediente: 2026/EA41/00000673E.",
+           "url_pdf": {
+            "szBytes": "218505",
+            "szKBytes": "213",
+            "pagina_inicial": "65721",
+            "pagina_final": "65722",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40509.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40509",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40509"
+          },
+          {
+           "identificador": "BOE-B-2026-40510",
+           "titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: CB. Servicio de asistencia técnica para funciones de coordinación de actividades empresariales en la gestión de PRL en acciones de sostenimiento en instalaciones y dependencias apoyadas por ARFER Lote 2. Expediente: 2026/AR42U/00001979.",
+           "url_pdf": {
+            "szBytes": "213953",
+            "szKBytes": "209",
+            "pagina_inicial": "65723",
+            "pagina_final": "65724",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40510.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40510",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40510"
+          },
+          {
+           "identificador": "BOE-B-2026-40511",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Suministro de repuestos de automoción para el mantenimiento de vehículos del EVA 13- Categoría 1 repuestos. Expediente: 2026/EA41/00001325.",
+           "url_pdf": {
+            "szBytes": "215028",
+            "szKBytes": "210",
+            "pagina_inicial": "65725",
+            "pagina_final": "65726",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40511.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40511",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40511"
+          },
+          {
+           "identificador": "BOE-B-2026-40512",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Adquisición y renovación de instrumentos para la Unidad de Música de la Academia General del Aire y del Espacio. Expediente: 2026/EA41/00001615E.",
+           "url_pdf": {
+            "szBytes": "214573",
+            "szKBytes": "210",
+            "pagina_inicial": "65727",
+            "pagina_final": "65728",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40512.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40512",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40512"
+          },
+          {
+           "identificador": "BOE-B-2026-40513",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Suministros de repuestos de automoción para el mantenimiento de vehículos del EZAPAC - categoría 1 Repuestos. Expediente: 2026/EA41/00001490E.",
+           "url_pdf": {
+            "szBytes": "215252",
+            "szKBytes": "210",
+            "pagina_inicial": "65729",
+            "pagina_final": "65730",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40513.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40513",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40513"
+          },
+          {
+           "identificador": "BOE-B-2026-40514",
+           "titulo": "Anuncio de licitación de: Jefatura de la Sección Económico Administrativa 12 - Agrupación del Acuartelamiento Aéreo Tablada. Objeto: Acuerdo Marco: Cursos de prácticas de simulador CN-235 (T-19), para tripulaciones del GRUEMA, ALA 48, ALA 49, CECAF, 802 escuadrón y alumnos del GRUEMA. Expediente: 2026/EA12/00001824E.",
+           "url_pdf": {
+            "szBytes": "208019",
+            "szKBytes": "203",
+            "pagina_inicial": "65731",
+            "pagina_final": "65731",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40514.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40514",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40514"
+          },
+          {
+           "identificador": "BOE-B-2026-40515",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Suministro de repuestos de automoción para el mantenimiento de vehículos del EZAPAC - Categoría 1 Repuestos URO. Expediente: 2026/EA41/00001493E.",
+           "url_pdf": {
+            "szBytes": "215368",
+            "szKBytes": "210",
+            "pagina_inicial": "65732",
+            "pagina_final": "65733",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40515.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40515",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40515"
+          },
+          {
+           "identificador": "BOE-B-2026-40516",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Suministro material de ferretería y pintura necesario para trabajos del G. de Material de la AGA. Expediente: 2026/EA41/00001657E.",
+           "url_pdf": {
+            "szBytes": "216702",
+            "szKBytes": "212",
+            "pagina_inicial": "65734",
+            "pagina_final": "65735",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40516.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40516",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40516"
+          },
+          {
+           "identificador": "BOE-B-2026-40517",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Suministro material de ferretería y pintura necesario para trabajos del G. de Material de la AGA. Expediente: 2026/EA41/00001657E.",
+           "url_pdf": {
+            "szBytes": "217281",
+            "szKBytes": "212",
+            "pagina_inicial": "65736",
+            "pagina_final": "65737",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40517.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40517",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40517"
+          },
+          {
+           "identificador": "BOE-B-2026-40518",
+           "titulo": "Anuncio de corrección de errores de: Dirección General del INTA. Objeto: Comedor, cafetería y autoservicio INTA Marañosa. Expediente: 582026070600.",
+           "url_pdf": {
+            "szBytes": "201942",
+            "szKBytes": "197",
+            "pagina_inicial": "65738",
+            "pagina_final": "65738",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40518.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40518",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40518"
+          },
+          {
+           "identificador": "BOE-B-2026-40519",
+           "titulo": "Anuncio de licitación de: Jefatura de Asuntos Económicos del Estado Mayor de la Defensa. Objeto: Contrato de servicios para desarrollo de tareas relacionadas con consultoría en el análisis del entorno de la información, gestión, conocimiento y prospectiva estratégica. Expediente: 2026/SP02002001/00002068E.",
+           "url_pdf": {
+            "szBytes": "219888",
+            "szKBytes": "215",
+            "pagina_inicial": "65739",
+            "pagina_final": "65740",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40519.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40519",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40519"
+          },
+          {
+           "identificador": "BOE-B-2026-40520",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de Asuntos Económicos del CG de la Comandancia Gral. de Melilla. Objeto: Adquisición de materiales de obra para la construcción por el Regimiento de Ingenieros nº 8 de una instalación subterránea para instrucción y adiestramiento, de combate en subsuelo para el Acuartelamiento Millán Astray, Melilla. Expediente: 2026/ETSAE0287/00000669E.",
+           "url_pdf": {
+            "szBytes": "228185",
+            "szKBytes": "223",
+            "pagina_inicial": "65741",
+            "pagina_final": "65743",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40520.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40520",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40520"
+          },
+          {
+           "identificador": "BOE-B-2026-40521",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de la Sección Económico-Administrativa 41 - Base Aérea de San Javier. Objeto: Suministro e instalación de filtros solares monitorizados en el fanal de la torre de control de la Base Aérea de San Javier. Expediente: 2026/EA41/00001691E.",
+           "url_pdf": {
+            "szBytes": "213357",
+            "szKBytes": "208",
+            "pagina_inicial": "65744",
+            "pagina_final": "65745",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40521.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40521",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40521"
+          },
+          {
+           "identificador": "BOE-B-2026-40522",
+           "titulo": "Anuncio de licitación de: Jefatura de la Sección de Asuntos Económicos de la Unidad Militar de Emergencias. Objeto: Acuerdo marco de suministro de amarre para la UME. Expediente: 2026/SP03038000/00003524E.",
+           "url_pdf": {
+            "szBytes": "225238",
+            "szKBytes": "220",
+            "pagina_inicial": "65746",
+            "pagina_final": "65748",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40522.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40522",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40522"
+          }
+         ]
+        },
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40523",
+           "titulo": "Anuncio de formalización de contratos de: Delegación Especial de la Agencia Tributaria en Andalucía, Ceuta y Melilla. Objeto: Servicio de limpieza edificios Delegación AEAT Ceuta. Expediente: 26550073000.",
+           "url_pdf": {
+            "szBytes": "216314",
+            "szKBytes": "211",
+            "pagina_inicial": "65749",
+            "pagina_final": "65750",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40523.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40523",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40523"
+          },
+          {
+           "identificador": "BOE-B-2026-40524",
+           "titulo": "Anuncio de formalización de contratos de: Delegación Especial de la Agencia Tributaria en Castilla y León. Objeto: Máquinas expendedoras Delegación AEAT de León y Administración de Ponferrada. Expediente: 26240085300.",
+           "url_pdf": {
+            "szBytes": "217399",
+            "szKBytes": "212",
+            "pagina_inicial": "65751",
+            "pagina_final": "65752",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40524.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40524",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40524"
+          },
+          {
+           "identificador": "BOE-B-2026-40525",
+           "titulo": "Anuncio de formalización de contratos de: Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria. Objeto: Contratación de una Sociedad de Clasificación para la inspección y certificación técnica de las embarcaciones de la flota naval de la Agencia Estatal de Administración Tributaria. Expediente: 26710066800.",
+           "url_pdf": {
+            "szBytes": "218127",
+            "szKBytes": "213",
+            "pagina_inicial": "65753",
+            "pagina_final": "65754",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40525.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40525",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40525"
+          },
+          {
+           "identificador": "BOE-B-2026-40526",
+           "titulo": "Anuncio de formalización de contratos de: Delegación Especial de la Agencia Tributaria en Castilla y León. Objeto: Maquinas Expendedoras Delegación de Burgos y Administración de Aranda de Duero. Expediente: 26090085400.",
+           "url_pdf": {
+            "szBytes": "217496",
+            "szKBytes": "212",
+            "pagina_inicial": "65755",
+            "pagina_final": "65756",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40526.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40526",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40526"
+          },
+          {
+           "identificador": "BOE-B-2026-40527",
+           "titulo": "Anuncio de formalización de contratos de: Delegación Especial de la Agencia Tributaria en Madrid. Objeto: Servicio de retirada y transporte de papel y cartón usado a punto de reciclaje en las Administraciones dependientes de la Delegación Especial de la Agencia Estatal de Administración Tributaria ubicadas en municipios de la Comunidad de Madrid, fuera de la capital, y en la Aduana del aeropuerto Adolfo Suárez - Madrid Barajas. Expediente: 26B20071400.",
+           "url_pdf": {
+            "szBytes": "216875",
+            "szKBytes": "212",
+            "pagina_inicial": "65757",
+            "pagina_final": "65758",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40527.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40527",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40527"
+          },
+          {
+           "identificador": "BOE-B-2026-40528",
+           "titulo": "Anuncio de licitación de: Delegación Especial de la Agencia Tributaria en Aragón. Objeto: Servicios de vigilancia y seguridad con destino a diversos centros de trabajo dependientes de la D.E de la AEAT en Aragón para 2026-2027. Expediente: 26A20088500.",
+           "url_pdf": {
+            "szBytes": "207939",
+            "szKBytes": "203",
+            "pagina_inicial": "65759",
+            "pagina_final": "65759",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40528.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40528",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40528"
+          }
+         ]
+        },
+        {
+         "codigo": "7320",
+         "nombre": "MINISTERIO DEL INTERIOR",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40529",
+           "titulo": "Anuncio de formalización de contratos de: Jefatura de Asuntos Económicos de la Guardia Civil. Objeto: Adquisición de diverso equipamiento de adiestramiento para perros para dotar a los perros adscritos al Servicio Cinológico y Remonta de la Guardia Civil. Expediente: V/0004/Y/26/2.",
+           "url_pdf": {
+            "szBytes": "223229",
+            "szKBytes": "218",
+            "pagina_inicial": "65760",
+            "pagina_final": "65762",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40529.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40529",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40529"
+          },
+          {
+           "identificador": "BOE-B-2026-40530",
+           "titulo": "Anuncio de licitación de: División Económica y Técnica (Cuerpo Nacional de Policía). Objeto: Adquisición de un mínimo de 27 rifles modulares de precisión con accesorios y de un mínimo de 27 visores diurnos con su montura destinados al Grupo Especial de Operaciones (GEO) de la Policía Nacional. Expediente: Z27AR005/M20.",
+           "url_pdf": {
+            "szBytes": "229246",
+            "szKBytes": "224",
+            "pagina_inicial": "65763",
+            "pagina_final": "65765",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40530.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40530",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40530"
+          }
+         ]
+        },
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40531",
+           "titulo": "Anuncio de formalización de contratos de: ADIF - Presidencia. Objeto: Servicios de asistencia técnica para el control y vigilancia en la ejecución de la obra de las actuaciones complementarias para la renovación de instalaciones de señalización ferroviaria de la calle 4 polígono de la zona franca en Barcelona. Expediente: 3.25/27507.0312.",
+           "url_pdf": {
+            "szBytes": "218098",
+            "szKBytes": "213",
+            "pagina_inicial": "65766",
+            "pagina_final": "65767",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40531.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40531",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40531"
+          },
+          {
+           "identificador": "BOE-B-2026-40532",
+           "titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Suministro de detectores de tensión de corriente continua con entrega a través de los almacenes de Adif. 2 lotes. Expediente: 6.26/28510.0103.",
+           "url_pdf": {
+            "szBytes": "227814",
+            "szKBytes": "222",
+            "pagina_inicial": "65768",
+            "pagina_final": "65770",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40532.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40532",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40532"
+          },
+          {
+           "identificador": "BOE-B-2026-40533",
+           "titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Suministro y mantenimiento de dispositivos para el ajuste, verificación y calibración de los nuevos sistemas embarcados de los trenes auscultadores. Expediente: 4.26/27510.0099.",
+           "url_pdf": {
+            "szBytes": "224623",
+            "szKBytes": "219",
+            "pagina_inicial": "65771",
+            "pagina_final": "65773",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40533.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40533",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40533"
+          },
+          {
+           "identificador": "BOE-B-2026-40534",
+           "titulo": "Anuncio de corrección de errores de: ADIF -Consejo de Administración. Objeto: Prestación de servicios externos auxiliares y complementarios en estaciones de viajeros. Expediente: 2.26/30108.0128.",
+           "url_pdf": {
+            "szBytes": "201005",
+            "szKBytes": "196",
+            "pagina_inicial": "65774",
+            "pagina_final": "65774",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40534.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40534",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40534"
+          }
+         ]
+        },
+        {
+         "codigo": "9590",
+         "nombre": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+         "item": {
+          "identificador": "BOE-B-2026-40535",
+          "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Educación, Formación Profesional y Deportes. Objeto: Servicio de soporte en la modalidad \"PARTNER WATCHDOG SUPPORT\" de las infraestructuras de acceso inalámbrico de los centros educativos sostenidos con fondos públicos, no universitarios, de las ciudades de Ceuta y Melilla y las instalaciones del INTEF. Expediente: J260010A.",
+          "url_pdf": {
+           "szBytes": "219430",
+           "szKBytes": "214",
+           "pagina_inicial": "65775",
+           "pagina_final": "65776",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40535.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40535",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40535"
+         }
+        },
+        {
+         "codigo": "9573",
+         "nombre": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40536",
+           "titulo": "Anuncio de formalización de contratos de: Dirección Provincial del Servicio Público de Empleo Estatal en Pontevedra. Objeto: Servicio de limpieza de las instalaciones de la Dirección Provincial del SEPE de Pontevedra . Expediente: PAS 36-01/2027.",
+           "url_pdf": {
+            "szBytes": "216151",
+            "szKBytes": "211",
+            "pagina_inicial": "65777",
+            "pagina_final": "65778",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40536.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40536",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40536"
+          },
+          {
+           "identificador": "BOE-B-2026-40537",
+           "titulo": "Anuncio de formalización de contratos de: Dirección Provincial del Servicio Público de Empleo Estatal en Guadalajara. Objeto: Servicio de vigilancia y seguridad del edificio administrativo de servicios múltiples de Guadalajara. Expediente: PAS 3/2026.",
+           "url_pdf": {
+            "szBytes": "208955",
+            "szKBytes": "204",
+            "pagina_inicial": "65779",
+            "pagina_final": "65779",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40537.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40537",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40537"
+          },
+          {
+           "identificador": "BOE-B-2026-40538",
+           "titulo": "Anuncio de formalización de contratos de: Dirección Provincial del Servicio Público de Empleo Estatal en Valencia. Objeto: Contratación del servicio de limpieza en las dependencias de la Dirección Provincial del Servicio Público de Empleo Estatal en Valencia. Expediente: PA 1/27.",
+           "url_pdf": {
+            "szBytes": "217182",
+            "szKBytes": "212",
+            "pagina_inicial": "65780",
+            "pagina_final": "65781",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40538.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40538",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40538"
+          },
+          {
+           "identificador": "BOE-B-2026-40539",
+           "titulo": "Anuncio de licitación de: Dirección del Organismo Estatal Inspección de Trabajo y Seguridad Social. Objeto: Servicio de limpieza para la Inspección Provincial de Trabajo y Seguridad Social de Melilla. Expediente: 450/2026.",
+           "url_pdf": {
+            "szBytes": "225894",
+            "szKBytes": "221",
+            "pagina_inicial": "65782",
+            "pagina_final": "65784",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40539.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40539",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40539"
+          },
+          {
+           "identificador": "BOE-B-2026-40540",
+           "titulo": "Anuncio de formalización de contratos de: Dirección Provincial del Servicio Público de Empleo Estatal en Salamanca. Objeto: Servicio de limpieza en las dependencias de la Dirección Provincial del SEPE en Salamanca. Expediente: PAS 37SEPE.01.27LIM.",
+           "url_pdf": {
+            "szBytes": "214597",
+            "szKBytes": "210",
+            "pagina_inicial": "65785",
+            "pagina_final": "65786",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40540.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40540",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40540"
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40541",
+           "titulo": "Anuncio de formalización de contratos de: Dirección General del Agua. Objeto: Contratación de servicios de mantenimiento, conservación y ayuda a la explotación de las presas de titularidad estatal gestionadas por la Confederación Hidrográfica del Segura, o.a. tt.mm. Varios. Expediente: 07.199-0037/0211.",
+           "url_pdf": {
+            "szBytes": "226453",
+            "szKBytes": "221",
+            "pagina_inicial": "65787",
+            "pagina_final": "65789",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40541.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40541",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40541"
+          },
+          {
+           "identificador": "BOE-B-2026-40542",
+           "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio para la Transición Ecológica y el Reto Demográfico. Objeto: Prestación de asistencia sanitaria en el Servicio Médico de la sede principal del Ministerio para la Transición Ecológica y el Reto Demográfico. Expediente: 20260000160M.",
+           "url_pdf": {
+            "szBytes": "209366",
+            "szKBytes": "204",
+            "pagina_inicial": "65790",
+            "pagina_final": "65790",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40542.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40542",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40542"
+          }
+         ]
+        },
+        {
+         "codigo": "9587",
+         "nombre": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+         "item": {
+          "identificador": "BOE-B-2026-40543",
+          "titulo": "Anuncio de licitación de: Consejo Rector de CASA 47 Entidad Pública Empresarial. Objeto: Servicios de gestión del arrendamiento de las viviendas del Parque de Alquiler Asequible y gestión de acompañamientos. Expediente: 133248.",
+          "url_pdf": {
+           "szBytes": "229030",
+           "szKBytes": "224",
+           "pagina_inicial": "65791",
+           "pagina_final": "65793",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40543.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40543",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40543"
+         }
+        },
+        {
+         "codigo": "4335",
+         "nombre": "MINISTERIO DE SANIDAD",
+         "item": {
+          "identificador": "BOE-B-2026-40544",
+          "titulo": "Anuncio de formalización de contratos de: Gerencia del Centro Nacional de Dosimetría del Instituto Nacional de Gestión Sanitaria. Objeto: Servicio de mantenimiento y asistencia técnica avanzada de varios elementos de comunicaciones del Centro Nacional de Dosimetría. Expediente: PASA/2026/040/CND.",
+          "url_pdf": {
+           "szBytes": "216087",
+           "szKBytes": "211",
+           "pagina_inicial": "65794",
+           "pagina_final": "65795",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40544.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40544",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40544"
+         }
+        },
+        {
+         "codigo": "9588",
+         "nombre": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+         "item": {
+          "identificador": "BOE-B-2026-40545",
+          "titulo": "Anuncio de formalización de contratos de: Subdirección General de Análisis Presupuestario y Gestión Financiera del Instituto de Mayores y Servicios Sociales . Objeto: Suministro de gas natural en los Servicios Centrales y Centros del IMSERSO . Expediente: 473/2026.",
+          "url_pdf": {
+           "szBytes": "232653",
+           "szKBytes": "227",
+           "pagina_inicial": "65796",
+           "pagina_final": "65798",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40545.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40545",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40545"
+         }
+        },
+        {
+         "codigo": "9565",
+         "nombre": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40546",
+           "titulo": "Anuncio de formalización de contratos de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Suministro e instalación de equipamiento de laboratorio para el cultivo y análisis de organoides, destinado al Instituto de Neurociencias de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Expediente: LOT50/26.",
+           "url_pdf": {
+            "szBytes": "229490",
+            "szKBytes": "224",
+            "pagina_inicial": "65799",
+            "pagina_final": "65801",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40546.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40546",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40546"
+          },
+          {
+           "identificador": "BOE-B-2026-40547",
+           "titulo": "Anuncio de licitación de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Servicio de asistencia técnica a la Granja Avícola El Encín del Departamento de Mejora Genética Animal del Centro Nacional Instituto Nacional de Investigación y Tecnología Agraría y Alimentaria de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Expediente: 35855/27.",
+           "url_pdf": {
+            "szBytes": "228063",
+            "szKBytes": "223",
+            "pagina_inicial": "65802",
+            "pagina_final": "65804",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40547.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40547",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40547"
+          },
+          {
+           "identificador": "BOE-B-2026-40548",
+           "titulo": "Anuncio de licitación de: Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Objeto: Servicio de recepción, gestión y distribución de pedidos del Instituto de Ciencias de la Construcción Eduardo Torroja de la Agencia Estatal Consejo Superior de Investigaciones Científicas. Expediente: 35922/27.",
+           "url_pdf": {
+            "szBytes": "227855",
+            "szKBytes": "223",
+            "pagina_inicial": "65805",
+            "pagina_final": "65807",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40548.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40548",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40548"
+          },
+          {
+           "identificador": "BOE-B-2026-40549",
+           "titulo": "Anuncio de formalización de contratos de: Dirección de la Agencia Espacial Española. Objeto: Servicios para actividades relacionadas con la prevención de colisiones en órbita. (Expte 2025/00000100). Expediente: 2024/00000052.",
+           "url_pdf": {
+            "szBytes": "227998",
+            "szKBytes": "223",
+            "pagina_inicial": "65808",
+            "pagina_final": "65810",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40549.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40549",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40549"
+          },
+          {
+           "identificador": "BOE-B-2026-40550",
+           "titulo": "Anuncio de formalización de contratos de: Secretaría General del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas (CIEMAT). Objeto: Suministro de material eléctrico para CIEMAT-MONCLOA. Expediente: 306769.",
+           "url_pdf": {
+            "szBytes": "218529",
+            "szKBytes": "213",
+            "pagina_inicial": "65811",
+            "pagina_final": "65812",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40550.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40550",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40550"
+          }
+         ]
+        },
+        {
+         "codigo": "9579",
+         "nombre": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40551",
+           "titulo": "Anuncio de formalización de contratos de: Dirección General de Gestión Migratoria. Objeto: Servicio de mantenimiento del edificio y de las instalaciones del Centro de Acogida y Protección Internacional (CAPI) de Vallecas. Expediente: 202603PA0002.",
+           "url_pdf": {
+            "szBytes": "218428",
+            "szKBytes": "213",
+            "pagina_inicial": "65813",
+            "pagina_final": "65814",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40551.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40551",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40551"
+          },
+          {
+           "identificador": "BOE-B-2026-40552",
+           "titulo": "Anuncio de formalización de contratos de: TGSS-Dirección provincial de Segovia. Objeto: Suministro de diverso material de oficina para la Dirección Provincial de la TGSS de Segovia. Expediente: 2026/400164.",
+           "url_pdf": {
+            "szBytes": "213910",
+            "szKBytes": "209",
+            "pagina_inicial": "65815",
+            "pagina_final": "65816",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40552.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40552",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40552"
+          },
+          {
+           "identificador": "BOE-B-2026-40553",
+           "titulo": "Anuncio de formalización de contratos de: Instituto Social de la Marina -División de Administración y Análisis Presupuestario. Objeto: Suscripción de un seguro de casco y máquinas para la flota de embarcaciones del ISM y de un seguro P&I . Expediente: 602026PA1013.",
+           "url_pdf": {
+            "szBytes": "221232",
+            "szKBytes": "216",
+            "pagina_inicial": "65817",
+            "pagina_final": "65818",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40553.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40553",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40553"
+          },
+          {
+           "identificador": "BOE-B-2026-40554",
+           "titulo": "Anuncio de formalización de contratos de: Instituto Social de la Marina -División de Administración y Análisis Presupuestario. Objeto: Suscripción de un seguro de casco y máquinas para la flota de embarcaciones del ISM y de un seguro P&I . Expediente: 602026PA1013.",
+           "url_pdf": {
+            "szBytes": "221227",
+            "szKBytes": "216",
+            "pagina_inicial": "65819",
+            "pagina_final": "65820",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40554.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40554",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40554"
+          },
+          {
+           "identificador": "BOE-B-2026-40555",
+           "titulo": "Anuncio de formalización de contratos de: TGSS-Dirección provincial de Castellón. Objeto: Servicio de mantenimiento de los equipos S.A.I. de la Dirección Provincial de la Tesorería General de la Seguridad Social en Castellón y sus centros dependientes. Expediente: 2026/120128.",
+           "url_pdf": {
+            "szBytes": "215202",
+            "szKBytes": "210",
+            "pagina_inicial": "65821",
+            "pagina_final": "65822",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40555.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40555",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40555"
+          },
+          {
+           "identificador": "BOE-B-2026-40556",
+           "titulo": "Corrección de errores del anuncio de licitación de: Gerencia de Informática de la Seguridad Social. Objeto: Servicio de apoyo técnico, desarrollo y mantenimiento de sistemas de información de la Gerencia de Informática de la Seguridad Social que dan servicio a la Dirección General de Ordenación de la Seguridad Social en el ámbito de la gestión del Régimen de Clases Pasivas del Estado, así como de la propia Gerencia de Informática de la Seguridad Social. Expediente: 2026/7019.",
+           "url_pdf": {
+            "szBytes": "204462",
+            "szKBytes": "200",
+            "pagina_inicial": "65823",
+            "pagina_final": "65823",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40556.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40556",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40556"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "5B",
+       "nombre": "V. Anuncios. - B. Otros anuncios oficiales",
+       "departamento": [
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "item": {
+          "identificador": "BOE-B-2026-40557",
+          "titulo": "Anuncio de la Delegación de Economía y Hacienda en Cádiz, de inicio de expediente de investigación patrimonial del inmueble en calle Feduchy,15, en el término municipal de Cádiz.",
+          "url_pdf": {
+           "szBytes": "202962",
+           "szKBytes": "198",
+           "pagina_inicial": "65824",
+           "pagina_final": "65824",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40557.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40557",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40557"
+         }
+        },
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40558",
+           "titulo": "Anuncio de la Autoridad Portuaria de Motril por la que se somete a información pública la solicitud de concesión administrativa presentada por INDALCEM S.A.U, para la ocupación de una superficie de 2.327 m2 en muelle de las Azucenas del Puerto de Motril.",
+           "url_pdf": {
+            "szBytes": "203138",
+            "szKBytes": "198",
+            "pagina_inicial": "65825",
+            "pagina_final": "65825",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40558.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40558",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40558"
+          },
+          {
+           "identificador": "BOE-B-2026-40559",
+           "titulo": "Resolución de la Autoridad Portuaria de Motril por la que se publica el otorgamiento de concesiones administrativas.",
+           "url_pdf": {
+            "szBytes": "202897",
+            "szKBytes": "198",
+            "pagina_inicial": "65826",
+            "pagina_final": "65826",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40559.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40559",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40559"
+          },
+          {
+           "identificador": "BOE-B-2026-40560",
+           "titulo": "Anuncio de la Autoridad Portuaria de Motril por el que se somete a información pública la solicitud de concesión administrativa presentada por la mercantil MOEVE COMERCIAL SAU, de instalación de suministro de combustible situada en el Muelle de Poniente del puerto pesquero de Motril.",
+           "url_pdf": {
+            "szBytes": "203229",
+            "szKBytes": "198",
+            "pagina_inicial": "65827",
+            "pagina_final": "65827",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40560.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40560",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40560"
+          },
+          {
+           "identificador": "BOE-B-2026-40561",
+           "titulo": "Resolución de la Autoridad Portuaria de Baleares por la que se anuncia el concurso público para la gestión y explotación, en régimen de concesión administrativa, de una instalación náutico-deportiva de pequeñas y medianas esloras en el puerto de Eivissa (CC-C-I-0008), la elección de la solución más ventajosa y el otorgamiento de la correspondiente concesión administrativa.",
+           "url_pdf": {
+            "szBytes": "211583",
+            "szKBytes": "207",
+            "pagina_inicial": "65828",
+            "pagina_final": "65829",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40561.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40561",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40561"
+          },
+          {
+           "identificador": "BOE-B-2026-40562",
+           "titulo": "Anuncio del Administrador de Infraestructuras Ferroviarias por el que se somete a información pública a efectos de declaración de la necesidad de ocupación el Proyecto constructivo de la Nueva Estación de cercanías de Jerez (Cádiz).",
+           "url_pdf": {
+            "szBytes": "218384",
+            "szKBytes": "213",
+            "pagina_inicial": "65830",
+            "pagina_final": "65831",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40562.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40562",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40562"
+          }
+         ]
+        },
+        {
+         "codigo": "9593",
+         "nombre": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40563",
+           "titulo": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Castilla-La Mancha sobre información pública de la solicitud de Autorización Administrativa Previa y Declaración de Impacto Ambiental de la Planta Solar Fotovoltaica \"Los Nevados\", de 99,99 MW, de potencia instalada y 140,08 MWp de potencia pico, así como su infraestructura de evacuación, en los términos municipales de Socuéllamos, en la provincia de Ciudad Real, y, Villarrobledo, en la provincia de Albacete, cuyo peticionario es AMR 4 ENERGÍAS RENOVABLES, S.L. [Expediente: PFot-1021].",
+           "url_pdf": {
+            "szBytes": "229167",
+            "szKBytes": "224",
+            "pagina_inicial": "65832",
+            "pagina_final": "65836",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40563.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40563",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40563"
+          },
+          {
+           "identificador": "BOE-B-2026-40564",
+           "titulo": "Corrección de errores de la Resolución de la Delegación del Gobierno en Aragón por la que se convoca el levantamiento de actas previas a la ocupación de las fincas afectadas por el proyecto PEol-253, que comprende la línea eléctrica a 400kV para la evacuación de la instalación eólica Cabezuelas, en los términos municipales de Bordalba, Embid de Ariza, Bubierca, Castejón de las Armas, Ateca y Terrer en la provincia de Zaragoza.",
+           "url_pdf": {
+            "szBytes": "261026",
+            "szKBytes": "255",
+            "pagina_inicial": "65837",
+            "pagina_final": "65838",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40564.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40564",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40564"
+          },
+          {
+           "identificador": "BOE-B-2026-40565",
+           "titulo": "Anuncio de la Dependencia del Área de Industria y Energía de la Subdelegación del Gobierno en Castellón por el que se someten al trámite de información pública las solicitudes de autorización administrativa previa y de autorización administrativa de construcción para las plantas de almacenamiento de energía mediante baterías ALM JULBEN SOLAR, de 61,5 MW, y ALM VADUX SOLAR, de 55 MW, y su infraestructura de evacuación, en el término municipal de la Vall d¿Uixó, provincia de Castellón. Expediente acumulado: SGIISE/ALM-029 AC.",
+           "url_pdf": {
+            "szBytes": "233813",
+            "szKBytes": "228",
+            "pagina_inicial": "65839",
+            "pagina_final": "65843",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40565.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40565",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40565"
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40566",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la información pública de la solicitud de actuaciones en dominio público hidráulico en el término municipal de Sacedón (Guadalajara). Referencia O-0015/2026.",
+           "url_pdf": {
+            "szBytes": "202970",
+            "szKBytes": "198",
+            "pagina_inicial": "65844",
+            "pagina_final": "65844",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40566.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40566",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40566"
+          },
+          {
+           "identificador": "BOE-B-2026-40567",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de concesión para el aprovechamiento de 3,6 l/s de agua procedente de un pozo situado en la parcela 11 polígono 6, en Xemil, parroquia de Bretoña (Santa María) del término municipal de A Pastoriza (Lugo) para usos industriales.",
+           "url_pdf": {
+            "szBytes": "205873",
+            "szKBytes": "201",
+            "pagina_inicial": "65845",
+            "pagina_final": "65845",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40567.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40567",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40567"
+          },
+          {
+           "identificador": "BOE-B-2026-40568",
+           "titulo": "Anuncio del Servicio de Régimen de Usuarios de la Confederación Hidrográfica del Duero, O.A. de información pública sobre la tramitación de un procedimiento de extinción del derecho a un aprovechamiento de aguas en el término municipal de la Vecilla (León) Expediente ED-0086/2025).",
+           "url_pdf": {
+            "szBytes": "224192",
+            "szKBytes": "219",
+            "pagina_inicial": "65846",
+            "pagina_final": "65849",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40568.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40568",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40568"
+          },
+          {
+           "identificador": "BOE-B-2026-40569",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de concesión para el aprovechamiento de 0,295 l/s de agua procedente de un pozo, en el lugar de Sestelo, parroquia Vilamaior de Negral (San Lourenzo), término municipal de Guntín (Lugo) para usos ganaderos y sanitarios.",
+           "url_pdf": {
+            "szBytes": "206340",
+            "szKBytes": "202",
+            "pagina_inicial": "65850",
+            "pagina_final": "65850",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40569.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40569",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40569"
+          },
+          {
+           "identificador": "BOE-B-2026-40570",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la concesión de un aprovechamiento de aguas subterráneas para uso ganadero, en el término municipal de Vizcaínos (Burgos). Ref. expte.: C-0320/2026 (INTEGRA-AYE) BU.",
+           "url_pdf": {
+            "szBytes": "210098",
+            "szKBytes": "205",
+            "pagina_inicial": "65851",
+            "pagina_final": "65852",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40570.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40570",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40570"
+          },
+          {
+           "identificador": "BOE-B-2026-40571",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 0,22 l/s de agua procedente de dos manantiales, en el lugar de A Meda, parroquia de Marcelle (San Miguel) en el término municipal de Monforte de Lemos (Lugo) para abastecimiento y usos ganaderos. A/27/27231.",
+           "url_pdf": {
+            "szBytes": "203537",
+            "szKBytes": "199",
+            "pagina_inicial": "65853",
+            "pagina_final": "65853",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40571.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40571",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40571"
+          },
+          {
+           "identificador": "BOE-B-2026-40572",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la información pública de la solicitud de autorización de vertido de la EDAR Alagón del Río, en el término municipal de Alagón del Río (Cáceres). Referencia AV-0041/2025.",
+           "url_pdf": {
+            "szBytes": "202816",
+            "szKBytes": "198",
+            "pagina_inicial": "65854",
+            "pagina_final": "65854",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40572.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40572",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40572"
+          },
+          {
+           "identificador": "BOE-B-2026-40573",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 0,05 l/s de agua procedente de un manantial, sito en Espandariz, parroquia de Nocedo (San Lourenzo), en la margen derecha de la N-120 a la altura del P.K. 493,5, término municipal de Quiroga (Lugo), con destino a bastecimiento de una bodega. A/27/30326.",
+           "url_pdf": {
+            "szBytes": "204257",
+            "szKBytes": "199",
+            "pagina_inicial": "65855",
+            "pagina_final": "65855",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40573.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40573",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40573"
+          },
+          {
+           "identificador": "BOE-B-2026-40574",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la concesión de un aprovechamiento de aguas subterráneas para riego, en el término municipal de Calzada de Don Diego (Salamanca). Ref. expte.: C-0331/2026 (INTEGRA-AYE) SA.",
+           "url_pdf": {
+            "szBytes": "214552",
+            "szKBytes": "210",
+            "pagina_inicial": "65856",
+            "pagina_final": "65857",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40574.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40574",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40574"
+          },
+          {
+           "identificador": "BOE-B-2026-40575",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 126,68 l/s de agua procedente del río Ladra en el lugar de Cartel, parroquia de Martul (San Pedro), en el término municipal de Outeiro de Rei (Lugo) para abastecimiento, usos industriales y ganaderos. A/27/30844.",
+           "url_pdf": {
+            "szBytes": "204018",
+            "szKBytes": "199",
+            "pagina_inicial": "65858",
+            "pagina_final": "65858",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40575.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40575",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40575"
+          },
+          {
+           "identificador": "BOE-B-2026-40576",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 0,1042 l/s de agua procedente de un manantial, en Os Carrelos, parroquia de Silvela (Santa María), en el término municipal de Friol (Lugo), con destino a usos domésticos y ganaderos. A/27/31583.",
+           "url_pdf": {
+            "szBytes": "203941",
+            "szKBytes": "199",
+            "pagina_inicial": "65859",
+            "pagina_final": "65859",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40576.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40576",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40576"
+          },
+          {
+           "identificador": "BOE-B-2026-40577",
+           "titulo": "Anuncio de la Comisaría de Aguas de Confederación Hidrográfica del Guadiana sobre solicitud de autorización para aprovechamiento de pastos en zona de dominio público hidráulico del río Bodión. Términos municipales de Valencia del Ventoso, Medina de las Torres y Atalaya.",
+           "url_pdf": {
+            "szBytes": "201620",
+            "szKBytes": "197",
+            "pagina_inicial": "65860",
+            "pagina_final": "65860",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40577.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40577",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40577"
+          },
+          {
+           "identificador": "BOE-B-2026-40578",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de un caudal máximo aprovechable de 3,86 l/s de aguas subterráneas, con destino a riego, en el término municipal de La Guardia (Toledo).",
+           "url_pdf": {
+            "szBytes": "210592",
+            "szKBytes": "206",
+            "pagina_inicial": "65861",
+            "pagina_final": "65862",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40578.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40578",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40578"
+          },
+          {
+           "identificador": "BOE-B-2026-40579",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 3 l/s de aguas a derivar del río Alberche, con destino a riego por aspersión, en el término municipal de Cazalegas (Toledo).",
+           "url_pdf": {
+            "szBytes": "208997",
+            "szKBytes": "204",
+            "pagina_inicial": "65863",
+            "pagina_final": "65864",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40579.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40579",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40579"
+          },
+          {
+           "identificador": "BOE-B-2026-40580",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de la resolución del expediente de concesión de un aprovechamiento de aguas superficiales, de referencia C-0129/2026 (INTEGRA-AYE) ZA, con destino a industrias del ocio y turismo en el término municipal de Cobreros (Zamora).",
+           "url_pdf": {
+            "szBytes": "209215",
+            "szKBytes": "204",
+            "pagina_inicial": "65865",
+            "pagina_final": "65866",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40580.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40580",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40580"
+          },
+          {
+           "identificador": "BOE-B-2026-40581",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la concesión de un aprovechamiento de aguas subterráneas, en el término municipal de Calvarrasa de Abajo (Salamanca). Ref. expte.: C-0272/2026 (INTEGRA-AYE) SA.",
+           "url_pdf": {
+            "szBytes": "209940",
+            "szKBytes": "205",
+            "pagina_inicial": "65867",
+            "pagina_final": "65868",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40581.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40581",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40581"
+          },
+          {
+           "identificador": "BOE-B-2026-40582",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. por el que se hace público el otorgamiento de la concesión para el aprovechamiento de 0,106 l/s de agua procedente de un manantial, sito en la parroquia de Nocedo (San Lourenzo), en el término municipal de Quiroga (Lugo) para abastecimiento al lugar de Nocedo. A/27/33865.",
+           "url_pdf": {
+            "szBytes": "203899",
+            "szKBytes": "199",
+            "pagina_inicial": "65869",
+            "pagina_final": "65869",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40582.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40582",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40582"
+          },
+          {
+           "identificador": "BOE-B-2026-40583",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Duero, O.A., de información pública de la modificación de características de la concesión de un aprovechamiento de aguas subterráneas con destino a riego, en el término municipal de Toro (Zamora). Ref. Expte.: MC-0209/2026 (INTEGRA-AYE) ZA.",
+           "url_pdf": {
+            "szBytes": "222353",
+            "szKBytes": "217",
+            "pagina_inicial": "65870",
+            "pagina_final": "65871",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40583.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40583",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40583"
+          },
+          {
+           "identificador": "BOE-B-2026-40584",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Tajo O.A. de la resolución de la solicitud de una concesión de aguas en el término municipal de Fuensalida (Toledo). Referencia C-0342/2022.",
+           "url_pdf": {
+            "szBytes": "202343",
+            "szKBytes": "198",
+            "pagina_inicial": "65872",
+            "pagina_final": "65872",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40584.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40584",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40584"
+          },
+          {
+           "identificador": "BOE-B-2026-40585",
+           "titulo": "Anuncio del Servicio de Régimen de Usuarios de la Confederación Hidrográfica del Duero, O.A. de información pública sobre la tramitación de un procedimiento de extinción del derecho a un aprovechamiento de aguas del río Tormes en el término municipal de El Barco de Ávila (Ávila) Expediente ED-0100/2025.",
+           "url_pdf": {
+            "szBytes": "215234",
+            "szKBytes": "210",
+            "pagina_inicial": "65873",
+            "pagina_final": "65875",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40585.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40585",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40585"
+          },
+          {
+           "identificador": "BOE-B-2026-40586",
+           "titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Guadiana, O.A. de información pública del procedimiento de autorización administrativa para el vertido de aguas residuales depuradas procedentes del Camping Puerto Peña, al río Guadiana, en el término municipal de Talarrubias (Badajoz).",
+           "url_pdf": {
+            "szBytes": "204829",
+            "szKBytes": "200",
+            "pagina_inicial": "65876",
+            "pagina_final": "65876",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40586.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40586",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40586"
+          },
+          {
+           "identificador": "BOE-B-2026-40587",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de aprovechamiento de 0,7 l/s de agua del río Selmo en el paraje La Vega en Sobrado, con destino a riego, T.M. de Sobrado (León).",
+           "url_pdf": {
+            "szBytes": "205605",
+            "szKBytes": "201",
+            "pagina_inicial": "65877",
+            "pagina_final": "65877",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40587.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40587",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40587"
+          },
+          {
+           "identificador": "BOE-B-2026-40588",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A. de competencia de proyectos de una solicitud de concesión de aguas públicas con destino a uso agropecuario regadíos con expediente 3766/1992-GR en los términos municipales de Vegas del Genil, Santa Fe y Granada (Granada).",
+           "url_pdf": {
+            "szBytes": "205323",
+            "szKBytes": "201",
+            "pagina_inicial": "65878",
+            "pagina_final": "65878",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40588.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40588",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40588"
+          },
+          {
+           "identificador": "BOE-B-2026-40589",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de modificación de características de concesión de aguas públicas para riego y un volumen de 117.073 m³/año a captar de aguas subterráneas en el término municipal de Villanueva del Arzobispo (Jaén). Expediente M-3542/2021-ing.",
+           "url_pdf": {
+            "szBytes": "203919",
+            "szKBytes": "199",
+            "pagina_inicial": "65879",
+            "pagina_final": "65879",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40589.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40589",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40589"
+          },
+          {
+           "identificador": "BOE-B-2026-40590",
+           "titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de procedimiento de concesión de aguas públicas para uso ganadero y un volumen de 707 m³/año a captar de Río Guadalimar en el término municipal de Ibros (Jaén). Expediente A-330/2025-ing.",
+           "url_pdf": {
+            "szBytes": "203285",
+            "szKBytes": "199",
+            "pagina_inicial": "65880",
+            "pagina_final": "65880",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40590.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40590",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40590"
+          },
+          {
+           "identificador": "BOE-B-2026-40591",
+           "titulo": "Anuncio de la Demarcación de Costas en Asturias sobre expediente de autorización de ocupación del dominio público marítimo-terrestre con instalación hostelera durante cuatro temporadas estivales en la playa de La Palombina, término municipal de Llanes (Asturias). Ref.: AUT01/26/33/0102.",
+           "url_pdf": {
+            "szBytes": "204142",
+            "szKBytes": "199",
+            "pagina_inicial": "65881",
+            "pagina_final": "65881",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40591.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40591",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40591"
+          }
+         ]
+        },
+        {
+         "codigo": "4110",
+         "nombre": "MINISTERIO DE CULTURA",
+         "item": {
+          "identificador": "BOE-B-2026-40592",
+          "titulo": "Resolución de 2 de diciembre de 2026 del Museo Nacional Centro de Arte Reina Sofía, por la que se convocan becas de investigación, coordinación-formación y formación en materias y actividades competencia de este organismo para el periodo 2027-2028",
+          "url_pdf": {
+           "szBytes": "208908",
+           "szKBytes": "204",
+           "pagina_inicial": "65882",
+           "pagina_final": "65883",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40592.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40592",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40592"
+         }
+        },
+        {
+         "codigo": "9588",
+         "nombre": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40593",
+           "titulo": "Anuncio de la Dirección General de Agenda 2030 por el que se da publicidad de la Resolución de 1 de diciembre de 2026 del Ministerio de Derechos Sociales, Consumo y Agenda 2030 por la que se conceden subvenciones por concurrencia competitiva para la realización de actividades relacionadas con la promoción e implementación de la Agenda 2030 para el Desarrollo Sostenible en España, correspondiente al año 2026.",
+           "url_pdf": {
+            "szBytes": "204570",
+            "szKBytes": "200",
+            "pagina_inicial": "65884",
+            "pagina_final": "65884",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40593.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40593",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40593"
+          },
+          {
+           "identificador": "BOE-B-2026-40594",
+           "titulo": "Anuncio de la Dirección General de Agenda 2030 por el que se da publicidad a la Resolución de 30 de noviembre de 2026 del Ministerio de Derechos Sociales, Consumo y Agenda 2030 por la que se conceden las subvenciones por concurrencia competitiva destinadas a acciones para el impulso de la Agenda 2030 en las Entidades Locales, correspondiente al año 2026.",
+           "url_pdf": {
+            "szBytes": "204211",
+            "szKBytes": "199",
+            "pagina_inicial": "65885",
+            "pagina_final": "65885",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40594.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40594",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40594"
+          }
+         ]
+        },
+        {
+         "codigo": "8070",
+         "nombre": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+         "item": {
+          "identificador": "BOE-B-2026-40595",
+          "titulo": "Anuncio de la Agencia Catalana del Agua sobre información pública de revisión de la autorización de vertido a cauce público de las aguas residuales procedentes de los municipios de Torregrossa y Juneda, previamente tratadas en la EDAR de Juneda, para adaptarla a las nuevas condiciones de gestión de los sistemas de saneamiento, los puntos de desbordamiento y el cálculo del canon de control de vertidos.",
+          "url_pdf": {
+           "szBytes": "203472",
+           "szKBytes": "199",
+           "pagina_inicial": "65886",
+           "pagina_final": "65886",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40595.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40595",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40595"
+         }
+        },
+        {
+         "codigo": "8010",
+         "nombre": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40596",
+           "titulo": "Anuncio de la Delegación Territorial en Sevilla de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación de la Junta de Andalucía en Sevilla por el que se convoca para el levantamiento de actas previas a la ocupación de determinadas fincas afectadas por la construcción de las infraestructuras eléctricas de evacuación asociada a la instalación de generación de energía eléctrica denominada \"línea eléctrica aérea de alta tensión 66 kV doble circuito entrada salida en S.E.T. \"Puebla Cazalla\" desde LAAT 66 kV simple circuito \"Osuna-Marchena\", ubicada en los términos municipales de Marchena y La Puebla de Cazalla (Sevilla).",
+           "url_pdf": {
+            "szBytes": "232103",
+            "szKBytes": "227",
+            "pagina_inicial": "65887",
+            "pagina_final": "65889",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40596.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40596",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40596"
+          },
+          {
+           "identificador": "BOE-B-2026-40597",
+           "titulo": "Resolución de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía y Minas en Granada, por la que se declara, en concreto, de utilidad pública, el proyecto denominado «proyecto de ejecución nueva línea aérea de alta tensión D/C 132 kV a subestación \"Altiplano\" desde LAAT S/C 132 kV \"Baza-Pozo Alcón\"», en el término municipal de Baza (Granada).",
+           "url_pdf": {
+            "szBytes": "282998",
+            "szKBytes": "276",
+            "pagina_inicial": "65890",
+            "pagina_final": "65894",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40597.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40597",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40597"
+          },
+          {
+           "identificador": "BOE-B-2026-40598",
+           "titulo": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Jaén, sobre la Admisión Definitiva de la solicitud del Permiso de Investigación \"El Zurreón\" núm. 16.289, en los términos municipales de Alcaudete y Martos (Jaén).",
+           "url_pdf": {
+            "szBytes": "208033",
+            "szKBytes": "203",
+            "pagina_inicial": "65895",
+            "pagina_final": "65895",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40598.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40598",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40598"
+          }
+         ]
+        },
+        {
+         "codigo": "8131",
+         "nombre": "COMUNIDAD DE MADRID",
+         "item": {
+          "identificador": "BOE-B-2026-40599",
+          "titulo": "Resolución de 3 de noviembre de 2026, de la Dirección General de Transición Energética y Economía Circular por la que se convoca para el levantamiento de Actas Previas a la Ocupación de las fincas afectadas por el proyecto de una aéreo-subterránea de 66kV de doble circuito entre la línea Tres Cantos-Venteros- El Águila de 66kV y la subestación ST Fuente Hito (ISE274), en los términos municipales de San Sebastián de los Reyes y Alcobendas. EXE 07/26.",
+          "url_pdf": {
+           "szBytes": "376173",
+           "szKBytes": "367",
+           "pagina_inicial": "65896",
+           "pagina_final": "65901",
+           "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40599.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40599",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40599"
+         }
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40600",
+           "titulo": "Anuncio de la Universidad de Jaén sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "199652",
+            "szKBytes": "195",
+            "pagina_inicial": "65902",
+            "pagina_final": "65902",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40600.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40600",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40600"
+          },
+          {
+           "identificador": "BOE-B-2026-40601",
+           "titulo": "Anuncio de la Facultad de Medicina de la Universidad Complutense de Madrid sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "199773",
+            "szKBytes": "195",
+            "pagina_inicial": "65903",
+            "pagina_final": "65903",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40601.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40601",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40601"
+          },
+          {
+           "identificador": "BOE-B-2026-40602",
+           "titulo": "Anuncio de Facultad de Filosofía y Letras de la Universidad de Granada sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "199584",
+            "szKBytes": "195",
+            "pagina_inicial": "65904",
+            "pagina_final": "65904",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40602.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40602",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40602"
+          },
+          {
+           "identificador": "BOE-B-2026-40603",
+           "titulo": "Anuncio de la Facultad de Farmacia de la Universidad de Sevilla sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "199458",
+            "szKBytes": "195",
+            "pagina_inicial": "65905",
+            "pagina_final": "65905",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40603.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40603",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40603"
+          },
+          {
+           "identificador": "BOE-B-2026-40604",
+           "titulo": "Anuncio de la Facultad de Ciencias Sociales y de la Comunicación de la Universidad Euskal Herriko Unibertsitatea sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "200305",
+            "szKBytes": "196",
+            "pagina_inicial": "65906",
+            "pagina_final": "65906",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40604.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40604",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40604"
+          },
+          {
+           "identificador": "BOE-B-2026-40605",
+           "titulo": "Anuncio de la Facultad de Ciencias de la Información de la Universidad Complutense de Madrid sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "200105",
+            "szKBytes": "195",
+            "pagina_inicial": "65907",
+            "pagina_final": "65907",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40605.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40605",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40605"
+          },
+          {
+           "identificador": "BOE-B-2026-40606",
+           "titulo": "Anuncio de la Universidad de Santiago de Compostela sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "200088",
+            "szKBytes": "195",
+            "pagina_inicial": "65908",
+            "pagina_final": "65908",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40606.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40606",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40606"
+          },
+          {
+           "identificador": "BOE-B-2026-40607",
+           "titulo": "Anuncio de la Universidad Alicante sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "199517",
+            "szKBytes": "195",
+            "pagina_inicial": "65909",
+            "pagina_final": "65909",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40607.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40607",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40607"
+          },
+          {
+           "identificador": "BOE-B-2026-40608",
+           "titulo": "Anuncio de la Escuela Técnica Superior de Ingenieros de Telecomunicación de la Universidad Politécnica de Madrid sobre extravío de título universitario.",
+           "url_pdf": {
+            "szBytes": "200926",
+            "szKBytes": "196",
+            "pagina_inicial": "65910",
+            "pagina_final": "65910",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40608.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40608",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40608"
+          }
+         ]
+        },
+        {
+         "codigo": "9536",
+         "nombre": "OTROS ENTES",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40609",
+           "titulo": "Anuncio de la Comunidad de Regantes de Chiva sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202249",
+            "szKBytes": "198",
+            "pagina_inicial": "65911",
+            "pagina_final": "65911",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40609.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40609",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40609"
+          },
+          {
+           "identificador": "BOE-B-2026-40610",
+           "titulo": "Anuncio de la Comunidad de Regantes de la Acequia de Calandria, Benideu y Bolta de Callosa de Cocentaina sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "200977",
+            "szKBytes": "196",
+            "pagina_inicial": "65912",
+            "pagina_final": "65912",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40610.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40610",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40610"
+          },
+          {
+           "identificador": "BOE-B-2026-40611",
+           "titulo": "Anuncio de la Comunidad de Regantes Llano del Sastre de Cehegín sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201841",
+            "szKBytes": "197",
+            "pagina_inicial": "65913",
+            "pagina_final": "65913",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40611.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40611",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40611"
+          },
+          {
+           "identificador": "BOE-B-2026-40612",
+           "titulo": "Anuncio de la Comunidad de Regantes Pla Nou de Canals sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "200601",
+            "szKBytes": "196",
+            "pagina_inicial": "65914",
+            "pagina_final": "65914",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40612.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40612",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40612"
+          },
+          {
+           "identificador": "BOE-B-2026-40613",
+           "titulo": "Anuncio de la Comunidad de Regantes de Ochánduri sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "203275",
+            "szKBytes": "199",
+            "pagina_inicial": "65915",
+            "pagina_final": "65915",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40613.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40613",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40613"
+          },
+          {
+           "identificador": "BOE-B-2026-40614",
+           "titulo": "Anuncio de la Comunidad de Regantes Acequia Nueva o de Michen de La Almunia Doña Godina sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202901",
+            "szKBytes": "198",
+            "pagina_inicial": "65916",
+            "pagina_final": "65916",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40614.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40614",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40614"
+          },
+          {
+           "identificador": "BOE-B-2026-40615",
+           "titulo": "Anuncio de la Comunidad de Regantes Sector XVIII-A Pozo Ermita sobre convocatoria a Junta General Extraordinaria.",
+           "url_pdf": {
+            "szBytes": "203519",
+            "szKBytes": "199",
+            "pagina_inicial": "65917",
+            "pagina_final": "65917",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40615.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40615",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40615"
+          },
+          {
+           "identificador": "BOE-B-2026-40616",
+           "titulo": "Anuncio de la Comunidad de Regantes Sector XVIII-A Pozo Planetes -Estació sobre convocatoria a Junta General Extraordinaria.",
+           "url_pdf": {
+            "szBytes": "201599",
+            "szKBytes": "197",
+            "pagina_inicial": "65918",
+            "pagina_final": "65918",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40616.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40616",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40616"
+          },
+          {
+           "identificador": "BOE-B-2026-40617",
+           "titulo": "Anuncio de la Comunidad de Regantes de Vera de Moncayo sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202222",
+            "szKBytes": "197",
+            "pagina_inicial": "65919",
+            "pagina_final": "65919",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40617.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40617",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40617"
+          },
+          {
+           "identificador": "BOE-B-2026-40618",
+           "titulo": "Anuncio de la Comunidad de Regantes de Campo Arcís sobre convocatoria de Junta general extraordinaria.",
+           "url_pdf": {
+            "szBytes": "202987",
+            "szKBytes": "198",
+            "pagina_inicial": "65920",
+            "pagina_final": "65920",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40618.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40618",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40618"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "5C",
+       "nombre": "V. Anuncios. - C. Anuncios particulares",
+       "departamento": {
+        "codigo": "9202",
+        "nombre": "ANUNCIOS PARTICULARES",
+        "texto": {
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40619",
+           "titulo": "KUTXABANK RF CARTERAS, FONDO DE INVERSIÓN (FONDO ABSORBENTE) KUTXABANK 0/100 CARTERAS, FONDO DE INVERSIÓN (FONDO ABSORBIDO).",
+           "url_pdf": {
+            "szBytes": "201101",
+            "szKBytes": "196",
+            "pagina_inicial": "65921",
+            "pagina_final": "65921",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40619.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40619",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40619"
+          },
+          {
+           "identificador": "BOE-B-2026-40620",
+           "titulo": "LABORAL KUTXA AHORRO CORTO PLAZO FI CLASE ESTÁNDAR (FONDO ABSORBENTE) LABORAL KUTXA HORIZONTE 2026 4 FI (FONDO ABSORBIDO).",
+           "url_pdf": {
+            "szBytes": "201140",
+            "szKBytes": "196",
+            "pagina_inicial": "65922",
+            "pagina_final": "65922",
+            "texto": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-B-2026-40620.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40620",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40620"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

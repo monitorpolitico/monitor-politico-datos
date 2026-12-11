@@ -1,0 +1,54 @@
+{
+ "fecha": "2026-12-11",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261211",
+ "formato": "json",
+ "total_items": 210,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-26019",
+   "titulo": "Conflicto entre órganos constitucionales n.º 7378-2026, contra el Acuerdo del Consejo de Ministros de 6 de octubre de 2026, por el que se rechaza el requerimiento formulado por el Senado, en relación con la falta de celebración de las comparecencias de los ministros de Interior, Defensa y Asuntos Exteriores, Unión Europea y Cooperación, ante las respectivas Comisiones del Senado.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "TRIBUNAL CONSTITUCIONAL",
+   "epigrafe": "Conflicto entre órganos constitucionales",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26019.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26019"
+  },
+  {
+   "id": "BOE-A-2026-26020",
+   "titulo": "Orden ECM/1352/2026, de 2 de diciembre, por la que se acuerda la emisión, acuñación y puesta en circulación de monedas de 2 euro conmemorativas del Conjunto Arqueológico de Mérida.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+   "epigrafe": "Moneda metálica. Acuñación",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26020.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26020"
+  },
+  {
+   "id": "BOE-A-2026-26021",
+   "titulo": "Resolución de 4 de diciembre de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se actualiza el Anexo 1 incluido en la Resolución de 4 de julio de 2017, de la Secretaría General del Tesoro y Política Financiera, por la que se define el principio de prudencia financiera aplicable a las operaciones de endeudamiento y derivados de las comunidades autónomas y entidades locales.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+   "epigrafe": "Medidas financieras",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26021.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26021"
+  },
+  {
+   "id": "BOE-A-2026-26022",
+   "titulo": "Resolución de 1 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo del Consejo de Ministros de 24 de noviembre de 2026, por el que se establecen las condiciones a las que deberán adecuarse los planes de estudios conducentes a la obtención de títulos que habiliten para el ejercicio de la profesión regulada de Veterinaria.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Planes de estudios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26022.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26022"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-11T08:12+01:00"
+}

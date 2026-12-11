@@ -1,0 +1,790 @@
+{
+ "fecha": "2026-12-11",
+ "generado": "2026-12-11T07:12:30+00:00",
+ "ccaa": {
+  "andalucia": {
+   "boletin": "BOJA",
+   "portada": "https://www.juntadeandalucia.es/eboja.html",
+   "items": [
+    {
+     "titulo": "Orden de 3 de diciembre de 2026, por la que se regulan y convocan para el año 2026 los Premios Andalucía + Social en el ámbito de los Servicios Sociales de Andalucía.",
+     "url": "http://www.juntadeandalucia.es/boja/2026/238/1.html",
+     "fecha": "2026-12-11",
+     "seccion": "1. Disposiciones generales",
+     "disposicion": true
+    },
+    {
+     "titulo": "Resolución de 18 de noviembre de 2026, de la Universidad de Huelva, por la que se aprueban las bases reguladoras para la concesión, en régimen de concurrencia competitiva, de becas y ayudas destinadas al alumnado de la Universidad de Huelva procedente de países en vías de desarrollo.",
+     "url": "http://www.juntadeandalucia.es/boja/2026/238/2.html",
+     "fecha": "2026-12-11",
+     "seccion": "1. Disposiciones generales",
+     "disposicion": true
+    },
+    {
+     "titulo": "Resolución de 4 de diciembre de 2026, de la Universidad Pablo de Olavide, de Sevilla, Vicerrectorado de Estudiantes, por la que se convocan becas de formación vinculadas al Área de Estudiantes de Grado de la Universidad Pablo de Olavide.",
+     "url": "http://www.juntadeandalucia.es/boja/2026/238/3.html",
+     "fecha": "2026-12-11",
+     "seccion": "1. Disposiciones generales",
+     "disposicion": true
+    }
+   ],
+   "estado": "ok"
+  },
+  "aragon": {
+   "boletin": "BOA",
+   "portada": "https://www.boa.aragon.es/",
+   "items": [
+    {
+     "titulo": "CORRECCIÓN de errores de la Orden AGA/1616/2026, de 4 de noviembre, por la que se aprueban las bases reguladoras y se convocan las ayudas financieras de emergencia destinadas a compensar parcialmente las pérdidas económicas de agricultores y ganaderos derivadas del incremento de los costes de los fertilizantes y de la energía ocasionado por la crisis en Oriente Próximo.",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478647070404",
+     "fecha": "2026-12-11",
+     "seccion": "I. Disposiciones Generales",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 30 de noviembre de 2026, del Director General de Justicia, por la que se convoca la provisión, por el sistema de libre designación, del puesto de Director/a del Instituto de Medicina Legal y Ciencias Forenses de Aragón, entre funcionarios del Cuerpo de Médicos Forenses.",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478649090505",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN HAP/1743/2026, de 25 de noviembre, por la que se convoca la provisión, por el sistema de libre designación, de un puesto vacante en la Dirección General de Vivienda del Departamento de Vivienda, Fomento, Logística y Cohesión Territorial. (Número RPT 17666).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478651110505",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 11 de noviembre de 2026, del Director General de la Función Pública, por la que se aprueba la lista de espera derivada del correspondiente proceso selectivo para la estabilización de empleo temporal, para la provisión con carácter interino de puestos de trabajo correspondientes al Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Sanitaria, Enfermería. (Código de convocatoria 230008).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478653130606",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 11 de noviembre de 2026, del Director General de la Función Pública, por la que se aprueba la lista de espera derivada del correspondiente proceso selectivo para la provisión con carácter interino de puestos de trabajo correspondientes al Cuerpo Ejecutivo de la Administración de la Comunidad Autónoma de Aragón, Escala General Administrativa, Ejecutivos de Informática. (Códigos de convocatoria 220042 y 240023).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478655150606",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 19 de noviembre de 2026, del Director General de la Función Pública, por la que se aprueba la bolsa de empleo derivada del correspondiente proceso selectivo de nuevo ingreso, como personal laboral fijo de la categoría profesional de Peón Especializado Agrario de la Administración de la Comunidad Autónoma de Aragón. (Código de convocatoria 220067).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478657170707",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Director General de la Función Pública, por la que se aprueba la bolsa de empleo derivada del correspondiente proceso selectivo de nuevo ingreso, para ingreso como personal laboral fijo de la categoría profesional de Oficial Primera Conductor de la Administración de la Comunidad Autónoma de Aragón. (Código de convocatoria 220062).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478659190707",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Director General de la Función Pública, por la que se aprueba la lista provisional de personas admitidas y excluidas a las pruebas selectivas para ingreso en el Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Facultativa, Ingenieros Técnicos Industriales. (Código de convocatoria 250090).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478661210808",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Director General de la Función Pública, por la que se determina la composición del Tribunal calificador de las pruebas selectivas para ingreso en el Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Facultativa, Ingenieros Técnicos Industriales. (Código de convocatoria 250090).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478663230808",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Director General de la Función Pública, por la que se aprueba la lista provisional de personas admitidas y excluidas a las pruebas selectivas para ingreso, por promoción interna, en el Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Facultativa, Ingenieros Técnicos Industriales. (Código de convocatoria 260024).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478665250909",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Director General de la Función Pública, por la que se determina la composición del Tribunal calificador de las pruebas selectivas para ingreso, por promoción interna, en el Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Facultativa, Ingenieros Técnicos Industriales. (Código de convocatoria 260024).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478667270909",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Director General de la Función Pública, por la que se aprueba la lista provisional de personas admitidas y excluidas a las pruebas selectivas para ingreso, por promoción interna, en el Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Facultativa, Ingenieros Técnicos Industriales. (Código de convocatoria 260051).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478669290909",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Director General de la Función Pública, por la que se determina la composición del Tribunal calificador de las pruebas selectivas para ingreso, por promoción interna, en el Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Facultativa, Ingenieros Técnicos Industriales. (Código de convocatoria 260051).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478671311010",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 24 de noviembre de 2026, del Director General de la Función Pública, por la que se convoca la provisión, por el sistema de libre designación, de un puesto vacante en la Dirección General de Transparencia, Participación Ciudadana y Acción Exterior del Departamento de Presidencia, Justicia, Cultura y Deporte. (Número de RPT 19850).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478673331010",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO del Ayuntamiento de Uncastillo, de aprobación de la Oferta de Empleo Público correspondiente al ejercicio 2026.",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478675351111",
+     "fecha": "2026-12-11",
+     "seccion": "II. Autoridades y Personal",
+     "disposicion": false
+    },
+    {
+     "titulo": "ORDEN PJC/1744/2026, de 25 de noviembre, por la que se dispone la publicación de la Adenda al Convenio de colaboración entre el Instituto Aragonés de la Mujer y la Federación Aragonesa de Municipios, Comarcas y Provincias (FAMCP), para la implementación del Plan Corresponsables.",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478677371111",
+     "fecha": "2026-12-11",
+     "seccion": "III. Otras Disposiciones y Acuerdos",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN PJC/1745/2026, de 25 de noviembre, por la que se dispone la publicación de la Adenda de prórroga del Convenio entre la Universidad de Cantabria y la Agencia de Calidad y Prospectiva Universitaria de Aragón por el que se formaliza la encomienda de gestión para la valoración de méritos individuales del Personal Docente e Investigador de la Universidad de Cantabria.",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478679391212",
+     "fecha": "2026-12-11",
+     "seccion": "III. Otras Disposiciones y Acuerdos",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN PJC/1746/2026, de 25 de noviembre, por la que se dispone la publicación de la Segunda Adenda al Convenio de Colaboración entre el Gobierno de Aragón y el Ayuntamiento de Zaragoza, para impulsar la implantación de medidas de minimización del riesgo de inundación provocado por el desbordamiento del Barranco de la Muerte, se formaliza la concesión de una subvención establecida por una norma de rango legal establecida al efecto y la aportación del medio propio Ecociudad Zaragoza, SAU.",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478681411212",
+     "fecha": "2026-12-11",
+     "seccion": "III. Otras Disposiciones y Acuerdos",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN ECU/1747/2026, de 25 de noviembre, por la que se resuelve la convocatoria de los Premios Extraordinarios de Formación Profesional de Grado Medio y de Grado Superior en el ámbito de la Comunidad Autónoma de Aragón, correspondientes al año 2025.",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478683431313",
+     "fecha": "2026-12-11",
+     "seccion": "III. Otras Disposiciones y Acuerdos",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se somete al trámite de información y participación pública el proyecto y el estudio de impacto ambiental del proyecto de interconexión de centros de datos en Aragón, en los términos municipales de Mediana de Aragón, Belchite y Codo (Zaragoza) y Vinaceite (Teruel). (Número de Expediente: INAGA 500201/01/2026/07730).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478685451313",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se somete al trámite de información y participación pública el proyecto y el estudio de impacto ambiental del proyecto de interconexión de centros de datos en Aragón, en los términos municipales de Huesca, Gurrea de Gállego, Tardienta, Almudévar, Vicién y Chimillas (Huesca). (Número de Expediente: INAGA 500201/01/2026/07731).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478687471414",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se pone en público conocimiento la tramitación del procedimiento de evaluación ambiental estratégica simplificada de la modificación aislada número 28 en suelo no urbanizable, del Plan General de Ordenación Urbana de Aínsa-Sobrarbe (Huesca). (Número de Expediente: INAGA 500201/71/2026/10416).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478689491414",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se pone en público conocimiento la tramitación del procedimiento de evaluación ambiental estratégica simplificada de la modificación puntual número 1 del Plan General de Ordenación Urbana de Used (Zaragoza). (Número de Expediente: INAGA 500201/71/2026/10849).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478691511414",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 1 de septiembre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se adopta la decisión de someter al procedimiento de evaluación de impacto ambiental el proyecto de rehabilitación de borda para vivienda aislada en polígono 2 parcela 380, junto a la población de Sin, en el término municipal de Tella - Sin (Huesca), promovido por Carlos Lazón Alfranca. (Número de Expediente: INAGA 500201/01/2024/01175).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478693531515",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 21 de octubre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se adopta la decisión de someter al procedimiento de evaluación de impacto ambiental ordinaria el proyecto de concesión de agua subterránea para el riego, en los términos municipales de Mainar y Retascón (Zaragoza), promovido por Andrés Esteban Polo. (Número de Expediente: INAGA 500201/01/2025/09813).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478695551515",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 22 de octubre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se adopta la decisión de no someter al procedimiento de evaluación de impacto ambiental ordinaria y se emite el informe de impacto ambiental del proyecto de reforma de la línea eléctrica aérea de media tensión a 20 kV \"Caminreal\" entre los apoyos L004031-0027 existente y número L004031-0038 a instalar, en los términos municipales de Calamocha y Fuentes Claras (Teruel). (Número de Expediente: INAGA 500201/01/2026/00425",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478697571616",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 23 de octubre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se formula la declaración de impacto ambiental del proyecto de construcción de vivienda unifamiliar aislada, en polígono 1, parcela 81 en el término municipal de Arens de Lledó (Teruel), promovido por Angelica García Garay y Robert Soler Copete. (Número de Expediente: INAGA 500201/01/2025/04714).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478699591616",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 26 de octubre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se decide no someter al procedimiento de evaluación ambiental estratégica ordinaria la modificación aislada de la delimitación de suelo urbano de Laspaúles en el núcleo de Neril, en el término municipal de Laspaúles (Huesca), solicitado por Promociones Ravila, SL, y se emite el informe ambiental estratégico. (Número de Expediente: INAGA 500201/71/2026/00586).",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478701611616",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 28 de octubre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se adopta la decisión de no someter al procedimiento de evaluación de impacto ambiental ordinaria y se emite el informe de impacto ambiental del proyecto de reforma de las líneas eléctricas aéreas de media tensión a 20 kV \"Cella\" y \"Albarracín\" y nueva línea eléctrica aéreo- subterránea de media tensión a 20 kV \"Monterde\" entre la subestación \"Cella\" y el CD existente Z03643 \"Cella\", en el término municipal de Cella (",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1478703631717",
+     "fecha": "2026-12-11",
+     "seccion": "V. Anuncios",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
+  },
+  "asturias": {
+   "boletin": "BOPA",
+   "portada": "https://sede.asturias.es/bopa",
+   "estado": "sin_fuente"
+  },
+  "baleares": {
+   "boletin": "BOIB",
+   "portada": "https://www.caib.es/eboibfront/es",
+   "items": [
+    {
+     "titulo": "BOIB Núm 158/2026",
+     "url": "https://www.caib.es/eboibfront/es/2026/12372",
+     "fecha": "2026-12-10",
+     "seccion": "Boletines publicados",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
+  },
+  "canarias": {
+   "boletin": "BOC",
+   "portada": "https://www.gobiernodecanarias.org/boc/",
+   "items": [
+    {
+     "titulo": "ORDEN de 26 de noviembre de 2026, por la que se delimitan en las aguas interiores de Canarias las zonas autorizadas para el ejercicio de la pesca marítima de recreo submarina y se establecen las frecuencias de uso de cada una de ellas.",
+     "url": "https://www.gobiernodecanarias.org/boc/2026/247/001.html",
+     "fecha": "2026-12-10",
+     "seccion": "I. Disposiciones generales",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 27 de noviembre de 2026, por la que se aprueban los datos que debe contener el Documento Único Electrónico (DUE) relativos a la situación tributaria y autoliquidaciones periódicas correspondientes a los tributos gestionados por la Agencia Tributaria Canaria.",
+     "url": "https://www.gobiernodecanarias.org/boc/2026/247/002.html",
+     "fecha": "2026-12-10",
+     "seccion": "I. Disposiciones generales",
+     "disposicion": true
+    },
+    {
+     "titulo": "REAL Decreto 1083/2026, de 26 de noviembre, de traspaso de funciones y servicios de la Administración General del Estado a la Comunidad Autónoma de Canarias en materia de aeropuertos, helipuertos y demás infraestructuras de transporte que no tengan la calificación de interés general por el Estado.",
+     "url": "https://www.gobiernodecanarias.org/boc/2026/246/001.html",
+     "fecha": "2026-12-09",
+     "seccion": "I. Disposiciones generales",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
+  },
+  "cantabria": {
+   "boletin": "BOC",
+   "portada": "https://boc.cantabria.es/boces/",
+   "estado": "sin_fuente"
+  },
+  "castillalamancha": {
+   "boletin": "DOCM",
+   "portada": "https://docm.jccm.es/docm/",
+   "estado": "sin_fuente"
+  },
+  "castillayleon": {
+   "boletin": "BOCYL",
+   "portada": "https://bocyl.jcyl.es/",
+   "items": [
+    {
+     "titulo": "Boletín del día 11/12/2026 edición 238",
+     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=11/12/2026&edicion=238",
+     "fecha": "2026-12-11",
+     "seccion": "I. Comunidad de Castilla y León",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
+  },
+  "cataluna": {
+   "boletin": "DOGC",
+   "portada": "https://dogc.gencat.cat/es/",
+   "items": [],
+   "estado": "vacio"
+  },
+  "valenciana": {
+   "boletin": "DOGV",
+   "portada": "https://dogv.gva.es/es/",
+   "estado": "sin_fuente"
+  },
+  "extremadura": {
+   "boletin": "DOE",
+   "portada": "https://doe.juntaex.es/",
+   "items": [],
+   "estado": "vacio"
+  },
+  "galicia": {
+   "boletin": "DOG",
+   "portada": "https://www.xunta.gal/diario-oficial-galicia",
+   "items": [
+    {
+     "titulo": "ORDEN de 3 de diciembre 2026 por la que se publica la concesión de los premios extraordinarios de formación profesional de grado superior correspondientes al curso 2024/25, convocados por la Orden de 26 de junio de 2026 (Diario Oficial de Galicia número 128, de 10 de julio).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0761-041226-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 26 de noviembre de 2026 por la que se establecen las bases reguladoras de las ayudas, en régimen de concurrencia competitiva, para la conservación, protección y mejora de los árboles y formaciones incluidos en el Catálogo gallego de árboles singulares, y se convocan ayudas para el año 2027 destinadas a las entidades locales (código de procedimiento MT804B).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0760-271126-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "EXTRACTO de la Orden de 26 de noviembre de 2026 por la que se establecen las bases reguladoras de las ayudas, en régimen de concurrencia competitiva, para la conservación, protección y mejora de los árboles y formaciones incluidos en el Catálogo gallego de árboles singulares, y se convocan ayudas para el año 2027 destinadas a las entidades locales (código de procedimiento MT804B).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0760-271126-0002_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ORDEN de 26 de noviembre de 2026 por la que se establecen las bases reguladoras de las ayudas, en régimen de concurrencia competitiva, para la conservación, protección y mejora de los árboles y formaciones incluidos en el Catálogo gallego de árboles singulares, y se convocan ayudas para el año 2027 (procedimiento MT804C).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0760-271126-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "EXTRACTO de la Orden de 26 de noviembre de 2026 por la que se establecen las bases reguladoras de las ayudas, en régimen de concurrencia competitiva, para la conservación, protección y mejora de los árboles y formaciones incluidos en el Catálogo gallego de árboles singulares, y se convocan ayudas para el año 2027 (código de procedimiento MT804C).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0760-271126-0004_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "RESOLUCIÓN de 30 de noviembre de 2026, de la Dirección General de Administración Local, sobre la modificación de la clasificación del puesto reservado a personal funcionario de Administración local con habilitación de carácter nacional de viceinterventor/a del Ayuntamiento de Ferrol.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0759-021226-0002_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 1 de diciembre de 2026, de la Dirección General de Administración Local, sobre la modificación de la clasificación del puesto reservado a personal funcionario de Administración local con habilitación de carácter nacional de oficial mayor del Ayuntamiento de Ferrol.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0759-021226-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 26 de noviembre de 2026 por la que se convoca el proceso para la adquisición de la condición de personal funcionario de carrera del cuerpo superior de la Administración general y cuerpo facultativo superior de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo A1, del personal laboral fijo de diversas categorías y puestos pertenecientes al grupo I, del V Convenio colectivo del personal laboral de la Xunta de Galicia, mediante su cambio de vínculo jurídico.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0002_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 26 de noviembre de 2026 por la que se convoca el proceso para la adquisición de la condición de personal funcionario de carrera del cuerpo de gestión de la Administración general y cuerpo facultativo de grado medio de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo A2, del personal laboral fijo de diversas categorías y puestos pertenecientes al grupo II, del V Convenio colectivo del personal laboral de la Xunta de Galicia, mediante su cambio de vínculo jurídico.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 26 de noviembre de 2026 por la que se convoca el proceso para la adquisición de la condición de personal funcionario de carrera del cuerpo administrativo de la Administración general, subgrupo C1, y del cuerpo de técnicos de carácter facultativo de Administración especial de la Administración general de la Comunidad Autónoma, grupo B, del personal laboral fijo de diversas categorías y puestos pertenecientes al grupo III del V Convenio colectivo del personal laboral de la Xunta de Galicia, mediante su cambio de vínculo jurídico.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0004_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 1 de diciembre de 2026 por la que se convoca el proceso para la adquisición de la condición de personal funcionario de carrera del cuerpo auxiliar de la Administración general y del cuerpo de auxiliares de carácter técnico de Administración especial, subgrupo C2, del personal laboral fijo de diversas categorías y puestos pertenecientes al grupo IV y V, del V Convenio colectivo del personal laboral de la Xunta de Galicia, mediante su cambio de vínculo jurídico.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0007_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 1 de diciembre de 2026 por la que se convoca el proceso para la adquisición de la condición de personal funcionario de carrera de la agrupación profesional de personal funcionario del personal laboral fijo de diversas categorías y puestos pertenecientes al grupo V del V Convenio colectivo del personal laboral de la Xunta de Galicia, mediante su cambio de vínculo jurídico.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0008_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026 por la que se convoca el proceso selectivo, mediante el sistema de oposición, para el ingreso por el turno de acceso libre en el cuerpo facultativo superior de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo A1, escala de profesores numerarios de institutos politécnicos marítimo-pesqueros, especialidad de formación y orientación laboral.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0019_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026 por la que se convoca el proceso selectivo, mediante el sistema de oposición, para el ingreso por el turno de acceso libre en el cuerpo superior de Administración general de la Comunidad Autónoma Galicia, subgrupo A1.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0014_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026 por la que se convoca el proceso selectivo, mediante el sistema de oposición, para el ingreso, por el turno de acceso libre, en el cuerpo de gestión de la Administración general de la Comunidad Autónoma Galicia, subgrupo A2.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0015_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026 por la que se convoca el proceso selectivo mediante el sistema de oposición para el ingreso, por el turno de acceso libre, en el cuerpo administrativo de la Administración general de la Comunidad Autónoma Galicia, subgrupo C1.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0017_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026 por la que se convoca el proceso selectivo, mediante el sistema de oposición, para el ingreso por el turno de acceso libre en el cuerpo auxiliar de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C2.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-041226-0018_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, del tribunal nombrado para calificar el proceso selectivo para el ingreso, mediante el sistema de oposición, por el turno de acceso libre, en el cuerpo facultativo superior de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo A1, escala de inspección urbanística, especialidad jurídica, convocado mediante la Resolución de 29 de mayo de 2026 (Diario Oficial de Galicia número 104, de 5 de junio), por la que se hace pública la fecha, la hora y el lugar de realización del primer y del segundo ejercicios del proce",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-091226-0004_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, del tribunal nombrado para calificar el proceso selectivo para el ingreso, mediante el sistema de oposición, por el turno de acceso libre, en el cuerpo facultativo superior de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo A1, escala de inspección urbanística, especialidad técnica, convocado mediante la Resolución de 29 de mayo de 2026 (DOG núm. 104, de 5 de junio), por la que se hace pública la fecha, la hora y el lugar de realización del primer y del segundo ejercicios del proceso selectivo y de la prue",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-091226-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 9 de diciembre de 2026 por la que se convoca para la elección de destino definitivo a las personas aspirantes que superaron el proceso selectivo para el ingreso por el turno de acceso libre y de promoción interna en el cuerpo de auxiliares de carácter técnico de Administración especial de la Administración general de la Comunidad Autónoma de Galicia, subgrupo C2, escala auxiliar de archivos, bibliotecas y museos, especialidad de archivos y bibliotecas, convocado por la Resolución de 15 de noviembre de 2023 (Diario Oficial de Galicia número 221, de 21 de noviembre).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0597-101226-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 2 de diciembre de 2026 por la que se resuelve la convocatoria pública para la provisión de un puesto de personal directivo en el Área Sanitaria de Vigo.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioC3K1-031226-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO de 27 de noviembre de 2026, de la Gerencia del Área Sanitaria de Pontevedra y O Salnés, por el que se convoca la provisión, por el sistema de concurso de méritos, de varios puestos de encargado/a de turno de celadores/as del Complejo Hospitalario Universitario de Pontevedra.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0003-021226-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 26 de noviembre de 2026, del Departamento Territorial de Lugo, por el que se emplaza a la persona interesada para el trámite de audiencia en el procedimiento de cancelación individual en el Registro de Parejas de Hecho de Galicia (expediente LU-PR212E-2026/00675).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0759-271126-0006_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 24 de noviembre de 2026, del Departamento Territorial de Lugo, por el que se notifican las resoluciones dictadas en el expediente 2013/157/27 y veintisiete más.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0762-261126-0002_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ACUERDO de 17 de noviembre de 2026, del Departamento Territorial de A Coruña, de redacción de las actas previas a la ocupación de los bienes y derechos afectados por una instalación eléctrica en el ayuntamiento de Oleiros (expediente IN407A 2026/113-1).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0763-191126-0005_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO de 27 de noviembre de 2026, del Departamento Territorial de Ourense, por el que se notifica a los interesados la constitución del depósito de pago del justiprecio por las afectaciones derivadas de la construcción de una instalación eléctrica en el ayuntamiento de Barbadás (expediente IN407A 2025/3-3).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0763-271126-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 27 de noviembre de 2026, del Departamento Territorial de Ourense, por el que se notifica a los interesados la constitución del depósito de pago del justiprecio por las afectaciones derivadas de la construcción de una instalación eléctrica en el ayuntamiento de Barbadás (expediente IN407A 2024/113-3).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0763-271126-0002_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 30 de noviembre de 2026, de la Dirección General de Estrategia Industrial y Suelo Empresarial, por el que se emplaza a las personas interesadas para ser notificadas por comparecencia en el expediente de expropiación forzosa de los terrenos, bienes y derechos necesarios para la ejecución del parque empresarial de Coristanco.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0763-011226-0011_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 20 de noviembre de 2026, de la Dirección General de Calidad Ambiental y Sostenibilidad, por el que se hace pública la declaración de impacto ambiental del Proyecto LAT 132 kV SE PE Restelo - SE PE Monteiro, en los ayuntamientos de Baleira y Becerreá (Lugo) (expediente 2026/0044).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0760-251126-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 1 de diciembre de 2026, de la Dirección General de Calidad Ambiental y Sostenibilidad, por el que se someten a información pública la solicitud de modificación sustancial de la autorización ambiental integrada y el estudio de impacto ambiental para el centro de transferencia de residuos y planta de tratamiento de aguas localizados en el ayuntamiento de Lalín (Pontevedra). Titular: Sertego Servicios Medioambientales, S.L. (expediente 2026-IPPC-M-77).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0760-011226-0002_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "RESOLUCIÓN de 18 de noviembre de 2026 por la que se autoriza la transmisión inter vivos de la concesión administrativa de la batea Acha I.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0427-191126-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO de 27 de noviembre de 2026, del Departamento Territorial de A Coruña, por el que se notifica la resolución del expediente PSC-CO-0166/2026-V y uno más.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0427-271126-0005_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 30 de octubre de 2026, del Servicio Territorial de la Zona Hidrográfica de Galicia Norte, por el que se somete a información pública una solicitud de autorización de obras en el ayuntamiento de Narón (expediente DH.W15.119132).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioO143-301026-0007_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 24 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican los trámites de audiencia de expedientes de extinción de concesiones de aguas (expediente DH.A36.11110 y dieciséis más).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioO143-251126-0015_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 27 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se da publicidad a las resoluciones por las que se otorgan concesiones de agua.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioO143-271126-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 27 de noviembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se da publicidad a las resoluciones por las que se otorgan novaciones de concesiones de agua.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioO143-271126-0002_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 4 de diciembre de 2026, del Servicio de Tramitación de Autorizaciones y Concesiones, por el que se notifican los oficios de citación de visitas de reconocimiento sobre el terreno de expedientes de extinción de concesiones de aguas (expediente E-49-2130-L y cuarenta y uno más).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioO143-071226-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 25 de noviembre de 2026, de la Gerencia del Área Sanitaria de Santiago de Compostela y Barbanza, por el que se les notifican a las personas relacionadas los plazos de ingreso en período voluntario y en período ejecutivo de los costes por los servicios sanitarios prestados.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioG0003-271126-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de la aprobación inicial de la modificación puntual número 1 (no sustancial) del Plan general de ordenación municipal (expediente 66/2026).",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioL205-041226-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de la oferta de empleo público de 2026.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioL199-191126-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de publicación de las bases específicas reguladoras de la convocatoria para la provisión en propiedad de una plaza de personal ingeniero técnico de obras por el turno libre.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioL136-191126-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de las bases específicas reguladoras de la convocatoria para la provisión en propiedad de treinta plazas de bombero conductor por el turno de promoción interna.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioL136-191126-0003_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de las bases específicas reguladoras de la convocatoria para la provisión en propiedad de cuatro plazas de personal cabo de bomberos por turno de promoción interna.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioL136-191126-0002_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO referente a la convocatoria para cubrir varias plazas vacantes incluidas en la oferta de empleo público 2024.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioL225-191126-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de las tareas de prevención y defensa contra los incendios forestales en una parcela situada en el lugar O Outeiro, Caión.",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261211/AnuncioL141-191126-0001_es.html",
+     "fecha": "2026-12-11",
+     "seccion": "Sumario",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
+  },
+  "madrid": {
+   "boletin": "BOCM",
+   "portada": "https://www.bocm.es/",
+   "items": [],
+   "estado": "vacio"
+  },
+  "murcia": {
+   "boletin": "BORM",
+   "portada": "https://www.borm.es/",
+   "estado": "sin_fuente"
+  },
+  "navarra": {
+   "boletin": "BON",
+   "portada": "https://bon.navarra.es/es/",
+   "estado": "sin_fuente"
+  },
+  "paisvasco": {
+   "boletin": "BOPV",
+   "portada": "https://www.euskadi.eus/bopv/",
+   "items": [
+    {
+     "titulo": "ORDEN de 2 de diciembre de 2026, de la consejera de Gobernanza, Administración Digital y Autogobierno, por la que se modifica la Orden de 30 de julio de 2026, por la que se convoca proceso selectivo de acceso a la Escala de Ayudantes en Ejecución Penal de la Administración penitenciaria de la Comunidad Autónoma de Euskadi y se aprueban sus bases.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605277a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 1 de diciembre de 2026, de la consejera de Educación, por la que se anuncia la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a de alto cargo (520010/78).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605278a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 23 de octubre de 2026, de la consejera de Movilidad Sostenible, por la que se resuelve la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a de alto cargo de la Viceconsejería de Infraestructuras y Movilidad Sostenible.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605279a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 23 de noviembre de 2026, de la vicepresidenta primera del Gobierno y consejera de Cultura y Política Lingüística, por la que se declaran deportistas, técnicos, técnicas, jueces y juezas de alto nivel.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605280a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 117/2026, de 3 de diciembre, del director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación de la prórroga del Convenio suscrito el 28 de febrero de 2022 con el Instituto Nacional de la Seguridad Social, Osakidetza-Servicio vasco de salud y Osalan-Instituto Vasco de Seguridad y Salud Laborales, para la realización de actuaciones conjuntas en relación con los trabajadores afectos de patologías derivadas de la utilización laboral del amianto.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605281a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 1 de diciembre de 2026, de la consejera de Educación, por la que se modifica la autorización del Centro Privado Integrado de Formación Profesional «Salesianos Deusto-María Auxiliadora-San Juan Bosco» de Bilbao (Bizkaia).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605282a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 30 de noviembre de 2026, del viceconsejero de Salud y Transformación Digital, por la que se conceden ayudas para promocionar la actividad física y la reducción del sedentarismo entre el alumnado de la Comunidad Autónoma del País Vasco, durante el curso escolar 2026-2027.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605283a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "DECRETO 198/2026, de 24 de noviembre, por el que se declara de interés social a la Asociación «Arrats»: Prevención, Atención, Resocialización Integral y Defensa de Derechos de Colectivos Desfavorecidos.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605284a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO por el que se emplaza a las personas interesadas en el procedimiento ordinario 698/2026, seguido ante la Sección 2.ª de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia del País Vasco.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605285a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO por el que se notifican escritos de traslado para alegaciones del responsable territorial de Juego y Espectáculos, en relación con solicitudes de prohibición de acceso formulada contra los destinatarios de esta notificación.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605286a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO por el que se notifican requerimientos para retirar vehículos del lugar en el que se encuentran.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605287a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de propuesta de transmisión de una oficina de farmacia en la Zona Farmacéutica Donostia (Gipuzkoa).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605288a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO relativo a la disolución y liquidación de la sociedad Gidalur, Koop. Elk. Txikia.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605289a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO relativo a la liquidación de la sociedad MCCGraphics, S. Coop.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605290a.shtml",
+     "fecha": "2026-12-11",
+     "seccion": "Último boletín",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
+  },
+  "larioja": {
+   "boletin": "BOR",
+   "portada": "https://web.larioja.org/bor-portada",
+   "estado": "sin_fuente"
+  },
+  "ceuta": {
+   "boletin": "BOCCE",
+   "portada": "https://www.ceuta.es/",
+   "estado": "sin_fuente"
+  },
+  "melilla": {
+   "boletin": "BOME",
+   "portada": "https://bomemelilla.es/",
+   "estado": "sin_fuente"
+  }
+ }
+}
