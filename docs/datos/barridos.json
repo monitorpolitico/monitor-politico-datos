@@ -1,5 +1,157 @@
 [
  {
+  "fecha": "2026-12-11",
+  "titular": "La Junta Electoral Central se reúne hoy para resolver los recursos de PP y Vox sobre Melilla y el voto exterior. La cumbre europea sobre el presupuesto de la UE pasa a enero, a petición de Sánchez.",
+  "resumen": [
+   "La Junta Electoral Central se reúne hoy. Sus letrados proponen rechazar la petición de PP y Vox de repetir las elecciones en Melilla, según elDiario.es.",
+   "PP y Vox confirman en un comunicado conjunto sus primeras reuniones para pactar un programa de Gobierno. Feijóo quiere cerrarlo antes del 23 de diciembre.",
+   "La UE aplaza a la segunda quincena de enero la cumbre sobre su presupuesto de 2028 a 2034. Lo pidió Sánchez para que lo negocie el próximo Gobierno.",
+   "El juez Santiago Pedraz cita en enero a tres investigados del caso Leire Díez antes de decidir si pide al Supremo que investigue a Pedro Sánchez.",
+   "La DGT recuerda que desde el 22 de enero de 2027 no podrán circular los patinetes eléctricos sin certificado. El grado de Veterinaria pasará a durar seis años."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "La DGT recordó ayer que el 22 de enero de 2027 se acaba el plazo extra para los patinetes eléctricos y demás vehículos de movilidad personal (VMP) que no tienen certificado. Desde esa fecha solo podrán circular los modelos certificados. Los que se venden desde el 22 de enero de 2024 ya tenían que estarlo.",
+      "claro": "Si tu patinete no tiene certificado, desde el 22 de enero no podrás circular con él. Los certificados llevan una placa de fábrica con su número, y la DGT publica en su web la lista de marcas y modelos certificados. Hasta esa fecha, los que no lo tienen deben estar inscritos en el registro de la DGT y tener seguro.",
+      "src": "DGT, notas de prensa del 27 de enero y del 10 de diciembre",
+      "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20260127-trafico-pone-en-marcha-registro-vehiculos-personales-ligeros",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ]
+     },
+     {
+      "txt": "El presidente del Consejo Europeo, António Costa, ha aplazado a la segunda quincena de enero la cumbre de líderes de la UE sobre el presupuesto europeo de 2028 a 2034, que iba a ser en diciembre. Pedro Sánchez lo pidió por carta: dice que la ley no permite a un Gobierno en funciones tomar decisiones más allá del día a día. Alemania y Países Bajos han lamentado el retraso.",
+      "claro": "En ese presupuesto se decide, entre otras cosas, cuánto dinero europeo llega para el campo y para las regiones con menos renta. Con el aplazamiento, lo negociará el próximo Gobierno de España. La fecha exacta de la cumbre todavía no se ha anunciado.",
+      "src": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ]
+     },
+     {
+      "txt": "El juez de la Audiencia Nacional Santiago Pedraz ha citado como investigados en el caso Leire Díez a Javier Pérez Dolset (13 de enero), Leire Díez (18 de enero) y Santos Cerdán (20 de enero). Después decidirá si pide al Tribunal Supremo que investigue a Pedro Sánchez. Reconoce que el último informe de la UCO tiene indicios sobre la posible participación de una persona aforada, pero quiere antes estas declaraciones, como pidió la Fiscalía Anticorrupción.",
+      "claro": "Pedro Sánchez no está investigado. Como presidente del Gobierno, aunque sea en funciones, solo puede investigarlo el Tribunal Supremo, y para eso el juez tendría que enviarle una exposición razonada con los indicios. Estar investigado no significa ser culpable.",
+      "src": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/10/el-juez-pedraz-llama-a-declarar-a-santos-cerdan-leire-diez-y-javier-perez-dolset-antes-de-decidir-si-lleva-a-pedro-sanchez-al-supremo/",
+      "tipo": "prensa",
+      "temas": [
+       "justicia"
+      ]
+     },
+     {
+      "txt": "El BOE publica el acuerdo del Consejo de Ministros del 24 de noviembre que fija las condiciones de los estudios para ser veterinario. El grado de Veterinaria pasa de cinco a seis años: de 300 a 360 créditos.",
+      "claro": "Afecta a quien vaya a estudiar Veterinaria. El cambio no es automático: las universidades tienen que adaptar sus planes de estudios antes de que haya un sexto curso.",
+      "src": "BOE y Agronews Castilla y León",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26022",
+      "tipo": "oficial",
+      "temas": [
+       "educacion"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "La Junta Electoral Central se reúne hoy a las 11.00. Según elDiario.es, sus letrados han preparado dos informes que proponen rechazar la petición de PP y Vox de anular las elecciones del 29 de noviembre en Melilla y repetirlas, porque no ven indicios suficientes de fraude. En Melilla ganó el PSOE, con el 50,01% de los votos. La Junta también empieza a resolver los recursos de Vox sobre el voto exterior; según fuentes de la Junta citadas por EFE, seguramente no podrá resolverlos todos hoy.",
+      "claro": "Los informes de los letrados no son la decisión: decide la Junta. Si rechaza los recursos, PP y Vox pueden ir al Tribunal Supremo. Según EFE, la Junta descarta que haya que retrasar el primer día del nuevo Congreso, el 23 de diciembre.",
+      "src": "elDiario.es y EFE (Infobae)",
+      "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     },
+     {
+      "txt": "PP y Vox han confirmado en un comunicado conjunto que sus equipos ya se han reunido en persona para negociar un programa de Gobierno. Dicen que las conversaciones “van en la línea correcta”, que el “ánimo de entendimiento es total” y que harán público todo lo que acuerden. Feijóo quiere cerrar el acuerdo antes del 23 de diciembre.",
+      "claro": "De momento negocian el programa, no si Vox entrará en el Gobierno ni con qué cargos. Con un acuerdo, Feijóo puede ser elegido presidente en la investidura, que la prensa sitúa en enero.",
+      "src": "El Español e Infobae",
+      "url": "https://www.elespanol.com/espana/politica/20261211/pp-vox-avanzan-acuerdo-programatico-hacer-presidente-feijoo-niegan-tratado-rol-abascal/1003744490252_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "La Junta Electoral de León ha enviado a la Fiscalía una publicación de Ester Muñoz, portavoz del PP en el Congreso, del día de las elecciones: una foto votando con la papeleta del PP y el texto “Por fin. 29 de noviembre. Hoy empieza todo”. La denuncia la presentó el Frente Amplio. La ley prohíbe hacer propaganda electoral cuando ha terminado la campaña.",
+      "claro": "La Junta no dice que haya delito: pide a la Fiscalía que lo estudie. El PP ha anunciado que recurrirá. La Fiscalía puede archivarlo o llevarlo a un juez.",
+      "src": "elDiario.es",
+      "url": "https://www.eldiario.es/castilla-y-leon/junta-electoral-acuerda-llevar-ester-munoz-fiscalia-determine-si-difundio-propaganda-electoral-29n_1_13727543.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El BOE publica que el Tribunal Constitucional admite a trámite el conflicto que el Senado planteó contra el Gobierno porque los ministros del Interior, de Defensa y de Asuntos Exteriores no fueron a dar explicaciones a sus comisiones. El Consejo de Ministros rechazó el 6 de octubre el requerimiento del Senado.",
+      "claro": "El Constitucional decidirá si el Gobierno invadió las funciones del Senado, que puede llamar a los ministros para controlar su trabajo. Admitirlo a trámite no es dar la razón a nadie.",
+      "src": "BOE, Tribunal Constitucional (conflicto n.º 7378-2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26019",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Castilla-La Mancha: hoy termina en las Cortes regionales el último debate sobre el estado de la región de la legislatura, con la votación de las propuestas de los grupos. Ayer, el presidente, Emiliano García-Page, dijo que será “muy exigente y sin tardar” con la financiación autonómica y pidió “superar el frentismo estéril”.",
+      "claro": "Las propuestas que se aprueben son lo que las Cortes piden al Gobierno regional en los meses antes de las elecciones autonómicas de mayo de 2027.",
+      "src": "CMM y agenda de EFE (Infobae)",
+      "url": "https://www.cmmedia.es/noticias/castilla-la-mancha/debate-sobre-el-estado-de-la-region-2026--en-directo---garci.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "castillalamancha"
+      ]
+     },
+     {
+      "txt": "Extremadura: habrá monedas de 2 euros dedicadas al Conjunto Arqueológico de Mérida. Lo publica hoy el BOE (Orden ECM/1352/2026).",
+      "claro": "Son monedas normales de 2 euros: valen lo mismo y sirven para pagar en toda la zona euro.",
+      "src": "BOE, Orden ECM/1352/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26020",
+      "tipo": "oficial",
+      "temas": [
+       "cultura"
+      ],
+      "ccaa": [
+       "extremadura"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "elDiario.es publica que el Gobierno ha hecho el penúltimo pago de la devolución del rescate a la banca de la crisis financiera. No hemos podido leer el detalle ni encontrar todavía la confirmación oficial.",
+      "claro": "Lo contaremos con cifras cuando podamos comprobarlo en una fuente oficial.",
+      "src": "elDiario.es",
+      "url": "https://eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13729031.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-10",
   "titular": "Los recursos de Vox contra el voto desde el extranjero retrasan unos días la proclamación de los diputados. Sánchez y Feijóo se reúnen el lunes en La Moncloa para empezar el traspaso de poderes.",
   "resumen": [

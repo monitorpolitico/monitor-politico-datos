@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-11",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -31,14 +31,14 @@
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "89,55",
+   "valor": "90,18",
    "u": "dólares por barril",
-   "fecha": "2026-12-07",
-   "cambio": "Por debajo del cierre del viernes. La Agencia Internacional de la Energía prevé más oferta que demanda",
-   "tend": "baja",
+   "fecha": "2026-12-10",
+   "cambio": "Sube un 0,56% y vuelve a pasar de 90 dólares, tras nuevas explosiones de barcos en el estrecho de Ormuz",
+   "tend": "sube",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/07/el-barril-de-petroleo-brent-baja-el-038-y-se-cambia-a-8955-dolares/"
+    "url": "https://www.infobae.com/america/agencias/2026/12/10/el-brent-recupera-los-90-dolares-con-el-mercado-pendiente-del-suministro-y-la-geopolitica/"
    }
   },
   {
@@ -69,6 +69,30 @@
   }
  ],
  "noticias": [
+  {
+   "id": "ue-presupuesto-enero",
+   "fecha": "2026-12-10",
+   "region": "Unión Europea",
+   "tema": "ue",
+   "titular": "La cumbre europea sobre el presupuesto de la UE pasa a enero, a petición de España",
+   "txt": "El presidente del Consejo Europeo, António Costa, ha aplazado a la segunda quincena de enero la cumbre de líderes sobre el presupuesto de la UE de 2028 a 2034, que iba a ser en diciembre. Lo pidió Pedro Sánchez por carta, porque un Gobierno en funciones no puede tomar decisiones más allá del día a día. Alemania y Países Bajos han lamentado el retraso.",
+   "claro": "Cómo afecta a España: en ese presupuesto se decide cuánto dinero europeo llega para el campo y para las regiones con menos renta. Con el aplazamiento, lo negociará el próximo Gobierno español.",
+   "src": "elDiario.es",
+   "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
+   "tipo": "prensa"
+  },
+  {
+   "id": "gibraltar-aplazamiento",
+   "fecha": "2026-12-09",
+   "region": "Unión Europea",
+   "tema": "ue",
+   "titular": "El Parlamento Europeo aplaza sin fecha el voto final del acuerdo sobre Gibraltar",
+   "txt": "El Partido Popular Europeo, con los grupos Patriotas por Europa (en el que está Vox) y Conservadores y Reformistas, logró el miércoles aplazar sin fecha la votación final del Parlamento Europeo sobre el acuerdo entre la UE y el Reino Unido sobre Gibraltar. Estaba prevista para la semana que viene en Estrasburgo. Según Europa Press, no se espera antes de febrero.",
+   "claro": "Cómo afecta a España: según el Ministerio de Asuntos Exteriores, el acuerdo se aplica desde el 15 de julio, sin Verja ni controles de pasaporte entre Gibraltar y el Campo de Gibraltar, por donde cruzan unos 15.000 trabajadores cada día. La votación del Parlamento Europeo es el trámite formal que falta.",
+   "src": "Demócrata (Europa Press) y Ministerio de Asuntos Exteriores",
+   "url": "https://www.democrata.es/en/politics/the-ppe-and-the-far-right-force-in-the-european-parliament-an-indefinite-postponement-of-the-agreement-on-gibraltar/",
+   "tipo": "prensa"
+  },
   {
    "id": "bce-hernandez-de-cos",
    "fecha": "2026-12-07",
@@ -227,18 +251,6 @@
    "src": "DW, vía Teletica",
    "url": "https://www.teletica.com/internacional/zelenski-celebra-participacion-de-la-union-europea-en-las-negociaciones-por-la-paz-en-ucrania_421078",
    "tipo": "prensa"
-  },
-  {
-   "id": "ucrania-canje",
-   "fecha": "2026-11-11",
-   "region": "Ucrania",
-   "tema": "seguridad",
-   "titular": "Rusia y Ucrania pactan un gran canje de prisioneros, pero no el fin de la guerra",
-   "txt": "Tras dos días de negociaciones en Abu Dabi, con mediación de Estados Unidos, Rusia y Ucrania acordaron un intercambio de prisioneros a gran escala. Siguen sin ponerse de acuerdo sobre los territorios ocupados ni sobre cómo acabar la guerra. Era la primera ronda tras más de ocho meses parados por la guerra de Irán.",
-   "claro": "De momento no cambia nada para España. La guerra de Ucrania pesa sobre el precio del gas en Europa y es uno de los motivos por los que los países de la OTAN, España incluida, gastan más en defensa.",
-   "src": "Euronews",
-   "url": "https://es.euronews.com/2026/11/11/ucrania-rusia-acuerdan-gran-intercambio-presos",
-   "tipo": "prensa"
   }
  ],
  "cadenas": [
@@ -300,8 +312,16 @@
    "txt": "Próxima ronda de negociaciones sobre Ucrania, la primera con la Unión Europea en la mesa. Aún no tiene fecha."
   },
   {
-   "fecha": "2026-12-17",
-   "txt": "Cumbre europea del 17 y 18 de diciembre: los líderes de la UE deciden si nombran a Pablo Hernández de Cos presidente del Banco Central Europeo."
+   "fecha": "",
+   "txt": "Cumbre de líderes de la UE sobre el presupuesto europeo de 2028 a 2034: pasa a la segunda quincena de enero, sin fecha exacta todavía."
+  },
+  {
+   "fecha": "",
+   "txt": "Falta la decisión final de los líderes de la UE para que Pablo Hernández de Cos presida el Banco Central Europeo desde febrero de 2027."
+  },
+  {
+   "fecha": "",
+   "txt": "Nueva fecha para que el Parlamento Europeo vote el acuerdo sobre Gibraltar: según Europa Press, no antes de febrero."
   }
  ]
 }
