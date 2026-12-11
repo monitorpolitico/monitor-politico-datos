@@ -1,0 +1,91 @@
+{
+ "fecha": "Viernes, 11 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "¿Patinete eléctrico sin certificado? Desde el 22 de enero no podrá circular",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "22",
+   "unidad": "de enero de 2027",
+   "texto": "Desde ese día, solo circulan los patinetes con certificado de la DGT"
+  }
+ },
+ "claves": [
+  {
+   "icono": "transporte",
+   "etq": "Patinetes",
+   "titular": "Sin certificado, no podrás circular con tu patinete",
+   "txt": "Desde el 22 de enero de 2027 solo podrán circular los patinetes eléctricos certificados. Los que se venden desde enero de 2024 ya tenían que estarlo.",
+   "claro": "Los certificados llevan una placa de fábrica con su número. La lista de modelos certificados está en la web de la DGT.",
+   "fuente": "DGT"
+  },
+  {
+   "icono": "educacion",
+   "etq": "Universidad",
+   "titular": "Veterinaria pasará a durar seis años",
+   "txt": "El BOE publica que el grado pasa de cinco a seis años: de 300 a 360 créditos.",
+   "claro": "No es automático: las universidades tienen que adaptar sus planes antes de que haya sexto curso.",
+   "fuente": "BOE"
+  },
+  {
+   "icono": "lupa",
+   "etq": "Elecciones",
+   "titular": "La Junta Electoral decide sobre Melilla",
+   "txt": "Se reúne hoy. Sus letrados proponen rechazar la petición de PP y Vox de repetir allí las elecciones, según elDiario.es.",
+   "claro": "Decide la Junta, no sus letrados. Si rechaza los recursos, PP y Vox pueden ir al Tribunal Supremo.",
+   "fuente": "elDiario.es y EFE"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Formar Gobierno",
+   "titular": "PP y Vox confirman sus primeras reuniones",
+   "txt": "Negocian un programa de Gobierno y dicen que van “en la línea correcta”. Feijóo quiere cerrarlo antes del 23 de diciembre.",
+   "claro": "Aún no hablan de si Vox entra en el Gobierno. Con un acuerdo, Feijóo puede ser elegido presidente.",
+   "fuente": "El Español e Infobae"
+  },
+  {
+   "icono": "ue",
+   "etq": "Unión Europea",
+   "titular": "La cumbre del presupuesto europeo pasa a enero",
+   "txt": "Lo pidió Sánchez para que negocie el próximo Gobierno. En ese presupuesto, de 2028 a 2034, se decide el dinero europeo para el campo y las regiones.",
+   "fuente": "elDiario.es"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "patinete eléctrico certificado DGT",
+  "gancho": "¿Patinete eléctrico sin certificado? Desde el 22 de enero no podrá circular",
+  "claves": [
+   1
+  ],
+  "completo": true,
+  "compartir": "Mándaselo a quien va en patinete",
+  "narracion": [
+   "¿Patinete eléctrico sin certificado? Desde el veintidós de enero no podrá circular.",
+   "Desde el veintidós de enero de dos mil veintisiete, solo podrán circular los patinetes eléctricos certificados. Llevan una placa de fábrica con su número, y la lista de modelos está en la web de Tráfico.",
+   "Mándaselo a quien va en patinete. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Patinete eléctrico y certificado de la DGT: desde el 22 de enero de 2027 solo podrán circular los patinetes eléctricos certificados. Los que se venden desde enero de 2024 ya tenían que estarlo. Para saber si el tuyo lo está, mira si lleva la placa de fábrica con su número o búscalo en la lista de modelos de la web de la DGT.\n\nHoy también: el grado de Veterinaria pasará a durar seis años, la Junta Electoral Central se reúne para resolver los recursos de PP y Vox sobre Melilla y el voto exterior, PP y Vox confirman sus primeras reuniones para pactar un programa de Gobierno y la cumbre europea sobre el presupuesto de la UE pasa a enero.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#patineteeléctrico #DGT #movilidad #política #España",
+  "alt": [
+   "Portada: ¿Patinete eléctrico sin certificado? Desde el 22 de enero no podrá circular. Lo que ha pasado hoy en política, explicado en un minuto. Viernes, 11 de diciembre. Una cifra grande: 22 de enero de 2027; desde ese día, solo circulan los patinetes con certificado de la DGT.",
+   "Sin certificado, no podrás circular con tu patinete. Desde el 22 de enero de 2027 solo podrán circular los patinetes eléctricos certificados; los que se venden desde enero de 2024 ya tenían que estarlo. Los certificados llevan una placa de fábrica con su número y la lista de modelos está en la web de la DGT.",
+   "Veterinaria pasará a durar seis años. El BOE publica que el grado pasa de cinco a seis años, de 300 a 360 créditos. No es automático: las universidades tienen que adaptar sus planes.",
+   "La Junta Electoral decide sobre Melilla. Se reúne hoy; sus letrados proponen rechazar la petición de PP y Vox de repetir allí las elecciones, según elDiario.es. Si la Junta rechaza los recursos, pueden ir al Tribunal Supremo.",
+   "PP y Vox confirman sus primeras reuniones para negociar un programa de Gobierno. Feijóo quiere cerrarlo antes del 23 de diciembre. Aún no hablan de si Vox entra en el Gobierno.",
+   "La cumbre del presupuesto europeo pasa a enero. Lo pidió Sánchez para que negocie el próximo Gobierno. En ese presupuesto, de 2028 a 2034, se decide el dinero europeo para el campo y las regiones.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Patinete eléctrico certificado DGT: sin él, no podrá circular desde el 22 de enero",
+  "texto": "Patinete eléctrico certificado DGT: desde el 22 de enero de 2027 solo podrán circular los patinetes certificados. Los que se venden desde enero de 2024 ya tenían que estarlo. Mira si el tuyo lleva la placa de fábrica o búscalo en la web de la DGT. #patinete #patineteeléctrico #DGT #movilidad"
+ }
+}
