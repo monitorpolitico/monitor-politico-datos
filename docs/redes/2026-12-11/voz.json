@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 20.5,
+ "caracteres": 343,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Patinete eléctrico sin certificado? Desde el veintidós de enero no podrá circular.",
+   "archivo": "voz/escena-01-e49719187eee.mp3",
+   "audio_s": 4.65,
+   "pantalla_s": 5.37,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Desde el veintidós de enero de dos mil veintisiete, solo podrán circular los patinetes eléctricos certificados. Llevan una placa de fábrica con su número, y la lista de modelos está en la web de Tráfico.",
+   "archivo": "voz/escena-02-065b0d3a54b7.mp3",
+   "audio_s": 10.25,
+   "pantalla_s": 11.17,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien va en patinete. Enlace en la biografía.",
+   "archivo": "voz/escena-03-3b83816af954.mp3",
+   "audio_s": 3.27,
+   "pantalla_s": 3.93,
+   "sincronia": "tts"
+  }
+ ]
+}
