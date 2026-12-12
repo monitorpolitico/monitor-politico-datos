@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -31,14 +31,14 @@
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "90,18",
+   "valor": "84,77",
    "u": "dólares por barril",
-   "fecha": "2026-12-10",
-   "cambio": "Sube un 0,56% y vuelve a pasar de 90 dólares, tras nuevas explosiones de barcos en el estrecho de Ormuz",
-   "tend": "sube",
+   "fecha": "2026-12-11",
+   "cambio": "Cae un 6% (5,41 dólares) en un día, hasta su precio más bajo desde agosto",
+   "tend": "baja",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/10/el-brent-recupera-los-90-dolares-con-el-mercado-pendiente-del-suministro-y-la-geopolitica/"
+    "url": "https://www.infobae.com/america/mundo/2026/12/11/el-petroleo-brent-toco-minimos-desde-agosto-por-las-esperanzas-de-distension-en-medio-oriente/"
    }
   },
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "brent-cae-agosto",
+   "fecha": "2026-12-11",
+   "region": "Oriente Medio",
+   "tema": "energia",
+   "titular": "El petróleo cae un 6%, hasta su precio más bajo desde agosto",
+   "txt": "El barril de Brent, el petróleo de referencia en Europa, cerró el viernes en 84,77 dólares, 5,41 menos que el día anterior. Según EFE, el mercado espera que bajen las tensiones en Oriente Medio tras los cambios políticos en Israel y una votación de la Cámara de Representantes de Estados Unidos para obligar a Trump a sacar sus tropas de la guerra con Irán, que todavía tiene que pasar por el Senado.",
+   "claro": "Cómo afecta a España: un petróleo más barato abre la puerta a nuevas bajadas de la gasolina y el diésel antes de Navidad, aunque en las gasolineras llegan más tarde y son menores. Irán sigue informando de incidentes con barcos en el estrecho de Ormuz.",
+   "src": "EFE (Infobae) y El Folio",
+   "url": "https://www.infobae.com/america/mundo/2026/12/11/el-petroleo-brent-toco-minimos-desde-agosto-por-las-esperanzas-de-distension-en-medio-oriente/",
+   "tipo": "prensa"
+  },
   {
    "id": "ue-presupuesto-enero",
    "fecha": "2026-12-10",
@@ -238,18 +250,6 @@
    "claro": "La factura de diciembre no baja por impuestos. No es una subida: el IVA ya estaba al 21%.",
    "src": "Roams, con datos del INE",
    "url": "https://roams.es/actualidad/energia/iva-luz-gas-seguira-21-diciembre-suben-11-1-5-3-anual-menos-15/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "ucrania-ue-mesa",
-   "fecha": "2026-11-12",
-   "region": "Ucrania",
-   "tema": "ue",
-   "titular": "La Unión Europea estará por primera vez en las negociaciones de paz de Ucrania",
-   "txt": "Zelenski anunció que la Unión Europea participará directamente en la próxima reunión entre Rusia y Ucrania con mediación de Estados Unidos. Hasta ahora, Europa no estaba en la mesa.",
-   "claro": "Europa, y con ella España, paga buena parte de la ayuda a Ucrania y debate cómo garantizar su seguridad después de la guerra. Estar en la mesa le da voz sobre unas condiciones que también le afectan.",
-   "src": "DW, vía Teletica",
-   "url": "https://www.teletica.com/internacional/zelenski-celebra-participacion-de-la-union-europea-en-las-negociaciones-por-la-paz-en-ucrania_421078",
    "tipo": "prensa"
   }
  ],

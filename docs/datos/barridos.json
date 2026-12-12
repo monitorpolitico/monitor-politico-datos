@@ -1,5 +1,134 @@
 [
  {
+  "fecha": "2026-12-12",
+  "titular": "La Junta Electoral Central rechaza los recursos de PP y Vox sobre Melilla y 13 de Vox sobre el voto exterior. Puigdemont vuelve hoy a Cataluña tras nueve años en Bélgica.",
+  "resumen": [
+   "La Junta Electoral Central rechazó ayer los recursos de PP y Vox contra el resultado de Melilla, donde ganó el PSOE. Dice que no se aportaron pruebas.",
+   "También rechazó 13 recursos de Vox sobre el voto desde el extranjero, porque llegaron fuera de plazo. Vox presentó más de 40; los demás se resuelven en los próximos días.",
+   "Carles Puigdemont vuelve hoy a Cataluña después de nueve años en Bélgica. El Tribunal Supremo archivó su causa en noviembre al aplicarle la ley de amnistía.",
+   "El petróleo Brent cayó ayer un 6%, hasta 84,77 dólares el barril: su precio más bajo desde agosto.",
+   "El BOE publica nuevas tarifas de los registradores de la propiedad y convierte el Comité de Cuidados en Salud en un órgano de varios ministerios."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El BOE publica el Real Decreto 1092/2026, que cambia el arancel de los registradores de la propiedad, es decir, la lista de lo que cobran por sus servicios. No hemos podido leer todavía el texto publicado. El proyecto que el Ministerio de Justicia presentó en septiembre ponía un precio fijo a la nota simple pedida por internet: 9,02 euros por finca.",
+      "claro": "La nota simple dice de quién es una vivienda y si tiene cargas, como una hipoteca o un embargo. Se suele pedir antes de comprar o alquilar una casa. Confirmaremos la tarifa definitiva cuando podamos leer el texto del BOE.",
+      "src": "BOE y Ministerio de Justicia (proyecto de septiembre)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26109",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda",
+       "justicia"
+      ]
+     },
+     {
+      "txt": "El BOE publica el real decreto, aprobado el miércoles por el Consejo de Ministros, que convierte el Comité de Cuidados en Salud en un órgano en el que participan varios ministerios. Se creó en 2024 como grupo de trabajo del Ministerio de Sanidad. Lo presidirá la Secretaría de Estado de Sanidad.",
+      "claro": "Coordinará lo que hace cada ministerio en cuidados y hará informes y recomendaciones sobre cuántas enfermeras hacen falta y qué funciones tienen. Es un órgano de coordinación: no cambia directamente la atención en los centros de salud.",
+      "src": "BOE y Ministerio de Sanidad (nota del 9 de diciembre)",
+      "url": "https://www.sanidad.gob.es/ca/gabinete/notasPrensa.do?id=7019",
+      "tipo": "oficial",
+      "temas": [
+       "salud"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "La Junta Electoral Central rechazó ayer los recursos de PP y Vox contra el resultado de las elecciones del 29 de noviembre en Melilla, donde ganó el PSOE. Dice que no se han aportado pruebas de las anomalías que denunciaban. Ha pedido a la junta electoral de Melilla que proclame ya a los elegidos.",
+      "claro": "La Junta no ve motivos para repetir las elecciones en Melilla, como pedían PP y Vox. El escaño de diputado de Melilla sigue siendo del PSOE.",
+      "src": "Canal Sur e Infobae (EFE)",
+      "url": "https://www.canalsur.es/noticias/espana/junta-electoral-central-rechaza-recursos_1_1460465.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     },
+     {
+      "txt": "La Junta Electoral Central rechazó también 13 recursos de Vox contra el recuento del voto desde el extranjero (voto CERA): los de Castellón, Valencia, Palencia, Ávila, Segovia, Guipúzcoa, Cuenca, Tarragona, Cáceres, Burgos, Baleares, Las Palmas y Ceuta. Vox los presentó fuera de plazo y, además, la Junta dice que no son indicios suficientes. Vox presentó más de 40; según Europa Press, la Junta vuelve a reunirse hoy para resolver los demás.",
+      "claro": "En esas 13 circunscripciones, los diputados elegidos ya pueden recoger su credencial. Según el calendario electoral, la Junta tiene hasta el 15 de diciembre para resolver y la proclamación de los elegidos sería, como tarde, el 16. El nuevo Congreso empieza el 23.",
+      "src": "Europa Press (Demócrata), Canal Sur y Mundiario",
+      "url": "https://www.democrata.es/politica/ampliacion-la-jec-confirma-el-rechazo-de-trece-recursos-de-vox-sobre-el-voto-exterior-por-llegar-tarde/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Cataluña: Carles Puigdemont, expresidente de la Generalitat, vuelve hoy después de nueve años en Bélgica. Está previsto que aterrice por la mañana en El Prat y que hacia el mediodía le reciba en el Parlament su presidente, Josep Rull, con un acto en el auditorio. Por la tarde, recepción en el Ayuntamiento de Amer, su pueblo. El presidente de la Generalitat, Salvador Illa, no tiene previsto asistir.",
+      "claro": "Puede volver sin ser detenido: el juez del Tribunal Supremo Pablo Llarena dejó sin efecto las órdenes de detención el 6 de octubre y el Supremo archivó su causa el 23 de noviembre, al aplicarle la ley de amnistía.",
+      "src": "Demócrata (agenda de su oficina, Europa Press y SER) y Crónica Global",
+      "url": "https://www.democrata.es/politica/puigdemont-vuelve-hoy-espana-horario-regreso-barcelona/",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     },
+     {
+      "txt": "Castilla-La Mancha: el BOE publica la Ley 8/2026, de 16 de noviembre, de medidas urgentes para atender a las personas en situación de dependencia, las que necesitan ayuda para las tareas básicas del día a día.",
+      "claro": "Afecta a quienes viven en Castilla-La Mancha y necesitan esas ayudas, y a sus familias. No hemos podido leer todavía el detalle de las medidas.",
+      "src": "BOE, Ley 8/2026 de Castilla-La Mancha",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115",
+      "tipo": "oficial",
+      "temas": [
+       "salud"
+      ],
+      "ccaa": [
+       "castillalamancha"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Galicia: los presupuestos de 2027, de 15.158 millones de euros (un 6,4% más), superaron el lunes la comisión de Economía del Parlamento gallego y se votarán en el pleno la semana que viene. El PP, que tiene mayoría absoluta, añadió sus enmiendas y rechazó las de la oposición.",
+      "claro": "Si se aprueban, Galicia empezará 2027 con presupuestos nuevos, a diferencia del Estado, que seguirá con los de 2023 prorrogados.",
+      "src": "Demócrata (agencias)",
+      "url": "https://www.democrata.es/galicia/los-presupuestos-gallegos-de-2027-y-su-ley-de-acompanamiento-superan-la-comision-y-se-votaran-en-pleno-la-proxima-semana/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     }
+    ]
+   }
+  ],
+  "semana": {
+   "desde": "2026-12-07",
+   "hasta": "2026-12-12",
+   "titular": "Termina el recuento, PP y Vox negocian su programa y la Junta Electoral rechaza sus recursos sobre Melilla.",
+   "puntos": [
+    "El recuento oficial terminó el lunes y solo cambió un escaño, en A Coruña, del BNG al PSOE. PP (132) y Vox (52) suman 184 de los 350 diputados.",
+    "PP y Vox negocian el programa de un futuro Gobierno. Lo confirmaron en un comunicado conjunto, y Feijóo quiere cerrar el acuerdo antes del 23 de diciembre, primer día del nuevo Congreso.",
+    "La Junta Electoral Central rechazó el viernes los recursos de PP y Vox contra el resultado de Melilla y 13 recursos de Vox sobre el voto exterior, por llegar tarde. La proclamación de los elegidos se prevé el 15 o el 16.",
+    "Sánchez y Feijóo se reúnen el lunes 14 en La Moncloa para empezar el traspaso de poderes. A petición de Sánchez, la UE pasó a enero la cumbre sobre su presupuesto, para que la negocie el próximo Gobierno.",
+    "El Gobierno en funciones autorizó avales para que jóvenes de Castilla y León y Galicia compren su primera vivienda. Y Puigdemont vuelve hoy a Cataluña tras nueve años en Bélgica."
+   ]
+  }
+ },
+ {
   "fecha": "2026-12-11",
   "titular": "La Junta Electoral Central se reúne hoy para resolver los recursos de PP y Vox sobre Melilla y el voto exterior. La cumbre europea sobre el presupuesto de la UE pasa a enero, a petición de Sánchez.",
   "resumen": [
