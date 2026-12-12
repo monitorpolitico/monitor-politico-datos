@@ -1,44 +1,71 @@
 {
- "fecha": "2026-12-11",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261211",
+ "fecha": "2026-12-12",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261212",
  "formato": "json",
- "total_items": 210,
+ "total_items": 171,
  "seccion_I": [
   {
-   "id": "BOE-A-2026-26019",
-   "titulo": "Conflicto entre órganos constitucionales n.º 7378-2026, contra el Acuerdo del Consejo de Ministros de 6 de octubre de 2026, por el que se rechaza el requerimiento formulado por el Senado, en relación con la falta de celebración de las comparecencias de los ministros de Interior, Defensa y Asuntos Exteriores, Unión Europea y Cooperación, ante las respectivas Comisiones del Senado.",
+   "id": "BOE-A-2026-26109",
+   "titulo": "Real Decreto 1092/2026, de 10 de diciembre, por el que se modifica el Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "TRIBUNAL CONSTITUCIONAL",
-   "epigrafe": "Conflicto entre órganos constitucionales",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26019.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26019"
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "epigrafe": "Registradores de la Propiedad. Arancel",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26109.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26109"
   },
   {
-   "id": "BOE-A-2026-26020",
-   "titulo": "Orden ECM/1352/2026, de 2 de diciembre, por la que se acuerda la emisión, acuñación y puesta en circulación de monedas de 2 euro conmemorativas del Conjunto Arqueológico de Mérida.",
+   "id": "BOE-A-2026-26110",
+   "titulo": "Corrección de errores del Real Decreto 978/2026, de 11 de noviembre, por el que se modifican el Real Decreto 1106/2020, de 15 de diciembre, por el que se regula el Estatuto de los consumidores electrointensivos, y el Real Decreto 309/2022, de 3 de mayo, por el que se establece el mecanismo de compensación de costes indirectos para los sectores y subsectores industriales a los que se considera expuestos a un riesgo significativo de fuga de carbono durante el periodo 2021-2030.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-   "epigrafe": "Moneda metálica. Acuñación",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26020.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26020"
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "epigrafe": "Energía eléctrica. Contaminación atmosférica",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26110.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26110"
   },
   {
-   "id": "BOE-A-2026-26021",
-   "titulo": "Resolución de 4 de diciembre de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se actualiza el Anexo 1 incluido en la Resolución de 4 de julio de 2017, de la Secretaría General del Tesoro y Política Financiera, por la que se define el principio de prudencia financiera aplicable a las operaciones de endeudamiento y derivados de las comunidades autónomas y entidades locales.",
+   "id": "BOE-A-2026-26111",
+   "titulo": "Resolución de 11 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-   "epigrafe": "Medidas financieras",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26021.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26021"
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Tabaco. Precios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26111.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26111"
   },
   {
-   "id": "BOE-A-2026-26022",
-   "titulo": "Resolución de 1 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo del Consejo de Ministros de 24 de noviembre de 2026, por el que se establecen las condiciones a las que deberán adecuarse los planes de estudios conducentes a la obtención de títulos que habiliten para el ejercicio de la profesión regulada de Veterinaria.",
+   "id": "BOE-A-2026-26112",
+   "titulo": "Corrección de errores del Real Decreto 852/2026, de 21 de octubre, por el que se regula la concesión directa de subvenciones para gastos de funcionamiento de fundaciones y asociaciones vinculadas con partidos políticos con representación en las Cortes Generales que realicen actividades de estudio y desarrollo del pensamiento político y social.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-   "epigrafe": "Planes de estudios",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26022.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26022"
+   "departamento": "MINISTERIO DE CULTURA",
+   "epigrafe": "Subvenciones",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26112.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26112"
+  },
+  {
+   "id": "BOE-A-2026-26113",
+   "titulo": "Real Decreto 1094/2026, de 10 de diciembre, por el que se regula el Comité de Cuidados en Salud.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE SANIDAD",
+   "epigrafe": "Organización",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26113.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26113"
+  },
+  {
+   "id": "BOE-A-2026-26114",
+   "titulo": "Resolución de 3 de diciembre de 2026, de la Tesorería General de la Seguridad Social, por la que se modifica el ámbito territorial de determinadas unidades de recaudación ejecutiva de la Seguridad Social.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "epigrafe": "Seguridad Social",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26114.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26114"
+  },
+  {
+   "id": "BOE-A-2026-26115",
+   "titulo": "Ley 8/2026, de 16 de noviembre, de medidas urgentes en materia de atención a las personas en situación de dependencia en Castilla-La Mancha.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA",
+   "epigrafe": "Personas en situación de dependencia",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26115.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26115"
   }
  ],
  "secciones": [
@@ -46,9 +73,9 @@
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
   "III. Otras disposiciones",
-  "V. Anuncios. - A. Contratación del Sector Público",
+  "IV. Administración de Justicia",
   "V. Anuncios. - B. Otros anuncios oficiales",
   "V. Anuncios. - C. Anuncios particulares"
  ],
- "generado": "2026-12-11T09:59+01:00"
+ "generado": "2026-12-12T07:56+01:00"
 }
