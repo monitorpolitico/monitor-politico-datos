@@ -1,0 +1,100 @@
+{
+ "fecha": "Semana del 7 al 12 de diciembre",
+ "variante": "oscuro",
+ "portada": {
+  "titular": "¿Cuánto falta para el nuevo Gobierno? Lo que ha pasado esta semana",
+  "sub": "Lo más importante de la semana en política, con fuentes.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "23",
+   "unidad": "de diciembre",
+   "texto": "Empieza el nuevo Congreso. PP y Vox quieren su acuerdo antes"
+  }
+ },
+ "claves": [
+  {
+   "icono": "congreso",
+   "etq": "Formar Gobierno",
+   "titular": "PP y Vox negocian su programa",
+   "txt": "Lo confirmaron en un comunicado conjunto. Feijóo quiere cerrar el acuerdo antes del 23 de diciembre, el primer día del nuevo Congreso.",
+   "claro": "Aún no dicen si Vox entrará en el Gobierno. Con un acuerdo, Feijóo puede ser presidente en una investidura aún sin fecha.",
+   "fuente": "El Español e Infobae"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "Junta Electoral",
+   "titular": "Rechazados los recursos sobre Melilla",
+   "txt": "La Junta Electoral Central dice que PP y Vox no aportaron pruebas. También rechazó 13 recursos de Vox sobre el voto desde el extranjero, por llegar tarde.",
+   "claro": "Quedan otros recursos de Vox. Se prevé proclamar a los elegidos el 15 o el 16 de diciembre.",
+   "fuente": "Europa Press y Canal Sur"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Traspaso de poderes",
+   "titular": "Sánchez y Feijóo se ven el lunes",
+   "txt": "Se reúnen el 14 en La Moncloa para empezar el traspaso. A petición de Sánchez, la UE pasó a enero la cumbre de su presupuesto, para que negocie el próximo Gobierno.",
+   "claro": "Hasta que haya Gobierno nuevo, el de Sánchez sigue en funciones: solo se ocupa del día a día.",
+   "fuente": "Demócrata y elDiario.es"
+  },
+  {
+   "icono": "lupa",
+   "etq": "Elecciones",
+   "titular": "El recuento oficial cambia un solo escaño",
+   "txt": "En A Coruña pasa del BNG al PSOE. PP (132) y Vox (52) siguen sumando 184 de los 350 diputados: más de la mitad.",
+   "fuente": "Estrella Digital y La Región"
+  },
+  {
+   "icono": "vivienda",
+   "etq": "Vivienda",
+   "titular": "Avales para comprar tu primera casa",
+   "txt": "El Gobierno autorizó a Castilla y León y a Galicia a avalar hipotecas de jóvenes que compran su primera vivienda.",
+   "claro": "Con el aval, hace falta tener menos ahorrado para la entrada. Se pide en cada comunidad, no al Estado.",
+   "fuente": "La Moncloa"
+  },
+  {
+   "icono": "ccaa",
+   "etq": "Cataluña",
+   "titular": "Puigdemont vuelve tras nueve años en Bélgica",
+   "txt": "Llega hoy y le recibe el Parlament. El Tribunal Supremo archivó su causa en noviembre al aplicarle la ley de amnistía.",
+   "fuente": "Demócrata y Crónica Global"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "cuánto falta para el nuevo Gobierno",
+  "gancho": "¿Cuánto falta para el nuevo Gobierno?",
+  "sub": "Lo que ha pasado esta semana, con fuentes.",
+  "claves": [
+   1
+  ],
+  "completo": true,
+  "compartir": "Mándaselo a quien pregunta cuándo hay Gobierno",
+  "narracion": [
+   "¿Cuánto falta para el nuevo Gobierno?",
+   "PP y Vox negocian su programa de Gobierno. Feijóo quiere cerrar el acuerdo antes del veintitrés de diciembre, el primer día del nuevo Congreso. Con un acuerdo, puede ser elegido presidente en la investidura, que aún no tiene fecha.",
+   "Mándaselo a quien pregunta cuándo hay Gobierno. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "¿Cuánto falta para el nuevo Gobierno? PP y Vox negocian su programa y Feijóo quiere cerrar el acuerdo antes del 23 de diciembre, el primer día del nuevo Congreso. La investidura todavía no tiene fecha. Hasta entonces, el Gobierno de Pedro Sánchez sigue en funciones.\n\nAdemás, esta semana: terminó el recuento oficial y solo cambió un escaño; la Junta Electoral Central rechazó los recursos de PP y Vox sobre Melilla y 13 de Vox sobre el voto exterior; Sánchez y Feijóo se reúnen el lunes para el traspaso de poderes; Castilla y León y Galicia podrán avalar hipotecas de jóvenes para su primera vivienda; y Puigdemont vuelve hoy a Cataluña.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#NuevoGobierno #investidura #elecciones #política #España",
+  "alt": [
+   "Portada, fondo oscuro: ¿Cuánto falta para el nuevo Gobierno? Lo que ha pasado esta semana. Semana del 7 al 12 de diciembre. Debajo, una cifra grande: 23 de diciembre, el día que empieza el nuevo Congreso; PP y Vox quieren su acuerdo antes.",
+   "Formar Gobierno: PP y Vox negocian su programa. Lo confirmaron en un comunicado conjunto y Feijóo quiere cerrar el acuerdo antes del 23 de diciembre. Aún no dicen si Vox entrará en el Gobierno; con un acuerdo, Feijóo puede ser elegido presidente en una investidura que aún no tiene fecha.",
+   "Junta Electoral: rechazados los recursos sobre Melilla. La Junta Electoral Central dice que PP y Vox no aportaron pruebas y rechazó 13 recursos de Vox sobre el voto desde el extranjero, por llegar tarde. Se prevé proclamar a los elegidos el 15 o el 16 de diciembre.",
+   "Traspaso de poderes: Sánchez y Feijóo se reúnen el lunes 14 en La Moncloa. A petición de Sánchez, la UE pasó a enero la cumbre de su presupuesto. El Gobierno de Sánchez sigue en funciones.",
+   "Elecciones: el recuento oficial cambia un solo escaño, en A Coruña, del BNG al PSOE. PP (132) y Vox (52) siguen sumando 184 de los 350 diputados.",
+   "Vivienda: el Gobierno autorizó a Castilla y León y a Galicia a avalar hipotecas de jóvenes que compran su primera vivienda. Con el aval hace falta menos ahorro para la entrada; se pide en cada comunidad.",
+   "Cataluña: Puigdemont vuelve hoy tras nueve años en Bélgica y le recibe el Parlament. El Tribunal Supremo archivó su causa en noviembre al aplicarle la ley de amnistía.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Cuánto falta para el nuevo Gobierno: PP y Vox quieren su acuerdo antes del 23 de diciembre",
+  "texto": "Cuánto falta para el nuevo Gobierno: PP y Vox negocian su programa y Feijóo quiere cerrarlo antes del 23 de diciembre, primer día del nuevo Congreso. La investidura aún no tiene fecha. Lo demás de la semana, en la web (enlace en la biografía). #NuevoGobierno #investidura #Congreso #elecciones"
+ }
+}
