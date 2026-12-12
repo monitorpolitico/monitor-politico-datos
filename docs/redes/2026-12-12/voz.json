@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 20.8,
+ "caracteres": 339,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Cuánto falta para el nuevo Gobierno?",
+   "archivo": "voz/escena-01-1a99e4864050.mp3",
+   "audio_s": 1.82,
+   "pantalla_s": 2.53,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "PP y Vox negocian su programa de Gobierno. Feijóo quiere cerrar el acuerdo antes del veintitrés de diciembre, el primer día del nuevo Congreso. Con un acuerdo, puede ser elegido presidente en la investidura, que aún no tiene fecha.",
+   "archivo": "voz/escena-02-a4c96ee8a489.mp3",
+   "audio_s": 12.73,
+   "pantalla_s": 13.63,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien pregunta cuándo hay Gobierno. Enlace en la biografía.",
+   "archivo": "voz/escena-03-4d1f0ec48f43.mp3",
+   "audio_s": 4.0,
+   "pantalla_s": 4.67,
+   "sincronia": "tts"
+  }
+ ]
+}
