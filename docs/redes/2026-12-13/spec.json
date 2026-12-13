@@ -1,0 +1,85 @@
+{
+ "fecha": "Domingo, 13 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Cuándo habrá nuevo Gobierno? Esta semana empieza el traspaso de poderes",
+  "sub": "Lo que se decide esta semana en política, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "gobierno",
+   "etq": "Lunes 14",
+   "titular": "Empieza el traspaso de poderes",
+   "txt": "Sánchez y Feijóo se reúnen el lunes a las 10.00 en La Moncloa. Es el primer paso del relevo.",
+   "claro": "El Gobierno nuevo llegará tras la investidura, la votación del Congreso para elegir presidente. Sería en enero.",
+   "fuente": "El Diario de Madrid, EFE y Estrella Digital"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "Esta semana",
+   "titular": "PP y Vox quieren cerrar sus primeros acuerdos",
+   "txt": "Negocian un programa para un Gobierno presidido por Feijóo. Primero, el programa; los cargos, después. Vox aún no ha dicho si pedirá entrar en el Gobierno.",
+   "claro": "El PP quiere cerrar el acuerdo antes del 23 de diciembre, cuando empiezan el nuevo Congreso y el nuevo Senado.",
+   "fuente": "EFE y Estrella Digital"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Del lunes 14 al miércoles 16",
+   "titular": "Se hace oficial quién es diputado",
+   "txt": "La Junta Electoral Central rechazó el sábado los recursos de Vox sobre el voto desde el extranjero. Ahora cada provincia proclama a sus elegidos.",
+   "claro": "Vox tiene tres días para ir al Tribunal Supremo. Según la prensa, eso no retrasa el 23 de diciembre.",
+   "fuente": "Europa Press y Estrella Digital"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Del martes 15 al viernes 18",
+   "titular": "Cuatro comunidades votan sus presupuestos 2027",
+   "txt": "Galicia, el martes 15. Castilla y León, el martes 15 y el miércoles 16. Navarra, el jueves 17. Y Madrid, el jueves 17 y el viernes 18.",
+   "claro": "Si salen, empezarán 2027 con presupuestos nuevos. El Estado seguirá con los de 2023, prorrogados.",
+   "fuente": "Europa Press, Demócrata y Navarra Información"
+  },
+  {
+   "icono": "ue",
+   "etq": "Miércoles 16",
+   "titular": "Los líderes de la UE deciden quién preside el BCE",
+   "txt": "Se reúnen un solo día en Bruselas. El candidato es Pablo Hernández de Cos, exgobernador del Banco de España.",
+   "claro": "El Banco Central Europeo fija los tipos de interés del euro, que marcan lo que pagas por una hipoteca variable o un préstamo.",
+   "fuente": "Consejo Europeo y Europa Press"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "traspaso de poderes Sánchez Feijóo",
+  "claves": [
+   1
+  ],
+  "completo": true,
+  "compartir": "Mándaselo a quien pregunte cuándo habrá Gobierno",
+  "narracion": [
+   "¿Cuándo habrá nuevo Gobierno? Esta semana empieza el traspaso de poderes.",
+   "Sánchez y Feijóo se reúnen el lunes a las diez en La Moncloa. Es el primer paso del relevo. El Gobierno nuevo llegará tras la investidura, la votación del Congreso para elegir presidente. Sería en enero.",
+   "Mándaselo a quien pregunte cuándo habrá Gobierno. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Traspaso de poderes, investidura y presupuestos 2027: esto es lo que pasa esta semana en política. El lunes, Sánchez y Feijóo se reúnen en La Moncloa para empezar el relevo. El Gobierno nuevo llegará tras la investidura, que sería en enero.\n\nPP y Vox quieren cerrar esta semana sus primeros acuerdos. La Junta Electoral Central rechazó el sábado los recursos de Vox sobre el voto desde el extranjero, y ahora cada provincia proclama a sus diputados y senadores. Galicia, Castilla y León, Navarra y Madrid votan sus presupuestos de 2027, y el miércoles los líderes de la UE deciden quién preside el Banco Central Europeo.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#traspasodepoderes #investidura #presupuestos2027 #política #España",
+  "alt": [
+   "Portada: ¿Cuándo habrá nuevo Gobierno? Esta semana empieza el traspaso de poderes. Lo que se decide esta semana en política, explicado en un minuto. Domingo, 13 de diciembre.",
+   "Lunes 14: empieza el traspaso de poderes. Sánchez y Feijóo se reúnen a las 10.00 en La Moncloa; es el primer paso del relevo. El Gobierno nuevo llegará tras la investidura, la votación del Congreso para elegir presidente, que sería en enero.",
+   "Esta semana: PP y Vox quieren cerrar sus primeros acuerdos. Negocian un programa para un Gobierno presidido por Feijóo; primero el programa y después los cargos. Vox aún no ha dicho si pedirá entrar en el Gobierno. El PP quiere cerrar el acuerdo antes del 23 de diciembre.",
+   "Del lunes 14 al miércoles 16: se hace oficial quién es diputado. La Junta Electoral Central rechazó el sábado los recursos de Vox sobre el voto desde el extranjero y cada provincia proclama a sus elegidos. Vox tiene tres días para ir al Tribunal Supremo; según la prensa, eso no retrasa el 23 de diciembre.",
+   "Del martes 15 al viernes 18: cuatro comunidades votan sus presupuestos de 2027. Galicia el martes 15, Castilla y León el martes 15 y el miércoles 16, Navarra el jueves 17 y Madrid el jueves 17 y el viernes 18. El Estado seguirá con los de 2023 prorrogados.",
+   "Miércoles 16: los líderes de la UE deciden quién preside el Banco Central Europeo. El candidato es Pablo Hernández de Cos, exgobernador del Banco de España. El BCE fija los tipos de interés del euro, que marcan lo que se paga por hipotecas variables y préstamos.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Traspaso de poderes Sánchez Feijóo: ¿cuándo habrá nuevo Gobierno?",
+  "texto": "Traspaso de poderes Sánchez Feijóo: se reúnen el lunes 14 a las 10.00 en La Moncloa. Es el primer paso del relevo. El Gobierno nuevo llegará tras la investidura, la votación del Congreso para elegir presidente, que sería en enero. #traspasodepoderes #investidura #nuevogobierno"
+ }
+}
