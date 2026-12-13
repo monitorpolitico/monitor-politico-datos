@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 22.0,
+ "caracteres": 349,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Cuándo habrá nuevo Gobierno? Esta semana empieza el traspaso de poderes.",
+   "archivo": "voz/escena-01-806eede05f00.mp3",
+   "audio_s": 4.15,
+   "pantalla_s": 4.87,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Sánchez y Feijóo se reúnen el lunes a las diez en La Moncloa. Es el primer paso del relevo. El Gobierno nuevo llegará tras la investidura, la votación del Congreso para elegir presidente. Sería en enero.",
+   "archivo": "voz/escena-02-43dec3c33c74.mp3",
+   "audio_s": 11.27,
+   "pantalla_s": 12.2,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien pregunte cuándo habrá Gobierno. Enlace en la biografía.",
+   "archivo": "voz/escena-03-9113826ef8c0.mp3",
+   "audio_s": 4.22,
+   "pantalla_s": 4.9,
+   "sincronia": "tts"
+  }
+ ]
+}
