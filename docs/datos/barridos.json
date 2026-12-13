@@ -1,5 +1,137 @@
 [
  {
+  "fecha": "2026-12-13",
+  "titular": "La Junta Electoral Central rechaza los últimos recursos de Vox y ordena proclamar a los elegidos. Esta semana, Sánchez y Feijóo empiezan el traspaso de poderes y cuatro comunidades votan sus presupuestos.",
+  "resumen": [
+   "La Junta Electoral Central rechazó ayer los recursos de Vox contra el recuento del voto desde el extranjero en otras 35 provincias. Ordena proclamar a los diputados y senadores elegidos.",
+   "Puigdemont volvió ayer a Cataluña tras nueve años en Bélgica. Le recibió en el Parlament su presidente, Josep Rull.",
+   "Mañana lunes, Sánchez y Feijóo se reúnen en La Moncloa para empezar el traspaso de poderes. PP y Vox quieren cerrar esta semana sus primeros acuerdos para un Gobierno.",
+   "Galicia, Castilla y León, Navarra y Madrid votan esta semana sus presupuestos de 2027.",
+   "El miércoles 16, los líderes de la UE se reúnen en Bruselas y deciden los nombramientos del Banco Central Europeo. El nuevo Congreso y el nuevo Senado empiezan el 23."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "Pedro Sánchez, presidente del Gobierno en funciones, y Alberto Núñez Feijóo, líder del PP, se reúnen mañana lunes a las 10.00 en La Moncloa para empezar el traspaso de poderes. Entre sus 93 peticiones para el relevo, el PP pidió reglas para recibir información clasificada de seguridad, defensa e inteligencia, como la del CNI. Según El Diario de Madrid, el Gobierno no la dará en esta reunión: fuentes del Gobierno dicen que el acceso a esos documentos llegará cuando haya un Gobierno nuevo.",
+      "claro": "El Gobierno que se va pasa al que llega la información que necesita para empezar a gobernar. Según EFE, es el sexto traspaso de poderes desde la vuelta de la democracia. Hasta que el Congreso elija nuevo presidente, el Gobierno de Sánchez sigue en funciones y solo se ocupa del día a día.",
+      "src": "El Diario de Madrid y EFE (Infobae)",
+      "url": "https://www.eldiariodemadrid.es/politica/sanchez-feijoo-reunion-moncloa-traspaso-poderes-informacion-cni/20261211085946149292.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox aceleran su negociación para un Gobierno presidido por Feijóo. Según EFE, esperan cerrar algún acuerdo concreto esta semana. Empiezan por el programa y dejan para después el reparto de cargos. Vox aún no ha dicho si pedirá entrar en el Gobierno. Feijóo dijo ayer, en un mensaje en vídeo al partido italiano Forza Italia, que “en las próximas semanas, España tendrá un gobierno de centroderecha”.",
+      "claro": "Entre los primeros acuerdos estará quién preside el Congreso y el Senado, que se elige el 23 de diciembre. El PP quiere cerrar el acuerdo de programa antes de esa fecha. La investidura, la votación del Congreso para elegir presidente del Gobierno, sería en enero: según Estrella Digital, Feijóo ve “muy difícil” que llegue antes de Reyes.",
+      "src": "EFE (Infobae) y Estrella Digital",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/13/pp-y-vox-aceleran-las-negociaciones-para-intentar-cerrar-acuerdos-concretos-esta-semana/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "La Junta Electoral Central rechazó ayer los recursos de Vox contra el recuento del voto desde el extranjero (voto CERA) en otras 35 provincias, y ordenó proclamar a los elegidos con el resultado del escrutinio. Explica que la ley solo permite reclamar por problemas anotados en las actas, no revisar todo el recuento, y que un resultado distinto al esperado no basta como indicio. En varias provincias, además, Vox reclamó fuera de plazo. El viernes ya había rechazado los recursos sobre Melilla y otros 13 de Vox.",
+      "claro": "Ahora cada junta provincial proclama a sus diputados y senadores y les da la credencial, que pueden presentar en el Congreso hasta el 22. Vox tiene tres días desde cada proclamación para recurrir al Tribunal Supremo. Según Estrella Digital, eso no frena el primer día de las nuevas Cortes: el miércoles 23, a las 10.00.",
+      "src": "Europa Press (Infobae) y Estrella Digital",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/12/la-junta-electoral-central-desestima-los-recursos-de-vox-contra-el-escrutinio-del-voto-exterior-en-35-provincias/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "La Mesa de la Diputación Permanente se reúne mañana para fijar qué se vota en su última sesión, el martes 22 de diciembre, un día antes de que empiecen las nuevas Cortes. Está previsto votar los últimos decretos-ley del Gobierno, entre ellos el que alarga los permisos por nacimiento y por fallecimiento y el de las ayudas al transporte público en 2027.",
+      "claro": "La Diputación Permanente hace las veces del Congreso mientras está disuelto. Los decretos-ley se aplican desde que se publican, pero si no se convalidan dejan de aplicarse.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/11/la-diputacion-permanente-votara-los-ultimos-decretos-del-gobierno-el-22-de-diciembre/",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo",
+       "transporte",
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Cataluña: Carles Puigdemont volvió ayer después de nueve años en Bélgica. Llegó por la mañana al aeropuerto de El Prat en un vuelo desde Bruselas y fue al Parlament, donde le recibió su presidente, Josep Rull. Asistieron cuatro expresidentes de la Generalitat y representantes de Junts, ERC, Comuns y la CUP. No acudió ningún miembro del Govern de Salvador Illa, ni los diputados del PP, Vox y Aliança Catalana.",
+      "claro": "Puede estar en España sin ser detenido porque el Tribunal Supremo archivó su causa en noviembre al aplicarle la ley de amnistía. Al llegar dijo que vuelve “con las convicciones intactas y con ganas de continuar”.",
+      "src": "El Nacional",
+      "url": "https://www.elnacional.cat/es/politica/puigdemont-entra-nuevo-en-parlament-despues-mas-nueve-anos-exilio-con-canto-segadors_1739346_102.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "justicia"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Galicia: el pleno del Parlamento gallego tiene previsto aprobar el martes 15 los presupuestos de 2027, de 15.158 millones de euros (un 6,4% más), junto con su ley de acompañamiento. El PP, que tiene mayoría absoluta, rechazó en comisión las enmiendas de la oposición.",
+      "claro": "Si se aprueban, Galicia empezará 2027 con presupuestos nuevos. El Estado, en cambio, seguirá con los de 2023 prorrogados.",
+      "src": "Europa Press (El Ideal Gallego) y Demócrata",
+      "url": "https://www.elidealgallego.com/galicia/2026-12-07/el-presupuesto-gallego-de-2027-se-aprobara-la-semana-que-viene-895546.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Castilla y León: las Cortes debaten y votan los presupuestos de 2027 en el pleno del martes 15 y el miércoles 16. En comisión, PP y Vox rechazaron las 1.297 enmiendas del PSOE. Vox dice que las cuentas incluyen 36 rebajas de impuestos pactadas con el PP.",
+      "claro": "Si se aprueban, Castilla y León tendrá presupuestos nuevos después de dos años sin aprobarlos. Navarra (jueves 17) y Madrid (jueves 17 y viernes 18) también votan esta semana los suyos.",
+      "src": "Demócrata (agencias)",
+      "url": "https://www.democrata.es/castilla-y-leon/el-psoe-acusa-a-pp-y-vox-de-imponer-su-mayoria-al-rechazar-1-297-enmiendas-al-presupuesto/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "castillayleon",
+       "navarra",
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos encontrado todavía el día exacto en que cada junta provincial proclamará a sus diputados y senadores, ni ninguna declaración de Vox tras la decisión de la Junta Electoral Central, ni si recurrirá al Tribunal Supremo.",
+      "claro": "Según el calendario electoral, la proclamación sería como tarde el miércoles 16. Lo contaremos cuando haya información oficial.",
+      "src": "Estrella Digital",
+      "url": "https://www.estrelladigital.es/espana/junta-electoral-central-rechaza-recursos-vox-voto-cera-35-provincias-proclamacion-electos/20261212161200455054.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-12",
   "titular": "La Junta Electoral Central rechaza los recursos de PP y Vox sobre Melilla y 13 de Vox sobre el voto exterior. Puigdemont vuelve hoy a Cataluña tras nueve años en Bélgica.",
   "resumen": [
