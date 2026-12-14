@@ -12,5 +12,6 @@
 {"fecha":"2026-12-10","tipo":"diario","variante":"color"},
 {"fecha":"2026-12-11","tipo":"diario","variante":"claro"},
 {"fecha":"2026-12-12","tipo":"semana","variante":"oscuro"},
-{"fecha":"2026-12-13","tipo":"diario","variante":"color"}
+{"fecha":"2026-12-13","tipo":"diario","variante":"color"},
+{"fecha":"2026-12-14","tipo":"naciste","variante":"claro","anio":2000}
 ]

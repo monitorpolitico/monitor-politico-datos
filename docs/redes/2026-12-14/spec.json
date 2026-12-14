@@ -1,0 +1,93 @@
+{
+ "serie": "naciste",
+ "anio": 2000,
+ "fecha": "Lunes, 14 de diciembre",
+ "portada": {
+  "titular": "Si naciste en 2000, mira cuánto ha cambiado todo",
+  "sub": "Alquiler, vivienda, sueldos y paro: de 2000 a 2025, con datos oficiales.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "178 €",
+   "unidad": "por cada 100 € de 2000",
+   "texto": "Lo que costaba 100 € en 2000 costaba 178 € en 2025, según el IPC."
+  }
+ },
+ "claves": [
+  {
+   "icono": "vivienda",
+   "etq": "Alquiler",
+   "titular": "El alquiler ha subido un 66%",
+   "txt": "Es lo que pagan de media quienes ya viven de alquiler, según el IPC. En los contratos nuevos la subida ha sido mayor.",
+   "fuente": "Eurostat, IPC armonizado"
+  },
+  {
+   "icono": "vivienda",
+   "etq": "Comprar casa",
+   "titular": "Comprar una casa cuesta un 33% más",
+   "txt": "Precio medio de las viviendas nuevas y usadas que se venden. Desde 2006, el primer año con este dato.",
+   "fuente": "Eurostat con datos del INE"
+  },
+  {
+   "icono": "trabajo",
+   "etq": "Sueldos",
+   "titular": "El sueldo medio ha subido un 90%",
+   "txt": "De 18.526 € a 35.125 € brutos al año por un empleo a jornada completa.",
+   "claro": "Los precios han subido un 78% en ese tiempo: con el sueldo medio se compra un 7% más que entonces.",
+   "fuente": "Eurostat"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Salario mínimo",
+   "titular": "El salario mínimo ha subido un 178%",
+   "txt": "De 496 € a 1.381 € al mes, contando 12 pagas al año.",
+   "fuente": "Eurostat"
+  },
+  {
+   "icono": "trabajo",
+   "etq": "Paro joven",
+   "titular": "Paro de menores de 25: del 22,2% al 24,9%",
+   "txt": "Media de los cuatro trimestres del año, según la Encuesta de Población Activa. Desde 2002, el primer año con este dato.",
+   "fuente": "INE, EPA"
+  }
+ ],
+ "cierre": {
+  "titular": "Busca tu año en la web",
+  "txt": "En la sección de economía eliges el año en que naciste y lo comparas tú. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Datos del INE y de Eurostat. Lo prepara una inteligencia artificial a partir de fuentes públicas."
+ },
+ "variante": "claro",
+ "instagram": {
+  "texto": "Si naciste en 2000, esto es lo que ha cambiado: el alquiler ha subido un 66%, el sueldo medio un 90% y el salario mínimo un 178%. Y los precios, un 78%.\n\nEn el carrusel tienes también cuánto más cuesta comprar casa y cómo está el paro joven. En la web puedes elegir tu año y compararlo tú.\n\nFuentes y más detalle en la web (enlace en la biografía). Datos del INE y de Eurostat. Contenido elaborado con IA a partir de fuentes públicas.\n\n#alquiler #sueldos #salariominimo #política #España",
+  "alt": [
+   "Portada: si naciste en 2000, mira cuánto ha cambiado todo. Cifra destacada: lo que costaba 100 € en 2000 costaba 178 € en 2025, según el IPC.",
+   "El alquiler ha subido un 66%. Es lo que pagan de media quienes ya viven de alquiler, según el IPC. En los contratos nuevos la subida ha sido mayor.",
+   "Comprar una casa cuesta un 33% más. Precio medio de las viviendas nuevas y usadas que se venden. Desde 2006, el primer año con este dato.",
+   "El sueldo medio ha subido un 90%. De 18.526 € a 35.125 € brutos al año por un empleo a jornada completa.",
+   "El salario mínimo ha subido un 178%. De 496 € a 1.381 € al mes, contando 12 pagas al año.",
+   "Paro de menores de 25: del 22,2% al 24,9%. Media de los cuatro trimestres del año, según la Encuesta de Población Activa. Desde 2002, el primer año con este dato.",
+   "Busca tu año en la web. Enlace en la biografía."
+  ]
+ },
+ "video": {
+  "busqueda": "si naciste en 2000",
+  "claves": [
+   1,
+   3,
+   4
+  ],
+  "breve": true,
+  "compartir": "Mándaselo a alguien de tu quinta",
+  "narracion": [
+   "Si naciste en el dos mil, mira cuánto ha cambiado todo.",
+   "El alquiler ha subido un sesenta y seis por ciento.",
+   "El sueldo medio ha subido un noventa por ciento.",
+   "El salario mínimo ha subido un ciento setenta y ocho por ciento.",
+   "Mándaselo a alguien de tu quinta. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Si naciste en 2000: cuánto han subido el alquiler, los sueldos y el salario mínimo",
+  "texto": "Si naciste en 2000: así han subido el alquiler, el sueldo medio y el salario mínimo, con datos oficiales del INE y Eurostat. Busca tu año en la web (enlace en la biografía). #alquiler #sueldos #salariominimo #economía"
+ }
+}
