@@ -1,73 +1,58 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-14",
  "criterio": "Solo recogemos bulos que ya han revisado verificadores independientes: Maldita.es, Newtral, EFE Verifica y Verificat, miembros de la red internacional de verificadores (IFCN). Lo contamos con nuestras palabras y enlazamos su verificación completa. Elegimos los que más han circulado, sin mirar a qué partido benefician o perjudican.",
  "semana": {
-  "titulo": "La semana después de las elecciones",
+  "titulo": "Montajes con IA y timos con caras conocidas",
   "items": [
    {
-    "id": "mapa-29n-2019",
-    "fecha": "2026-12-04",
+    "id": "feijoo-narcos-ia",
+    "fecha": "2026-12-10",
     "veredicto": "falso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261204/no-este-mapa-no-muestra-los-verdaderos-resultados-de-las-elecciones-del-29n-con-el-psoe-como-ganador-este-las-europeas-de-2019/",
-    "circula": "Un mapa de España casi entero del color del PSOE, presentado en X como los “verdaderos resultados” del 29 de noviembre que se estarían ocultando. El mensaje pedía repetir las elecciones.",
-    "explica": "El mapa no es de estas elecciones: es de las europeas de 2019 y lo publicó entonces La Vanguardia. Los mapas por municipios del 29N que han publicado varios medios tienen otros colores, y en los resultados oficiales el partido más votado fue el PP.",
-    "datos": "Los resultados oficiales salen de las actas que firma cada mesa. Las juntas electorales los suman en el escrutinio, que termina el 7 de diciembre, y la Junta Electoral Central los publica en el BOE.",
-    "fdatos": {
-     "t": "Ley Orgánica del Régimen Electoral General, artículo 108",
-     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a108"
-    },
-    "pista": "Si alguien dice tener los “resultados de verdad”, compáralos con los oficiales y busca la imagen con una búsqueda inversa, por ejemplo con Google Lens: a menudo es un mapa de otras elecciones."
+    "url": "https://maldita.es/desinfo/20261210/imagenes-falsas-feijoo-narcotraficantes/",
+    "circula": "Imágenes de Alberto Núñez Feijóo, líder del PP, junto a narcotraficantes como Sito Miñanco o Pablo Escobar, compartidas en redes como si fueran fotos reales.",
+    "explica": "Esas imágenes no son reales. La de Miñanco se hizo con inteligencia artificial: una herramienta de detección encontró la marca de agua invisible que deja el programa que la creó. Las otras son montajes, y Maldita.es ha localizado las fotos originales de las que salen. Lo que sí existe son las fotos de Feijóo con el contrabandista Marcial Dorado en un yate, que publicó El País en 2013.",
+    "pista": "Antes de compartir una foto comprometedora, búscala con Google Lens. Si fuera real, la habrían publicado medios con nombre y fecha. En las imágenes hechas con IA fíjate en manos, letras y fondos: suelen tener fallos."
    },
    {
-    "id": "ayuso-concierto",
-    "fecha": "2026-12-04",
-    "veredicto": "manipulado",
+    "id": "sanchez-dominicana",
+    "fecha": "2026-12-10",
+    "veredicto": "sinpruebas",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261204/video-de-una-sala-de-conciertos-coreando-ayuso-facha-putisima-borracha/",
-    "circula": "Un vídeo de un concierto en el que el público parece corear insultos contra Isabel Díaz Ayuso, compartido en X con una etiqueta contra la presidenta madrileña.",
-    "explica": "El vídeo es de un concierto del cantante Cielbleu en la sala La Cigale de París, a finales de noviembre. En otras grabaciones el público canta una canción del artista en francés, y la sala dice que nadie habló de Ayuso. El sonido se cambió con una aplicación de edición, cuya marca de agua aparece en el vídeo que circula.",
-    "pista": "Busca otras grabaciones del mismo momento. Si el sonido no cuadra o el vídeo lleva la marca de una aplicación de edición, desconfía."
-   },
-   {
-    "id": "ceuta-video-septiembre",
-    "fecha": "2026-12-02",
-    "veredicto": "falso",
-    "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261202/este-video-muestra-a-migrantes-siendo-desalojados-de-los-centros-temporales-de-acogida-tras-las-elecciones-generales-del-29n/",
-    "circula": "Un vídeo de migrantes en Ceuta presentado como una “deportación masiva” a Marruecos que habría ordenado Feijóo como nuevo presidente, justo después de las elecciones.",
-    "explica": "El vídeo circula desde el 18 de septiembre. Muestra el traslado a los campamentos del puerto de personas que entraron en la ciudad a finales de julio, y otros medios grabaron la misma escena entonces. Además, Feijóo no es presidente: todavía no ha habido investidura.",
-    "datos": "Hasta que el nuevo presidente elegido por el Congreso tome posesión, sigue el Gobierno de Pedro Sánchez en funciones.",
+    "url": "https://maldita.es/desinfo/20261210/cuidado-con-las-afirmaciones-sin-pruebas-sobre-que-pedro-sanchez-ha-huido-a-republica-dominicana-despues-de-renunciar-a-la-secretaria-general-del-psoe/",
+    "circula": "Mensajes en X que aseguran que Pedro Sánchez ya está en República Dominicana, como si hubiera huido después de dejar la dirección del PSOE.",
+    "explica": "No hay ninguna prueba de ese viaje. La agenda oficial de La Moncloa sitúa a Sánchez en España esos días: en el aniversario de la Constitución el 6 de diciembre y en el Consejo de Ministros del 9. Y tenía prevista una reunión con Feijóo en La Moncloa el 14 de diciembre.",
+    "datos": "Sánchez sigue siendo presidente del Gobierno en funciones hasta que tome posesión el nuevo presidente que elija el Congreso.",
     "fdatos": {
      "t": "Constitución Española, artículo 101",
      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a101"
     },
-    "pista": "Que algo se comparta hoy no quiere decir que haya pasado hoy. Busca el vídeo con Google Lens o en las webs de los medios para saber cuándo se grabó."
+    "pista": "Si alguien dice que un político “ha huido”, mira su agenda pública en la web oficial. Un viaje así no pasaría inadvertido para los medios."
    },
    {
-    "id": "manos-limpias-2024",
-    "fecha": "2026-12-02",
-    "veredicto": "enganoso",
-    "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261202/manos-limpias-admite-la-posibilidad-de-que-su-denuncia-contra-begona-gomez-se-base-en-noticias-falsas-un-dia-despues-de-que-sanchez-pierda-las-elecciones/",
-    "circula": "Una imagen con un titular según el cual Manos Limpias habría admitido, justo después de las elecciones, que su denuncia contra Begoña Gómez podía basarse en noticias falsas.",
-    "explica": "El titular existe, pero es de abril de 2024. Lo publicó la Cadena SER a partir de un comunicado de Manos Limpias que decía que su denuncia se apoyaba en informaciones de prensa y que el juez tendría que comprobarlas. No tiene relación con las elecciones del 29N.",
-    "pista": "Si un titular te llega en una captura, búscalo en la web del medio: la fecha de publicación te dirá si es de ahora."
-   },
-   {
-    "id": "botin-timo",
-    "fecha": "2026-12-04",
+    "id": "timo-tiktok-sanchez-feijoo",
+    "fecha": "2026-12-10",
     "veredicto": "falso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261204/ana-botin-anima-en-directo-a-invertir-en-una-plataforma-de-inversion-con-la-que-se-puede-ganar-1-100-euros-en-un-dia-y-hasta-35-000-euros-en-un-mes/",
-    "circula": "Un supuesto directo de Facebook en el que Ana Botín, presidenta del Banco Santander, anima a meter 250 euros en un “programa gubernamental” con el que se ganarían más de 1.100 euros al día.",
-    "explica": "Es un timo. Botín no ha promocionado ese programa, que no aparece en ningún sitio fuera del vídeo. El vídeo tiene señales de estar hecho con inteligencia artificial: voz metálica, labios que no van a la vez que el sonido y parpadeos raros.",
+    "url": "https://maldita.es/desinfo/20261210/pedro-sanchez-promociona-una-plataforma-de-inversion-desarrollada-por-expertos-financieros-en-un-directo-de-tiktok/",
+    "circula": "Anuncios en TikTok en los que Pedro Sánchez o Alberto Núñez Feijóo parecen recomendar una plataforma de inversión llamada QuantumAI: prometen 40.000 euros al mes en el de Sánchez y 1.400 euros al día, “solo para 500 españoles”, en el de Feijóo.",
+    "explica": "Es un timo. Ninguno de los dos ha promocionado nada: los vídeos están hechos con inteligencia artificial, con voz metálica y labios que no van con el sonido. Los enlaces llevan a webs que imitan a El País o al portal oficial Carpeta Ciudadana, y la plataforma no está autorizada por la CNMV.",
     "datos": "Para ofrecer inversiones en España hay que estar autorizado por la Comisión Nacional del Mercado de Valores (CNMV), que tiene un buscador público de entidades.",
     "fdatos": {
-     "t": "Comisión Nacional del Mercado de Valores (CNMV)",
-     "url": "https://www.cnmv.es/"
+     "t": "CNMV, buscador de entidades autorizadas",
+     "url": "https://www.cnmv.es/portal/consultas/busquedaporentidad?tipoBusqueda=ESI&lang=es"
     },
-    "pista": "Nadie regala dinero con prisas. Si te meten urgencia (“hoy es el último día”) y te prometen ganancias enormes, es un timo. Comprueba en la CNMV si la empresa está autorizada."
+    "pista": "Si una cara conocida te promete dinero fácil en un anuncio y te mete prisa (“solo hoy”, “plazas limitadas”), es un timo. Mira la dirección de la web: las del Gobierno acaban en .gob.es."
+   },
+   {
+    "id": "muro-ceuta-obra",
+    "fecha": "2026-12-11",
+    "veredicto": "falso",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261211/video-de-la-construccion-de-un-muro-en-ceuta-para-impedir-cruces-ilegales-desde-marruecos/",
+    "circula": "Un vídeo compartido en X como si mostrara la construcción de un muro en Ceuta para impedir que se cruce la frontera desde Marruecos.",
+    "explica": "El vídeo es de un muro de las obras de reforma de la zona de La Almadraba, a unos 2 kilómetros de la frontera terrestre. Lo publicó en TikTok el 18 de noviembre la empresa que trabaja en la obra, y El Faro de Ceuta enseñó la misma obra días después.",
+    "pista": "Busca en un mapa el lugar del vídeo: muchas veces está lejos de donde dice el mensaje. Y busca quién lo publicó primero: el vídeo original suele explicar qué es."
    }
   ]
  },
@@ -122,6 +107,20 @@
    "circula": "Vídeos de grandes multitudes o de disturbios que se presentan como si acabaran de pasar en España, a favor o en contra de un partido.",
    "explica": "En octubre de 2026 circularon vídeos de supuestas manifestaciones en toda España a favor de Pedro Sánchez: eran imágenes de otras protestas, de fiestas o hechas con inteligencia artificial. Pasa lo mismo con vídeos de disturbios grabados en otros países.",
    "pista": "Busca de dónde sale el vídeo con capturas de pantalla y fíjate en carteles, idioma, matrículas o el tiempo que hace: suelen delatar otro lugar u otra fecha."
+  },
+  {
+   "id": "timos-famosos",
+   "veredicto": "falso",
+   "verificador": "Maldita.es",
+   "url": "https://maldita.es/desinfo/20261204/ana-botin-anima-en-directo-a-invertir-en-una-plataforma-de-inversion-con-la-que-se-puede-ganar-1-100-euros-en-un-dia-y-hasta-35-000-euros-en-un-mes/",
+   "circula": "Anuncios y falsos directos en los que una cara conocida (una banquera, un presentador, un presidente) recomienda invertir en una plataforma para ganar mucho dinero en poco tiempo.",
+   "explica": "Cambia la cara, pero el truco se repite cada semana: vídeos hechos o retocados con inteligencia artificial que llevan a webs falsas, que imitan a medios o a organismos oficiales, para pedirte dinero o datos. En diciembre de 2026 los verificadores han desmentido casos con Ana Botín, Pedro Sánchez y Alberto Núñez Feijóo.",
+   "datos": "Para ofrecer inversiones en España hay que estar autorizado por la Comisión Nacional del Mercado de Valores (CNMV), que tiene un buscador público de entidades.",
+   "fdatos": {
+    "t": "CNMV, buscador de entidades autorizadas",
+    "url": "https://www.cnmv.es/portal/consultas/busquedaporentidad?tipoBusqueda=ESI&lang=es"
+   },
+   "pista": "Nadie regala dinero con prisas. Desconfía de las ganancias enormes y de la urgencia, y comprueba en la CNMV si la empresa está autorizada antes de dar ningún dato."
   }
  ],
  "guia": [

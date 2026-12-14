@@ -1,5 +1,161 @@
 [
  {
+  "fecha": "2026-12-14",
+  "titular": "Sánchez y Feijóo se reúnen hoy en La Moncloa para empezar el traspaso de poderes. Esta semana votan sus presupuestos Galicia, Castilla y León, Navarra y Madrid.",
+  "resumen": [
+   "Pedro Sánchez, presidente en funciones, y Alberto Núñez Feijóo, líder del PP, se reúnen hoy a las 10.00 en La Moncloa para empezar el traspaso de poderes.",
+   "Vox dice que la negociación con el PP va “de manera adecuada y positiva” y quiere cerrar el acuerdo de programa “lo antes posible”. Si entra o no en el Gobierno se hablará después.",
+   "Mañana martes hay huelga en la enseñanza concertada de Galicia, el mismo día en que el Parlamento gallego tiene previsto aprobar sus presupuestos de 2027.",
+   "El BOE permite tramitar por internet los partes de baja de los funcionarios de MUFACE y publica el convenio de vivienda del Estado con Baleares.",
+   "Los ministros de Pesca de la UE negocian hoy y mañana lo que se podrá pescar en 2027. España quiere mantener 143 días de pesca en el Mediterráneo; Bruselas propone 97."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "Pedro Sánchez, presidente del Gobierno en funciones, recibe hoy a las 10.00 en La Moncloa a Alberto Núñez Feijóo, líder del PP, para empezar el traspaso de poderes, según la agenda oficial del Gobierno. Según EFE, Feijóo le pedirá que nombre un equipo para negociar el traspaso. El PP ya había enviado al Gobierno una lista de 93 peticiones, entre ellas que no comprometa gasto nuevo ni haga nuevas contrataciones mientras esté en funciones.",
+      "claro": "Es el primer paso para que el Gobierno que se va pase al que llega la información que necesita. Según el diario Ara, Sánchez y Feijóo no se reunían desde marzo de 2025. El Gobierno de Sánchez sigue en funciones hasta que el Congreso elija nuevo presidente, previsiblemente en enero.",
+      "src": "Agenda del Gobierno en funciones (La Moncloa), EFE (Infobae) y Ara",
+      "url": "https://www.lamoncloa.gob.es/gobierno/agenda/Paginas/agenda.aspx?d=20261214",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen negociando el programa de un Gobierno presidido por Feijóo. Ainhoa García, que habla por Vox en la negociación, dijo ayer en esRadio que las conversaciones van “de manera adecuada y positiva” y que quiere cerrar el acuerdo “lo antes posible”. Sobre si Vox entrará en el Gobierno: “Primero son las políticas y después van a ser los políticos”.",
+      "claro": "El PP quiere firmar el acuerdo de programa antes del 23 de diciembre, cuando empiezan el nuevo Congreso y el nuevo Senado. PP (132 diputados) y Vox (52) suman 184 de 350: más de la mitad, lo que basta para elegir presidente en la investidura.",
+      "src": "Moncloa.com (diario digital) y EFE (Infobae)",
+      "url": "https://www.moncloa.com/2026/12/13/acuerdo-pp-vox-investidura-feijoo-3486518/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El BOE publica una resolución de MUFACE, la mutualidad de los funcionarios del Estado, que permite emitir y tramitar por internet los partes médicos de baja, y también los de riesgo durante el embarazo y la lactancia, con un sistema llamado eParteIT.",
+      "claro": "Afecta a los funcionarios del Estado que tienen su asistencia sanitaria por MUFACE. No hemos podido leer todavía el texto para saber desde cuándo se aplica ni si deja de hacer falta llevar el parte en papel.",
+      "src": "BOE, resolución de MUFACE del 27 de noviembre",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26176",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo",
+       "salud"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "La Mesa de la Diputación Permanente se reúne hoy para fijar qué se vota en su última sesión, el martes 22 de diciembre. Está previsto votar los últimos decretos-ley del Gobierno: permisos por nacimiento y por fallecimiento, impuesto a la banca, créditos al consumo y descuentos en los abonos de transporte de 2027. Además, las juntas electorales provinciales proclaman estos días a los diputados y senadores elegidos, después de que la Junta Electoral Central rechazara el sábado los últimos recursos de Vox.",
+      "claro": "Los decretos-ley ya se aplican, pero si no se convalidan dejan de valer. Con la proclamación, cada diputado recibe la credencial que necesita para su escaño. Desde cada proclamación hay tres días para recurrir al Tribunal Supremo; el nuevo Congreso empieza el 23.",
+      "src": "EFE (Infobae) y El Nacional",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/11/la-diputacion-permanente-votara-los-ultimos-decretos-del-gobierno-el-22-de-diciembre/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "trabajo",
+       "transporte"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Galicia: los trabajadores de la enseñanza concertada, los colegios privados que se pagan con dinero público, hacen huelga mañana martes 15. La convocan CCOO, FSIE, UGT, FeUSO, SNEP y CIG. Piden que la Xunta negocie con ellos y desbloquee los acuerdos para igualar sus sueldos con los de la pública, menos horas de clase y mejoras en la jubilación parcial. El Diario Oficial de Galicia publica hoy los servicios mínimos.",
+      "claro": "Puede haber clases afectadas en los colegios concertados de Galicia. La Consellería de Educación responde que la subida del 5% de los presupuestos de 2027 también llega a este profesorado: entre 1.685 y 2.206 euros más al año. Ya hubo paros el 9 de septiembre, el 6 de octubre y el 10 de noviembre.",
+      "src": "El Español (Quincemil) y Diario Oficial de Galicia",
+      "url": "https://www.elespanol.com/quincemil/cultura/educacion/20261210/representantes-educacion-concertada-galicia-encerrados-conselleria/1003744489095_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "educacion",
+       "trabajo"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Baleares: el BOE publica el convenio entre el Ministerio de Vivienda y el Govern balear para aplicar en las islas el Plan Estatal de Vivienda 2026-2030.",
+      "claro": "El plan estatal reparte entre las comunidades el dinero del Estado para ayudas de vivienda, y este convenio fija cómo se gestiona en Baleares. No hemos podido leer todavía las cifras ni qué ayudas incluye.",
+      "src": "BOE, Ministerio de Vivienda y Agenda Urbana",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26224",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "baleares"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Semana de presupuestos autonómicos. Votan sus cuentas de 2027 el Parlamento de Galicia (martes 15), las Cortes de Castilla y León (martes 15 y miércoles 16), el Parlamento de Navarra (jueves 17) y la Asamblea de Madrid (jueves 17 y viernes 18). El miércoles 16, la Junta General de Asturias debate las enmiendas a la totalidad de los suyos.",
+      "claro": "Si se aprueban, esas comunidades empezarán 2027 con presupuestos nuevos. El Estado empezará el año con los de 2023 prorrogados, porque el proyecto de 2027 no llegó a presentarse.",
+      "src": "Europa Press (El Ideal Gallego) y Demócrata",
+      "url": "https://www.democrata.es/castilla-y-leon/el-psoe-acusa-a-pp-y-vox-de-imponer-su-mayoria-al-rechazar-1-297-enmiendas-al-presupuesto/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "galicia",
+       "castillayleon",
+       "navarra",
+       "madrid",
+       "asturias"
+      ]
+     },
+     {
+      "txt": "Según ABC, ocho comunidades prevén subir en 2027 el sueldo de su presidente en sus presupuestos: Aragón, Asturias, Cantabria, Castilla-La Mancha, Extremadura, Galicia, Navarra y La Rioja. Toman como referencia la subida prevista para sus empleados públicos.",
+      "claro": "La subida va en la ley de presupuestos de cada comunidad, así que solo se aplica si se aprueba. No hemos encontrado la cifra exacta para cada presidente.",
+      "src": "Qué!, a partir de ABC",
+      "url": "https://www.que.es/2026/12/13/sueldo-presidentes-autonomicos-2027/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "instituciones"
+      ],
+      "ccaa": [
+       "aragon",
+       "asturias",
+       "cantabria",
+       "castillalamancha",
+       "extremadura",
+       "galicia",
+       "navarra",
+       "larioja"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "Hoy no hemos podido abrir los textos del BOE (MUFACE, convenio de vivienda de Baleares y nuevos precios del gas canalizado) ni la orden de servicios mínimos del Diario Oficial de Galicia, aunque sí sus títulos en el sumario. Tampoco sabemos todavía qué se acuerda en la reunión de Sánchez y Feijóo ni si todas las juntas provinciales han proclamado ya a sus elegidos.",
+      "claro": "Lo contaremos cuando podamos comprobarlo en las fuentes oficiales.",
+      "src": "Sumario del BOE del 14 de diciembre",
+      "url": "https://www.boe.es/boe/dias/2026/12/14/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-13",
   "titular": "La Junta Electoral Central rechaza los últimos recursos de Vox y ordena proclamar a los elegidos. Esta semana, Sánchez y Feijóo empiezan el traspaso de poderes y cuatro comunidades votan sus presupuestos.",
   "resumen": [

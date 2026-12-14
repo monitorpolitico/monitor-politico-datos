@@ -1,31 +1,31 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,460",
+   "valor": "1,447",
    "u": "€ por litro",
-   "fecha": "2026-12-09",
-   "cambio": "1,6 céntimos menos que una semana antes",
+   "fecha": "2026-12-14",
+   "cambio": "0,3 céntimos menos que el sábado 12",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica, vía MisGasolineras (rmotion.es)",
-    "url": "https://www.rmotion.es/noticias/precio-combustible-espana/"
+    "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-lunes-14-de-diciembre-la-gasolina-baja-a-1447-euros-y-el-diesel-baja-a-1651.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,686",
+   "valor": "1,651",
    "u": "€ por litro",
-   "fecha": "2026-12-09",
-   "cambio": "2,2 céntimos menos que una semana antes",
+   "fecha": "2026-12-14",
+   "cambio": "0,8 céntimos menos que el sábado 12",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica, vía MisGasolineras (rmotion.es)",
-    "url": "https://www.rmotion.es/noticias/precio-combustible-espana/"
+    "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-lunes-14-de-diciembre-la-gasolina-baja-a-1447-euros-y-el-diesel-baja-a-1651.html"
    }
   },
   {
@@ -69,6 +69,30 @@
   }
  ],
  "noticias": [
+  {
+   "id": "pesca-cuotas-2027",
+   "fecha": "2026-12-14",
+   "region": "Unión Europea",
+   "tema": "ue",
+   "titular": "La UE negocia cuánto se podrá pescar en 2027",
+   "txt": "Los ministros de Agricultura y Pesca de la UE negocian hoy y mañana en Bruselas las cuotas de pesca de 2027. Para el Mediterráneo, la Comisión Europea propone 97 días de pesca, un 32% menos que ahora. El ministro en funciones, Luis Planas, lo llama “decepcionante e inasumible” y defenderá mantener los 143 días actuales. En el Atlántico, España quiere que la merluza sur baje menos del 20% que propone la Comisión.",
+   "claro": "Menos días de pesca son menos días de trabajo e ingresos para los barcos que faenan en el Mediterráneo español. Lo que se acuerde se aplica desde el 1 de enero.",
+   "src": "Ministerio de Agricultura, Pesca y Alimentación",
+   "url": "https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-12-10-l-planas-defensa-pesca-bruselas.pdf",
+   "tipo": "oficial"
+  },
+  {
+   "id": "ormuz-minas-centcom",
+   "fecha": "2026-12-13",
+   "region": "Oriente Medio",
+   "tema": "energia",
+   "titular": "Irán dice que cinco petroleros chocaron con minas en Ormuz; EE. UU. lo niega",
+   "txt": "La Guardia Revolucionaria de Irán afirmó el domingo que cinco barcos se incendiaron al chocar con minas en el estrecho de Ormuz por ir por “rutas no autorizadas”. El mando militar de Estados Unidos para la zona (Centcom) respondió que es falso y que las rutas internacionales están limpias de minas. Según EFE, la guerra lleva más de nueve meses y el proceso de paz sigue estancado.",
+   "claro": "Por Ormuz sale buena parte del petróleo del Golfo. Mientras siga bloqueado y con incidentes, el precio del petróleo, y con él el de la gasolina y el diésel en España, depende de lo que pase allí. El viernes, el Brent había bajado a su precio más bajo desde agosto.",
+   "src": "EFE (Infobae)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/13/ee-uu-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-ormuz-como-afirma-iran/",
+   "tipo": "prensa"
+  },
   {
    "id": "brent-cae-agosto",
    "fecha": "2026-12-11",
@@ -226,30 +250,6 @@
    "claro": "Por Ormuz pasa normalmente una quinta parte del petróleo del mundo. Mientras siga cerrado, el petróleo seguirá caro y cualquier noticia sobre un acuerdo, o sobre un nuevo ataque, moverá el precio de la gasolina.",
    "src": "Euronews",
    "url": "https://es.euronews.com/2026/11/28/estados-unidos-ataca-buque-bloqueo-iran-golfo-oman",
-   "tipo": "prensa"
-  },
-  {
-   "id": "carburantes-bajan",
-   "fecha": "2026-11-27",
-   "region": "España",
-   "tema": "energia",
-   "titular": "La gasolina y el diésel siguen bajando",
-   "txt": "El 27 de noviembre, el litro de gasolina 95 costaba de media 1,505 euros y el de diésel, 1,737 euros, unos 5 céntimos menos que una semana antes en los dos casos. Son medias de las gasolineras que publica el Ministerio para la Transición Ecológica.",
-   "claro": "Llenar un depósito de 55 litros de diésel cuesta unos 3 euros menos que hace una semana. El diésel sigue siendo más caro que la gasolina, algo poco habitual en España.",
-   "src": "Demócrata, con datos del Ministerio",
-   "url": "https://www.democrata.es/economia/precio-gasolina-hoy-27-noviembre-2026/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "rebaja-diciembre",
-   "fecha": "2026-11-13",
-   "region": "España",
-   "tema": "energia",
-   "titular": "La rebaja de 20 céntimos en los carburantes se mantiene en diciembre y acaba el 31",
-   "txt": "El Gobierno rebajó el impuesto de los carburantes para compensar la subida del petróleo por la guerra de Irán. En diciembre la rebaja sigue en 20 céntimos por litro, y no en 13, porque en octubre la gasolina estaba un 20,7% más cara que un año antes y el diésel, un 36,2%. La norma acaba el 31 de diciembre y no prevé nada para 2027.",
-   "claro": "Si nadie la prorroga, el 1 de enero cada litro pagará 20 céntimos más de impuesto, unos 24 con el IVA: unos 13 euros más por depósito de 55 litros (cálculo propio). Con el Gobierno en funciones, prorrogarla exigiría un nuevo decreto.",
-   "src": "Tarifaluzhora",
-   "url": "https://tarifaluzhora.es/noticias/gasolina-diesel-2026-diciembre-rebaja-20-centimos",
    "tipo": "prensa"
   }
  ],
