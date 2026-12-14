@@ -1,0 +1,49 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 20.3,
+ "caracteres": 275,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Si naciste en el dos mil, mira cuánto ha cambiado todo.",
+   "archivo": "voz/escena-01-50aacc2844d3.mp3",
+   "audio_s": 3.27,
+   "pantalla_s": 4.0,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El alquiler ha subido un sesenta y seis por ciento.",
+   "archivo": "voz/escena-02-6db795e757d9.mp3",
+   "audio_s": 2.84,
+   "pantalla_s": 3.77,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El sueldo medio ha subido un noventa por ciento.",
+   "archivo": "voz/escena-03-e030a241fd39.mp3",
+   "audio_s": 3.13,
+   "pantalla_s": 4.03,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El salario mínimo ha subido un ciento setenta y ocho por ciento.",
+   "archivo": "voz/escena-04-c3f72abb082d.mp3",
+   "audio_s": 3.64,
+   "pantalla_s": 4.57,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a alguien de tu quinta. Enlace en la biografía.",
+   "archivo": "voz/escena-05-3e46237b601a.mp3",
+   "audio_s": 3.27,
+   "pantalla_s": 3.93,
+   "sincronia": "tts"
+  }
+ ]
+}
