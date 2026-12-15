@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,447",
+   "valor": "1,442",
    "u": "€ por litro",
-   "fecha": "2026-12-14",
-   "cambio": "0,3 céntimos menos que el sábado 12",
+   "fecha": "2026-12-15",
+   "cambio": "0,5 céntimos menos que el lunes 14",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-lunes-14-de-diciembre-la-gasolina-baja-a-1447-euros-y-el-diesel-baja-a-1651.html"
+    "url": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-martes-15-de-diciembre-la-gasolina-baja-a-1442-euros-el-litro-y-el-diesel-baja-a-1638.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,651",
+   "valor": "1,638",
    "u": "€ por litro",
-   "fecha": "2026-12-14",
-   "cambio": "0,8 céntimos menos que el sábado 12",
+   "fecha": "2026-12-15",
+   "cambio": "1,3 céntimos menos que el lunes 14",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-lunes-14-de-diciembre-la-gasolina-baja-a-1447-euros-y-el-diesel-baja-a-1651.html"
+    "url": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-martes-15-de-diciembre-la-gasolina-baja-a-1442-euros-el-litro-y-el-diesel-baja-a-1638.html"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "84,77",
+   "valor": "84,78",
    "u": "dólares por barril",
-   "fecha": "2026-12-11",
-   "cambio": "Cae un 6% (5,41 dólares) en un día, hasta su precio más bajo desde agosto",
-   "tend": "baja",
+   "fecha": "2026-12-14",
+   "cambio": "Casi igual que el viernes 11 (un 0,01% más), en su nivel más bajo desde agosto",
+   "tend": "igual",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/mundo/2026/12/11/el-petroleo-brent-toco-minimos-desde-agosto-por-las-esperanzas-de-distension-en-medio-oriente/"
+    "url": "https://www.infobae.com/america/agencias/2026/12/14/el-brent-se-mantiene-sin-cambios-entre-el-aumento-de-oferta-y-las-tensiones-geopoliticas/"
    }
   },
   {
@@ -71,15 +71,15 @@
  "noticias": [
   {
    "id": "pesca-cuotas-2027",
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "region": "Unión Europea",
    "tema": "ue",
-   "titular": "La UE negocia cuánto se podrá pescar en 2027",
-   "txt": "Los ministros de Agricultura y Pesca de la UE negocian hoy y mañana en Bruselas las cuotas de pesca de 2027. Para el Mediterráneo, la Comisión Europea propone 97 días de pesca, un 32% menos que ahora. El ministro en funciones, Luis Planas, lo llama “decepcionante e inasumible” y defenderá mantener los 143 días actuales. En el Atlántico, España quiere que la merluza sur baje menos del 20% que propone la Comisión.",
+   "titular": "Sin acuerdo de pesca para 2027 el primer día: la UE sigue negociando hoy",
+   "txt": "Los ministros de Pesca de la UE no llegaron el lunes a un acuerdo sobre lo que se podrá pescar en 2027 y siguen hoy en Bruselas. Para el Mediterráneo, la Comisión Europea propone 97 días de pesca de arrastre, un 32% menos que ahora. España, con una propuesta conjunta con Italia, defiende mantener los 143 días actuales. En el Atlántico quiere que la merluza sur baje menos del 20% que propone la Comisión y que no se pongan cuotas a la sardina ibérica.",
    "claro": "Menos días de pesca son menos días de trabajo e ingresos para los barcos que faenan en el Mediterráneo español. Lo que se acuerde se aplica desde el 1 de enero.",
-   "src": "Ministerio de Agricultura, Pesca y Alimentación",
-   "url": "https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-12-10-l-planas-defensa-pesca-bruselas.pdf",
-   "tipo": "oficial"
+   "src": "Demócrata (agencias) y Ministerio de Agricultura, Pesca y Alimentación",
+   "url": "https://www.democrata.es/agricultura-alimentacion/espana-busca-mantener-143-dias-de-pesca-en-el-mediterraneo-ante-un-acuerdo-aplazado-al-martes/",
+   "tipo": "prensa"
   },
   {
    "id": "ormuz-minas-centcom",
@@ -300,8 +300,8 @@
  ],
  "vigilar": [
   {
-   "fecha": "2026-12-14",
-   "txt": "Los ministros de Agricultura y Pesca de la UE negocian el 14 y el 15 de diciembre cuánto se podrá pescar en 2027 en el Atlántico, el Mediterráneo y el mar Negro."
+   "fecha": "2026-12-15",
+   "txt": "Los ministros de Pesca de la UE intentan cerrar hoy, en Bruselas, cuánto se podrá pescar en 2027 en el Atlántico, el Mediterráneo y el mar Negro. El lunes no hubo acuerdo."
   },
   {
    "fecha": "2026-12-16",
