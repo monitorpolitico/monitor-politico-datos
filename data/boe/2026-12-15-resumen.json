@@ -1,0 +1,55 @@
+{
+ "fecha": "2026-12-15",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261215",
+ "formato": "json",
+ "total_items": 317,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-26253",
+   "titulo": "Real Decreto 1093/2026, de 10 de diciembre, por el que se regula la concesión directa de subvenciones destinadas a actuaciones de interés público relacionadas con diversos ámbitos del Ministerio de Defensa.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE DEFENSA",
+   "epigrafe": "Subvenciones",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26253.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26253"
+  },
+  {
+   "id": "BOE-A-2026-26254",
+   "titulo": "Resolución de 14 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área de Ceuta y Melilla.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Tabaco. Precios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26254.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26254"
+  },
+  {
+   "id": "BOE-A-2026-26255",
+   "titulo": "Orden TED/1358/2026, de 26 de noviembre, por la que se establecen, en el marco del Sistema Nacional de Obligaciones de Eficiencia Energética y para el año 2027, el objetivo de ahorro energético, la tasa de ahorro energético, el valor de la equivalencia financiera y la aportación mínima al Fondo Nacional de Eficiencia Energética.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Eficiencia energética",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26255.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26255"
+  },
+  {
+   "id": "BOE-A-2026-26256",
+   "titulo": "Circular 2/2026, de 3 de diciembre, del Banco de España, por la que se modifican diversas circulares en materia de remisión de información financiera y prudencial al Banco de España.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "BANCO DE ESPAÑA",
+   "epigrafe": "Entidades de crédito y financieras",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26256.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26256"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "IV. Administración de Justicia",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-15T08:16+01:00"
+}

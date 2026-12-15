@@ -1,26 +1,44 @@
 {
- "fecha": "2026-12-14",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261214",
+ "fecha": "2026-12-15",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261215",
  "formato": "json",
- "total_items": 297,
+ "total_items": 317,
  "seccion_I": [
   {
-   "id": "BOE-A-2026-26175",
-   "titulo": "Resolución de 10 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publican los nuevos precios de venta, antes de impuestos, de los gases licuados del petróleo por canalización.",
+   "id": "BOE-A-2026-26253",
+   "titulo": "Real Decreto 1093/2026, de 10 de diciembre, por el que se regula la concesión directa de subvenciones destinadas a actuaciones de interés público relacionadas con diversos ámbitos del Ministerio de Defensa.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
-   "epigrafe": "Productos petrolíferos. Precios",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-A-2026-26175.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26175"
+   "departamento": "MINISTERIO DE DEFENSA",
+   "epigrafe": "Subvenciones",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26253.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26253"
   },
   {
-   "id": "BOE-A-2026-26176",
-   "titulo": "Resolución de 27 de noviembre de 2026, de la Mutualidad General de Funcionarias y Funcionarios Civiles del Estado, O.A., por la que se habilita la expedición y tramitación por medios electrónicos de los partes médicos para las situaciones de incapacidad temporal, riesgo durante el embarazo y riesgo durante la lactancia natural mediante el sistema repositorio electrónico de partes médicos de MUFACE (eParteIT).",
+   "id": "BOE-A-2026-26254",
+   "titulo": "Resolución de 14 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área de Ceuta y Melilla.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-   "epigrafe": "Seguridad Social. Régimen Especial de los Funcionarios Civiles del Estado",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-A-2026-26176.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26176"
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Tabaco. Precios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26254.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26254"
+  },
+  {
+   "id": "BOE-A-2026-26255",
+   "titulo": "Orden TED/1358/2026, de 26 de noviembre, por la que se establecen, en el marco del Sistema Nacional de Obligaciones de Eficiencia Energética y para el año 2027, el objetivo de ahorro energético, la tasa de ahorro energético, el valor de la equivalencia financiera y la aportación mínima al Fondo Nacional de Eficiencia Energética.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Eficiencia energética",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26255.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26255"
+  },
+  {
+   "id": "BOE-A-2026-26256",
+   "titulo": "Circular 2/2026, de 3 de diciembre, del Banco de España, por la que se modifican diversas circulares en materia de remisión de información financiera y prudencial al Banco de España.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "BANCO DE ESPAÑA",
+   "epigrafe": "Entidades de crédito y financieras",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26256.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26256"
   }
  ],
  "secciones": [
@@ -33,5 +51,5 @@
   "V. Anuncios. - B. Otros anuncios oficiales",
   "V. Anuncios. - C. Anuncios particulares"
  ],
- "generado": "2026-12-14T10:40+01:00"
+ "generado": "2026-12-15T08:16+01:00"
 }
