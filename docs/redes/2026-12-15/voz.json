@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 21.0,
+ "caracteres": 324,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Pensiones dos mil veintisiete: suben un tres coma cinco por ciento. ¿Cuánto es en euros?",
+   "archivo": "voz/escena-01-67987c8ea41c.mp3",
+   "audio_s": 5.16,
+   "pantalla_s": 5.87,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Una pensión de mil euros brutos al mes cobrará treinta y cinco euros más. Una de mil quinientos, cincuenta y dos con cincuenta más. Se nota desde la nómina de enero.",
+   "archivo": "voz/escena-02-b94555a78fbe.mp3",
+   "audio_s": 9.38,
+   "pantalla_s": 10.3,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien cobra una pensión en tu casa. Enlace en la biografía.",
+   "archivo": "voz/escena-03-6275bd31dc1a.mp3",
+   "audio_s": 4.15,
+   "pantalla_s": 4.8,
+   "sincronia": "tts"
+  }
+ ]
+}
