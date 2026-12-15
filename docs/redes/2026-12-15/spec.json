@@ -1,0 +1,91 @@
+{
+ "fecha": "Martes, 15 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "Pensiones 2027: suben un 3,5 %. ¿Cuánto es en euros?",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "3,5",
+   "unidad": "% de subida en 2027",
+   "texto": "Pensiones contributivas y de clases pasivas"
+  }
+ },
+ "claves": [
+  {
+   "icono": "pensiones",
+   "etq": "Pensiones 2027",
+   "titular": "Las pensiones suben un 3,5 % en 2027",
+   "txt": "El Gobierno en funciones aprueba hoy la subida. Una pensión de 1.000 euros brutos al mes cobrará 35 euros más; una de 1.500, 52,50 euros más.",
+   "claro": "Es lo que subieron de media los precios en el último año. Se nota desde la nómina de enero.",
+   "fuente": "Agenda de EFE y Estrella Digital"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Ayudas",
+   "titular": "Las mínimas y el ingreso mínimo vital suben más",
+   "txt": "Las mínimas y las no contributivas suben entre un 8,8 % y un 14,2 %, según el tipo. El ingreso mínimo vital, la ayuda para hogares con muy pocos ingresos, un 14,1 %.",
+   "claro": "El decreto vale desde que lo publica el BOE, pero después tiene que convalidarlo el Congreso.",
+   "fuente": "Agenda de EFE y Estrella Digital"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Traspaso de poderes",
+   "titular": "Sánchez y Feijóo crean un equipo para el relevo",
+   "txt": "Se reunieron casi dos horas en La Moncloa. El equipo preparará el paso de información al próximo Gobierno. Vox ha aceptado estar en él.",
+   "claro": "Lo más reservado, como la información del CNI, solo se dará cuando el nuevo Gobierno tome posesión.",
+   "fuente": "Canal Extremadura y El Debate"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Martes 22",
+   "titular": "Permisos y abono de transporte, a votación",
+   "txt": "La Diputación Permanente vota los últimos 4 decretos: permisos por nacimiento y fallecimiento, abonos de transporte, impuesto a la banca y créditos al consumo.",
+   "claro": "Ya se aplican, pero si se rechazan dejan de valer.",
+   "fuente": "EFE"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Galicia",
+   "titular": "Galicia publica su ley contra el acoso digital",
+   "txt": "Prevé ayuda a las víctimas para borrar contenidos de internet, prevención en los centros educativos y un registro de agresores.",
+   "claro": "Incluye el acoso con fotos o vídeos manipulados con IA. Falta saber cuándo funcionarán esos servicios.",
+   "fuente": "Diario Oficial de Galicia y El Debate"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "subida pensiones 2027",
+  "claves": [
+   1
+  ],
+  "completo": true,
+  "compartir": "Mándaselo a quien cobra una pensión en tu casa",
+  "narracion": [
+   "Pensiones dos mil veintisiete: suben un tres coma cinco por ciento. ¿Cuánto es en euros?",
+   "Una pensión de mil euros brutos al mes cobrará treinta y cinco euros más. Una de mil quinientos, cincuenta y dos con cincuenta más. Se nota desde la nómina de enero.",
+   "Mándaselo a quien cobra una pensión en tu casa. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Subida de las pensiones en 2027: el Gobierno en funciones aprueba hoy que las contributivas suban un 3,5 %. Una pensión de 1.000 euros brutos al mes cobrará 35 euros más; una de 1.500, 52,50 euros más. Las mínimas y las no contributivas suben entre un 8,8 % y un 14,2 %, y el ingreso mínimo vital, un 14,1 %.\n\nEn el resto del día: Sánchez y Feijóo crean un equipo para el traspaso de poderes, en el que también estará Vox; la Diputación Permanente vota el martes 22 los últimos decretos del Gobierno, entre ellos el de los permisos por nacimiento y el de los abonos de transporte, y Galicia publica su ley contra el acoso digital.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#pensiones #pensiones2027 #jubilación #política #España",
+  "alt": [
+   "Portada: Pensiones 2027: suben un 3,5 %. ¿Cuánto es en euros? Lo que ha pasado hoy en política, explicado en un minuto. Martes, 15 de diciembre. Una cifra grande: 3,5 % de subida en 2027 para las pensiones contributivas y de clases pasivas.",
+   "Las pensiones suben un 3,5 % en 2027. El Gobierno en funciones aprueba hoy la subida. Una pensión de 1.000 euros brutos al mes cobrará 35 euros más; una de 1.500, 52,50 euros más. Es lo que subieron de media los precios en el último año. Se nota desde la nómina de enero.",
+   "Las mínimas y el ingreso mínimo vital suben más. Las pensiones mínimas y las no contributivas suben entre un 8,8 % y un 14,2 %, según el tipo. El ingreso mínimo vital, un 14,1 %. El decreto vale desde que lo publica el BOE, pero después tiene que convalidarlo el Congreso.",
+   "Sánchez y Feijóo crean un equipo para el relevo. Se reunieron casi dos horas en La Moncloa. El equipo preparará el paso de información al próximo Gobierno. Vox ha aceptado estar en él. Lo más reservado, como la información del CNI, solo se dará cuando el nuevo Gobierno tome posesión.",
+   "Martes 22: permisos y abono de transporte, a votación. La Diputación Permanente vota los últimos 4 decretos del Gobierno: permisos por nacimiento y fallecimiento, abonos de transporte, impuesto a la banca y créditos al consumo. Ya se aplican, pero si se rechazan dejan de valer.",
+   "Galicia publica su ley contra el acoso digital. Prevé ayuda a las víctimas para borrar contenidos de internet, prevención en los centros educativos y un registro de agresores. Incluye el acoso con fotos o vídeos manipulados con IA.",
+   "Todo, con sus fuentes, en la web. Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Subida pensiones 2027: suben un 3,5 %. ¿Cuánto es en euros?",
+  "texto": "Subida pensiones 2027: el Gobierno en funciones aprueba hoy un 3,5 % para las contributivas. Con una pensión de 1.000 euros brutos al mes, 35 euros más; con 1.500, 52,50 más. Se nota desde la nómina de enero. #pensiones #pensiones2027 #jubilación"
+ }
+}
