@@ -2,7 +2,7 @@
  "fecha": "Miércoles, 16 de diciembre",
  "variante": "claro",
  "portada": {
-  "titular": "¿Cuánto te pueden subir el alquiler? Sin pacto, máximo un 2 % hasta fin de 2027",
+  "titular": "¿Cuánto te pueden subir el alquiler? Sin pacto, máximo un 2 % hasta fin de 2027",
   "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
   "grafico": {
    "tipo": "cifra",
@@ -15,8 +15,8 @@
   {
    "icono": "vivienda",
    "etq": "Alquiler",
-   "titular": "El alquiler sube como mucho un 2 %, salvo pacto",
-   "txt": "El índice del INE para actualizar alquileres baja al 2,32 %. Pero un decreto fija que, hasta finales de 2027, la subida anual no puede pasar del 2 % sin otro pacto.",
+   "titular": "El alquiler sube como mucho un 2 %, salvo pacto",
+   "txt": "El índice del INE para actualizar alquileres baja al 2,32 %. Pero un decreto fija que, hasta finales de 2027, la subida anual no puede pasar del 2 % sin otro pacto.",
    "claro": "Con 900 euros al mes, como mucho 18 euros más. Si tu contrato no dice nada de actualizar la renta, no sube.",
    "fuente": "INE (EFE) y BOE"
   },
@@ -24,7 +24,7 @@
    "icono": "pensiones",
    "etq": "Pensiones 2027",
    "titular": "El BOE publica la subida de las pensiones",
-   "txt": "Desde enero suben un 3,5 % las contributivas, en torno a un 8,8 % las mínimas y un 14,1 % las no contributivas y el ingreso mínimo vital.",
+   "txt": "Desde enero suben un 3,5 % las contributivas, en torno a un 8,8 % las mínimas y un 14,1 % las no contributivas y el ingreso mínimo vital.",
    "claro": "El martes 22 lo vota la Diputación Permanente. Si no lo convalida, deja de aplicarse.",
    "fuente": "BOE"
   },
@@ -40,8 +40,8 @@
    "icono": "transporte",
    "etq": "Jueves 17",
    "titular": "Vuelve el AVE entre Madrid y Sevilla",
-   "txt": "Adif reabre la línea, cerrada desde el accidente de Urda del 28 de octubre, en el que murieron 69 personas. Al principio circulará el 60 % de los trenes.",
-   "claro": "Llegará al 100 % en unos dos meses. Si te cancelan un tren, puedes cambiarlo o pedir la devolución.",
+   "txt": "Adif reabre la línea, cerrada desde el accidente de Urda del 28 de octubre, en el que murieron 69 personas. Al principio circulará el 60 % de los trenes.",
+   "claro": "Llegará al 100 % en unos dos meses. Si te cancelan un tren, puedes cambiarlo o pedir la devolución.",
    "fuente": "Adif (El Español y Vozpópuli)"
   },
   {
@@ -61,7 +61,9 @@
  },
  "video": {
   "busqueda": "cuánto puede subir el alquiler",
-  "claves": [1],
+  "claves": [
+   1
+  ],
   "compartir": "Mándaselo a quien vive de alquiler",
   "narracion": [
    "¿Cuánto te pueden subir el alquiler? Sin pacto, como mucho un dos por ciento hasta finales de dos mil veintisiete.",
