@@ -130,6 +130,18 @@
    "tipo": "oficial"
   },
   {
+   "id": "israel-eisenkot",
+   "fecha": "2026-12-10",
+   "region": "Oriente Medio",
+   "tema": "seguridad",
+   "titular": "Netanyahu deja de ser primer ministro de Israel: el Parlamento elige a Gadi Eisenkot",
+   "txt": "El Parlamento de Israel (la Knesset) eligió el jueves 10 a Gadi Eisenkot, exjefe del Ejército, como primer ministro, por 58 votos a favor y 50 en contra. Sustituye a Benjamin Netanyahu, que gobernaba casi sin interrupción desde 2009, y su partido, el Likud, pasa a la oposición. Eisenkot gobierna con el apoyo de partidos árabes israelíes y de un partido ultraortodoxo. Sobre Irán, según Bloomberg, dice que su prioridad es acabar con su programa nuclear, no derribar su régimen.",
+   "claro": "Cómo afecta a España: Israel es uno de los países en guerra con Irán, que mantiene cerrado el estrecho de Ormuz. Parte del mercado lo leyó como una señal de menos tensión y el petróleo bajó, pero los analistas avisan de que no garantiza el fin de la guerra ni la reapertura de Ormuz.",
+   "src": "EFE (Diario Libre), The National y Bloomberg (La República)",
+   "url": "https://www.diariolibre.com/mundo/medio-oriente/2026/12/10/benjamin-netanyahu-deja-gobierno-de-israel-tras-dos-decadas/3745939",
+   "tipo": "prensa"
+  },
+  {
    "id": "gibraltar-aplazamiento",
    "fecha": "2026-12-09",
    "region": "Unión Europea",
@@ -238,18 +250,6 @@
    "claro": "El petróleo más barato llega a las gasolineras con una o dos semanas de retraso. Por eso la gasolina y el diésel llevan varias semanas bajando. Aun así, el Brent sigue muy por encima de lo que costaba antes de la guerra de Irán.",
    "src": "EFE, vía Infobae",
    "url": "https://www.infobae.com/america/agencias/2026/11/30/el-brent-cierra-noviembre-en-95-dolares-pero-firma-un-descenso-mensual-de-mas-del-13/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "ormuz-sigue-cerrado",
-   "fecha": "2026-11-28",
-   "region": "Oriente Próximo",
-   "tema": "seguridad",
-   "titular": "El estrecho de Ormuz sigue cerrado y las negociaciones entre Irán y Estados Unidos, atascadas",
-   "txt": "La guerra empezó en febrero con los ataques de Estados Unidos e Israel contra Irán. Irán bloquea el paso de barcos por el estrecho de Ormuz y Estados Unidos bloquea los puertos iraníes desde julio. Irán dice que reabriría el estrecho en dos días si Estados Unidos acepta sus condiciones, pero no hay acuerdo.",
-   "claro": "Por Ormuz pasa normalmente una quinta parte del petróleo del mundo. Mientras siga cerrado, el petróleo seguirá caro y cualquier noticia sobre un acuerdo, o sobre un nuevo ataque, moverá el precio de la gasolina.",
-   "src": "Euronews",
-   "url": "https://es.euronews.com/2026/11/28/estados-unidos-ataca-buque-bloqueo-iran-golfo-oman",
    "tipo": "prensa"
   }
  ],
