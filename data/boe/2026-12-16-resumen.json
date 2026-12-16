@@ -1,0 +1,35 @@
+{
+ "fecha": "2026-12-16",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261216",
+ "formato": "json",
+ "total_items": 160,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-26373",
+   "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "JEFATURA DEL ESTADO",
+   "epigrafe": "Medidas urgentes",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-A-2026-26373.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373"
+  },
+  {
+   "id": "BOE-A-2026-26374",
+   "titulo": "Renovación del Acuerdo Administrativo entre la Secretaría de Estado de Vivienda y Agenda Urbana y el Programa de las Naciones Unidas para los asentamientos humanos, hecho en Nairobi y Madrid el 14 y 19 de octubre de 2026.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "epigrafe": "Acuerdos internacionales administrativos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-A-2026-26374.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26374"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales"
+ ],
+ "generado": "2026-12-16T08:41+01:00"
+}
