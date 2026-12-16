@@ -1,0 +1,73 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 75.9,
+ "caracteres": 1142,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Netanyahu sale y entra Eisenkot. ¿Quiénes son y qué cambia en Israel?",
+   "archivo": "voz/escena-01-03b5ba09e23f.mp3",
+   "audio_s": 4.87,
+   "pantalla_s": 5.6,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Benjamin Netanyahu, del Likud, de derecha. Es quien más tiempo ha gobernado Israel y dirigió la guerra de Gaza. Además, se le juzga por corrupción.",
+   "archivo": "voz/escena-02-ca30ae1be1e0.mp3",
+   "audio_s": 8.51,
+   "pantalla_s": 9.43,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Tiene una orden de arresto de la Corte Penal Internacional por presuntos crímenes de guerra y de lesa humanidad en Gaza. Él lo rechaza. España está obligada a detenerle si entra en el país.",
+   "archivo": "voz/escena-03-359aca2ce6bb.mp3",
+   "audio_s": 10.91,
+   "pantalla_s": 11.83,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "En dos mil veintitrés dijo: recordad lo que os hizo Amalec, un pueblo que en la Biblia Dios manda destruir. Israel dice que hablaba de Hamás. Una comisión de la ONU concluyó que Netanyahu incitó al genocidio.",
+   "archivo": "voz/escena-04-9fd8327e1353.mp3",
+   "audio_s": 13.31,
+   "pantalla_s": 14.23,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Gadi Eisenkot, de centro. Fue jefe del Ejército con Netanyahu y estuvo en su gabinete de guerra. Su hijo murió en Gaza.",
+   "archivo": "voz/escena-05-339207e3fbc1.mp3",
+   "audio_s": 7.85,
+   "pantalla_s": 8.77,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Como general defendió la doctrina Dahiya: destruir los pueblos desde los que se dispara, porque, dijo, no son aldeas civiles, sino bases militares.",
+   "archivo": "voz/escena-06-36834feb79ee.mp3",
+   "audio_s": 8.65,
+   "pantalla_s": 9.57,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "¿Qué cambia? No quiere otra guerra con Irán y llama terrorismo judío a los ataques de colonos. Pero, como Netanyahu, rechaza un Estado palestino y no ha criticado cómo se ha hecho la guerra en Gaza.",
+   "archivo": "voz/escena-07-c8e07796cddb.mp3",
+   "audio_s": 10.62,
+   "pantalla_s": 11.53,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien no sepa quién es Eisenkot. Fuentes en el texto.",
+   "archivo": "voz/escena-08-41d7a2a39449.mp3",
+   "audio_s": 4.22,
+   "pantalla_s": 4.9,
+   "sincronia": "tts"
+  }
+ ]
+}
