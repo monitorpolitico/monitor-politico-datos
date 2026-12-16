@@ -1,5 +1,212 @@
 [
  {
+  "fecha": "2026-12-16",
+  "titular": "El BOE publica la subida de las pensiones de 2027. La Audiencia Nacional condena al exministro Fernández Díaz a 12 años de cárcel por el caso Kitchen.",
+  "resumen": [
+   "El BOE publica hoy el decreto que sube las pensiones desde enero: un 3,5% las contributivas, en torno a un 8,8% las mínimas y un 14,1% las no contributivas y el ingreso mínimo vital.",
+   "La Audiencia Nacional condenó ayer a 12 años y 3 meses de cárcel al exministro del Interior Jorge Fernández Díaz y a su secretario de Estado Francisco Martínez por el caso Kitchen. Pueden recurrir al Tribunal Supremo.",
+   "El índice del INE para actualizar los alquileres baja al 2,32%, pero hasta finales de 2027 la subida anual no puede pasar del 2% si casero e inquilino no pactan otra cosa.",
+   "PP y Vox siguen negociando el programa de un Gobierno de Feijóo, y Vox ha recurrido al Tribunal Supremo el resultado electoral de Melilla.",
+   "Galicia aprobó el lunes sus presupuestos de 2027 y hoy votan los suyos las Cortes de Castilla y León. Mañana vuelve el AVE entre Madrid y Sevilla."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El BOE publica hoy el Real Decreto-ley 46/2026, que aprobó ayer el Consejo de Ministros en funciones. Desde el 1 de enero de 2027, las pensiones contributivas y las de clases pasivas suben un 3,5%, la media de lo que subieron los precios entre diciembre de 2025 y noviembre de 2026. Las pensiones mínimas suben en torno a un 8,8% (un 14,2% si hay cónyuge a cargo), y las no contributivas y el ingreso mínimo vital, un 14,1%. La pensión mínima de jubilación desde los 65 años, sin cónyuge a cargo, queda en 14.266 euros al año. Según el Gobierno, se revalorizan unos 12,8 millones de pensiones.",
+      "claro": "Si cobras una pensión, la subida llega con la de enero: según el Gobierno, unos 774 euros más al año para la pensión media de jubilación. El decreto ya está en vigor, pero tiene que convalidarlo el Congreso; si no lo hace, deja de aplicarse.",
+      "src": "BOE (Real Decreto-ley 46/2026) y La Moncloa",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+      "tipo": "oficial",
+      "temas": [
+       "pensiones",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "El INE publicó ayer el índice de referencia para actualizar cada año los alquileres de vivienda: en noviembre es del 2,32%, por debajo del 2,57% de octubre. Pero un decreto del Gobierno de octubre, el Real Decreto-ley 29/2026, ya convalidado, fija que hasta el 31 de diciembre de 2027 la subida anual del alquiler no puede pasar del 2% si casero e inquilino no pactan otra cosa. El IPC de noviembre, que el INE también confirmó ayer, es del 4%.",
+      "claro": "Si tu contrato cumple un año ahora, sin un nuevo pacto el alquiler puede subir como mucho un 2%: con 900 euros al mes, 18 euros más. Si el contrato no dice nada de actualizar la renta, no se actualiza.",
+      "src": "INE (vía EFE, Infobae), Rankia y BOE (Real Decreto-ley 29/2026)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/15/el-indice-para-actualizar-alquileres-se-modera-al-232-la-menor-subida-desde-febrero/",
+      "tipo": "prensa",
+      "temas": [
+       "vivienda",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "La Audiencia Nacional condenó ayer a 12 años y 3 meses de cárcel a Jorge Fernández Díaz, ministro del Interior entre 2011 y 2016 con el Gobierno del PP, y a Francisco Martínez, que era su secretario de Estado de Seguridad. Les declara culpables de revelación de secretos, encubrimiento y malversación en la operación Kitchen: entre 2013 y 2015 se usaron policías y dinero de los fondos reservados para vigilar al extesorero del PP Luis Bárcenas. Condena también a otros tres acusados, entre ellos el excomisario José Manuel Villarejo, a 11 años y 11 meses, y al exchófer de Bárcenas, a más de 9 años. Absuelve a otros cuatro y no ve responsabilidad del PP como partido.",
+      "claro": "La sentencia no es firme: Fernández Díaz y Martínez han anunciado que recurrirán al Tribunal Supremo. El PP dice que respeta la acción de la Justicia; el PSOE pide a Feijóo explicaciones.",
+      "src": "Euronews y Moncloa.com (diario digital)",
+      "url": "https://es.euronews.com/2026/12/15/la-justicia-espanola-condena-a-12-anos-de-prision-al-exministro-del-interior-jorge-fernand",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen negociando el programa de un Gobierno presidido por Feijóo. Se han puesto como fecha el 23 de diciembre, cuando empiezan las nuevas Cortes, para tener las líneas básicas. Esta semana han discrepado sobre política exterior y sobre inmigración. Vox avisa de que no estará en el Gobierno si es el Partido Popular Europeo quien decide las políticas del PP, y dice que su entrada “no está decidida”. Según Libertad Digital, las dos partes creen que llegarán a un acuerdo.",
+      "claro": "Mientras no haya acuerdo e investidura, no hay Gobierno nuevo: sigue el de Sánchez en funciones, que solo se ocupa del día a día.",
+      "src": "Libertad Digital y Moncloa.com (diario digital)",
+      "url": "https://www.libertaddigital.com/espana/politica/2026-12-16/pp-y-vox-reconducen-las-negociaciones-tras-chocar-por-la-politica-exterior-y-la-remigracion-7505956/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Pedro Sánchez, presidente en funciones, viaja hoy a Bruselas a la reunión de líderes de la UE, según EFE su último viaje al extranjero como presidente. Está previsto que los líderes den el visto bueno a que el español Pablo Hernández de Cos presida el Banco Central Europeo. El debate sobre el presupuesto europeo de 2028 a 2034 pasa a la segunda quincena de enero, a petición de España. Antes, Sánchez visita en Barcelona la capilla ardiente de Pasqual Maragall.",
+      "claro": "El Banco Central Europeo decide los tipos de interés del euro, que influyen en lo que cuestan las hipotecas y los préstamos.",
+      "src": "EFE (Diario de Santiago) y El Cotidiano",
+      "url": "https://www.diariodesantiago.es/espana/sanchez-viaja-hoy-a-bruselas-a-la-cumbre-de-la-ue-su-ultima-cita-exterior-como-presidente/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Adif reabre mañana jueves la línea de alta velocidad entre Madrid y Sevilla, cerrada desde el accidente de Urda (Toledo) del 28 de octubre, en el que murieron 69 personas. Empezará con alrededor del 60% de los trenes y llegará al 100% en unos dos meses. También quitará 15 limitaciones temporales de velocidad entre Madrid y Córdoba.",
+      "claro": "Vuelven los trenes de alta velocidad de Madrid a Sevilla, Málaga, Cádiz y Granada, pero al principio con menos frecuencias. Si te cancelan un tren, puedes cambiarlo por otro el mismo día o pedir que te devuelvan el billete.",
+      "src": "El Español y Vozpópuli, a partir de un comunicado de Adif",
+      "url": "https://www.vozpopuli.com/economia/transporte/adif-reabre-este-jueves-17-de-diciembre-la-linea-de-alta-velocidad-madrid-sevilla-tras-el-accidente-de-urda.html",
+      "tipo": "prensa",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "madrid",
+       "castillalamancha",
+       "andalucia"
+      ]
+     },
+     {
+      "txt": "El Consejo de Ministros aprobó ayer también un real decreto que regula el Registro Central de información sobre violencia contra la infancia y la adolescencia, y otro que cambia el Reglamento de Armas. Se aplicarán cuando los publique el BOE.",
+      "claro": "El registro reúne en un solo sitio la información sobre casos de violencia contra menores. Según el Gobierno, sirve para prevenirla y combatirla.",
+      "src": "Referencia del Consejo de Ministros (La Moncloa)",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx",
+      "tipo": "oficial",
+      "temas": [
+       "justicia",
+       "igualdad"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "La Diputación Permanente, que hace las veces del Congreso mientras está disuelto, votará el martes 22 cinco decretos-ley: el de las pensiones, que el Gobierno ha pedido incluir, y los cuatro que ya estaban previstos (permisos por nacimiento y por fallecimiento, impuesto a la banca, créditos al consumo y descuentos en los abonos de transporte). Según Europa Press, se da por hecho que el de las pensiones saldrá adelante porque el PP está a favor de subirlas según el IPC.",
+      "claro": "La Según Europa Press, en la Diputación Permanente PSOE, Sumar, ERC, Bildu y Podemos suman 34 de los 69 miembros, y PP y Vox, 33. Por eso los votos de Junts y PNV pueden decidir el resultado de cada decreto.",
+      "src": "Europa Press (Forbes y Demócrata)",
+      "url": "https://forbes.es/ultima-hora/1088297/el-congreso-preve-convalidar-la-actualizacion-de-las-pensiones-el-dia-22-con-otros-cuatro-decretos/",
+      "tipo": "prensa",
+      "temas": [
+       "pensiones",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Vox ha recurrido al Tribunal Supremo el resultado de las elecciones del 29 de noviembre en Melilla, después de que la Junta Electoral Central rechazara sus reclamaciones. Pide anular la elección al Congreso y al Senado en Melilla y repetirla en tres meses. Allí el PSOE ganó el diputado y los dos senadores, que fueron proclamados el 12 de diciembre. Vox habla de votantes que vendrían de Marruecos y de presiones en los colegios; la Junta Electoral Central dijo no haber encontrado pruebas concretas.",
+      "claro": "Está en juego un escaño del Congreso y dos del Senado. Ahora decide el Tribunal Supremo.",
+      "src": "Infobae y El Debate",
+      "url": "https://www.infobae.com/espana/2026/12/15/vox-lleva-al-tribunal-supremo-su-impugnacion-de-las-elecciones-en-melilla-tras-el-rechazo-de-la-junta-electoral-central/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "justicia"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Cataluña: la capilla ardiente de Pasqual Maragall está abierta hoy de 9.00 a 21.00 en el Palau de la Generalitat. Maragall murió el domingo a los 85 años. Fue alcalde de Barcelona de 1982 a 1997, con los Juegos Olímpicos de 1992, y presidente de la Generalitat de 2003 a 2006.",
+      "claro": "Fue el primer presidente de la Generalitat del PSC, el partido socialista de Cataluña.",
+      "src": "Demócrata y agenda de EFE (Infobae)",
+      "url": "https://www.democrata.es/politica/muere-pasqual-maragall-expresidente-generalitat-alcalde-barcelona/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Galicia: el Parlamento aprobó el lunes 14 los presupuestos de 2027, de 15.158 millones de euros, con los votos del PP, que tiene mayoría absoluta (40 de 75 escaños). No aceptó ninguna de las 981 enmiendas de BNG y PSdeG. Es la primera comunidad que aprueba sus cuentas de 2027. Corrección: ayer dijimos que se votaban el martes; la votación fue el lunes.",
+      "claro": "La Xunta tendrá presupuesto nuevo desde el 1 de enero. Prevé reducir su deuda en 160 millones en 2027.",
+      "src": "EFE (Diario de Santiago) y Demócrata",
+      "url": "https://www.diariodesantiago.es/galicia/galicia-aprueba-definitivamente-unos-presupuestos-de-15-158-millones-para-2027/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Castilla y León: las Cortes terminan hoy de votar los presupuestos de 2027, de 16.472 millones de euros, un 13,11% más que las cuentas que se aplican ahora, aprobadas en 2024. Ayer PP y Vox aprobaron el articulado y las cuentas de tres consejerías, y rechazaron las 519 enmiendas de la oposición que quedaban. Está prevista la aprobación definitiva hoy con los votos de PP y Vox.",
+      "claro": "Si se aprueban, Castilla y León dejará de usar en 2027 las cuentas que se aprobaron en 2024.",
+      "src": "El Español",
+      "url": "https://www.elespanol.com/castilla-y-leon/region/20261215/pp-vox-tumban-todas-enmiendas-oposicion-aprueban-presupuestos-consejerias-cortes/1003744496325_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "castillayleon"
+      ]
+     },
+     {
+      "txt": "Asturias: la Junta General debate hoy las enmiendas a la totalidad de PP, Vox y Foro contra los presupuestos de 2027 del Gobierno de PSOE e IU, de 7.253,84 millones. El Gobierno cuenta con el apoyo de Podemos. La votación final está prevista el 28 de diciembre. Mañana jueves vota sus cuentas el Parlamento de Navarra, y la Asamblea de Madrid, el jueves y el viernes.",
+      "claro": "Una enmienda a la totalidad pide devolver el proyecto al Gobierno. Si no sale adelante, el presupuesto sigue su camino en el parlamento.",
+      "src": "Demócrata",
+      "url": "https://www.democrata.es/leyes/enmiendas/foro-vox-y-pp-llevan-su-rechazo-a-los-presupuestos-de-asturias-de-2027-al-debate-de-totalidad/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "asturias",
+       "navarra",
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos podido abrir en boe.es el texto del decreto de las pensiones: lo contamos con la referencia del Consejo de Ministros y con Iberley. Tampoco sabemos aún el resultado final de los presupuestos de Castilla y León ni del debate de Asturias, ni lo que decidan esta noche los líderes de la UE. Sobre el caso Kitchen, los medios no coinciden en la pena exacta del exchófer de Bárcenas.",
+      "claro": "Lo actualizaremos en cuanto haya datos oficiales.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/15/temas-del-dia-de-efe-espana-del-miercoles-16-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-15",
   "titular": "El Gobierno en funciones aprueba hoy subir las pensiones un 3,5% en 2027. Sánchez y Feijóo acuerdan un equipo para el traspaso de poderes, en el que también estará Vox.",
   "resumen": [

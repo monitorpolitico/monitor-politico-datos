@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,442",
+   "valor": "1,439",
    "u": "€ por litro",
-   "fecha": "2026-12-15",
-   "cambio": "0,5 céntimos menos que el lunes 14",
+   "fecha": "2026-12-16",
+   "cambio": "0,3 céntimos menos que el martes 15",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-martes-15-de-diciembre-la-gasolina-baja-a-1442-euros-el-litro-y-el-diesel-baja-a-1638.html"
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-16-de-diciembre-la-gasolina-baja-a-1439-euros-y-el-diesel-baja-a-1627.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,638",
+   "valor": "1,627",
    "u": "€ por litro",
-   "fecha": "2026-12-15",
-   "cambio": "1,3 céntimos menos que el lunes 14",
+   "fecha": "2026-12-16",
+   "cambio": "1,1 céntimos menos que el martes 15",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-martes-15-de-diciembre-la-gasolina-baja-a-1442-euros-el-litro-y-el-diesel-baja-a-1638.html"
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-16-de-diciembre-la-gasolina-baja-a-1439-euros-y-el-diesel-baja-a-1627.html"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "84,78",
+   "valor": "83,17",
    "u": "dólares por barril",
    "fecha": "2026-12-14",
-   "cambio": "Casi igual que el viernes 11 (un 0,01% más), en su nivel más bajo desde agosto",
-   "tend": "igual",
+   "cambio": "1,61 dólares menos que el viernes 11 (un 1,9% menos), su precio más bajo desde agosto",
+   "tend": "baja",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/14/el-brent-se-mantiene-sin-cambios-entre-el-aumento-de-oferta-y-las-tensiones-geopoliticas/"
+    "url": "https://www.infobae.com/america/agencias/2026/12/15/el-barril-de-petroleo-brent-cae-hasta-los-83-dolares-su-nivel-mas-bajo-desde-agosto/"
    }
   },
   {
@@ -70,15 +70,15 @@
  ],
  "noticias": [
   {
-   "id": "pesca-cuotas-2027",
-   "fecha": "2026-12-15",
+   "id": "pesca-acuerdo-2027",
+   "fecha": "2026-12-16",
    "region": "Unión Europea",
    "tema": "ue",
-   "titular": "Sin acuerdo de pesca para 2027 el primer día: la UE sigue negociando hoy",
-   "txt": "Los ministros de Pesca de la UE no llegaron el lunes a un acuerdo sobre lo que se podrá pescar en 2027 y siguen hoy en Bruselas. Para el Mediterráneo, la Comisión Europea propone 97 días de pesca de arrastre, un 32% menos que ahora. España, con una propuesta conjunta con Italia, defiende mantener los 143 días actuales. En el Atlántico quiere que la merluza sur baje menos del 20% que propone la Comisión y que no se pongan cuotas a la sardina ibérica.",
-   "claro": "Menos días de pesca son menos días de trabajo e ingresos para los barcos que faenan en el Mediterráneo español. Lo que se acuerde se aplica desde el 1 de enero.",
-   "src": "Demócrata (agencias) y Ministerio de Agricultura, Pesca y Alimentación",
-   "url": "https://www.democrata.es/agricultura-alimentacion/espana-busca-mantener-143-dias-de-pesca-en-el-mediterraneo-ante-un-acuerdo-aplazado-al-martes/",
+   "titular": "La UE fija la pesca de 2027: 140 días de media en el Mediterráneo para los barcos españoles",
+   "txt": "Los ministros de Pesca de la UE llegaron a un acuerdo esta madrugada en Bruselas, tras dos días de negociación. Los barcos españoles del Mediterráneo podrán faenar de media 140 días por barco en 2027, tres menos que este año; la Comisión Europea proponía 97 para el arrastre. Parte de esos días se recuperan con medidas como vedas o artes de pesca más selectivas. En el Atlántico, la cuota de merluza sur baja un 15% (la propuesta era un 20%) y la de lenguado del golfo de Vizcaya, un 9%. España apoyó el acuerdo del Mediterráneo y votó en contra del reparto del Atlántico.",
+   "claro": "Afecta a los barcos españoles que pescan en el Mediterráneo y en el Atlántico desde el 1 de enero. La sardina ibérica y la del golfo de Vizcaya seguirán sin cuotas hasta 2029.",
+   "src": "The Objective",
+   "url": "https://theobjective.com/economia/2026-12-16/ue-cuotas-pesqueras-mediterraneo/",
    "tipo": "prensa"
   },
   {
@@ -299,10 +299,6 @@
   }
  ],
  "vigilar": [
-  {
-   "fecha": "2026-12-15",
-   "txt": "Los ministros de Pesca de la UE intentan cerrar hoy, en Bruselas, cuánto se podrá pescar en 2027 en el Atlántico, el Mediterráneo y el mar Negro. El lunes no hubo acuerdo."
-  },
   {
    "fecha": "2026-12-16",
    "txt": "Reunión de líderes de la UE en Bruselas: decisiones sobre los nombramientos del BCE, entre ellos el de Pablo Hernández de Cos para presidirlo desde febrero de 2027."
