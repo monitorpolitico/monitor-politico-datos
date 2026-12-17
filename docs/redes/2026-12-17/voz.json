@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 21.0,
+ "caracteres": 325,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Ciberataque a Redsys: ¿te pueden cambiar la tarjeta del banco?",
+   "archivo": "voz/escena-01-07c77aa13521.mp3",
+   "audio_s": 3.49,
+   "pantalla_s": 4.2,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El Banco de España pide cambiar las tarjetas en riesgo. El robo fue en compras por internet del veintisiete al treinta de noviembre, según Demócrata. Revisa tus movimientos y no des claves por mensaje.",
+   "archivo": "voz/escena-02-499351a8a978.mp3",
+   "audio_s": 11.49,
+   "pantalla_s": 12.4,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien compra por internet. Enlace en la biografía.",
+   "archivo": "voz/escena-03-4c2a4c91c9b0.mp3",
+   "audio_s": 3.71,
+   "pantalla_s": 4.37,
+   "sincronia": "tts"
+  }
+ ]
+}
