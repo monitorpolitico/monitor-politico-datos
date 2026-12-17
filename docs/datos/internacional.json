@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,439",
+   "valor": "1,436",
    "u": "€ por litro",
-   "fecha": "2026-12-16",
-   "cambio": "0,3 céntimos menos que el martes 15",
+   "fecha": "2026-12-17",
+   "cambio": "0,3 céntimos menos que el miércoles 16",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-16-de-diciembre-la-gasolina-baja-a-1439-euros-y-el-diesel-baja-a-1627.html"
+    "url": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-jueves-17-de-diciembre-la-gasolina-baja-a-1436-euros-el-litro-y-el-diesel-baja-a-1618.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,627",
+   "valor": "1,618",
    "u": "€ por litro",
-   "fecha": "2026-12-16",
-   "cambio": "1,1 céntimos menos que el martes 15",
+   "fecha": "2026-12-17",
+   "cambio": "0,9 céntimos menos que el miércoles 16",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-16-de-diciembre-la-gasolina-baja-a-1439-euros-y-el-diesel-baja-a-1627.html"
+    "url": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-jueves-17-de-diciembre-la-gasolina-baja-a-1436-euros-el-litro-y-el-diesel-baja-a-1618.html"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "83,17",
+   "valor": "86,18",
    "u": "dólares por barril",
-   "fecha": "2026-12-14",
-   "cambio": "1,61 dólares menos que el viernes 11 (un 1,9% menos), su precio más bajo desde agosto",
-   "tend": "baja",
+   "fecha": "2026-12-16",
+   "cambio": "3,05 dólares más que el martes 15 (un 3,66% más), cuando tocó su precio más bajo desde agosto",
+   "tend": "sube",
    "fuente": {
-    "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/15/el-barril-de-petroleo-brent-cae-hasta-los-83-dolares-su-nivel-mas-bajo-desde-agosto/"
+    "t": "El Periódico de la Energía (EFE)",
+    "url": "https://elperiodicodelaenergia.com/el-petroleo-brent-se-recupera-tras-la-caida-de-ayer-y-cierra-en-86-18-dolares"
    }
   },
   {
@@ -69,6 +69,42 @@
   }
  ],
  "noticias": [
+  {
+   "id": "bce-tipos-diciembre-2026",
+   "fecha": "2026-12-17",
+   "region": "Unión Europea",
+   "tema": "ue",
+   "titular": "El BCE decide hoy si sube los tipos de interés por tercera vez en 2026",
+   "txt": "El Banco Central Europeo anuncia hoy a las 14.15 su decisión sobre los tipos de interés del euro. Los mercados dan casi por segura una subida de 0,25 puntos: el tipo de depósito pasaría del 2,50% al 2,75%. Sería la tercera subida del año, tras las de junio y septiembre. El euríbor a 12 meses cerró ayer en el 3,323%.",
+   "claro": "Cómo afecta a España: si los tipos suben, las cuotas de las hipotecas variables y de los préstamos se encarecen en las siguientes revisiones. Según un cálculo de Rankia con la media del euríbor de diciembre, una hipoteca de 150.000 euros a 25 años pasaría de 713 a 797 euros al mes en su revisión.",
+   "src": "Infobae y Rankia",
+   "url": "https://www.infobae.com/espana/2026/12/16/el-bce-subira-los-tipos-de-interes-en-diciembre-hasta-el-275-y-las-hipotecas-volveran-a-encarecerse-antes-de-acabar-el-ano/",
+   "tipo": "prensa"
+  },
+  {
+   "id": "gibraltar-arias-vasquez",
+   "fecha": "2026-12-17",
+   "region": "Gibraltar",
+   "tema": "ue",
+   "titular": "Gibraltar cambia de ministro principal: Picardo se va tras 15 años",
+   "txt": "Fabian Picardo deja hoy el cargo de ministro principal de Gibraltar, que ocupa desde hace 15 años. Le sustituye Gemma Arias-Vásquez, hasta ahora ministra de Salud y Empresa, que ya le relevó al frente de su partido, el GSLP, el 1 de diciembre. Es la primera mujer en el cargo.",
+   "claro": "Cómo afecta a España: el relevo llega con el acuerdo entre la UE y el Reino Unido sobre Gibraltar pendiente de la votación final del Parlamento Europeo, aplazada sin fecha. Mientras, el acuerdo se sigue aplicando, sin Verja entre Gibraltar y La Línea.",
+   "src": "EFE (Infobae) y Campo de Gibraltar 24h",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/09/fabian-picardo-dejara-el-cargo-de-ministro-principal-de-gibraltar-el-17-de-diciembre/",
+   "tipo": "prensa"
+  },
+  {
+   "id": "bce-hernandez-de-cos-confirmado",
+   "fecha": "2026-12-16",
+   "region": "Unión Europea",
+   "tema": "ue",
+   "titular": "Los líderes de la UE confirman a Hernández de Cos como presidente del BCE",
+   "txt": "Los jefes de Estado y de Gobierno de la UE, reunidos en Bruselas, aprobaron el nombramiento de Pablo Hernández de Cos, exgobernador del Banco de España, como presidente del Banco Central Europeo. Su mandato dura ocho años y no se puede renovar; empieza en febrero de 2027, cuando se va Christine Lagarde. Antes le habían respaldado el Consejo de Gobierno del BCE y el Parlamento Europeo. En la misma reunión se aplazó, a petición de España, el debate del presupuesto europeo hasta que haya Gobierno nuevo.",
+   "claro": "Cómo afecta a España: es el primer español al frente del BCE, que fija los tipos de interés del euro, de los que dependen las hipotecas variables y los préstamos.",
+   "src": "El Independiente y Demócrata",
+   "url": "https://www.elindependiente.com/economia/2026/12/16/la-ue-ratifica-el-nombramiento-de-hernandez-de-cos-como-nuevo-presidente-del-bce/",
+   "tipo": "prensa"
+  },
   {
    "id": "pesca-acuerdo-2027",
    "fecha": "2026-12-16",
@@ -215,42 +251,6 @@
    "src": "EFE (Diario de Avisos)",
    "url": "https://diariodeavisos.elespanol.com/2026/12/naufragio-cayuco-canarias-migrantes-desaparecidos/",
    "tipo": "prensa"
-  },
-  {
-   "id": "ormuz-minas",
-   "fecha": "2026-12-01",
-   "region": "Oriente Medio",
-   "tema": "energia",
-   "titular": "El petróleo sube casi un 5% tras nuevos incidentes en Ormuz",
-   "txt": "La Guardia Revolucionaria de Irán dice que tres petroleros chocaron con minas al intentar salir del estrecho de Ormuz por rutas que Irán no autoriza. Es su versión y no se ha podido comprobar de forma independiente. Arabia Saudí informó de que interceptó misiles y drones que atribuye a los hutíes de Yemen. El Brent cerró en 94,79 dólares, un 4,8% más.",
-   "claro": "El petróleo más caro suele notarse en la gasolina y el diésel una o dos semanas después. De momento, en las gasolineras los precios siguen bajando: la gasolina 95 estaba el 1 de diciembre a 1,482 euros el litro.",
-   "src": "El Folio",
-   "url": "https://elfolio.es/precio-del-petroleo-hoy-1-de-diciembre-de-2026/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "atalanta-flota-fantasma",
-   "fecha": "2026-12-01",
-   "region": "Mar Arábigo",
-   "tema": "seguridad",
-   "titular": "Una fragata española aborda un petrolero de la “flota fantasma” rusa",
-   "txt": "La fragata Santa María, de la Armada, abordó en el mar Arábigo un petrolero sin bandera sospechoso de llevar petróleo ruso saltándose las sanciones. Es el primer abordaje de este tipo de la operación naval europea Atalanta. Lo anunció la jefa de la diplomacia de la UE, Kaja Kallas.",
-   "claro": "La UE intenta reducir lo que Rusia gana vendiendo petróleo. España participa con barcos y militares en esta misión europea. Francia y Reino Unido organizan el viernes una reunión para coordinar los próximos pasos.",
-   "src": "Infobae",
-   "url": "https://www.infobae.com/espana/2026/12/02/la-armada-espanola-aborda-a-un-petrolero-de-la-flota-fantasma-rusa-en-la-primera-operacion-de-la-mision-europea-contra-los-buques-del-kremlin-sin-bandera/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "brent-noviembre",
-   "fecha": "2026-11-30",
-   "region": "Mundo",
-   "tema": "energia",
-   "titular": "El petróleo cierra noviembre más de un 13% más barato",
-   "txt": "El barril de Brent, el petróleo de referencia en Europa, terminó noviembre en 95,66 dólares, más de un 13% por debajo de finales de octubre. La OPEP+, el grupo de grandes productores que lideran Arabia Saudí y Rusia, decidió no cambiar cuánto petróleo saca al mercado en los próximos meses.",
-   "claro": "El petróleo más barato llega a las gasolineras con una o dos semanas de retraso. Por eso la gasolina y el diésel llevan varias semanas bajando. Aun así, el Brent sigue muy por encima de lo que costaba antes de la guerra de Irán.",
-   "src": "EFE, vía Infobae",
-   "url": "https://www.infobae.com/america/agencias/2026/11/30/el-brent-cierra-noviembre-en-95-dolares-pero-firma-un-descenso-mensual-de-mas-del-13/",
-   "tipo": "prensa"
   }
  ],
  "cadenas": [
@@ -300,8 +300,8 @@
  ],
  "vigilar": [
   {
-   "fecha": "2026-12-16",
-   "txt": "Reunión de líderes de la UE en Bruselas: decisiones sobre los nombramientos del BCE, entre ellos el de Pablo Hernández de Cos para presidirlo desde febrero de 2027."
+   "fecha": "2026-12-17",
+   "txt": "Decisión del BCE sobre los tipos de interés, a las 14.15: se espera una subida de 0,25 puntos, hasta el 2,75%."
   },
   {
    "fecha": "2026-12-31",

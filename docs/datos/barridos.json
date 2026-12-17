@@ -1,5 +1,197 @@
 [
  {
+  "fecha": "2026-12-17",
+  "titular": "Los equipos del Gobierno en funciones, el PP y Vox se reúnen hoy por primera vez para el traspaso de poderes. Los líderes de la UE confirman a Hernández de Cos al frente del Banco Central Europeo.",
+  "resumen": [
+   "Los equipos del Gobierno en funciones, del PP y de Vox se reúnen hoy a las 16.00 en La Moncloa: es su primera reunión en persona para el traspaso de poderes.",
+   "Los líderes de la UE confirmaron ayer al español Pablo Hernández de Cos como presidente del Banco Central Europeo durante ocho años, desde febrero. Fue la última cumbre europea de Pedro Sánchez.",
+   "Castilla y León aprobó ayer sus presupuestos de 2027, los primeros desde 2024, con los votos de PP y Vox. Asturias superó el debate de totalidad y Navarra vota hoy los suyos.",
+   "Vuelve hoy el AVE entre Madrid y Andalucía, con el 60% de los trenes, 50 días después del accidente de Urda.",
+   "El Banco de España pide a los bancos que bloqueen o cambien las tarjetas expuestas en el ciberataque a Redsys si hay riesgo de fraude."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "Los equipos que preparan el traspaso de poderes se reúnen hoy a las 16.00 en el complejo de La Moncloa. Es la primera vez que lo hacen en persona. De un lado están representantes del Gobierno en funciones; del otro, del PP y de Vox, que confirmó ayer que estará. Es el equipo de trabajo que acordaron el lunes 14 Pedro Sánchez y Alberto Núñez Feijóo.",
+      "claro": "Sirve para que el próximo Gobierno conozca los asuntos y la información de cada ministerio antes de llegar. Todavía no hay presidente elegido: falta la investidura en el Congreso.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox dicen que la negociación del programa de un Gobierno de Feijóo avanza: según Qué!, llevan más de la mitad del acuerdo y el PP habla de un 95% de coincidencia en las medidas que están sobre la mesa. Vox no decidirá si entra en el Gobierno hasta cerrar el programa. Donde más chocan es en inmigración: Vox pide que vuelvan a sus países los inmigrantes en situación irregular y los extranjeros que no trabajen o vivan de ayudas públicas (lo llama “remigración”), y el PP no acepta expulsar a nadie por no trabajar. Para el 23 de diciembre, cuando empiezan las nuevas Cortes, necesitan al menos un acuerdo sobre las Mesas del Congreso y del Senado.",
+      "claro": "Sin un acuerdo con Vox, Feijóo no tiene los votos para ser investido presidente. La investidura llegará después de la ronda de consultas del Rey, todavía sin fecha.",
+      "src": "Qué! y Moncloa.com (diario digital)",
+      "url": "https://www.que.es/2026/12/16/pacto-pp-vox-investidura-2",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Los líderes de la UE, reunidos ayer en Bruselas, dieron el visto bueno final para que el español Pablo Hernández de Cos, exgobernador del Banco de España, presida el Banco Central Europeo (BCE) durante ocho años, desde febrero de 2027. Sustituye a Christine Lagarde, que se va antes de acabar su mandato. Fue la última cumbre europea de Pedro Sánchez como presidente: los líderes le despidieron con un vídeo de su trayectoria. A petición de España, el debate sobre el presupuesto europeo se aplaza hasta que haya Gobierno nuevo.",
+      "claro": "Es el primer español al frente del BCE, que fija los tipos de interés del euro: de ellos dependen las hipotecas variables y los préstamos. El BCE decide hoy, a las 14.15, si los sube.",
+      "src": "El Independiente, Demócrata y El Periódico de Ceuta",
+      "url": "https://www.elindependiente.com/economia/2026/12/16/la-ue-ratifica-el-nombramiento-de-hernandez-de-cos-como-nuevo-presidente-del-bce/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El AVE entre Madrid y Andalucía ha vuelto esta mañana: el primer tren salió de Sevilla a las 6.05 hacia Madrid. La línea estaba cortada desde el accidente de Urda (Toledo) del 28 de octubre, en el que murieron 69 personas. Vuelve con el 60% de los trenes que había antes, de Renfe, Iryo y Ouigo, y Adif prevé llegar al 100% en unos dos meses. Hay trenes a Sevilla, Córdoba, Málaga, Cádiz, Granada, Huelva, Almería y Algeciras.",
+      "claro": "Vuelve a haber AVE entre Madrid y Andalucía para las vacaciones de Navidad, pero con menos trenes y plazas que antes del accidente. Para seguir hacia Cataluña, la Comunidad Valenciana o Aragón hay que cambiar de tren en Madrid.",
+      "src": "EFE (Infobae), Última Hora y Moncloa.com (diario digital)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo/",
+      "tipo": "prensa",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "andalucia",
+       "madrid"
+      ]
+     },
+     {
+      "txt": "El Banco de España pidió ayer a los bancos que bloqueen o cambien por precaución las tarjetas que puedan haber quedado expuestas en el ciberataque a Redsys, la empresa que procesa buena parte de los pagos con tarjeta en España, cuando haya un riesgo serio de fraude. Según Demócrata, el robo de datos se produjo entre el 27 y el 30 de noviembre y afectó a compras por internet. Redsys reconoce unas 500.000 tarjetas afectadas y dice que no ha detectado operaciones fraudulentas.",
+      "claro": "Si tu banco te cambia la tarjeta estos días, puede ser por esto. Conviene revisar los movimientos, avisar al banco de cualquier cargo que no reconozcas y no dar claves ni códigos a través de enlaces que lleguen por SMS, correo o WhatsApp.",
+      "src": "Infobae y Demócrata",
+      "url": "https://www.infobae.com/espana/2026/12/16/el-banco-de-espana-pide-a-los-bancos-bloquear-o-sustituir-las-tarjetas-expuestas-en-el-ciberataque-a-redsys-si-hay-riesgo-de-fraude/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Galicia: el Diario Oficial de Galicia publica hoy los nuevos currículos, es decir, lo que se estudia, de los ciclos de Formación Profesional de grado básico, medio y superior y de los títulos de especialista y de máster de FP. También convoca para 2027 las ayudas para rehabilitar edificios de viviendas y viviendas.",
+      "claro": "Lo primero afecta a quienes estudian FP en Galicia y a sus centros. Lo segundo, a propietarios y comunidades de vecinos que quieran reformar.",
+      "src": "Diario Oficial de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261217/AnuncioG0761-111126-0003_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "educacion",
+       "vivienda"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Canarias: el boletín canario publica que el Parlamento convalidó el Decreto ley 7/2026, de 30 de octubre, con medidas para el sector primario por la crisis en Oriente Medio.",
+      "claro": "Convalidar es que el parlamento confirme un decreto que el Gobierno aprobó por urgencia. Así sigue en vigor.",
+      "src": "Boletín Oficial de Canarias",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/253/001.html",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "canarias"
+      ]
+     },
+     {
+      "txt": "Cataluña: último acto de despedida de Pasqual Maragall, hoy a las 10.00 en el Palau de la Generalitat. Después, el entierro será solo con la familia. Asisten los ministros de Industria y de Cultura.",
+      "claro": "Maragall, que murió el domingo, fue alcalde de Barcelona y presidente de la Generalitat.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Castilla y León: las Cortes aprobaron ayer los presupuestos de 2027, de 16.472 millones de euros, un 13,11% más que los de 2024, que se habían prorrogado en 2025 y 2026. Votaron a favor PP y Vox (47 procuradores) y en contra PSOE, UPL, Soria ¡Ya! y Por Ávila (35). Incluyen 920 millones en rebajas de impuestos y, según Moncloa.com, 12,5 millones en ayudas para que los jóvenes se saquen el carné de conducir y 160 millones para mantener la gratuidad del transporte público.",
+      "claro": "Se aplican desde el 1 de enero de 2027. Es la segunda comunidad que aprueba sus cuentas de 2027, después de Galicia.",
+      "src": "El Español y Moncloa.com (diario digital)",
+      "url": "https://www.elespanol.com/castilla-y-leon/region/20261216/pp-vox-aprueban-cortes-presupuestos-altos-historia-castilla-leon-primeros/1003744497399_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "impuestos"
+      ],
+      "ccaa": [
+       "castillayleon"
+      ]
+     },
+     {
+      "txt": "Asturias: la Junta General rechazó ayer, por 23 votos contra 22, las enmiendas a la totalidad de PP, Vox y Foro contra los presupuestos de 2027 del Gobierno de PSOE e IU, de 7.254 millones de euros (un 3,7% más). Votaron con el Gobierno sus 22 diputados y la diputada del Grupo Mixto Covadonga Tomé. El proyecto incluye una deducción en el IRPF de hasta 5.000 euros el año en que se compra la primera vivienda y sube el impuesto por comprar una segunda vivienda o más.",
+      "claro": "Las cuentas siguen adelante; la votación final será el 28 de diciembre. Si se aprueban, quien compre su primera vivienda en Asturias podrá pagar menos impuestos, con límites de renta y de precio.",
+      "src": "Demócrata y Asturias Mundial",
+      "url": "https://www.democrata.es/principado-de-asturias/la-junta-general-rechaza-las-enmiendas-de-totalidad-a-las-cuentas-de-2027-que-votara-el-dia-28/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "vivienda"
+      ],
+      "ccaa": [
+       "asturias"
+      ]
+     },
+     {
+      "txt": "Navarra: el Parlamento debate y vota hoy, desde las 9.30, los presupuestos de 2027, de 7.284,8 millones de euros. En comisión los apoyaron PSN, EH Bildu, Geroa Bai y Contigo-Zurekin, que aprobaron 358 enmiendas por 20,3 millones, y votaron en contra UPN, PP y el Grupo Mixto.",
+      "claro": "Si salen adelante, Navarra tendrá presupuesto nuevo desde el 1 de enero.",
+      "src": "Parlamento de Navarra",
+      "url": "https://parlamentodenavarra.es/es/noticias/aprobado-el-dictamen-en-relaci%C3%B3n-con-el-proyecto-de-ley-foral-de-presupuestos-generales-4",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "navarra"
+      ]
+     },
+     {
+      "txt": "Madrid: la Asamblea vota mañana viernes 18 los presupuestos de 2027, de 32.911,5 millones de euros, un 7,3% más que en 2026. La oposición de izquierdas presentó unas 2.500 enmiendas y Vox, 978.",
+      "claro": "El PP tiene mayoría absoluta, así que puede aprobarlos sin el apoyo de otros grupos. Se aplicarían desde el 1 de enero.",
+      "src": "Moncloa.com (diario digital)",
+      "url": "https://www.moncloa.com/2026/12/16/presupuestos-comunidad-madrid-2027-aprobados-3488141",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "A la hora de escribir esto, el sumario del BOE de hoy no se había descargado y no hemos podido abrir boe.es, así que hoy no contamos lo que publica. Tampoco sabemos todavía el resultado de la votación de los presupuestos de Navarra ni la decisión del BCE sobre los tipos de interés. Sobre Redsys, la cifra de tarjetas afectadas no coincide: Redsys habla de unas 500.000 y fuentes bancarias citadas por Demócrata, de dos a tres millones. Sobre Hernández de Cos, unas fuentes dicen que empieza el 7 de febrero y otras, el 8.",
+      "claro": "Lo contaremos cuando podamos comprobarlo en la fuente oficial.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/16/temas-del-dia-de-efe-espana-del-jueves-17-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-16",
   "titular": "El BOE publica la subida de las pensiones de 2027. La Audiencia Nacional condena al exministro Fernández Díaz a 12 años de cárcel por el caso Kitchen.",
   "resumen": [

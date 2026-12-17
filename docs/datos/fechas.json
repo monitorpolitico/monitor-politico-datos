@@ -1,12 +1,10 @@
 [
 {"d":"2026-12-09","h":"2026-12-22","t":"Credenciales en el Congreso","txt":"Los diputados elegidos el 29 de noviembre entregan su credencial, el paso previo para obtener su acta. La Junta Electoral Central rechazó el 11 y el 12 de diciembre los recursos de PP y Vox, así que ya pueden recibirla cuando su junta provincial los proclame."},
-{"d":"2026-12-14","h":"2026-12-16","t":"Proclamación de los elegidos","txt":"Cada junta provincial proclama a sus diputados y senadores, como tarde el 16 según el calendario electoral. Desde cada proclamación hay tres días para recurrir al Tribunal Supremo. Vox ha recurrido el resultado de Melilla."},
-{"d":"2026-12-15","h":"2026-12-16","t":"Presupuestos de Castilla y León","txt":"Pleno de debate y votación final en las Cortes de Castilla y León, el martes y el miércoles."},
-{"d":"2026-12-16","t":"Presupuestos de Asturias: totalidad","txt":"Debate de las enmiendas a la totalidad en la Junta General."},
-{"d":"2026-12-16","t":"Reunión de líderes de la UE","txt":"En Bruselas, un solo día: cena con el primer ministro de la India, Narendra Modi, y decisiones sobre los nombramientos del Banco Central Europeo. El presupuesto europeo pasa a enero."},
-{"d":"2026-12-17","t":"Presupuestos de Navarra","txt":"Votación final prevista en el Parlamento de Navarra."},
-{"d":"2026-12-17","h":"2026-12-18","t":"Presupuestos de Madrid","txt":"Aprobación definitiva prevista en la Asamblea de Madrid."},
+{"d":"2026-12-17","t":"Presupuestos de Navarra","txt":"Debate y votación final en el Parlamento de Navarra, desde las 9.30."},
 {"d":"2026-12-17","t":"Vuelve el AVE Madrid-Sevilla","txt":"Adif reabre la línea de alta velocidad, cerrada desde el accidente de Urda del 28 de octubre, con alrededor del 60% de los trenes al principio."},
+{"d":"2026-12-17","t":"Reunión del traspaso de poderes","txt":"A las 16.00 en La Moncloa, la primera en persona: representantes del Gobierno en funciones, del PP y de Vox."},
+{"d":"2026-12-17","t":"El BCE decide los tipos de interés","txt":"A las 14.15. Los analistas esperan una subida de 0,25 puntos, del 2,50% al 2,75%, que encarecería las hipotecas variables."},
+{"d":"2026-12-18","t":"Presupuestos de Madrid","txt":"Votación final en la Asamblea de Madrid. El PP tiene mayoría absoluta."},
 {"d":"2026-12-21","t":"Presupuestos vascos","txt":"Votación final prevista en el Parlamento Vasco."},
 {"d":"2026-12-21","t":"Último Consejo de Ministros ordinario","txt":"Según Estrella Digital, es el último Consejo de Ministros ordinario que le queda al Gobierno en funciones."},
 {"d":"2026-12-22","t":"Últimos decretos del Gobierno","txt":"La Diputación Permanente vota cinco decretos-ley: la subida de las pensiones de 2027, los permisos por nacimiento y fallecimiento, el impuesto a la banca, los créditos al consumo y los descuentos en los abonos de transporte."},
@@ -19,5 +17,6 @@
 {"d":"2027-01-15","aprox":true,"t":"Investidura","txt":"Sin fecha todavía; previsiblemente en enero, después de Reyes. El Congreso vota al candidato que proponga el Rey."},
 {"d":"2027-01-16","aprox":true,"t":"Cumbre europea del presupuesto","txt":"En la segunda quincena de enero, sin fecha exacta todavía. Los líderes de la UE negocian el presupuesto europeo de 2028 a 2034; se aplazó desde diciembre a petición de Sánchez."},
 {"d":"2027-01-22","t":"Patinetes sin certificado","txt":"Desde hoy solo pueden circular los patinetes eléctricos y demás VMP con certificado de la DGT."},
+{"d":"2027-02-08","aprox":true,"t":"Hernández de Cos, presidente del BCE","txt":"Empieza su mandato de ocho años al frente del Banco Central Europeo, en sustitución de Christine Lagarde. Unas fuentes dicen el 7 de febrero y otras, el 8."},
 {"d":"2027-05-23","t":"Elecciones municipales y autonómicas","txt":"Se eligen todos los ayuntamientos y los parlamentos de varias comunidades."}
 ]
