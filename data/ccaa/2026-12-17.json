@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-17",
- "generado": "2026-12-17T06:16:02+00:00",
+ "generado": "2026-12-17T07:59:57+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -362,6 +362,13 @@
    "portada": "https://www.caib.es/eboibfront/es",
    "items": [
     {
+     "titulo": "BOIB Núm 161/2026",
+     "url": "https://www.caib.es/eboibfront/es/2026/12375",
+     "fecha": "2026-12-17",
+     "seccion": "Boletines publicados",
+     "disposicion": false
+    },
+    {
      "titulo": "BOIB Núm 160/2026",
      "url": "https://www.caib.es/eboibfront/es/2026/12374",
      "fecha": "2026-12-15",
@@ -407,9 +414,9 @@
    "portada": "https://bocyl.jcyl.es/",
    "items": [
     {
-     "titulo": "Boletín del día 16/12/2026 edición 241",
-     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=16/12/2026&edicion=241",
-     "fecha": "2026-12-16",
+     "titulo": "Boletín del día 17/12/2026 edición 242",
+     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=17/12/2026&edicion=242",
+     "fecha": "2026-12-17",
      "seccion": "I. Comunidad de Castilla y León",
      "disposicion": false
     }
@@ -854,149 +861,163 @@
    "portada": "https://www.euskadi.eus/bopv/",
    "items": [
     {
-     "titulo": "RESOLUCIÓN 1916/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de octubre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de técnico/a superior de prevención, seguridad e higiene, del grupo profesional de técnicos/as superiores, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605321a.shtml",
-     "fecha": "2026-12-16",
+     "titulo": "CORRECCIÓN DE ERRORES de la Orden de 14 de noviembre de 2025, de la consejera de Educación, por la que se regulan los programas de diversificación curricular en la Educación Secundaria Obligatoria en los centros educativos sostenidos con fondos públicos de la Comunidad Autónoma de Euskadi.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605342a.shtml",
+     "fecha": "2026-12-17",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN 1917/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de octubre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de técnico/a medio/a de mantenimiento e instalaciones, del grupo profesional de técnicos/as medios/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605322a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1918/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de octubre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de técnico/a medio/a de electromedicina, del grupo profesional de técnicos/as medios/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605323a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1919/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de octubre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de técnico/a medio/a de prevención, seguridad e higiene, del grupo profesional de técnicos/as medios/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605324a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1920/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de octubre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de técnico/a de instalaciones de electromedicina, del grupo profesional de técnicos/as especialistas profesionales, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605325a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1921/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de octubre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de oficial/a de costura, del grupo profesional de técnicos/as auxiliares profesionales, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605326a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1922/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de anatomía patológica, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605327a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1923/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de aparato digestivo, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605328a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1924/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de cirugía plástica, estética y reparadora, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605329a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1925/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de cuidados paliativos, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605330a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1926/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de dermatología médica quirúrgica y venereología, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605331a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1927/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de hematología y hemoterapia, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605332a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 1928/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de hospitalización a domicilio, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605333a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "CORRECCIÓN DE ERRORES de la Resolución de 9 de septiembre de 2026, del director general de la Academia Vasca de Policía y Emergencias, por la que se convoca procedimiento de selección para el acceso a Curso de Especialización en Desactivación de Explosivos-NRBQ para los funcionarios y funcionarias de la categoría de agente y agente primero/agente primera de la Escala Básica de la Ertzaintza.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605334a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 25 de noviembre de 2026, de la directora de Emakunde-Instituto Vasco de la Mujer, por la que se resuelve la concesión del Premio Emakunde a la Igualdad para el año 2026.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605335a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la directora general de Osalan-Instituto Vasco de Seguridad y Salud Laborales, por la que se aprueban las bases y se efectúa, mediante tramitación anticipada, la convocatoria para 2027 de subvenciones destinadas a proyectos de investigación en el ámbito de la seguridad y salud en el trabajo.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605336a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN 119/2026, de 10 de diciembre, del director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación del Convenio de colaboración suscrito con la Universidad del País Vasco / Euskal Herriko Unibertsitatea, para el uso de las instalaciones bibliotecarias de la Universidad del País Vasco / Euskal Herriko Unibertsitatea por parte del alumnado del Programa del Diploma del Bachillerato Internacional matriculado en centros educativos públicos de la Comunidad Autónoma del País Vasco.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605337a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN de 9 de diciembre de 2026, del consejero de Ciencia, Universidades e Innovación, por la que se convocan subvenciones a las universidades, centros universitarios y centros superiores de enseñanzas artísticas ubicados en la Comunidad Autónoma del País Vasco con programas de movilidad de carácter internacional del estudiantado en el curso 2026-2027.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605338a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN de 9 de diciembre de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, por la que se convocan, para el año 2027, las ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas, así como en estructuras e instrumentos de comercialización (ISV inversión 2027).",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605339a.shtml",
-     "fecha": "2026-12-16",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "ANUNCIO por el que se notifican propuestas de resolución del director de Coordinación de Seguridad, de varios expedientes sancionadores, con relación a infracciones de la Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana (LOPSC) y Ley 5/2014, de 4 de abril, de Seguridad Privada (LSP).",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605340a.shtml",
-     "fecha": "2026-12-16",
+     "titulo": "NORMA FORAL 5/2026, de 4 de diciembre, para la modificación de la Norma Foral 3/2014, de 17 de enero, del Impuesto sobre la Renta de las Personas Físicas del Territorio Histórico de Gipuzkoa.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605343a.shtml",
+     "fecha": "2026-12-17",
      "seccion": "Último boletín",
      "disposicion": false
     },
     {
-     "titulo": "ANUNCIO relativo a la actualización de la relación de puestos de trabajo de Eusko Jaurlaritzaren Informatika Elkartea ? Sociedad Informática del Gobierno Vasco, EJIE, S.A.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605341a.shtml",
-     "fecha": "2026-12-16",
+     "titulo": "ORDEN de 1 de diciembre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se resuelve la convocatoria pública para la provisión, por el sistema de libre designación, del puesto de trabajo de secretario/a de alto cargo en la Dirección de Planificación Territorial.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605344a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1860/2026, de 12 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se publica el cumplimiento de la sentencia del Tribunal Superior de Justicia del País Vasco 138/2026, que confirma la Sentencia 278/2025 del Juzgado Contencioso-Administrativo n.º 1 de Vitoria-Gasteiz.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605345a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 30 de noviembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora agregada de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 17 de junio de 2026 (BOPV de 06-07-2026).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605346a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 1 de diciembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesor agregado de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 17 de junio de 2026 (BOPV de 06-07-2026).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605347a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 1 de diciembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesor agregado de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 17 de junio de 2026 (BOPV de 06-07-2026).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605348a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 1 de diciembre de 2026, del rector de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por la que se nombra profesora agregada de Universidad, cuyo concurso de acceso a plazas fue convocado por Resolución de 1 de junio de 2026 (BOPV de 10-06-2026).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605349a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 2 de diciembre, de la directora de Emakunde-Instituto Vasco de la Mujer, por la que se regulan las bases y se convoca la concesión de subvenciones, durante el ejercicio 2027, a asociaciones y otras entidades sin ánimo de lucro, cuyo único fin sea la igualdad de mujeres y hombres y a asociaciones de mujeres de la Comunidad Autónoma de Euskadi, tanto para proyectos de fortalecimiento del asociacionismo, así como para proyectos estratégicos para la igualdad de mujeres y hombres en la Comunidad Autónoma de Euskadi.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605350a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 9 de octubre de 2026, de la consejera de Gobernanza, Administración Digital y Autogobierno, por la que se aprueba la modificación de estatutos y cambio de denominación del Consejo de Ingeniería Industrial del País Vasco.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605351a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 120/2026, de 10 de diciembre, del director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación del Acuerdo por el que se aprueba la marca específica Eraiki Label Certificado Edificio Industrializado y sus variantes Eraiki Label Certificado Rehabilitación Industrializada y Eraiki Label Certificado Vivienda Industrializada.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605352a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 121/2026, de 10 de diciembre, del director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación del Acuerdo por el que se aprueba la marca específica Eraiki Hub Aceleradora Construcción Industrializada.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605353a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 17 de septiembre de 2026, del viceconsejero de Medio Ambiente, por la que se revisa y modifica la autorización ambiental integrada concedida a Sidenor Aceros Especiales, S.L. para la actividad de laminación en el término municipal de Azkoitia.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605354a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 17 de noviembre de 2026, de la consejera de Educación, por la que se convocan subvenciones para financiar la contratación de servicios de interpretación consecutiva a distancia destinados a facilitar la comunicación entre los centros educativos concertados y las familias del alumnado, durante el curso 2026-2027.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605355a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 2 de diciembre de 2026, del director de Gestión de Personal, por la que se convoca el procedimiento para la consolidación de una parte del complemento retributivo específico correspondiente al ejercicio del cargo de director o directora de centros docentes públicos no universitarios de la Comunidad Autónoma del País Vasco, por parte de las personas que hayan desempeñado dicho cargo.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605356a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 4 de diciembre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se inicia el procedimiento de adjudicación, en régimen de arrendamiento, de 225 viviendas de protección oficial de régimen general, en el municipio de Vitoria-Gasteiz, en el barrio de Salburua.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605357a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 27 de noviembre de 2026, del viceconsejero de Salud y Transformación Digital, por la que se conceden las ayudas a proyectos de investigación y desarrollo en salud presentados a la convocatoria 2026. Línea «Trabajos de Investigación Comisionada».",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605358a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 30 de noviembre de 2026, del viceconsejero de Juventud y Reto Demográfico, por la que se hace pública la relación de subvenciones concedidas y entidades beneficiarias al amparo de la Orden de 18 de febrero de 2026, de la consejera de Bienestar, Juventud y Reto Demográfico, por la que se convocan y establecen las subvenciones a personas jurídicas privadas sin ánimo de lucro, para el desarrollo de programas y actividades en el ámbito de juventud para 2026.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605359a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 9 de diciembre de 2026, de la consejera de Turismo, Comercio y Consumo, por la que se regula la publicación de la información registral relativa al número de plazas alojativas y la intensidad turística a efectos del impuesto sobre estancias turísticas.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605360a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 9 de diciembre de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, por la que se aprueban las bases reguladoras de los premios «Gonzalo Nardiz Bengoetxea» a las trayectorias profesionales en los sectores agrario, pesquero y alimentario, y su convocatoria para 2026.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605361a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO por el que se notifican resoluciones del director de Coordinación de Seguridad incoatorias de varios expedientes sancionadores, con relación a infracciones de la Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana (LOPSC).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605362a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de propuesta de transmisión de una oficina de farmacia en la Zona Farmacéutica Barakaldo (Bizkaia).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605363a.shtml",
+     "fecha": "2026-12-17",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO por el que se notifican acuerdos de la directora de Pesca y Acuicultura, de inicio de varios expedientes sancionadores, en relación a infracciones en materia de pesca marítima.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605364a.shtml",
+     "fecha": "2026-12-17",
      "seccion": "Último boletín",
      "disposicion": false
     }

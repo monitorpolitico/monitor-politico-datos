@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-17",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261217",
+ "formato": "json",
+ "total_items": 232,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-26419",
+   "titulo": "Resolución de 11 de diciembre de 2026, de la Dirección General de Aviación Civil, por la que se publican las decisiones n.º 26/188 y n.º 26/189 de la Comisión Ampliada de la Organización Europea para la Seguridad de la Navegación Aérea («Eurocontrol»), por las que, respectivamente, se determinan las tarifas unitarias por el uso de la red de ayudas a la navegación aérea, y por la que se modifica el tipo de interés por mora en el pago de dichas tarifas, ambas para el periodo de aplicación que comienza el 1 de enero de 2027.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "epigrafe": "Navegación aérea. Tarifas",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26419.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26419"
+  },
+  {
+   "id": "BOE-A-2026-26420",
+   "titulo": "Orden TED/1364/2026, de 27 de noviembre, por la que se desarrolla el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas en el marco de la planificación hidrológica.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Planificación hidrológica",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26420.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26420"
+  },
+  {
+   "id": "BOE-A-2026-26421",
+   "titulo": "Resolución de 9 de diciembre de 2026, del Instituto Social de la Marina, por la que se establece el ámbito territorial y competencial de las Direcciones provinciales.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+   "epigrafe": "Organización",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26421.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26421"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales"
+ ],
+ "generado": "2026-12-17T08:59+01:00"
+}
