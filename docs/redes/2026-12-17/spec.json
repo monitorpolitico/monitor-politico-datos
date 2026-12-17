@@ -1,0 +1,82 @@
+{
+ "fecha": "Jueves, 17 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "Ciberataque a Redsys: ¿te pueden cambiar la tarjeta del banco?",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "dinero",
+   "etq": "Tarjetas",
+   "titular": "El Banco de España pide cambiar las tarjetas en riesgo",
+   "txt": "Tras el ciberataque a Redsys, pide a los bancos bloquear o cambiar las tarjetas expuestas si hay riesgo serio de fraude. Redsys habla de unas 500.000.",
+   "claro": "El robo fue en compras online del 27 al 30 de noviembre, según Demócrata. Revisa tus movimientos y no des claves por SMS.",
+   "fuente": "Infobae y Demócrata"
+  },
+  {
+   "icono": "transporte",
+   "etq": "Madrid y Andalucía",
+   "titular": "Vuelve el AVE entre Madrid y Andalucía",
+   "txt": "El primer tren salió hoy de Sevilla a las 6.05. La línea estaba cortada desde el accidente de Urda del 28 de octubre, en el que murieron 69 personas.",
+   "claro": "Vuelve con el 60 % de los trenes y llegará al 100 % en unos dos meses. Para Navidad hay menos plazas que antes.",
+   "fuente": "EFE (Infobae)"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Traspaso de poderes",
+   "titular": "Gobierno, PP y Vox se reúnen hoy en La Moncloa",
+   "txt": "Es la primera reunión en persona del equipo que prepara el traspaso de poderes: a las 16.00, entre el Gobierno en funciones y representantes de PP y Vox.",
+   "claro": "Sirve para que el próximo Gobierno conozca cada ministerio. Aún falta la investidura en el Congreso.",
+   "fuente": "Agenda de EFE"
+  },
+  {
+   "icono": "ue",
+   "etq": "Banco Central Europeo",
+   "titular": "Un español presidirá el BCE desde febrero",
+   "txt": "Los líderes de la UE confirman a Pablo Hernández de Cos para ocho años. Fue la última cumbre europea de Pedro Sánchez como presidente.",
+   "claro": "El BCE fija los tipos de interés, de los que dependen hipotecas y préstamos. Hoy decide si los sube.",
+   "fuente": "El Independiente y Demócrata"
+  },
+  {
+   "icono": "ccaa",
+   "etq": "Castilla y León",
+   "titular": "Aprobados sus presupuestos de 2027",
+   "txt": "PP y Vox aprueban unas cuentas de 16.472 millones, las primeras desde 2024. PSOE, UPL, Soria ¡Ya! y Por Ávila votaron en contra.",
+   "claro": "Incluyen 12,5 millones para ayudar a los jóvenes a sacarse el carné de conducir, según Moncloa.com.",
+   "fuente": "El Español y Moncloa.com"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "ciberataque Redsys tarjetas",
+  "claves": [1],
+  "compartir": "Mándaselo a quien compra por internet",
+  "narracion": [
+   "Ciberataque a Redsys: ¿te pueden cambiar la tarjeta del banco?",
+   "El Banco de España pide cambiar las tarjetas en riesgo. El robo fue en compras por internet del veintisiete al treinta de noviembre, según Demócrata. Revisa tus movimientos y no des claves por mensaje.",
+   "Mándaselo a quien compra por internet. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Ciberataque a Redsys y tarjetas: el Banco de España pide a los bancos bloquear o cambiar las tarjetas expuestas si hay riesgo serio de fraude. Redsys, que procesa buena parte de los pagos con tarjeta en España, reconoce unas 500.000 afectadas y dice que no ha detectado fraudes. Si tu banco te cambia la tarjeta, puede ser por esto: revisa tus movimientos y no des claves ni códigos por SMS, correo o WhatsApp.\n\nEn el resto del día: vuelve el AVE entre Madrid y Andalucía con el 60 % de los trenes; el Gobierno en funciones, el PP y Vox se reúnen por primera vez en persona para el traspaso de poderes; el español Pablo Hernández de Cos presidirá el Banco Central Europeo desde febrero, y Castilla y León aprueba sus presupuestos de 2027 con los votos de PP y Vox.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#Redsys #ciberseguridad #tarjetas #política #España",
+  "alt": [
+   "Portada: Ciberataque a Redsys: ¿te pueden cambiar la tarjeta del banco? Lo que ha pasado hoy en política, explicado en un minuto. Jueves, 17 de diciembre.",
+   "El Banco de España pide cambiar las tarjetas en riesgo. Tras el ciberataque a Redsys, pide a los bancos bloquear o cambiar las tarjetas expuestas si hay riesgo serio de fraude. Redsys habla de unas 500.000. Según Demócrata, el robo fue en compras online del 27 al 30 de noviembre.",
+   "Vuelve el AVE entre Madrid y Andalucía. El primer tren salió hoy de Sevilla a las 6.05, tras el corte por el accidente de Urda del 28 de octubre. Vuelve con el 60 % de los trenes.",
+   "Gobierno, PP y Vox se reúnen hoy en La Moncloa, a las 16.00, en la primera reunión en persona del equipo que prepara el traspaso de poderes.",
+   "Un español presidirá el BCE desde febrero: los líderes de la UE confirman a Pablo Hernández de Cos para ocho años. Hoy el BCE decide si sube los tipos de interés.",
+   "Castilla y León aprueba sus presupuestos de 2027, de 16.472 millones, con los votos de PP y Vox. Incluyen 12,5 millones para ayudar a los jóvenes a sacarse el carné de conducir.",
+   "Todo, con sus fuentes, en la web. Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Ciberataque Redsys tarjetas: el Banco de España pide cambiar las que están en riesgo",
+  "texto": "Ciberataque Redsys tarjetas: el Banco de España pide a los bancos bloquear o cambiar las tarjetas expuestas si hay riesgo serio de fraude. Redsys habla de unas 500.000 y dice que no ha detectado fraudes. Revisa tus movimientos y no des claves por SMS. #Redsys #ciberseguridad #tarjetas #banco"
+ }
+}
