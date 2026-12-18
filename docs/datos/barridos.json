@@ -1,5 +1,209 @@
 [
  {
+  "fecha": "2026-12-18",
+  "titular": "El BCE sube los tipos de interés al 2,75%, lo que encarecerá las hipotecas variables. Puigdemont vuelve hoy a un pleno del Parlament por primera vez desde 2017.",
+  "resumen": [
+   "El Banco Central Europeo subió ayer los tipos de interés al 2,75%, la tercera subida desde junio: las hipotecas variables se encarecerán en su próxima revisión.",
+   "Carles Puigdemont vuelve hoy a un pleno del Parlament por primera vez desde 2017, ya con la amnistía aplicada, y a las 14.00 se reúne con Salvador Illa.",
+   "Primera reunión en persona del traspaso de poderes: Gobierno y PP la llaman “cordial y productiva” y el martes 22 empiezan las reuniones técnicas.",
+   "Navarra aprobó ayer sus presupuestos de 2027 y la Asamblea de Madrid vota hoy los suyos.",
+   "Galicia publica hoy las ayudas al alquiler de 2027: según la Xunta, hasta 300 euros al mes para menores de 36 años."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El Banco Central Europeo (BCE) subió ayer sus tipos de interés un cuarto de punto. El tipo de depósito, el de referencia, pasa al 2,75%; el de refinanciación, al 2,90%, y el de la facilidad marginal de crédito, al 3,15%. Se aplican desde el 23 de diciembre. Es la tercera subida desde junio. El BCE prevé que la inflación de la zona euro sea del 3,1% este año y el que viene y que no baje al 2% hasta 2029, sobre todo por la energía.",
+      "claro": "Pedir dinero prestado sale más caro. Si tienes una hipoteca variable, la cuota subirá cuando te la revisen: el euríbor a 12 meses, al que van ligadas casi todas, está en torno al 3,3%. Según idealista, los bancos seguramente trasladarán la subida a sus nuevas hipotecas.",
+      "src": "Euribor.com.es e idealista",
+      "url": "https://www.euribor.com.es/2026/12/17/el-bce-sube-los-tipos-al-275-y-aleja-el-2-de/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "vivienda"
+      ]
+     },
+     {
+      "txt": "Los equipos del traspaso de poderes se reunieron ayer por primera vez en persona en La Moncloa, durante una hora y veinte minutos. Por el Gobierno en funciones estuvieron el ministro de la Presidencia, Félix Bolaños, y el jefe de gabinete de Sánchez, Diego Rubio; por el PP, Alma Ezcurra y Marta Varela, y por Vox, Montserrat Lluis. Gobierno y PP la llamaron “cordial y productiva” en un comunicado conjunto. Acordaron intercambiar documentos y empezar el martes 22 las reuniones técnicas sobre economía y política exterior.",
+      "claro": "El traspaso sirve para que el próximo Gobierno conozca los asuntos pendientes antes de llegar. El Gobierno prepara un dosier de cada ministerio y un documento que responde a las 93 peticiones de información de Feijóo. El PP dice que aún no ha recibido el documento de 50 folios que anunció Sánchez.",
+      "src": "EFE (Aragón Play) y elDiario.es",
+      "url": "https://www.aragonplay.es/aragonnoticias/espana/gobierno-pp-califican-cordial-productiva-reunion-traspaso-poderes-resultado-elecciones-29n.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "En esa reunión, PP y Vox pidieron al Gobierno que no indulte al exfiscal general del Estado Álvaro García Ortiz. El Tribunal Supremo le condenó en noviembre de 2025 por revelación de datos reservados a dos años de inhabilitación, una multa y una indemnización. Según Estrella Digital, el Gobierno en funciones lo decidiría en su último Consejo de Ministros ordinario, el lunes 21. No lo ha confirmado: la portavoz, Elma Saiz, dijo el martes que el Gobierno “nunca va a hacer nada que no esté respaldado por la ley”.",
+      "claro": "La multa y la indemnización ya están pagadas, así que un indulto solo afectaría a la inhabilitación, que acaba en diciembre de 2027. Según Estrella Digital, la Sala de lo Penal del Supremo informó en contra del indulto total y la Fiscalía, a favor.",
+      "src": "Estrella Digital y elDiario.es",
+      "url": "https://www.estrelladigital.es/espana/tribunales/indulto-garcia-ortiz-ultimo-consejo-ministros-21-diciembre-que-perdona/20261216140000455241.html",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen negociando el programa de un Gobierno de Feijóo. Su principal diferencia es la inmigración: Vox pide lo que llama “remigración”. La portavoz del PP en el Congreso, Ester Muñoz, dijo ayer en Telecinco que “no se pueden hacer” deportaciones masivas y que tienen que ser “retornos individualizados” con todas las garantías, aunque se abrió a acelerar las salidas. Pidió dejar trabajar a los equipos negociadores. Según EFE, las dos partes siguen optimistas y el primer acuerdo podría ser el de la constitución de las Cortes, el miércoles 23.",
+      "claro": "Sin el apoyo de Vox, Feijóo no tiene votos suficientes para ser investido presidente. La investidura llegará después de la ronda de consultas del Rey, que todavía no tiene fecha.",
+      "src": "Catalunya Press y agenda de EFE (Infobae)",
+      "url": "https://www.catalunyapress.es/articulo/politica-nacional/2026-12-18/6136691-pp-entierra-remigracion-vox-plena-negociacion-investir-feijoo",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "migracion"
+      ]
+     },
+     {
+      "txt": "La Fiscalía Europea, con el apoyo de la UDEF de la Policía Nacional, hizo ayer diligencias de investigación en la sede de Vox en Madrid. Investiga contratos de asistentes locales de la delegación de Vox en el Parlamento Europeo, por si fueran fraude contra el presupuesto de la UE, malversación y falsedad documental. Un día antes pidió al Parlamento Europeo que retire la inmunidad al eurodiputado Jorge Buxadé, jefe de esa delegación, para poder investigarle.",
+      "claro": "Ser investigado no es ser culpable. Vox dice que todos los contratos de su delegación son “perfectamente legales” y que los validaron el Parlamento Europeo y la Seguridad Social. Para investigar a un eurodiputado, antes tiene que votarlo el Parlamento Europeo.",
+      "src": "elDiario.es e Infobae",
+      "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "La secretaria de Estado de Seguridad en funciones, Aina Calvo, declara hoy como investigada ante la jueza de la Audiencia Nacional María Tardón por la entrada masiva de decenas de miles de migrantes en Ceuta entre el 30 y el 31 de julio. La jueza la citó a petición de la Fiscalía, después de que el exdelegado del Gobierno en Ceuta Miguel Ángel Pérez Triano, también investigado, dijera que la había avisado de que la frontera era vulnerable.",
+      "claro": "La causa investiga posibles delitos contra la paz e independencia del Estado, contra los derechos de los extranjeros en conexión con homicidios imprudentes y de organización criminal. La jueza aún no ha dicho cuál atribuye a cada uno y advierte de que lo que dice el exdelegado no basta por sí solo para culpar a Calvo.",
+      "src": "EFE (Diario de Santiago)",
+      "url": "https://www.diariodesantiago.es/espana/la-numero-dos-de-interior-declara-este-viernes-como-imputada-por-la-entrada-masiva-de-ceuta/",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "migracion"
+      ],
+      "ccaa": [
+       "ceuta"
+      ]
+     },
+     {
+      "txt": "La Dirección General de Tráfico (DGT) pone en marcha hoy a las 15.00 su dispositivo especial de Navidad, que dura hasta la medianoche del 6 de enero. Prevé 23,9 millones de desplazamientos por carretera.",
+      "claro": "Si viajas en coche estas fiestas, habrá más tráfico y más controles. Mira el estado de las carreteras antes de salir: según EFE, este fin de semana hay avisos rojos en casi toda la costa cantábrica.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "transporte"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Los diputados y senadores elegidos el 29 de noviembre siguen recogiendo sus actas antes del primer día de las nuevas Cortes, el miércoles 23. Hoy lo hacen, entre otros, los de EH Bildu y los tres diputados del PNV: Maribel Vaquero, Idoia Sagastizabal e Igotz López.",
+      "claro": "El acta es el documento que acredita a cada uno como diputado o senador. Sin ella no puede ocupar su escaño el día 23.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Cataluña: Carles Puigdemont llegó esta mañana al Parlament para asistir a un pleno por primera vez desde 2017. Está previsto que ocupe su escaño, del que se retiró el lazo amarillo cuando se le aplicó la ley de amnistía. Volvió a Cataluña el sábado 12, después de nueve años fuera. Se espera que aclare qué hace con su escaño: según fuentes citadas por Europa Press, lo probable es que renuncie a su acta de diputado. A las 14.00 se reúne con el presidente de la Generalitat, Salvador Illa, en el Palau de la Generalitat.",
+      "claro": "Puigdemont, expresidente de la Generalitat y líder de Junts, se fue a Bélgica en 2017, después del referéndum del 1 de octubre que el Tribunal Constitucional había prohibido, y tenía causas abiertas en España por ello. Con la amnistía aplicada, puede estar en España sin ser detenido.",
+      "src": "Catalunya Press, Demócrata (Europa Press) y Qué!",
+      "url": "https://www.catalunyapress.es/articulo/politica-catalunya/2026-12-18/6137171-puigdemont-vuelve-parlament-aclarara-escano",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "justicia"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     },
+     {
+      "txt": "Galicia: el Diario Oficial de Galicia publica hoy las bases y la convocatoria de las ayudas al alquiler de vivienda y del bono de alquiler social. Según lo que aprobó la Xunta el 9 de diciembre, las ayudas al alquiler tienen 10 millones de euros: hasta 300 euros al mes para menores de 36 años, sin pasar del 60% del alquiler, y 250 euros para el resto. Se pueden pedir del 11 de enero al 11 de febrero de 2027.",
+      "claro": "Si vives de alquiler en Galicia, puedes pedirlas si en casa ingresáis, como norma general, menos de tres veces el IPREM y el alquiler no pasa de 700 euros en las siete ciudades (menos en el resto de concellos). Para hogares con menos ingresos, el bono de alquiler social da entre 300 y 550 euros al mes.",
+      "src": "Diario Oficial de Galicia, El Español (Quincemil) y GC Diario",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261218/AnuncioC3Q2-111226-0002_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Aragón: el boletín aragonés publica la oferta de empleo público de 2026 del Servicio Aragonés de Salud y convoca para 2027 subvenciones de juventud: campos de voluntariado, programas de bienestar emocional para jóvenes en las comarcas y ayudas a asociaciones juveniles.",
+      "claro": "La oferta de empleo fija las plazas de personal sanitario que saldrán a oposición. Las subvenciones de juventud van sobre todo a comarcas, ayuntamientos y asociaciones.",
+      "src": "Boletín Oficial de Aragón",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1479893810606",
+      "tipo": "oficial",
+      "temas": [
+       "salud",
+       "trabajo"
+      ],
+      "ccaa": [
+       "aragon"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Navarra: el Parlamento aprobó ayer los presupuestos de 2027, de 7.284,8 millones de euros, con los votos a favor de PSN, Geroa Bai y Contigo-Zurekin y la abstención de EH Bildu. Votaron en contra UPN, el PP, el Grupo Mixto y el escaño no adscrito. El gasto no financiero sube un 8,4%, hasta 6.850,6 millones. Incluyen 358 enmiendas por 20,3 millones.",
+      "claro": "Navarra tendrá presupuesto nuevo desde el 1 de enero. Se suma a Galicia y Castilla y León, que ya aprobaron los suyos.",
+      "src": "Parlamento de Navarra y Navarra Información",
+      "url": "https://parlamentodenavarra.es/es/noticias/aprobada-la-ley-foral-de-presupuestos-generales-de-navarra-para-el-ejercicio-2027",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "navarra"
+      ]
+     },
+     {
+      "txt": "Madrid: la Asamblea vota hoy los presupuestos de 2027, de 32.911,5 millones de euros, un 7,3% más que en 2026. Sanidad sube un 10,6% y Educación, un 11,2%. Según El Constitucional, el apartado de acceso a la vivienda baja de 754,1 a 551,7 millones, un 26,8% menos; el Gobierno regional dice que sube un 13% si no se cuentan los fondos europeos de recuperación. Incluyen seis rebajas de impuestos, entre ellas medio punto menos en los tramos autonómicos del IRPF.",
+      "claro": "El PP tiene mayoría absoluta, así que puede aprobarlos sin el apoyo de otros grupos. Se aplicarían desde el 1 de enero.",
+      "src": "El Constitucional y El Correo de Pozuelo",
+      "url": "https://www.elconstitucional.es/es/comunidades/madrid/ayuso-llevara-votacion-final-sus-presupuestos-2027-con-recorte-mas-200-millones-euros-en-vivienda-en-plena-crisis-alquiler_12519_102.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "vivienda"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "A la hora de escribir esto, el sumario del BOE de hoy no se había descargado y no podemos abrir boe.es, así que hoy no contamos lo que publica. Tampoco sabemos todavía qué decide Puigdemont sobre su escaño, el resultado de la votación de los presupuestos de Madrid ni lo que declare Aina Calvo. No hemos podido abrir el texto de las ayudas al alquiler en el Diario Oficial de Galicia: las cifras son las que anunció la Xunta el 9 de diciembre. Sobre los ataques a petroleros en el Golfo, las versiones de Irán y de las agencias marítimas no coinciden.",
+      "claro": "Lo contaremos cuando podamos comprobarlo en la fuente oficial.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/17/temas-del-dia-de-efe-espana-del-viernes-18-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-17",
   "titular": "Los equipos del Gobierno en funciones, el PP y Vox se reúnen hoy por primera vez para el traspaso de poderes. Los líderes de la UE confirman a Hernández de Cos al frente del Banco Central Europeo.",
   "resumen": [

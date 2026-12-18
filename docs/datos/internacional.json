@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,436",
+   "valor": "1,434",
    "u": "€ por litro",
-   "fecha": "2026-12-17",
-   "cambio": "0,3 céntimos menos que el miércoles 16",
+   "fecha": "2026-12-18",
+   "cambio": "0,2 céntimos menos que el jueves 17 y 2 céntimos menos que una semana antes",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-jueves-17-de-diciembre-la-gasolina-baja-a-1436-euros-el-litro-y-el-diesel-baja-a-1618.html"
+    "t": "Ministerio para la Transición Ecológica (Geoportal de gasolineras), vía Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-viernes-18-de-diciembre-la-gasolina-baja-a-1434-euros-y-el-diesel-baja-a-1611.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,618",
+   "valor": "1,611",
    "u": "€ por litro",
-   "fecha": "2026-12-17",
-   "cambio": "0,9 céntimos menos que el miércoles 16",
+   "fecha": "2026-12-18",
+   "cambio": "0,6 céntimos menos que el jueves 17 y 6 céntimos menos que una semana antes",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica (gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/cuanto-cuesta-llenar-el-deposito-hoy-jueves-17-de-diciembre-la-gasolina-baja-a-1436-euros-el-litro-y-el-diesel-baja-a-1618.html"
+    "t": "Ministerio para la Transición Ecológica (Geoportal de gasolineras), vía Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-viernes-18-de-diciembre-la-gasolina-baja-a-1434-euros-y-el-diesel-baja-a-1611.html"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "86,18",
+   "valor": "89,66",
    "u": "dólares por barril",
-   "fecha": "2026-12-16",
-   "cambio": "3,05 dólares más que el martes 15 (un 3,66% más), cuando tocó su precio más bajo desde agosto",
+   "fecha": "2026-12-17",
+   "cambio": "3,48 dólares más que el miércoles 16 (un 4% más), tras nuevos ataques a petroleros en el Golfo",
    "tend": "sube",
    "fuente": {
-    "t": "El Periódico de la Energía (EFE)",
-    "url": "https://elperiodicodelaenergia.com/el-petroleo-brent-se-recupera-tras-la-caida-de-ayer-y-cierra-en-86-18-dolares"
+    "t": "EFE (Infobae)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/17/el-brent-sube-4-a-8966-dolares-entre-temores-sobre-el-suministro-por-ataques-en-ormuz/"
    }
   },
   {
@@ -70,15 +70,27 @@
  ],
  "noticias": [
   {
+   "id": "golfo-petroleros-17-diciembre",
+   "fecha": "2026-12-17",
+   "region": "Oriente Medio",
+   "tema": "energia",
+   "titular": "Nuevos ataques a petroleros en el Golfo; el petróleo sube un 4%",
+   "txt": "Varios petroleros sufrieron ataques y explosiones el miércoles y el jueves. La agencia marítima británica UKMTO informó de un petrolero alcanzado por un proyectil de origen desconocido en el estrecho de Ormuz; su tripulación está a salvo. La Guardia Revolucionaria de Irán dice que cuatro petroleros sufrieron explosiones e incendios en Ormuz, dos por minas. Según Infobae, al menos ocho barcos fueron atacados en 24 horas cerca de Irak, Emiratos Árabes Unidos y Ormuz. El mando militar de Estados Unidos, que mantiene un bloqueo naval sobre los puertos iraníes, no se había pronunciado sobre estos incidentes; el domingo negó una acusación parecida de Irán.",
+   "claro": "Cómo afecta a España: el Brent subió el jueves un 4%, hasta 89,66 dólares el barril. Según Moncloa.com, una subida del petróleo llega en semanas a la gasolina, al gasóleo y a la luz. Por ahora, en las gasolineras siguen bajando: este viernes, la gasolina 95 está a 1,434 euros el litro de media y el diésel, a 1,611.",
+   "src": "Infobae, EFE y Moncloa.com (diario digital)",
+   "url": "https://www.infobae.com/america/mundo/2026/12/18/iran-ataco-al-menos-ocho-buques-petroleros-en-24-horas-y-desato-la-mayor-escalada-maritima-desde-el-inicio-de-la-guerra/",
+   "tipo": "prensa"
+  },
+  {
    "id": "bce-tipos-diciembre-2026",
    "fecha": "2026-12-17",
    "region": "Unión Europea",
    "tema": "ue",
-   "titular": "El BCE decide hoy si sube los tipos de interés por tercera vez en 2026",
-   "txt": "El Banco Central Europeo anuncia hoy a las 14.15 su decisión sobre los tipos de interés del euro. Los mercados dan casi por segura una subida de 0,25 puntos: el tipo de depósito pasaría del 2,50% al 2,75%. Sería la tercera subida del año, tras las de junio y septiembre. El euríbor a 12 meses cerró ayer en el 3,323%.",
-   "claro": "Cómo afecta a España: si los tipos suben, las cuotas de las hipotecas variables y de los préstamos se encarecen en las siguientes revisiones. Según un cálculo de Rankia con la media del euríbor de diciembre, una hipoteca de 150.000 euros a 25 años pasaría de 713 a 797 euros al mes en su revisión.",
-   "src": "Infobae y Rankia",
-   "url": "https://www.infobae.com/espana/2026/12/16/el-bce-subira-los-tipos-de-interes-en-diciembre-hasta-el-275-y-las-hipotecas-volveran-a-encarecerse-antes-de-acabar-el-ano/",
+   "titular": "El BCE sube los tipos de interés al 2,75%, la tercera subida desde junio",
+   "txt": "El Banco Central Europeo subió el jueves sus tres tipos de interés un cuarto de punto: el de depósito pasa al 2,75%, el de refinanciación al 2,90% y el de la facilidad marginal de crédito al 3,15%, desde el 23 de diciembre. Es la tercera subida desde junio. El BCE prevé que la inflación de la zona euro sea del 3,1% en 2026 y en 2027 y que no baje al 2% hasta 2029, sobre todo por la energía. En noviembre fue del 3,7%.",
+   "claro": "Cómo afecta a España: pedir prestado sale más caro. Las hipotecas variables suben en su siguiente revisión, porque el euríbor a 12 meses está en torno al 3,3%. Según idealista, los bancos seguramente trasladarán la subida a sus ofertas de hipotecas. La próxima reunión del BCE es el 4 de febrero de 2027.",
+   "src": "Euribor.com.es e idealista",
+   "url": "https://www.euribor.com.es/2026/12/17/el-bce-sube-los-tipos-al-275-y-aleja-el-2-de/",
    "tipo": "prensa"
   },
   {
@@ -239,18 +251,6 @@
    "src": "Infobae",
    "url": "https://www.infobae.com/espana/2026/12/03/el-tribunal-de-justicia-de-la-union-europea-allana-la-amnistia-para-josep-maria-jove-y-lluis-salvado-dos-de-los-principales-organizadores-del-1-o/",
    "tipo": "prensa"
-  },
-  {
-   "id": "naufragio-mauritania",
-   "fecha": "2026-12-02",
-   "region": "África occidental",
-   "tema": "migracion",
-   "titular": "224 personas dadas por muertas en el naufragio de un cayuco rumbo a Canarias",
-   "txt": "El cayuco salió de Bargny (Senegal) con 395 personas a bordo y llegó a Nuadibú (Mauritania). Solo se rescató a 171. Las autoridades locales de Bargny dan por muertas al resto, 224 personas. Según la Organización Internacional para las Migraciones (OIM), se quedaron sin agua ni comida seis días después de salir.",
-   "claro": "Es la ruta por la que llegan los cayucos a Canarias. Según la OIM, entre enero y el 16 de noviembre hubo al menos 13 naufragios y más de 870 muertos o desaparecidos en esta ruta. Según el Gobierno canario, en noviembre llegaron a las islas 15.581 personas en 163 embarcaciones.",
-   "src": "EFE (Diario de Avisos)",
-   "url": "https://diariodeavisos.elespanol.com/2026/12/naufragio-cayuco-canarias-migrantes-desaparecidos/",
-   "tipo": "prensa"
   }
  ],
  "cadenas": [
@@ -300,12 +300,12 @@
  ],
  "vigilar": [
   {
-   "fecha": "2026-12-17",
-   "txt": "Decisión del BCE sobre los tipos de interés, a las 14.15: se espera una subida de 0,25 puntos, hasta el 2,75%."
-  },
-  {
    "fecha": "2026-12-31",
    "txt": "Acaba la rebaja de 20 céntimos por litro en los carburantes, salvo que se prorrogue."
+  },
+  {
+   "fecha": "2027-02-04",
+   "txt": "Próxima reunión del BCE sobre los tipos de interés. Según idealista, el mercado espera otra subida, hasta el 3%, en el primer trimestre de 2027."
   },
   {
    "fecha": "",
