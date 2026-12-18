@@ -1,0 +1,90 @@
+{
+ "fecha": "Viernes, 18 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "¿Tienes o quieres una hipoteca? El BCE sube los tipos de interés",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "2,75%",
+   "unidad": "tipo de interés del BCE",
+   "texto": "Tercera subida desde junio. Se aplica desde el 23 de diciembre."
+  }
+ },
+ "claves": [
+  {
+   "icono": "dinero",
+   "etq": "Tipos de interés",
+   "titular": "El BCE sube los tipos al 2,75 %",
+   "txt": "Es la tercera subida desde junio y se aplica desde el 23 de diciembre. El euríbor, al que van ligadas casi todas las hipotecas variables, ronda el 3,3 %.",
+   "claro": "Si tienes una hipoteca variable, la cuota subirá en la próxima revisión. Pedir un préstamo también sale más caro.",
+   "fuente": "Euribor.com.es e idealista"
+  },
+  {
+   "icono": "vivienda",
+   "etq": "Galicia",
+   "titular": "Ayuda al alquiler: hasta 300 € al mes si tienes menos de 36",
+   "txt": "El Diario Oficial de Galicia publica hoy la convocatoria de 2027. Para el resto, hasta 250 € al mes. Se pide del 11 de enero al 11 de febrero.",
+   "claro": "Según la Xunta, para hogares con ingresos de hasta tres veces el IPREM y alquileres de hasta 700 € en las ciudades.",
+   "fuente": "DOG y El Español"
+  },
+  {
+   "icono": "ccaa",
+   "etq": "Cataluña",
+   "titular": "Puigdemont vuelve al Parlament por primera vez desde 2017",
+   "txt": "Llega con la amnistía ya aplicada. Se espera que aclare qué hará con su escaño; según fuentes citadas por Europa Press, lo probable es que renuncie.",
+   "claro": "Se fue a Bélgica en 2017, tras el referéndum del 1 de octubre. Con la amnistía, puede estar en España sin ser detenido.",
+   "fuente": "Catalunya Press y Europa Press"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Traspaso de poderes",
+   "titular": "Gobierno, PP y Vox, primera reunión del traspaso",
+   "txt": "Duró 80 minutos en La Moncloa. Gobierno y PP la llaman “cordial y productiva”. El martes 22 empiezan las reuniones técnicas de economía y política exterior.",
+   "claro": "Sirve para que el próximo Gobierno conozca los asuntos pendientes. Aún falta la investidura, sin fecha.",
+   "fuente": "EFE y elDiario.es"
+  },
+  {
+   "icono": "ccaa",
+   "etq": "Presupuestos 2027",
+   "titular": "Navarra aprueba sus cuentas y Madrid vota hoy las suyas",
+   "txt": "Navarra: 7.284,8 millones, con PSN, Geroa Bai y Contigo-Zurekin a favor y la abstención de EH Bildu. Madrid: 32.911,5 millones; el PP tiene mayoría absoluta.",
+   "claro": "Son las cuentas de cada comunidad para 2027: lo que gastan en sanidad, educación o vivienda.",
+   "fuente": "Parlamento de Navarra y El Constitucional"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "subida tipos de interés BCE",
+  "claves": [
+   1
+  ],
+  "compartir": "Pásaselo a quien quiera pedir una hipoteca",
+  "narracion": [
+   "¿Tienes o quieres una hipoteca? El Banco Central Europeo sube los tipos de interés.",
+   "El Banco Central Europeo sube los tipos al dos coma setenta y cinco por ciento. Si tienes una hipoteca variable, la cuota subirá en la próxima revisión. Pedir un préstamo también sale más caro.",
+   "Pásaselo a quien quiera pedir una hipoteca. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Subida de los tipos de interés del BCE: el Banco Central Europeo sube su tipo de referencia al 2,75 % desde el 23 de diciembre. Es la tercera subida desde junio. Si tienes una hipoteca variable, la cuota subirá en la próxima revisión, porque el euríbor ronda el 3,3 %. Pedir un préstamo también sale más caro.\n\nEn el resto del día: Galicia publica las ayudas al alquiler de 2027, con hasta 300 € al mes para menores de 36 años, según la Xunta; Carles Puigdemont vuelve a un pleno del Parlament por primera vez desde 2017; el Gobierno en funciones, el PP y Vox celebran su primera reunión del traspaso de poderes, y Navarra aprueba sus presupuestos mientras Madrid vota hoy los suyos.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#hipoteca #tiposdeinteres #euribor #política #España",
+  "alt": [
+   "Portada: ¿Tienes o quieres una hipoteca? El BCE sube los tipos de interés. Lo que ha pasado hoy en política, explicado en un minuto. Viernes, 18 de diciembre. Gráfico con una cifra grande: 2,75 %, el tipo de interés del BCE. Tercera subida desde junio; se aplica desde el 23 de diciembre.",
+   "El BCE sube los tipos al 2,75 %. Es la tercera subida desde junio y se aplica desde el 23 de diciembre. El euríbor ronda el 3,3 %. Si tienes una hipoteca variable, la cuota subirá en la próxima revisión.",
+   "Galicia: ayuda al alquiler de hasta 300 euros al mes para menores de 36 años y hasta 250 para el resto. Se pide del 11 de enero al 11 de febrero de 2027.",
+   "Puigdemont vuelve al Parlament por primera vez desde 2017, con la amnistía ya aplicada. Se espera que aclare qué hará con su escaño.",
+   "Gobierno, PP y Vox celebran la primera reunión del traspaso de poderes, de 80 minutos, en La Moncloa. El martes 22 empiezan las reuniones técnicas.",
+   "Presupuestos de 2027: Navarra aprueba los suyos, de 7.284,8 millones, y Madrid vota hoy los suyos, de 32.911,5 millones.",
+   "Todo, con sus fuentes, en la web. Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Subida tipos de interés BCE: qué cambia en tu hipoteca",
+  "texto": "Subida tipos de interés BCE: el tipo de referencia pasa al 2,75 % desde el 23 de diciembre, la tercera subida desde junio. Si tienes una hipoteca variable, la cuota subirá en la próxima revisión. Pedir un préstamo también sale más caro. #hipoteca #tiposdeinteres #euribor #BCE"
+ }
+}
