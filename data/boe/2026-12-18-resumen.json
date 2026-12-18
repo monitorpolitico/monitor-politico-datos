@@ -1,0 +1,36 @@
+{
+ "fecha": "2026-12-18",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261218",
+ "formato": "json",
+ "total_items": 225,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-26478",
+   "titulo": "Real Decreto 1099/2026, de 16 de diciembre, por el que se modifica el Reglamento de Armas, aprobado por el Real Decreto 137/1993, de 29 de enero.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DEL INTERIOR",
+   "epigrafe": "Armas. Reglamento",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26478.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26478"
+  },
+  {
+   "id": "BOE-A-2026-26479",
+   "titulo": "Resolución de 14 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se aprueba la lista de sustancias y métodos prohibidos en el deporte.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+   "epigrafe": "Dopaje",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26479.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26479"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-18T09:04+01:00"
+}
