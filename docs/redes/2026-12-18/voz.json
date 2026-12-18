@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 21.8,
+ "caracteres": 343,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Tienes o quieres una hipoteca? El Banco Central Europeo sube los tipos de interés.",
+   "archivo": "voz/escena-01-51a3be74eb16.mp3",
+   "audio_s": 5.02,
+   "pantalla_s": 5.73,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El Banco Central Europeo sube los tipos al dos coma setenta y cinco por ciento. Si tienes una hipoteca variable, la cuota subirá en la próxima revisión. Pedir un préstamo también sale más caro.",
+   "archivo": "voz/escena-02-f301a69fac94.mp3",
+   "audio_s": 10.62,
+   "pantalla_s": 11.53,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien quiera pedir una hipoteca. Enlace en la biografía.",
+   "archivo": "voz/escena-03-de95e4c8d08b.mp3",
+   "audio_s": 3.85,
+   "pantalla_s": 4.53,
+   "sincronia": "tts"
+  }
+ ]
+}
