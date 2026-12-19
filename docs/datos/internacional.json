@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,434",
+   "valor": "1,433",
    "u": "€ por litro",
-   "fecha": "2026-12-18",
-   "cambio": "0,2 céntimos menos que el jueves 17 y 2 céntimos menos que una semana antes",
+   "fecha": "2026-12-19",
+   "cambio": "0,1 céntimos menos que el viernes 18 y 2,7 céntimos menos que el miércoles 9",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica (Geoportal de gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-viernes-18-de-diciembre-la-gasolina-baja-a-1434-euros-y-el-diesel-baja-a-1611.html"
+    "t": "Ministerio para la Transición Ecológica, vía Ballenoil y Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-19-diciembre/"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,611",
+   "valor": "1,608",
    "u": "€ por litro",
-   "fecha": "2026-12-18",
-   "cambio": "0,6 céntimos menos que el jueves 17 y 6 céntimos menos que una semana antes",
+   "fecha": "2026-12-19",
+   "cambio": "0,3 céntimos menos que el viernes 18 y 7,8 céntimos menos que el miércoles 9",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica (Geoportal de gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-viernes-18-de-diciembre-la-gasolina-baja-a-1434-euros-y-el-diesel-baja-a-1611.html"
+    "t": "Ministerio para la Transición Ecológica, vía Ballenoil y Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-19-diciembre/"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "89,66",
+   "valor": "90,02",
    "u": "dólares por barril",
-   "fecha": "2026-12-17",
-   "cambio": "3,48 dólares más que el miércoles 16 (un 4% más), tras nuevos ataques a petroleros en el Golfo",
+   "fecha": "2026-12-18",
+   "cambio": "0,36 dólares más que el jueves 17 (un 0,4% más) y más de 5 dólares más que una semana antes, por el miedo a nuevos incidentes en Ormuz",
    "tend": "sube",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/17/el-brent-sube-4-a-8966-dolares-entre-temores-sobre-el-suministro-por-ataques-en-ormuz/"
+    "url": "https://www.infobae.com/america/agencias/2026/12/18/el-barril-de-brent-sube-un-040-y-gana-mas-de-5-dolares-en-una-semana/"
    }
   },
   {

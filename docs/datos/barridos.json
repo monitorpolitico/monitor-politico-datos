@@ -1,5 +1,203 @@
 [
  {
+  "fecha": "2026-12-19",
+  "titular": "Puigdemont deja su escaño en el Parlament y se reúne con Illa. El Gobierno en funciones entrega a PP y Vox 2.200 páginas para el traspaso de poderes.",
+  "resumen": [
+   "Carles Puigdemont renunció ayer a su escaño en el Parlament, en su primer pleno allí desde 2017, y por la tarde se reunió con Salvador Illa en el Palau de la Generalitat.",
+   "El Gobierno en funciones envió ayer a PP y Vox 28 documentos, unas 2.200 páginas, para el traspaso de poderes. Deja fuera los informes del CNI. El martes 22 hay una reunión técnica.",
+   "La Asamblea de Madrid aprobó ayer los presupuestos de 2027, de 32.911 millones de euros, con la mayoría absoluta del PP.",
+   "PP y Vox negocian este fin de semana quién dirigirá el Congreso y el Senado, que empiezan el miércoles 23.",
+   "Protección Civil pide precaución por el temporal Diane, que durará hasta el martes 22, con olas de 8 a 10 metros en Galicia y el Cantábrico."
+  ],
+  "semana": {
+   "desde": "2026-12-14",
+   "hasta": "2026-12-19",
+   "titular": "Empieza el traspaso de poderes, suben las pensiones y el BCE encarece las hipotecas, a cuatro días del nuevo Congreso.",
+   "puntos": [
+    "Sánchez y Feijóo se reunieron el lunes en La Moncloa y crearon un equipo para el traspaso de poderes, en el que también está Vox. El viernes, el Gobierno en funciones les entregó 28 documentos, unas 2.200 páginas, sin los informes del CNI. PP y Vox siguen negociando el programa y quién dirigirá el Congreso y el Senado, que empiezan el miércoles 23.",
+    "El BOE publicó el miércoles la subida de las pensiones en 2027: un 3,5% las contributivas, en torno a un 8,8% las mínimas y un 14,1% las no contributivas y el ingreso mínimo vital. La Diputación Permanente vota el martes 22 ese decreto y otros cuatro.",
+    "Alquiler: el índice del INE para actualizarlo bajó al 2,32%, pero hasta finales de 2027 la subida anual no puede pasar del 2% si casero e inquilino no pactan otra cosa. Con 900 euros al mes, como mucho 18 euros más.",
+    "El Banco Central Europeo subió los tipos de interés al 2,75%, la tercera subida desde junio, desde el 23 de diciembre. Si tienes una hipoteca variable, la cuota subirá cuando te la revisen.",
+    "Galicia, Castilla y León, Navarra y Madrid aprobaron sus presupuestos de 2027. La Audiencia Nacional condenó al exministro Jorge Fernández Díaz a 12 años y 3 meses de cárcel por el caso Kitchen, y Puigdemont dejó su escaño en el Parlament."
+   ]
+  },
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El Gobierno en funciones envió ayer a PP y Vox 28 documentos, unas 2.200 páginas, para el traspaso de poderes. Según La Moncloa, responden a todas las peticiones del PP salvo los informes del CNI, el servicio de inteligencia, que “no pueden compartirse con personal no acreditado”. Tratan, entre otras cosas, de los presupuestos y las cuentas del Estado, los fondos europeos de recuperación, el acuerdo sobre Gibraltar, el presupuesto europeo de 2028 a 2034 y el orden del día del próximo Consejo de Ministros. El martes 22 hay una reunión técnica sobre economía y política exterior: por el Gobierno, los ministros Carlos Cuerpo, Arcadi España y José Manuel Albares; por el PP, Alberto Nadal, Juan Bravo e Ildefonso Castro.",
+      "claro": "El traspaso sirve para que el próximo Gobierno sepa cómo están las cuentas y los asuntos abiertos antes de empezar. Hasta que haya investidura, sigue el Gobierno de Sánchez en funciones.",
+      "src": "Europa Press (Infobae) y El Español",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/18/el-gobierno-remite-2200-paginas-a-pp-y-vox-con-las-que-dice-responder-a-las-peticiones-para-el-traspaso-de-poderes/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "La portavoz del Gobierno en funciones, Elma Saiz, no confirmó ayer si el Consejo de Ministros del lunes 21, previsiblemente el último de este Gobierno, estudiará el indulto al exfiscal general del Estado Álvaro García Ortiz. En una entrevista en RNE dijo que el Gobierno acata la sentencia del Tribunal Supremo, aunque no la comparte, y que actuará dentro de la ley. PP y Vox han pedido que no le indulte.",
+      "claro": "Un indulto perdona la pena, no el delito. García Ortiz fue condenado a dos años de inhabilitación, una multa y una indemnización por revelar datos reservados.",
+      "src": "Moncloa.com (diario digital) y El Diario de Madrid",
+      "url": "https://www.moncloa.com/2026/12/18/indulto-garcia-ortiz-consejo-ministros-3489397",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "La secretaria de Estado de Seguridad en funciones, Aina Calvo, declaró ayer como investigada ante la jueza de la Audiencia Nacional María Tardón por la entrada masiva de migrantes en Ceuta del 30 y el 31 de julio. Según Europa Press y Canal Sur, dijo que Interior no recibió ninguna alerta del CNI sobre una entrada masiva inminente: la información que tenía hablaba de un riesgo “extremo”, pero “gestionable”. También dijo que todas las decisiones las acordó con el ministro Fernando Grande-Marlaska, al que informó en todo momento. Vox, que es acusación popular, ha pedido a la jueza que cite como investigados a Marlaska y al ministro de Exteriores, José Manuel Albares.",
+      "claro": "Estar investigada no es estar acusada: la jueza estudia si hubo delito en la gestión de la crisis. La causa sigue abierta.",
+      "src": "Canal Sur y Europa Press (Ara Balears)",
+      "url": "https://www.canalsur.es/noticias/espana/numero-interior-declara-jueza-informo_1_1462475.html",
+      "tipo": "prensa",
+      "temas": [
+       "migracion",
+       "justicia"
+      ],
+      "ccaa": [
+       "ceuta"
+      ]
+     },
+     {
+      "txt": "Protección Civil pide extremar la precaución por el temporal Diane, que empieza hoy y durará hasta el martes 22. La AEMET prevé olas de 8 a 10 metros en las costas del Atlántico y el Cantábrico, rachas de viento de hasta 100 kilómetros por hora en muchas zonas, lluvia y nieve por encima de unos 1.000 metros. Hoy y mañana son los peores días. Según Meteored, la AEMET puso el aviso rojo por olas en las costas de Galicia, Asturias y Cantabria.",
+      "claro": "Aléjate de playas, paseos y espigones, no aparques donde pueda llegar el mar y no te arriesgues para grabar las olas. Si conduces, baja la velocidad y no cruces tramos inundados.",
+      "src": "Protección Civil y AEMET, vía Europa Press (Telecinco) y Meteored",
+      "url": "https://www.telecinco.es/noticias/tiempo/20261218/proteccion-civil-alerta-diane-viento-lluvia-olas-peninsula-baleares_18_021009631.html",
+      "tipo": "prensa",
+      "temas": [
+       "medioambiente"
+      ],
+      "ccaa": [
+       "galicia",
+       "asturias",
+       "cantabria"
+      ]
+     },
+     {
+      "txt": "El BOE publica hoy nuevos precios de venta de algunas labores de tabaco, que fija el Comisionado para el Mercado de Tabacos. También publica el Plan de Contratación Pública Ecológica de la Administración General del Estado, que aprobó el Consejo de Ministros el 10 de noviembre.",
+      "claro": "Si fumas, algunas marcas pueden cambiar de precio desde hoy. El plan ecológico pone criterios ambientales en lo que compra y contrata el Estado.",
+      "src": "BOE (Comisionado para el Mercado de Tabacos y Orden PJC/1371/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26578",
+      "tipo": "oficial",
+      "temas": [
+       "dinero",
+       "medioambiente"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "PP y Vox negocian este fin de semana el reparto de las Mesas del Congreso y del Senado, los órganos que dirigen cada cámara, que se eligen el miércoles 23. Según Artículo 14, el PP ofrece a Vox una vicepresidencia y una secretaría en la Mesa del Congreso y otro puesto importante en el Senado, y quiere a Cuca Gamarra como presidenta del Congreso y que Pedro Rollán siga presidiendo el Senado. Vox no lo ha confirmado. Para el programa de Gobierno ya no se ponen fecha: el límite es la ronda de consultas del Rey. El punto más difícil sigue siendo la “remigración” que pide Vox.",
+      "claro": "La Mesa decide el calendario y qué se vota en cada cámara. El acuerdo de programa es lo que puede llevar a la investidura de Feijóo, que todavía no tiene fecha.",
+      "src": "Artículo 14",
+      "url": "https://www.articulo14.es/politica/feijoo-y-abascal-blindan-la-negociacion-final-roma-no-quiere-filtraciones-20261219.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Cataluña: Carles Puigdemont renunció ayer a su escaño en el Parlament, en su primer pleno allí desde 2017. Dijo que “hace falta más calle que escaño” y que quiere construir una alternativa al Gobierno de Salvador Illa. Seguirá al frente de Junts y presentará una nueva hoja de ruta independentista en una conferencia el 14 de enero. El diputado de Junts Albert Batet también dejó su escaño. Por la tarde, Puigdemont e Illa se reunieron a puerta cerrada en el Palau de la Generalitat, su primera reunión en Cataluña. Según un comunicado de los dos, fue “cordial” y sirvió para retomar las relaciones institucionales.",
+      "claro": "Puigdemont deja de ser diputado, pero sigue siendo el líder de Junts. Su escaño lo ocupará la siguiente persona de la lista de Junts.",
+      "src": "La Región, Cat Noticias y El Cronista",
+      "url": "https://www.laregion.es/espana/puigdemont-renuncia-escano-parlament-catalunya_1_20261218-4537436.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "cataluna"
+      ]
+     },
+     {
+      "txt": "Madrid: el BOE publica dos leyes de la Comunidad de Madrid que ya habían salido en su boletín. La Ley 7/2026, de Defensa del Contribuyente, aprobada el 22 de octubre con los votos de PP y Vox, obliga a la Hacienda madrileña a contestar en tres meses como máximo, crea una Oficina de Defensa del Contribuyente para las quejas y le obliga a pedir perdón cuando una sentencia firme diga que vulneró un derecho de un contribuyente. La Ley 6/2026 cambia la ley de 1997 sobre las inspecciones y las multas por no depositar la fianza de los alquileres.",
+      "claro": "La ley del contribuyente afecta a los impuestos que cobra la Comunidad de Madrid, como el de la compra de una vivienda usada, el de Sucesiones y Donaciones o el de Patrimonio.",
+      "src": "BOE, Comunidad de Madrid y Telemadrid",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26581",
+      "tipo": "oficial",
+      "temas": [
+       "impuestos",
+       "vivienda"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     },
+     {
+      "txt": "Canarias: el boletín canario publicó ayer que el Parlamento convalidó el Decreto ley 11/2026. Cambia la ley de 2025 para reducir los contratos temporales en la administración canaria y añade medidas para proteger a los menores en el juego y las apuestas.",
+      "claro": "El decreto ya se aplicaba; con la convalidación del Parlamento, sigue en vigor.",
+      "src": "Boletín Oficial de Canarias",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/254/001.html",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo"
+      ],
+      "ccaa": [
+       "canarias"
+      ]
+     },
+     {
+      "txt": "Asturias: el BOE publica que la Consejería de Cultura empieza los trámites para declarar bien de interés cultural la cultura asturiana de la gaita y las mascaradas de invierno.",
+      "claro": "Es la máxima protección que da la ley al patrimonio cultural, también a tradiciones como la música o las fiestas.",
+      "src": "BOE",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26654",
+      "tipo": "oficial",
+      "temas": [
+       "cultura"
+      ],
+      "ccaa": [
+       "asturias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Madrid: la Asamblea aprobó ayer los presupuestos de 2027, de 32.911 millones de euros, un 7,3% más que en 2026, con la mayoría absoluta del PP. De las más de 3.500 enmiendas de los grupos salieron adelante 23. Sanidad y Educación suman casi 20.000 millones, más de la mitad del total. Vivienda tiene 552 millones. Según Vozpópuli, los menores de 40 años que compren su vivienda habitual por menos de 450.000 euros tienen un impuesto más bajo.",
+      "claro": "Son las cuentas con las que funcionará la Comunidad de Madrid en 2027: hospitales, colegios, Metro y ayudas sociales. Se aplican desde el 1 de enero.",
+      "src": "Vozpópuli y Qué!",
+      "url": "https://www.vozpopuli.com/espana/madrid/el-pp-impone-su-mayoria-absoluta-en-la-asamblea-para-aprobar-las-cuentas-de-2027-sin-casi-enmiendas-de-la-oposicion.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "vivienda"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos podido abrir en boe.es los textos que publica hoy: no sabemos qué marcas de tabaco cambian de precio ni qué cambia exactamente la ley madrileña de las fianzas, y contamos la del contribuyente con la información de la Comunidad de Madrid y de Telemadrid. Tampoco sabemos si el Consejo de Ministros del lunes estudiará el indulto a García Ortiz, quién ocupará el escaño de Puigdemont ni cómo votó cada grupo los presupuestos de Madrid. El reparto de puestos en las Mesas es el que publica Artículo 14; PP y Vox no lo han confirmado.",
+      "claro": "Lo contaremos cuando podamos comprobarlo en la fuente oficial.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/18/temas-del-dia-de-efe-espana-del-sabado-19-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-18",
   "titular": "El BCE sube los tipos de interés al 2,75%, lo que encarecerá las hipotecas variables. Puigdemont vuelve hoy a un pleno del Parlament por primera vez desde 2017.",
   "resumen": [
