@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 18.6,
+ "caracteres": 293,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Cuánto te pueden subir el alquiler en dos mil veintisiete?",
+   "archivo": "voz/escena-01-18b0f15c3683.mp3",
+   "audio_s": 2.76,
+   "pantalla_s": 3.47,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El alquiler sube como mucho un dos por ciento, salvo pacto. Así hasta finales de dos mil veintisiete. Si pagas novecientos euros al mes, como mucho dieciocho euros más al mes.",
+   "archivo": "voz/escena-02-ac38256db1cd.mp3",
+   "audio_s": 10.33,
+   "pantalla_s": 11.23,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien vive de alquiler. Enlace en la biografía.",
+   "archivo": "voz/escena-03-5059c9a8af07.mp3",
+   "audio_s": 3.2,
+   "pantalla_s": 3.87,
+   "sincronia": "tts"
+  }
+ ]
+}
