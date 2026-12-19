@@ -17,5 +17,6 @@
 {"fecha":"2026-12-15","tipo":"diario","variante":"color"},
 {"fecha":"2026-12-16","tipo":"diario","variante":"claro"},
 {"fecha":"2026-12-17","tipo":"diario","variante":"color"},
-{"fecha":"2026-12-18","tipo":"diario","variante":"claro"}
+{"fecha":"2026-12-18","tipo":"diario","variante":"claro"},
+{"fecha":"2026-12-19","tipo":"semana","variante":"oscuro"}
 ]

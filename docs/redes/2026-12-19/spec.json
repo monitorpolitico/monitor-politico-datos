@@ -1,0 +1,92 @@
+{
+ "fecha": "Semana del 14 al 19 de diciembre",
+ "variante": "oscuro",
+ "portada": {
+  "titular": "Alquiler, hipoteca y pensiones: lo que te afecta de esta semana",
+  "sub": "Lo más importante de la semana en política, con fuentes."
+ },
+ "claves": [
+  {
+   "icono": "vivienda",
+   "etq": "Alquiler",
+   "titular": "El alquiler sube como mucho un 2%, salvo pacto",
+   "txt": "El índice del INE para actualizarlo baja al 2,32%. Pero un decreto pone un tope del 2% al año si casero e inquilino no pactan otra cosa.",
+   "claro": "Así hasta finales de 2027. Si pagas 900 euros al mes, como mucho 18 euros más al mes.",
+   "fuente": "INE (EFE) y BOE"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Hipotecas",
+   "titular": "El BCE sube los tipos de interés al 2,75%",
+   "txt": "Es la tercera subida desde junio y se aplica desde el 23 de diciembre. Pedir dinero prestado sale más caro.",
+   "claro": "Si tienes una hipoteca variable, la cuota subirá cuando te la revisen.",
+   "fuente": "Euribor.com.es e idealista"
+  },
+  {
+   "icono": "pensiones",
+   "etq": "Pensiones",
+   "titular": "Las pensiones contributivas suben un 3,5%",
+   "txt": "Las mínimas, en torno a un 8,8%, y las no contributivas y el ingreso mínimo vital, un 14,1%. Lo publicó el BOE el miércoles.",
+   "claro": "Se aplica desde enero. El martes 22 lo vota la Diputación Permanente, que hace las veces del Congreso.",
+   "fuente": "BOE"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Traspaso de poderes",
+   "titular": "El Gobierno da 2.200 páginas a PP y Vox",
+   "txt": "Sánchez y Feijóo se reunieron el lunes y crearon un equipo para el traspaso, con Vox. El viernes llegaron 28 documentos, sin los informes del CNI.",
+   "claro": "Hasta que haya investidura, el Gobierno de Sánchez sigue en funciones.",
+   "fuente": "Europa Press y El Español"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Formar Gobierno",
+   "titular": "El nuevo Congreso empieza el miércoles 23",
+   "txt": "Ese día, el Congreso y el Senado eligen quién los dirige. PP y Vox negocian el reparto y siguen con su programa de Gobierno.",
+   "claro": "Con un acuerdo de programa, Feijóo puede ser presidente en una investidura que aún no tiene fecha.",
+   "fuente": "Artículo 14"
+  },
+  {
+   "icono": "ccaa",
+   "etq": "Comunidades",
+   "titular": "Cuatro comunidades aprueban sus cuentas de 2027",
+   "txt": "Galicia, Castilla y León, Navarra y Madrid ya tienen presupuestos para el año que viene: el dinero de sus hospitales, colegios y ayudas.",
+   "fuente": "Parlamentos autonómicos y Vozpópuli"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "cuánto sube el alquiler",
+  "gancho": "¿Cuánto te pueden subir el alquiler en 2027?",
+  "sub": "Lo que te afecta de esta semana, con fuentes.",
+  "claves": [1],
+  "compartir": "Mándaselo a quien vive de alquiler",
+  "narracion": [
+   "¿Cuánto te pueden subir el alquiler en dos mil veintisiete?",
+   "El alquiler sube como mucho un dos por ciento, salvo pacto. Así hasta finales de dos mil veintisiete. Si pagas novecientos euros al mes, como mucho dieciocho euros más al mes.",
+   "Mándaselo a quien vive de alquiler. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Alquiler, hipoteca y pensiones: esto es lo que te afecta de lo que ha pasado esta semana en política. El alquiler no puede subir más de un 2% al año hasta finales de 2027, salvo pacto con tu casero. El BCE ha subido los tipos de interés al 2,75%, así que las hipotecas variables subirán cuando se revisen. Y las pensiones contributivas suben un 3,5% en 2027.\n\nTambién esta semana: empezó el traspaso de poderes y el Gobierno en funciones entregó 2.200 páginas a PP y Vox; el nuevo Congreso y el nuevo Senado empiezan el miércoles 23; Galicia, Castilla y León, Navarra y Madrid aprobaron sus presupuestos; la Audiencia Nacional condenó al exministro Jorge Fernández Díaz por el caso Kitchen; y Puigdemont dejó su escaño en el Parlament.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#alquiler #hipoteca #pensiones #política #España",
+  "alt": [
+   "Portada, fondo oscuro: Alquiler, hipoteca y pensiones: lo que te afecta de esta semana. Semana del 14 al 19 de diciembre. Lo más importante de la semana en política, con fuentes.",
+   "Alquiler: el alquiler sube como mucho un 2%, salvo pacto. El índice del INE para actualizarlo baja al 2,32%, pero un decreto pone un tope del 2% al año si casero e inquilino no pactan otra cosa. Así hasta finales de 2027: con 900 euros al mes, como mucho 18 euros más al mes.",
+   "Hipotecas: el BCE sube los tipos de interés al 2,75%, la tercera subida desde junio, desde el 23 de diciembre. Si tienes una hipoteca variable, la cuota subirá cuando te la revisen.",
+   "Pensiones: las contributivas suben un 3,5%; las mínimas, en torno a un 8,8%, y las no contributivas y el ingreso mínimo vital, un 14,1%. Se aplica desde enero y el martes 22 lo vota la Diputación Permanente.",
+   "Traspaso de poderes: el Gobierno en funciones entregó a PP y Vox 28 documentos, unas 2.200 páginas, sin los informes del CNI. Hasta que haya investidura, el Gobierno de Sánchez sigue en funciones.",
+   "Formar Gobierno: el nuevo Congreso y el nuevo Senado empiezan el miércoles 23 y eligen quién los dirige. PP y Vox negocian el reparto y su programa; la investidura aún no tiene fecha.",
+   "Comunidades: Galicia, Castilla y León, Navarra y Madrid aprueban sus presupuestos de 2027.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Cuánto sube el alquiler en 2027: como mucho un 2%, salvo pacto con tu casero",
+  "texto": "Cuánto sube el alquiler en 2027: como mucho un 2% al año hasta finales de 2027, salvo que pactes otra cosa con tu casero. Si pagas 900 euros al mes, como mucho 18 euros más al mes. #alquiler #vivienda #inquilinos #alquiler2027"
+ }
+}
