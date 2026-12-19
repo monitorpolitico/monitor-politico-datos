@@ -1,26 +1,44 @@
 {
- "fecha": "2026-12-18",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261218",
+ "fecha": "2026-12-19",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261219",
  "formato": "json",
- "total_items": 225,
+ "total_items": 222,
  "seccion_I": [
   {
-   "id": "BOE-A-2026-26478",
-   "titulo": "Real Decreto 1099/2026, de 16 de diciembre, por el que se modifica el Reglamento de Armas, aprobado por el Real Decreto 137/1993, de 29 de enero.",
+   "id": "BOE-A-2026-26578",
+   "titulo": "Resolución de 18 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DEL INTERIOR",
-   "epigrafe": "Armas. Reglamento",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26478.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26478"
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Tabaco. Precios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26578.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26578"
   },
   {
-   "id": "BOE-A-2026-26479",
-   "titulo": "Resolución de 14 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se aprueba la lista de sustancias y métodos prohibidos en el deporte.",
+   "id": "BOE-A-2026-26579",
+   "titulo": "Acuerdo de 27 de noviembre de 2026, del Consejo de Gobierno, por el que se fija el calendario de días inhábiles para el año 2027 a efectos del cómputo administrativo.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
-   "epigrafe": "Dopaje",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26479.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26479"
+   "departamento": "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
+   "epigrafe": "Días inhábiles",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26579.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26579"
+  },
+  {
+   "id": "BOE-A-2026-26580",
+   "titulo": "Ley 6/2026, de 7 de octubre, por la que se modifica la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD DE MADRID",
+   "epigrafe": "Arrendamientos urbanos. Fianzas",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26580.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26580"
+  },
+  {
+   "id": "BOE-A-2026-26581",
+   "titulo": "Ley 7/2026, de 3 de noviembre, de Defensa del Contribuyente de la Comunidad de Madrid.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD DE MADRID",
+   "epigrafe": "Defensa del contribuyente",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26581.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26581"
   }
  ],
  "secciones": [
@@ -28,9 +46,9 @@
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
   "III. Otras disposiciones",
-  "V. Anuncios. - A. Contratación del Sector Público",
+  "IV. Administración de Justicia",
   "V. Anuncios. - B. Otros anuncios oficiales",
   "V. Anuncios. - C. Anuncios particulares"
  ],
- "generado": "2026-12-18T09:04+01:00"
+ "generado": "2026-12-19T08:49+01:00"
 }
