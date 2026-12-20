@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -47,11 +47,11 @@
    "valor": "20",
    "u": "céntimos por litro",
    "fecha": "2026-12-01",
-   "cambio": "Hasta el 31 de diciembre. Para 2027 no hay nada aprobado",
+   "cambio": "Hasta el 31 de diciembre. Según EFE, el Consejo de Ministros del lunes 21 prevé ampliarla; los céntimos de enero no están decididos",
    "tend": "igual",
    "fuente": {
-    "t": "Real Decreto-ley 25/2026, vía Tarifaluzhora",
-    "url": "https://tarifaluzhora.es/noticias/gasolina-diesel-2026-diciembre-rebaja-20-centimos"
+    "t": "Real Decreto-ley 25/2026; prórroga, según la agenda de EFE (Infobae)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/"
    }
   },
   {
@@ -301,7 +301,11 @@
  "vigilar": [
   {
    "fecha": "2026-12-31",
-   "txt": "Acaba la rebaja de 20 céntimos por litro en los carburantes, salvo que se prorrogue."
+   "txt": "Acaba la rebaja de 20 céntimos por litro en los carburantes, salvo que se prorrogue. Según EFE, el Consejo de Ministros del lunes 21 prevé ampliarla; según Vozpópuli, el diésel podría seguir con 20 céntimos en enero y la gasolina, con menos."
+  },
+  {
+   "fecha": "2027-01-21",
+   "txt": "Cumbre de líderes de la UE sobre el presupuesto europeo de 2028 a 2034: según Artículo 14, el 21 y el 22 de enero."
   },
   {
    "fecha": "2027-02-04",
@@ -314,10 +318,6 @@
   {
    "fecha": "",
    "txt": "Próxima ronda de negociaciones sobre Ucrania, la primera con la Unión Europea en la mesa. Aún no tiene fecha."
-  },
-  {
-   "fecha": "",
-   "txt": "Cumbre de líderes de la UE sobre el presupuesto europeo de 2028 a 2034: pasa a la segunda quincena de enero, sin fecha exacta todavía."
   },
   {
    "fecha": "",

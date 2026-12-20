@@ -1,5 +1,125 @@
 [
  {
+  "fecha": "2026-12-20",
+  "titular": "Semana clave antes de Navidad: el lunes, último Consejo de Ministros de Sánchez; el martes se votan la subida de las pensiones y los descuentos del transporte de 2027, y el miércoles empiezan el nuevo Congreso y el nuevo Senado.",
+  "resumen": [
+   "Fin de semana sin decisiones oficiales: PP y Vox siguen negociando en privado quién dirigirá el Congreso y el Senado. Según fuentes del PP, no cederán a Vox ninguna de las dos presidencias.",
+   "El lunes 21, el Gobierno en funciones celebra previsiblemente su último Consejo de Ministros. Según EFE, prevé ampliar la rebaja de los carburantes, que acaba el 31 de diciembre. El indulto a García Ortiz sigue en el aire.",
+   "El martes 22, la Diputación Permanente vota cinco decretos-ley, entre ellos la subida de las pensiones y los descuentos de los abonos de transporte de 2027. Si no se convalidan, dejan de valer.",
+   "El miércoles 23, a las 10.00, empiezan el nuevo Congreso y el nuevo Senado y eligen sus Mesas. Ese día se aplica la subida de tipos del BCE y Extremadura y Cantabria votan sus presupuestos.",
+   "El temporal Diane dejó el sábado aviso rojo por olas en Galicia, Asturias y Cantabria. Protección Civil pide precaución hasta el martes 22."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El lunes 21 se reúne en La Moncloa el que previsiblemente será el último Consejo de Ministros presidido por Pedro Sánchez. Según EFE, prevé aprobar la prórroga de la moratoria contable de las empresas y ampliar la rebaja de impuestos de los carburantes, entre otras medidas. El posible indulto al exfiscal general del Estado Álvaro García Ortiz sigue en el aire: el Gobierno no ha dicho si lo estudiará.",
+      "claro": "La rebaja de 20 céntimos por litro en la gasolina y el diésel acaba el 31 de diciembre. Según Vozpópuli, Roams y Motor16, el Gobierno quiere alargarla en enero, pero no ha dicho cuántos céntimos: el diésel podría seguir con 20 y la gasolina, con menos. Si lo aprueba, tendrá que votarlo después el nuevo Congreso.",
+      "src": "Agenda de EFE (Infobae), Vozpópuli y Roams",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "energia",
+       "transporte",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen negociando el programa de un Gobierno de Feijóo. Según Artículo 14, el miércoles 23 era el primer plazo que se habían puesto y, si no está cerrado, “debería estar a punto”. Vox todavía no ha decidido si pedirá entrar en el Gobierno. El martes 22 hay una reunión técnica del traspaso de poderes sobre economía y política exterior, con los ministros en funciones y tres representantes del PP.",
+      "claro": "La investidura, la votación del Congreso para elegir presidente del Gobierno, no tiene fecha. Según The Objective, el PP apunta a la semana del 11 al 15 de enero. Antes, el Rey tiene que hablar con los partidos en la ronda de consultas.",
+      "src": "Artículo 14 y The Objective",
+      "url": "https://www.articulo14.es/politica/abascal-mantiene-la-incognita-de-si-entrara-en-el-gobierno-a-72-horas-de-cerrar-el-pacto-programatico-20261220.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El temporal Diane dejó ayer aviso rojo por olas en las costas de Galicia, Asturias y Cantabria. El Gobierno de Asturias envió una alerta a los móviles (ES-Alert) en 21 concejos de la costa, válida hasta las 11.59 de hoy. Madrid cerró El Retiro y otros cinco parques históricos por el viento. Pedro Sánchez pidió “máxima prudencia” y no acercarse a playas ni paseos marítimos. Protección Civil pide precaución hasta el martes 22.",
+      "claro": "Aléjate de playas, paseos y espigones y no te arriesgues para grabar las olas. Si vas a viajar, mira antes el estado de las carreteras y los avisos de la AEMET.",
+      "src": "Telecinco (directo del temporal)",
+      "url": "https://www.telecinco.es/noticias/tiempo/20261219/ultima-hora-borrasca-diane-directo-alertas-temporal-precipitaciones-viento_18_021011197.html",
+      "tipo": "prensa",
+      "temas": [
+       "medioambiente"
+      ],
+      "ccaa": [
+       "galicia",
+       "asturias",
+       "cantabria",
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "El martes 22, la Diputación Permanente, que hace las veces del Congreso mientras está disuelto, vota cinco decretos-ley: la subida de las pensiones de 2027, los descuentos de los abonos de transporte de 2027, los permisos más largos por nacimiento y por fallecimiento, el tope del 22% TAE a los créditos al consumo y el impuesto a la banca en 2027. Según los datos del Ministerio de Transportes que publica Demócrata, con el decreto del transporte el abono único estatal cuesta 60 euros al mes (30 para jóvenes) y el abono de Cercanías y Rodalies, 20 euros (10 para jóvenes).",
+      "claro": "Los decretos-ley se aplican desde que se publican, pero si no se convalidan dejan de valer y el nuevo Congreso tendría que empezar de cero. En la Diputación Permanente, PSOE, Sumar, ERC, Bildu y Podemos suman 34 de 69 miembros, y PP y Vox, 33: los votos de Junts y PNV pueden decidir. Ninguno de los cuatro ha dicho qué votará.",
+      "src": "Demócrata y Qué!",
+      "url": "https://www.democrata.es/economia/economia-abonos-transporte-2027-precios-descuentos-renfe-autobus/",
+      "tipo": "prensa",
+      "temas": [
+       "transporte",
+       "pensiones",
+       "trabajo",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "El miércoles 23, a las 10.00, empiezan el nuevo Congreso y el nuevo Senado elegidos el 29 de noviembre. Cada cámara elige su Mesa, el grupo que la dirige; la del Congreso tiene nueve puestos (presidencia, cuatro vicepresidencias y cuatro secretarías) y se elige en votación secreta. Según The Objective, fuentes del PP dicen que no cederán a Vox ninguna de las dos presidencias, y la candidata con más opciones para presidir el Congreso es Cuca Gamarra. Según Artículo 14, el PP ofrece a Vox una vicepresidencia y una secretaría en el Congreso y otro puesto importante en el Senado, y quiere que Pedro Rollán siga presidiendo el Senado. Vox no lo ha confirmado.",
+      "claro": "La Mesa decide el calendario y qué se vota en cada cámara. PP, Vox y UPN tienen mayoría absoluta en el Congreso, así que pueden quedarse con la mayoría de los puestos. Según The Objective, el acuerdo podría conocerse el lunes o el martes.",
+      "src": "The Objective y Artículo 14",
+      "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Tres comunidades votan esta semana sus presupuestos de 2027: el País Vasco, el lunes 21 (17.629 millones de euros), y Extremadura y Cantabria, el miércoles 23. Asturias lo hará el lunes 28. Galicia, Castilla y León, Navarra y Madrid ya aprobaron los suyos.",
+      "claro": "Si salen adelante, esas comunidades empezarán 2027 con presupuestos nuevos. El Estado empezará el año con los de 2023, prorrogados.",
+      "src": "Demócrata y Región Digital",
+      "url": "https://www.democrata.es/euskadi/ampliacion-el-parlamento-vasco-tumba-las-enmiendas-de-pp-sumar-y-vox-a-las-cuentas-de-2027/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "paisvasco",
+       "extremadura",
+       "cantabria",
+       "asturias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "La Moncloa no ha publicado qué aprobará el Consejo de Ministros del lunes: lo que contamos es lo que adelantan EFE y otros medios. No se sabe si la rebaja de los carburantes se alargará ni cuántos céntimos tendrá en enero, ni si el Gobierno estudiará el indulto a García Ortiz. El reparto de las Mesas es el que publican The Objective y Artículo 14; PP y Vox no lo han confirmado. Tampoco sabemos a qué hora vota el martes la Diputación Permanente ni qué votarán PP, Vox, Junts y PNV. Hoy, domingo, no hay BOE.",
+      "claro": "Lo contaremos cuando podamos comprobarlo en la fuente oficial.",
+      "src": "Agenda de EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-19",
   "titular": "Puigdemont deja su escaño en el Parlament y se reúne con Illa. El Gobierno en funciones entrega a PP y Vox 2.200 páginas para el traspaso de poderes.",
   "resumen": [
