@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 21.2,
+ "caracteres": 343,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Seguirá el descuento del abono de transporte en dos mil veintisiete? Se vota el martes.",
+   "archivo": "voz/escena-01-72e48b613c76.mp3",
+   "audio_s": 4.36,
+   "pantalla_s": 5.07,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Si la Diputación Permanente no lo convalida, el decreto deja de valer. Con él, el abono único cuesta sesenta euros al mes, treinta si eres joven. Y Cercanías, veinte, diez si eres joven.",
+   "archivo": "voz/escena-02-39fe5f032a7e.mp3",
+   "audio_s": 10.69,
+   "pantalla_s": 11.6,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien usa el abono de transporte. Enlace en la biografía.",
+   "archivo": "voz/escena-03-23f7dc0aa857.mp3",
+   "audio_s": 3.85,
+   "pantalla_s": 4.53,
+   "sincronia": "tts"
+  }
+ ]
+}
