@@ -1,0 +1,92 @@
+{
+ "fecha": "Domingo, 20 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Seguirá el descuento del abono transporte en 2027? Se vota el martes",
+  "sub": "Lo que se decide esta semana en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "10",
+   "unidad": "euros al mes",
+   "texto": "Abono joven de Cercanías y Rodalies con el decreto que se vota"
+  }
+ },
+ "claves": [
+  {
+   "icono": "transporte",
+   "etq": "Martes 22",
+   "titular": "Se vota el descuento del abono de transporte",
+   "txt": "Lo vota la Diputación Permanente, que sustituye al Congreso disuelto. Si no convalida el decreto, deja de valer. Junts y PNV pueden decidir: no han dicho qué votarán.",
+   "claro_t": "Precios con el decreto",
+   "claro": "Abono único estatal: 60 € al mes, 30 si eres joven. Cercanías y Rodalies: 20 €, 10 si eres joven.",
+   "fuente": "Demócrata y Qué!"
+  },
+  {
+   "icono": "energia",
+   "etq": "Lunes 21",
+   "titular": "La rebaja de la gasolina podría alargarse en enero",
+   "txt": "Es previsiblemente el último Consejo de Ministros de Sánchez. Según EFE, prevé alargar la rebaja de los carburantes, que acaba el 31 de diciembre.",
+   "claro": "Ahora son 20 céntimos por litro. Para enero no hay cifra: según la prensa, el diésel seguiría igual y la gasolina, con menos.",
+   "fuente": "EFE, Vozpópuli y Roams"
+  },
+  {
+   "icono": "pensiones",
+   "etq": "Martes 22",
+   "titular": "Ese día también se votan las pensiones",
+   "txt": "Y otros tres decretos: permisos más largos por nacimiento y por fallecimiento, un tope del 22% TAE a los créditos al consumo y el impuesto a la banca en 2027.",
+   "claro": "La subida de las pensiones se aplica desde el 1 de enero, pero también necesita ese voto para seguir valiendo.",
+   "fuente": "Demócrata y BOE"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Miércoles 23",
+   "titular": "Empiezan el nuevo Congreso y el nuevo Senado",
+   "txt": "A las 10.00 eligen sus Mesas, el grupo que dirige cada cámara. PP y Vox negocian el reparto. Según fuentes del PP, no cederán a Vox ninguna presidencia.",
+   "claro": "La investidura aún no tiene fecha. Según The Objective, el PP apunta a la semana del 11 al 15 de enero.",
+   "fuente": "The Objective y Artículo 14"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Lunes 21 y miércoles 23",
+   "titular": "Tres comunidades votan sus presupuestos 2027",
+   "txt": "País Vasco, el lunes 21. Extremadura y Cantabria, el miércoles 23. Asturias lo hará el lunes 28.",
+   "claro": "Si salen, empezarán 2027 con cuentas nuevas. El Estado seguirá con las de 2023, prorrogadas.",
+   "fuente": "Demócrata y Región Digital"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "abono transporte 2027",
+  "claves": [
+   1
+  ],
+  "completo": true,
+  "compartir": "Mándaselo a quien usa el abono de transporte",
+  "narracion": [
+   "¿Seguirá el descuento del abono de transporte en dos mil veintisiete? Se vota el martes.",
+   "Si la Diputación Permanente no lo convalida, el decreto deja de valer. Con él, el abono único cuesta sesenta euros al mes, treinta si eres joven. Y Cercanías, veinte, diez si eres joven.",
+   "Mándaselo a quien usa el abono de transporte. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Abono transporte 2027, rebaja de la gasolina, pensiones y nuevo Congreso: esto es lo que se decide esta semana en política. El martes 22, la Diputación Permanente vota el decreto que mantiene los descuentos del transporte en 2027: el abono único estatal, a 60 € al mes (30 si eres joven), y el de Cercanías y Rodalies, a 20 € (10 si eres joven). Si no se convalida, deja de valer.\n\nEl lunes 21, en el que previsiblemente será el último Consejo de Ministros de Sánchez, el Gobierno prevé alargar la rebaja de los carburantes, según EFE. El miércoles 23 empiezan el nuevo Congreso y el nuevo Senado, y tres comunidades votan esta semana sus presupuestos de 2027.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#abonotransporte #rebajagasolina #nuevoCongreso #política #España",
+  "alt": [
+   "Portada: ¿Seguirá el descuento del abono transporte en 2027? Se vota el martes. Cifra destacada: 10 euros al mes, el abono joven de Cercanías y Rodalies con el decreto que se vota. Lo que se decide esta semana en política, explicado en un minuto. Domingo, 20 de diciembre.",
+   "Martes 22: se vota el descuento del abono de transporte. Lo vota la Diputación Permanente; si no convalida el decreto, deja de valer. Junts y PNV pueden decidir y no han dicho qué votarán. Precios con el decreto: abono único estatal, 60 euros al mes, 30 para jóvenes; Cercanías y Rodalies, 20 euros, 10 para jóvenes.",
+   "Lunes 21: la rebaja de la gasolina podría alargarse en enero. Es previsiblemente el último Consejo de Ministros de Sánchez y, según EFE, prevé alargar la rebaja de los carburantes, que acaba el 31 de diciembre. Ahora son 20 céntimos menos por litro; para enero no hay cifra.",
+   "Martes 22: ese día también se votan las pensiones y otros tres decretos: permisos más largos por nacimiento y por fallecimiento, un tope del 22% TAE a los créditos al consumo y el impuesto a la banca en 2027.",
+   "Miércoles 23: empiezan el nuevo Congreso y el nuevo Senado. A las 10.00 eligen sus Mesas. PP y Vox negocian el reparto; según fuentes del PP, no cederán a Vox ninguna presidencia. La investidura aún no tiene fecha.",
+   "Lunes 21 y miércoles 23: tres comunidades votan sus presupuestos de 2027. País Vasco el lunes 21, Extremadura y Cantabria el miércoles 23. Asturias lo hará el lunes 28. El Estado seguirá con los de 2023, prorrogados.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Abono transporte 2027: ¿seguirá el descuento? Se vota el martes 22",
+  "texto": "Abono transporte 2027: el martes 22 se vota el decreto que mantiene los descuentos. Abono único estatal: 60 € al mes, 30 si eres joven. Cercanías y Rodalies: 20 €, 10 si eres joven. Si no se convalida, deja de valer. #abonotransporte #cercanias #transportepublico"
+ }
+}
