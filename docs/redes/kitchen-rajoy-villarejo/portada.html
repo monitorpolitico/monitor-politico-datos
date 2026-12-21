@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<style>
+@font-face{font-family:A;src:url('{{FUENTE}}') format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:A,sans-serif;color:#17191f;background:#f6f1e7;
+ background-image:radial-gradient(circle at 15% 80%,rgba(214,59,47,.10) 0 340px,transparent 341px),radial-gradient(circle at 92% 22%,rgba(19,168,158,.12) 0 300px,transparent 301px)}
+.c{position:absolute;left:0;right:0;margin:0 auto;width:fit-content}
+#t1{top:300px;font-size:84px;font-weight:800;letter-spacing:.06em;line-height:1}
+#t2{top:384px;font-size:168px;font-weight:800;letter-spacing:.02em;line-height:1;color:#d63b2f}
+#foto{position:absolute;left:100px;top:600px;width:880px;height:584px;border-radius:36px;overflow:hidden;box-shadow:0 24px 50px rgba(23,25,31,.25);border:8px solid #fff}
+#foto img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transform-origin:56% 44%}
+#sello{top:1120px;font-size:84px;font-weight:800;color:#d63b2f;border:9px solid #d63b2f;border-radius:18px;padding:6px 26px;letter-spacing:.04em;background:rgba(255,255,255,.92);transform:rotate(-5deg);white-space:nowrap;box-shadow:0 14px 30px rgba(23,25,31,.2)}
+#txt{position:absolute;left:60px;right:60px;top:1280px;text-align:center;font-size:64px;line-height:1.12;font-weight:800}
+#txt em{font-style:normal;background:linear-gradient(transparent 58%,#ffd84a 58%,#ffd84a 92%,transparent 92%)}
+#facil{position:absolute;right:96px;top:548px;display:flex;align-items:center;gap:12px;font-size:44px;font-weight:800;background:#ffd84a;border-radius:20px;padding:12px 24px;transform:rotate(6deg);box-shadow:0 12px 26px rgba(23,25,31,.22);z-index:3}
+#facil svg{width:62px;height:62px}
+#marca{top:1540px;display:flex;align-items:center;gap:16px;font-size:44px;font-weight:700}
+#marca svg{width:76px;height:50px}
+</style>
+<body>
+ <div class="c" id="t1">OPERACIÓN</div>
+ <div class="c" id="t2">KITCHEN</div>
+ <div id="foto"><img src="lupa-justicia.jpg" alt=""></div>
+ <div id="facil"><svg viewBox="0 0 64 64" fill="#fff" stroke="#17191f" stroke-width="3.5" stroke-linejoin="round"><path d="M18 40c-8 0-12-6-10-12 2-5 8-7 12-5 1-7 7-11 12-11s11 4 12 11c4-2 10 0 12 5 2 6-2 12-10 12z"/><path d="M18 40h28v12H18z"/></svg>Explicado fácil</div>
+ <div class="c" id="sello">12 AÑOS DE CÁRCEL</div>
+ <div id="txt">al ministro de Rajoy<br>por espiar al tesorero<br>de <em>su propio partido</em></div>
+ <div class="c" id="marca"><svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="#17191f"/></svg>Monitor político</div>
+</body></html>
