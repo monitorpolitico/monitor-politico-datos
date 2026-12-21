@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 19.0,
+ "caracteres": 288,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿De verdad el público de Aitana insultó a Pedro Sánchez? Lo comprobamos.",
+   "archivo": "voz/escena-01-01a64dfd566a.mp3",
+   "audio_s": 4.29,
+   "pantalla_s": 5.0,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "No: el audio está cambiado. Son imágenes del Arenal Sound, en Burriana, del uno de agosto de dos mil veinticuatro. En el original, el público grita “Aitana”.",
+   "archivo": "voz/escena-02-d3050ad37a66.mp3",
+   "audio_s": 9.16,
+   "pantalla_s": 10.07,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien te pase el vídeo. Enlace en la biografía.",
+   "archivo": "voz/escena-03-903b4e2bd228.mp3",
+   "audio_s": 3.27,
+   "pantalla_s": 3.93,
+   "sincronia": "tts"
+  }
+ ]
+}
