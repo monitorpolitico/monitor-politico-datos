@@ -1,0 +1,73 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 78.2,
+ "caracteres": 1161,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Un ministro de Rajoy, condenado a doce años de cárcel por espiar… al tesorero de su propio partido. Te lo explico fácil.",
+   "archivo": "voz/escena-01-45ae56fdbc81.mp3",
+   "audio_s": 7.64,
+   "pantalla_s": 8.37,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Bárcenas era el tesorero del PP: llevaba las cuentas. Y guardaba papeles de la caja B del partido, que investigaba un juez.",
+   "archivo": "voz/escena-02-d3d42c2e4a93.mp3",
+   "audio_s": 8.15,
+   "pantalla_s": 9.07,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "De dos mil trece a dos mil quince, Interior pagó a su chófer dos mil euros al mes con fondos reservados: dinero de todos. Le llamaban “el cocinero”: de ahí, Kitchen.",
+   "archivo": "voz/escena-03-500c3c6d5dd1.mp3",
+   "audio_s": 9.75,
+   "pantalla_s": 10.67,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El chófer copió dos móviles y una tableta de Bárcenas, y apartaron al policía que investigaba el caso. Sin permiso de ningún juez.",
+   "archivo": "voz/escena-04-296f2a3d51fd.mp3",
+   "audio_s": 8.15,
+   "pantalla_s": 9.07,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "La Audiencia Nacional acaba de condenar al exministro Fernández Díaz y a su número dos a doce años y tres meses. A Villarejo, a casi doce. Pueden recurrir.",
+   "archivo": "voz/escena-05-f3bca7119e67.mp3",
+   "audio_s": 9.24,
+   "pantalla_s": 10.17,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "¿Y Rajoy? Como testigo, dijo que no sabía nada, y la sentencia no lo aclara. Unos audios nuevos de Villarejo lo señalan, pero es su versión, y Rajoy no está investigado.",
+   "archivo": "voz/escena-06-78afc885e77b.mp3",
+   "audio_s": 9.96,
+   "pantalla_s": 10.87,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Nuestra opinión: usar la policía y el dinero de todos para encubrir a tu partido es de lo más grave en una democracia. Y Rajoy dice que el PP ya pagó en dos mil dieciocho.",
+   "archivo": "voz/escena-07-d539039b8783.mp3",
+   "audio_s": 10.4,
+   "pantalla_s": 11.3,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Si no lo sabía, no se enteraba de lo que hacía su ministro del Interior. Si lo sabía, es peor. Vergonzoso, se mire como se mire.",
+   "archivo": "voz/escena-08-e4701715534e.mp3",
+   "audio_s": 8.07,
+   "pantalla_s": 8.73,
+   "sincronia": "tts"
+  }
+ ]
+}
