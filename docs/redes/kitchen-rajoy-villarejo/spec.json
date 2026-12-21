@@ -1,0 +1,90 @@
+{
+ "fecha": "Diciembre de 2026",
+ "variante": "claro",
+ "portada": {
+  "titular": "Operación Kitchen, explicada fácil",
+  "sub": "Un ministro de Rajoy, condenado por espiar al tesorero de su propio partido."
+ },
+ "claves": [
+  {
+   "icono": "documento",
+   "etq": "Quién es quién",
+   "titular": "Bárcenas guardaba papeles de la caja B del PP",
+   "txt": "Era el tesorero del partido. Sus papeles los investigaba la Audiencia Nacional en el caso Gürtel.",
+   "fuente": "Audiencia Nacional"
+  },
+  {
+   "icono": "dinero",
+   "etq": "El plan",
+   "titular": "2.000 € al mes de fondos reservados al chófer",
+   "txt": "De julio de 2013 a septiembre de 2015, Interior pagó al chófer de Bárcenas, al que llamaban “el cocinero”. De ahí el nombre: Kitchen.",
+   "fuente": "Sentencia de la Audiencia Nacional, 15-12-2026"
+  },
+  {
+   "icono": "escudo",
+   "etq": "Qué hicieron",
+   "titular": "Copiaron sus móviles sin permiso de un juez",
+   "txt": "El chófer copió dos móviles y una tableta de Bárcenas, y apartaron al policía que investigaba el caso.",
+   "fuente": "Sentencia de la Audiencia Nacional, 15-12-2026"
+  },
+  {
+   "icono": "justicia",
+   "etq": "La sentencia",
+   "titular": "12 años y 3 meses para el exministro Fernández Díaz",
+   "txt": "La misma pena para su número dos, Francisco Martínez; 11 años y 11 meses para Villarejo. Pueden recurrir.",
+   "fuente": "Audiencia Nacional, 15-12-2026"
+  },
+  {
+   "icono": "lupa",
+   "etq": "¿Y Rajoy?",
+   "titular": "Dijo que no sabía nada; la sentencia no lo aclara",
+   "txt": "Declaró como testigo. Unos audios nuevos de Villarejo lo señalan, pero es su versión y Rajoy no está investigado.",
+   "fuente": "Audiencia Nacional y elDiario.es"
+  },
+  {
+   "icono": "balance",
+   "etq": "Nuestra lectura · Opinión",
+   "titular": "Usar la policía para encubrir a tu partido",
+   "txt": "Es de lo más grave que puede pasar en una democracia. Rajoy dice que el PP ya pagó en 2018, con la moción de censura.",
+   "fuente": "Opinión del Monitor político"
+  }
+ ],
+ "cierre": {
+  "titular": "Vergonzoso, se mire como se mire",
+  "txt": "Si no lo sabía, no se enteraba de lo que hacía su ministro del Interior. Si lo sabía, es peor.",
+  "web": "Enlace en la biografía",
+  "aviso": "Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "operación Kitchen explicada",
+  "claves": "todas",
+  "maximo": 90,
+  "narracion": [
+   "Un ministro de Rajoy, condenado a doce años de cárcel por espiar… al tesorero de su propio partido. Te lo explico fácil.",
+   "Bárcenas era el tesorero del PP: llevaba las cuentas. Y guardaba papeles de la caja B del partido, que investigaba un juez.",
+   "De dos mil trece a dos mil quince, Interior pagó a su chófer dos mil euros al mes con fondos reservados: dinero de todos. Le llamaban “el cocinero”: de ahí, Kitchen.",
+   "El chófer copió dos móviles y una tableta de Bárcenas, y apartaron al policía que investigaba el caso. Sin permiso de ningún juez.",
+   "La Audiencia Nacional acaba de condenar al exministro Fernández Díaz y a su número dos a doce años y tres meses. A Villarejo, a casi doce. Pueden recurrir.",
+   "¿Y Rajoy? Como testigo, dijo que no sabía nada, y la sentencia no lo aclara. Unos audios nuevos de Villarejo lo señalan, pero es su versión, y Rajoy no está investigado.",
+   "Nuestra opinión: usar la policía y el dinero de todos para encubrir a tu partido es de lo más grave en una democracia. Y Rajoy dice que el PP ya pagó en dos mil dieciocho.",
+   "Si no lo sabía, no se enteraba de lo que hacía su ministro del Interior. Si lo sabía, es peor. Vergonzoso, se mire como se mire."
+  ]
+ },
+ "instagram": {
+  "texto": "Operación Kitchen, explicada fácil 👇\n\n🕵️ Bárcenas era el tesorero del PP y guardaba papeles de la caja B del partido, que investigaba un juez (caso Gürtel).\n\n💶 De julio de 2013 a septiembre de 2015, el Ministerio del Interior pagó a su chófer, al que llamaban “el cocinero”, 2.000 € al mes de fondos reservados: dinero de todos.\n\n📱 El chófer copió dos móviles y una tableta de Bárcenas, y apartaron al policía que investigaba el caso. Sin permiso de ningún juez.\n\n⚖️ El 15 de diciembre, la Audiencia Nacional condenó al exministro del Interior Jorge Fernández Díaz y a su número dos, Francisco Martínez, a 12 años y 3 meses de cárcel. A Villarejo, a 11 años y 11 meses. Pueden recurrir.\n\n❓ ¿Y Rajoy? Como testigo dijo que no sabía nada, y la sentencia no aclara si lo sabía. Unos audios nuevos de Villarejo lo señalan, pero es su versión, y Rajoy no está investigado.\n\nNuestra lectura · Opinión: usar la policía y el dinero de todos para encubrir a tu partido es de lo más grave que puede pasar en una democracia. Rajoy dice que el PP ya pagó en 2018, con la moción de censura. Pero si no lo sabía, no se enteraba de lo que hacía su ministro del Interior; y si lo sabía, es peor. Vergonzoso, se mire como se mire.\n\nFuentes: sentencia de la Audiencia Nacional (15-12-2026), declaración de Rajoy como testigo (23-4-2026) y audios de Villarejo publicados por elDiario.es (16-12-2026).\n\n#kitchen #rajoy #villarejo #barcenas",
+  "alt": [
+   "Portada: operación Kitchen explicada fácil; 12 años de cárcel a un ministro de Rajoy.",
+   "Bárcenas, tesorero del PP, guardaba papeles de la caja B que investigaba un juez.",
+   "Interior pagó al chófer de Bárcenas 2.000 € al mes de fondos reservados; le llamaban “el cocinero”.",
+   "El chófer copió dos móviles y una tableta de Bárcenas sin permiso de un juez.",
+   "Condenas: 12 años y 3 meses para Fernández Díaz y Francisco Martínez; 11 años y 11 meses para Villarejo.",
+   "¿Y Rajoy? Dijo que no sabía nada; la sentencia no lo aclara y no está investigado.",
+   "Opinión: usar la policía y el dinero de todos para encubrir a tu partido es de lo más grave en democracia.",
+   "Cierre: si no lo sabía, no se enteraba; si lo sabía, es peor. Vergonzoso."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Operación Kitchen explicada: Rajoy, Villarejo y el espionaje a Bárcenas",
+  "texto": "Operación Kitchen explicada fácil: el ministro de Rajoy condenado a 12 años, Villarejo y qué pasa con Rajoy. #kitchen #rajoy #villarejo #barcenas"
+ }
+}

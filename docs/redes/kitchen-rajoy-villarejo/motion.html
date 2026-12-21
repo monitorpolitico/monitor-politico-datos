@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<style>
+@font-face{font-family:A;src:url('{{FUENTE}}') format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f6f1e7}
+body{font-family:A,sans-serif;color:#17191f}
+:root{--tq:#13a89e;--tqo:#0a6f69;--tqc:#4fd6cb;--mo:#7b3fe4;--moc:#efe7ff;--tinta:#17191f;--rojo:#d63b2f;--am:#ffd84a;--crema:#f6f1e7;--azul:#1d3557}
+.esc{position:absolute;inset:0;overflow:hidden;visibility:hidden;opacity:0}
+.mancha{position:absolute;border-radius:50%;filter:blur(30px)}
+.c{position:absolute;left:0;right:0;margin:0 auto;width:fit-content}
+.hud{position:absolute;left:90px;right:90px;top:196px;z-index:30}
+.prog{height:9px;border-radius:5px;background:rgba(23,25,31,.12);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--tq);transform-origin:left;transform:scaleX(0)}
+.marca{margin-top:22px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:34px;font-weight:700}
+.marca svg{width:58px;height:38px}
+.subs{position:absolute;left:130px;right:130px;top:1290px;height:150px;z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.linea{position:absolute;bottom:0;display:none;max-width:820px;text-align:center;font-size:50px;line-height:1.16;font-weight:800;color:#fff;
+ background:rgba(23,25,31,.9);border-radius:26px;padding:14px 26px 18px}
+.linea span{display:inline-block}
+.cortina{position:absolute;left:-40px;width:1160px;height:2300px;top:1920px;border-radius:220px;z-index:25}
+.etq{display:inline-block;font-size:40px;font-weight:800;color:var(--tqo);background:#fff;border-radius:99px;padding:10px 28px;box-shadow:0 6px 24px rgba(23,25,31,.08)}
+.fuente{position:absolute;left:130px;right:130px;font-size:30px;color:#5a5f6b;text-align:center}
+.num{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.03em}
+.chip{display:inline-flex;align-items:center;gap:12px;font-size:36px;font-weight:800;background:#fff;border-radius:20px;padding:12px 22px;box-shadow:0 10px 26px rgba(23,25,31,.12)}
+.chip svg{width:46px;height:46px}
+.sello{position:absolute;font-weight:800;color:var(--rojo);border:7px solid var(--rojo);border-radius:14px;padding:6px 22px;letter-spacing:.05em;background:rgba(255,255,255,.85);white-space:nowrap}
+.tarjeta{position:absolute;background:#fff;border-radius:28px;box-shadow:0 14px 34px rgba(23,25,31,.13)}
+/* 1 */
+#s1{background:var(--crema)}
+#s1 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:316px;color:var(--rojo)}
+#foto{position:absolute;left:150px;top:400px;width:780px;height:518px;border-radius:30px;overflow:hidden;box-shadow:0 20px 44px rgba(23,25,31,.22)}
+#foto img{width:100%;height:100%;object-fit:cover;transform-origin:56% 44%}
+#doce{left:0;right:0;margin:0 auto;width:fit-content;top:830px;font-size:62px;transform:rotate(-5deg);z-index:3}
+.l1{position:absolute;left:130px;right:130px;text-align:center;font-weight:800}
+#l1a{top:975px;font-size:50px}
+#l1b{top:1045px;font-size:50px;line-height:1.12}
+#l1b em{font-style:normal;background-repeat:no-repeat;background:linear-gradient(transparent 58%,var(--am) 58%,var(--am) 92%,transparent 92%)}
+#facil{position:absolute;right:120px;top:378px;display:flex;align-items:center;gap:10px;font-size:36px;font-weight:800;background:var(--am);border-radius:18px;padding:10px 20px;transform:rotate(5deg);box-shadow:0 10px 24px rgba(23,25,31,.18);z-index:4}
+#facil svg{width:52px;height:52px}
+/* 2 */
+#s2{background:#fff}
+#barc{left:0;right:0;margin:0 auto;top:330px;width:640px;padding:26px 30px;display:flex;align-items:center;gap:26px}
+#barc svg{flex:0 0 120px;height:120px}
+#barc b{display:block;font-size:54px;font-weight:800}
+#barc span{display:block;font-size:36px;font-weight:700;color:#5a5f6b}
+#libro{position:absolute;left:0;right:0;margin:0 auto;top:560px;width:620px;height:150px;background:#fbf7ec;border:3px solid #e2d6b8;border-radius:18px;padding:16px 26px;color:#6b5a2e}
+#libro b{display:block;font-size:32px;font-weight:800;margin-bottom:8px}
+#libro i{display:block;height:14px;border-radius:5px;background:#d8c9a0;margin:10px 0;transform-origin:left;transform:scaleX(0)}
+#caja{position:absolute;left:0;right:0;margin:0 auto;top:740px;width:360px;height:300px}
+.papel{position:absolute;left:470px;top:760px;width:140px;height:180px;background:#fff;border:3px solid #d6d9e0;border-radius:10px;box-shadow:0 8px 18px rgba(23,25,31,.12)}
+.papel i{display:block;height:12px;margin:18px 16px 0;border-radius:4px;background:#c9cdd6}
+#juez2{left:0;right:0;margin:0 auto;width:fit-content;top:1080px;position:absolute}
+/* 3 */
+#s3{background:var(--crema)}
+#minis{left:0;right:0;margin:0 auto;top:320px;width:620px;padding:20px 28px;display:flex;align-items:center;gap:22px}
+#minis svg{flex:0 0 96px;height:96px}
+#minis b{display:block;font-size:44px;font-weight:800}
+#minis span{display:block;font-size:30px;font-weight:700;color:#5a5f6b}
+#monedas{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+.moneda{position:absolute;left:520px;top:470px;width:44px;height:44px;border-radius:50%;background:#f4b400;border:5px solid #c98f00;box-shadow:0 3px 0 #a87400}
+#pago{left:0;right:0;margin:0 auto;width:fit-content;top:560px;position:absolute;z-index:3}
+#todos{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:648px;font-size:38px;font-weight:800;background:var(--am);border-radius:16px;padding:8px 20px;transform:rotate(-3deg);z-index:3}
+#chofer{left:0;right:0;margin:0 auto;top:760px;width:560px;padding:22px 28px;display:flex;align-items:center;gap:22px}
+#chofer svg{flex:0 0 110px;height:110px}
+#chofer b{display:block;font-size:42px;font-weight:800}
+#chofer span{display:block;font-size:32px;font-weight:800;color:var(--rojo)}
+#kitchen{left:0;right:0;margin:0 auto;width:fit-content;top:1010px;font-size:76px;transform:rotate(-4deg);display:flex;align-items:center;gap:16px}
+#kitchen svg{width:84px;height:84px}
+/* 4 */
+#s4{background:#fff}
+.aparatos{position:absolute;left:0;right:0;top:340px;display:flex;justify-content:center;align-items:flex-end;gap:34px}
+.aparatos svg{filter:drop-shadow(0 10px 18px rgba(23,25,31,.15))}
+#copia{position:absolute;left:0;right:0;margin:0 auto;top:650px;width:640px}
+#copia b{display:block;font-size:34px;font-weight:800;text-align:center;margin-bottom:10px}
+#copia .pista{height:34px;border-radius:17px;background:#e3e5eb;overflow:hidden}
+#copia .pista i{display:block;height:100%;width:100%;background:var(--rojo);transform-origin:left;transform:scaleX(0)}
+#poli{left:0;right:0;margin:0 auto;top:800px;width:640px;padding:20px 26px;display:flex;align-items:center;gap:22px}
+#poli svg{flex:0 0 96px;height:96px}
+#poli b{display:block;font-size:38px;font-weight:800}
+#poli span{display:inline-block;margin-top:6px;font-size:30px;font-weight:800;color:#fff;background:var(--rojo);border-radius:10px;padding:2px 12px}
+#sinjuez{left:0;right:0;margin:0 auto;width:fit-content;top:1010px;font-size:52px;transform:rotate(-4deg)}
+/* 5 */
+#s5{background:#f2f4f8}
+#s5 .etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:318px;color:var(--azul)}
+#mazo{position:absolute;left:0;right:0;margin:0 auto;top:410px;width:170px;height:150px}
+.pena{position:absolute;left:150px;width:780px;height:150px;background:#fff;border-radius:24px;box-shadow:0 10px 26px rgba(23,25,31,.1);padding:18px 24px;overflow:hidden}
+.pena b{display:block;font-size:36px;font-weight:800;position:relative;z-index:2}
+.pena small{display:block;font-size:28px;font-weight:700;color:#5a5f6b;position:relative;z-index:2}
+.pena .anos{position:absolute;right:24px;top:30px;font-size:52px;font-weight:800;color:var(--azul);z-index:2}
+.pena .rejas{position:absolute;left:0;top:0;bottom:0;background:repeating-linear-gradient(90deg,rgba(29,53,87,.14) 0 14px,transparent 14px 40px);transform-origin:left;transform:scaleX(0)}
+#p1{top:600px} #p2{top:770px} #p3{top:940px}
+#recurrir{left:0;right:0;margin:0 auto;width:fit-content;top:1112px;position:absolute;font-size:32px}
+/* 6 */
+#s6{background:#f4f2ff}
+#tit6{position:absolute;left:0;right:0;top:318px;text-align:center;font-size:84px;font-weight:800}
+.paso6{left:150px;width:780px;padding:20px 26px;display:flex;align-items:center;gap:22px}
+.paso6 svg{flex:0 0 84px;height:84px}
+.paso6 small{display:block;font-size:28px;font-weight:800;color:#6a6f7b;letter-spacing:.04em}
+.paso6 b{display:block;font-size:40px;font-weight:800;line-height:1.1}
+#q1{top:460px} #q2{top:640px} #q3{top:820px}
+#sincomp{position:absolute;right:120px;top:800px;font-size:30px;font-weight:800;color:#fff;background:#8a8f9b;border-radius:12px;padding:6px 14px;transform:rotate(5deg);z-index:3}
+#noinv{left:0;right:0;margin:0 auto;width:fit-content;top:1020px;position:absolute;background:var(--tinta);color:#fff}
+/* 7 */
+#s7{background:#17191f;color:#fff}
+.opi{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:318px;font-size:34px;font-weight:800;letter-spacing:.08em;color:var(--tinta);background:var(--am);border-radius:99px;padding:10px 26px}
+.ecu{position:absolute;left:0;right:0;top:450px;display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap;padding:0 130px}
+.ecu .chip{font-size:38px;background:#262a33;color:#fff;box-shadow:none;border:3px solid #3a3f4b}
+.ecu .op{font-size:56px;font-weight:800;color:var(--tqc)}
+#e3{border-color:var(--rojo);color:#ffb3ab}
+#grave{position:absolute;left:90px;right:90px;top:720px;text-align:center;font-size:82px;line-height:1.05;font-weight:800}
+#grave u{text-decoration:none;background-repeat:no-repeat;background:linear-gradient(transparent 62%,var(--rojo) 62%,var(--rojo) 92%,transparent 92%)}
+#pagado{position:absolute;left:150px;right:150px;top:1010px;text-align:center;font-size:34px;font-weight:700;color:#c7ccd6;background:#262a33;border-radius:20px;padding:16px 22px}
+/* 8 */
+#s8{background:#17191f;color:#fff}
+#preg{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:400px;font-size:54px;font-weight:800;background:#262a33;border-radius:22px;padding:14px 30px}
+#ramas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.rama{position:absolute;top:620px;width:370px;height:230px;border-radius:24px;padding:20px 22px;background:#262a33;border:4px solid #3a3f4b;text-align:center}
+.rama b{display:block;font-size:46px;font-weight:800;color:var(--tqc)}
+.rama span{display:block;font-size:34px;line-height:1.15;font-weight:700;margin-top:8px}
+#r-no{left:150px} #r-si{left:560px}
+#r-si b{color:#ff8a7e}
+#verg{left:0;right:0;margin:0 auto;width:fit-content;top:900px;font-size:92px;transform:rotate(-6deg);background:rgba(23,25,31,.9);border-color:var(--rojo);color:#ff6b5e;z-index:3}
+#s8 .fuente{top:1110px;color:#a3a9b6;font-size:26px;line-height:1.35}
+</style>
+<body>
+
+<!-- 1. Gancho -->
+<section class="esc" id="s1">
+ <span class="etq">Operación Kitchen</span>
+ <div id="facil"><svg viewBox="0 0 64 64" fill="#fff" stroke="#17191f" stroke-width="3.5" stroke-linejoin="round"><path d="M18 40c-8 0-12-6-10-12 2-5 8-7 12-5 1-7 7-11 12-11s11 4 12 11c4-2 10 0 12 5 2 6-2 12-10 12z"/><path d="M18 40h28v12H18z"/></svg>Explicado fácil</div>
+ <div id="foto"><img src="../lupa-justicia.jpg" alt=""></div>
+ <div class="sello" id="doce">12 AÑOS DE CÁRCEL</div>
+ <div class="l1" id="l1a">a un ministro de Rajoy</div>
+ <div class="l1" id="l1b">por espiar… al tesorero<br>de <em>su propio partido</em></div>
+</section>
+
+<!-- 2. Quién es quién -->
+<section class="esc" id="s2">
+ <div class="tarjeta" id="barc"><svg viewBox="0 0 64 64" fill="none" stroke="#17191f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="8" width="40" height="48" rx="4"/><path d="M20 20h24M20 30h24M20 40h14"/><path d="M12 8v48" stroke-width="7"/></svg><div><b>Luis Bárcenas</b><span>Tesorero del PP</span></div></div>
+ <div id="libro"><b>Las cuentas del partido</b><i></i><i></i><i></i></div>
+ <svg id="caja" viewBox="0 0 360 300"><path d="M40 110h280v170H40z" fill="#c99a5b" stroke="#8a6330" stroke-width="6" stroke-linejoin="round"/><path id="tapa1" d="M40 110 10 60h150l30 50z" fill="#d9ac6c" stroke="#8a6330" stroke-width="6" stroke-linejoin="round"/><path id="tapa2" d="M320 110l30-50H200l-30 50z" fill="#d9ac6c" stroke="#8a6330" stroke-width="6" stroke-linejoin="round"/><text x="180" y="215" text-anchor="middle" font-family="A" font-weight="800" font-size="64" fill="#5a3d16">CAJA B</text></svg>
+ <div class="papel" id="pa1"><i></i><i></i><i></i><i></i></div>
+ <div class="papel" id="pa2"><i></i><i></i><i></i><i></i></div>
+ <div class="papel" id="pa3"><i></i><i></i><i></i><i></i></div>
+ <span class="chip" id="juez2"><svg viewBox="0 0 64 64" fill="none" stroke="#17191f" stroke-width="4.5" stroke-linecap="round"><path d="M14 30 30 14M24 40 40 24M19 35l16-16"/><path d="M33 33 52 52"/><path d="M8 56h26"/></svg>Lo investigaba un juez (caso Gürtel)</span>
+</section>
+
+<!-- 3. El plan -->
+<section class="esc" id="s3">
+ <div id="monedas"></div>
+ <div class="tarjeta" id="minis"><svg viewBox="0 0 64 64" fill="none" stroke="#1d3557" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24 32 10l26 14z"/><path d="M12 28v22M24 28v22M40 28v22M52 28v22M6 54h52"/></svg><div><b>Ministerio del Interior</b><span>julio de 2013 → septiembre de 2015</span></div></div>
+ <span class="chip" id="pago"><svg viewBox="0 0 64 64" fill="none" stroke="#c98f00" stroke-width="5"><circle cx="32" cy="32" r="22"/><path d="M40 22a12 12 0 1 0 0 20M18 29h16M18 36h16" stroke-linecap="round"/></svg>2.000 € al mes · fondos reservados</span>
+ <div id="todos">= dinero de todos</div>
+ <div class="tarjeta" id="chofer"><svg viewBox="0 0 64 64" fill="#fff" stroke="#17191f" stroke-width="3.5" stroke-linejoin="round"><path d="M18 34c-8 0-12-6-10-12 2-5 8-7 12-5 1-7 7-11 12-11s11 4 12 11c4-2 10 0 12 5 2 6-2 12-10 12z"/><path d="M18 34h28v10H18z"/><circle cx="32" cy="52" r="9" fill="#f1d3b3"/></svg><div><b>El chófer de Bárcenas</b><span id="alias">alias “el cocinero”</span></div></div>
+ <div class="sello" id="kitchen"><svg viewBox="0 0 64 64" fill="none" stroke="#d63b2f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="34" r="18"/><path d="M42 30h18"/></svg>OPERACIÓN KITCHEN</div>
+</section>
+
+<!-- 4. Qué hicieron -->
+<section class="esc" id="s4">
+ <div class="aparatos">
+  <svg id="ap1" width="140" height="240" viewBox="0 0 140 240"><rect x="6" y="6" width="128" height="228" rx="22" fill="#17191f"/><rect x="16" y="26" width="108" height="180" rx="8" fill="#5b8def"/><circle cx="70" cy="220" r="7" fill="#555"/></svg>
+  <svg id="ap2" width="140" height="240" viewBox="0 0 140 240"><rect x="6" y="6" width="128" height="228" rx="22" fill="#17191f"/><rect x="16" y="26" width="108" height="180" rx="8" fill="#13a89e"/><circle cx="70" cy="220" r="7" fill="#555"/></svg>
+  <svg id="ap3" width="300" height="220" viewBox="0 0 300 220"><rect x="6" y="6" width="288" height="208" rx="22" fill="#17191f"/><rect x="24" y="22" width="252" height="176" rx="8" fill="#7b3fe4"/></svg>
+ </div>
+ <div id="copia"><b><span id="copia-a">Copiando datos…</span><span id="copia-b" style="display:none">Copiado</span></b><div class="pista"><i id="barra-copia"></i></div></div>
+ <div class="tarjeta" id="poli"><svg viewBox="0 0 64 64" fill="none" stroke="#1d3557" stroke-width="3.5" stroke-linejoin="round"><path d="M32 6 54 14v16c0 14-10 24-22 28C20 54 10 44 10 30V14z"/><path d="M24 30l6 6 12-12" stroke-linecap="round"/></svg><div><b>El policía que investigaba el caso</b><span>Apartado</span></div></div>
+ <div class="sello" id="sinjuez">SIN PERMISO DE UN JUEZ</div>
+</section>
+
+<!-- 5. La sentencia -->
+<section class="esc" id="s5">
+ <span class="etq">Audiencia Nacional · 15 de diciembre</span>
+ <svg id="mazo" viewBox="0 0 170 150"><g id="martillo"><rect x="30" y="20" width="90" height="44" rx="10" fill="#8a5a2b"/><rect x="66" y="58" width="18" height="70" rx="6" fill="#6b4420"/></g><rect x="20" y="130" width="130" height="16" rx="6" fill="#4a3015"/></svg>
+ <div class="pena" id="p1"><span class="rejas"></span><b>Jorge Fernández Díaz</b><small>exministro del Interior</small><span class="anos">12 a. y 3 m.</span></div>
+ <div class="pena" id="p2"><span class="rejas"></span><b>Francisco Martínez</b><small>su número dos</small><span class="anos">12 a. y 3 m.</span></div>
+ <div class="pena" id="p3"><span class="rejas"></span><b>José Manuel Villarejo</b><small>comisario</small><span class="anos">11 a. y 11 m.</span></div>
+ <span class="chip" id="recurrir">Pueden recurrir</span>
+</section>
+
+<!-- 6. ¿Y Rajoy? -->
+<section class="esc" id="s6">
+ <div id="tit6">¿Y Rajoy?</div>
+ <div class="tarjeta paso6" id="q1"><svg viewBox="0 0 64 64" fill="none" stroke="#7b3fe4" stroke-width="4" stroke-linejoin="round"><path d="M8 12h48v30H26L14 52V42H8z"/></svg><div><small>COMO TESTIGO</small><b>Dijo que no sabía nada</b></div></div>
+ <div class="tarjeta paso6" id="q2"><svg viewBox="0 0 64 64" fill="none" stroke="#1d3557" stroke-width="4" stroke-linejoin="round"><path d="M14 6h26l10 10v42H14z"/><path d="M27 28a5 5 0 1 1 7 5c-2 1-2 3-2 5M32 44v1" stroke-linecap="round"/></svg><div><small>LA SENTENCIA</small><b>No aclara si lo sabía</b></div></div>
+ <div class="tarjeta paso6" id="q3"><svg viewBox="0 0 64 64" fill="none" stroke="#17191f" stroke-width="4" stroke-linejoin="round"><rect x="6" y="14" width="52" height="36" rx="6"/><circle cx="22" cy="32" r="6"/><circle cx="42" cy="32" r="6"/><path d="M22 26h20"/></svg><div><small>AUDIOS NUEVOS DE VILLAREJO</small><b>Lo señalan: es su versión</b></div></div>
+ <span id="sincomp">sin comprobar</span>
+ <span class="chip" id="noinv">Rajoy no está investigado</span>
+</section>
+
+<!-- 7. Opinión -->
+<section class="esc" id="s7">
+ <div class="mancha" style="width:700px;height:700px;right:-280px;top:200px;background:rgba(214,59,47,.25)"></div>
+ <span class="opi">NUESTRA LECTURA · OPINIÓN</span>
+ <div class="ecu"><span class="chip" id="e1">La policía</span><span class="op" id="o1">+</span><span class="chip" id="e2">el dinero de todos</span><span class="op" id="o2">→</span><span class="chip" id="e3">encubrir a tu partido</span></div>
+ <div id="grave">De lo más <u>grave</u> en una democracia</div>
+ <div id="pagado">Rajoy: el PP ya pagó en 2018, con la moción de censura</div>
+</section>
+
+<!-- 8. Cierre -->
+<section class="esc" id="s8">
+ <div class="mancha" style="width:760px;height:760px;left:-300px;top:1050px;background:rgba(214,59,47,.2)"></div>
+ <span class="opi">OPINIÓN</span>
+ <div id="preg">¿Rajoy lo sabía?</div>
+ <svg id="ramas" viewBox="0 0 1080 1920"><path id="ra1" d="M540 490 C 540 560, 335 560, 335 620" fill="none" stroke="#4fd6cb" stroke-width="8" stroke-linecap="round"/><path id="ra2" d="M540 490 C 540 560, 745 560, 745 620" fill="none" stroke="#ff8a7e" stroke-width="8" stroke-linecap="round"/></svg>
+ <div class="rama" id="r-no"><b>No</b><span>No se enteraba de lo que hacía su ministro</span></div>
+ <div class="rama" id="r-si"><b>Sí</b><span>Peor</span></div>
+ <div class="sello" id="verg">VERGONZOSO</div>
+ <div class="fuente">Fuentes: sentencia de la Audiencia Nacional (15-12-2026), declaración de Rajoy como testigo (23-4-2026) y audios de Villarejo publicados por elDiario.es (16-12-2026).</div>
+</section>
+
+<div class="cortina" id="cortina"></div>
+<div class="hud"><div class="prog"><i id="prog"></i></div><div class="marca"><svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="currentColor"/></svg>Monitor político</div></div>
+<div class="subs" id="subs"></div>
+
+<script>window.DATOS = {{DATOS}};</script>
+<script src="{{GSAP}}"></script>
+<script>
+(function(){
+const D = window.DATOS, E = D.escenas;
+window.__faltan = [];
+const norm = w => String(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ]/g,'');
+function T(s, palabra, n, fb){ n = n||1; let c = 0;
+  for (const w of E[s].palabras){ if (norm(w.p) === norm(palabra) && ++c === n) return w.i; }
+  window.__faltan.push(s+':'+palabra); return fb !== undefined ? fb : E[s].inicio + 0.5; }
+const ini = s => E[s].inicio, fin = s => E[s].inicio + E[s].dur;
+const fmt = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const tl = gsap.timeline({paused:true}); window.__tl = tl;
+function cuenta(sel, hasta, t, dur, txt){ const el = document.querySelector(sel), o = {v:0}; el.textContent = '0' + (txt||'');
+  tl.to(o, {v:hasta, duration:dur||1, ease:'power2.out', onUpdate:()=>{ el.textContent = fmt(o.v) + (txt||''); }}, t); }
+let semilla = 7; const azar = () => (semilla = (semilla*16807) % 2147483647) / 2147483647;
+
+tl.to('#prog', {scaleX:1, ease:'none', duration:D.total}, 0);
+function hud(osc, t){ tl.set('.marca', {color: osc ? '#ffffff' : '#17191f'}, t)
+  .set('.prog', {backgroundColor: osc ? 'rgba(255,255,255,.18)' : 'rgba(23,25,31,.12)'}, t)
+  .set('#prog', {backgroundColor: osc ? '#4fd6cb' : '#13a89e'}, t); }
+const ESC = ['#s1','#s2','#s3','#s4','#s5','#s6','#s7','#s8'];
+gsap.set(ESC[0], {autoAlpha:1});
+const COLORES = ['#d63b2f','#f4b400','#1d3557','#d63b2f','#7b3fe4','#17191f','#d63b2f'];
+for (let k = 1; k < ESC.length; k++){
+  const B = ini(k);
+  tl.fromTo('#cortina', {y:0, backgroundColor:COLORES[k-1]}, {y:-1920-190, duration:.34, ease:'power2.in', immediateRender:false}, B-.34);
+  tl.set(ESC[k-1], {autoAlpha:0}, B).set(ESC[k], {autoAlpha:1}, B);
+  tl.to('#cortina', {y:-1920-2300-200, duration:.34, ease:'power2.out'}, B);
+}
+
+const subs = document.getElementById('subs');
+E.forEach((e, s) => {
+  let trozo = [];
+  const cierra = () => { if (!trozo.length) return;
+    const div = document.createElement('div'); div.className = 'linea';
+    trozo.forEach((w, k) => { const sp = document.createElement('span'); sp.textContent = w.p; div.appendChild(sp);
+      if (k < trozo.length - 1) div.appendChild(document.createTextNode(' ')); w.el = sp; });
+    subs.appendChild(div); div._ws = trozo.slice(); trozo = []; };
+  e.palabras.forEach(w => { trozo.push(w); const largo = trozo.map(x => x.p).join(' ').length;
+    if (/[.?!:,…]$/.test(w.p) && trozo.length >= 3 || trozo.length >= 5 || largo > 24) cierra(); });
+  cierra();
+});
+const lineas = [...subs.children];
+lineas.forEach((div, k) => {
+  const ws = div._ws, a = ws[0].i - .05, sig = lineas[k+1] ? lineas[k+1]._ws[0].i - .05 : D.total;
+  const b = Math.min(sig, ws[ws.length-1].f + .7);
+  tl.set(div, {display:'block'}, a).set(div, {display:'none'}, b);
+  tl.fromTo(div, {scale:.92}, {scale:1, duration:.18, ease:'back.out(3)', immediateRender:false}, a);
+  ws.forEach(w => { tl.fromTo(w.el, {color:'#ffffff'}, {color:'#4fd6cb', duration:.06, immediateRender:false}, w.i)
+                      .to(w.el, {color:'#ffffff', duration:.2}, Math.max(w.f, w.i + .15)); });
+});
+const pop = (sel, t, extra) => tl.fromTo(sel, Object.assign({autoAlpha:0, y:30, scale:.9}, extra && extra.de), Object.assign({autoAlpha:1, y:0, scale:1, duration:.35, ease:'back.out(2)', immediateRender:false}, extra && extra.a), t);
+const sello = (sel, t, rot) => tl.fromTo(sel, {autoAlpha:0, scale:2.6, rotation:(rot||-5) - 14}, {autoAlpha:1, scale:1, rotation:rot||-5, duration:.26, ease:'power4.in', immediateRender:false}, t);
+
+// ---------- 1. Gancho ----------
+gsap.set(['#doce','#l1a','#l1b','#facil'], {autoAlpha:0});
+tl.fromTo('#s1 .etq', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35}, .05);
+tl.fromTo('#foto', {autoAlpha:0, scale:.9}, {autoAlpha:1, scale:1, duration:.5, ease:'power3.out'}, .1);
+tl.fromTo('#foto img', {scale:1}, {scale:1.14, duration:fin(0), ease:'none'}, 0);
+pop('#l1a', T(0,'ministro',1,.6) - .2);
+sello('#doce', T(0,'doce',1,1.8) - .05, -5);
+tl.to('#s1', {x:10, duration:.05, yoyo:true, repeat:5, ease:'none'}, T(0,'doce',1,1.8) + .22).set('#s1', {x:0}, T(0,'doce',1,1.8) + .55);
+pop('#l1b', T(0,'espiar',1,3.5) - .2);
+tl.fromTo('#l1b em', {backgroundSize:'0% 100%'}, {backgroundSize:'100% 100%', duration:.5, immediateRender:false}, T(0,'propio',1,5));
+pop('#facil', T(0,'facil',1,fin(0)-.8) - .3, {de:{rotation:-20, scale:.4}, a:{rotation:5}});
+
+// ---------- 2. Quién es quién ----------
+const s2 = ini(1);
+gsap.set(['#libro','#caja','.papel','#juez2'], {autoAlpha:0});
+pop('#barc', s2 + .1);
+const tCu = T(1,'cuentas',1,s2+2);
+pop('#libro', tCu - .3);
+tl.to('#libro i', {scaleX:k => [.92,.7,.84][k], duration:.4, stagger:.15, ease:'power2.out'}, tCu);
+const tCa = T(1,'caja',1,s2+4);
+tl.to('#libro', {autoAlpha:0, y:-20, duration:.3}, tCa - .7);
+pop('#caja', tCa - .5);
+tl.to('#tapa1', {rotation:-28, svgOrigin:'40 110', duration:.4, ease:'back.out(2)'}, tCa - .1);
+tl.to('#tapa2', {rotation:28, svgOrigin:'320 110', duration:.4, ease:'back.out(2)'}, tCa - .1);
+[['#pa1',-250,-210,-16],['#pa2',-70,-290,4],['#pa3',130,-220,18]].forEach(([id,x,y,r],k) =>
+  tl.fromTo(id, {autoAlpha:0, x:0, y:60, rotation:0}, {autoAlpha:1, x:x, y:y, rotation:r, duration:.5, ease:'back.out(1.6)', immediateRender:false}, tCa + .15 + k*.12));
+gsap.set('.papel', {left:470, top:820});
+pop('#juez2', T(1,'juez',1,fin(1)-1) - .25);
+
+// ---------- 3. El plan ----------
+const s3 = ini(2);
+gsap.set(['#pago','#todos','#chofer','#alias','#kitchen'], {autoAlpha:0});
+pop('#minis', s3 + .1);
+const tCh = T(2,'chofer',1,s3+3);
+pop('#chofer', tCh - .3);
+const tEu = T(2,'euros',1,tCh+1);
+pop('#pago', tEu - .3);
+const M = document.getElementById('monedas');
+for (let k = 0; k < 16; k++){ const m = document.createElement('i'); m.className = 'moneda'; M.appendChild(m);
+  const t0 = tEu + k*.28, dx = (azar()-.5)*140;
+  tl.fromTo(m, {x:dx*.3, y:0, autoAlpha:0, scale:.6}, {x:dx, y:300, autoAlpha:1, scale:1, duration:.7, ease:'power1.in', immediateRender:false}, t0)
+    .to(m, {autoAlpha:0, duration:.15}, t0 + .7); }
+gsap.set('.moneda', {autoAlpha:0});
+pop('#todos', T(2,'todos',1,tEu+2.5) - .2, {de:{rotation:-15}, a:{rotation:-3}});
+tl.fromTo('#alias', {autoAlpha:0}, {autoAlpha:1, duration:.3, immediateRender:false}, T(2,'cocinero',1,fin(2)-2) - .2);
+tl.to('#chofer svg', {rotation:-10, duration:.12, yoyo:true, repeat:3, transformOrigin:'50% 80%'}, T(2,'cocinero',1,fin(2)-2));
+sello('#kitchen', T(2,'kitchen',1,fin(2)-.8) - .15, -4);
+
+// ---------- 4. Qué hicieron ----------
+const s4 = ini(3);
+gsap.set(['#ap1','#ap2','#ap3','#copia','#poli','#sinjuez'], {autoAlpha:0});
+const tCo = T(3,'copio',1,s4+.8);
+['#ap1','#ap2','#ap3'].forEach((id,k) => pop(id, T(3, ['moviles','moviles','tableta'][k], 1, tCo+.5+k*.3) - .35 + (k===1?.15:0)));
+pop('#copia', tCo);
+tl.to('#barra-copia', {scaleX:1, duration:1.8, ease:'power1.inOut'}, tCo + .2);
+tl.set('#copia-a', {display:'none'}, tCo + 2.05).set('#copia-b', {display:'inline'}, tCo + 2.05);
+const tAp = T(3,'apartaron',1,tCo+2.4);
+pop('#poli', tAp - .4);
+tl.to('#poli', {x:-1100, rotation:-8, duration:.6, ease:'power2.in'}, T(3,'caso',1,tAp+1.2));
+sello('#sinjuez', T(3,'permiso',1,fin(3)-1.2) - .1, -4);
+
+// ---------- 5. La sentencia ----------
+const s5 = ini(4);
+gsap.set(['#mazo','.pena','#recurrir'], {autoAlpha:0});
+tl.fromTo('#s5 .etq', {y:-40, autoAlpha:0}, {y:0, autoAlpha:1, duration:.4, ease:'back.out(2)'}, s5 + .1);
+const tCd = T(4,'condenar',1,s5+1.4);
+pop('#mazo', s5 + .3);
+tl.fromTo('#martillo', {rotation:-35}, {rotation:12, svgOrigin:'75 128', duration:.18, ease:'power4.in', immediateRender:false}, tCd - .1)
+  .to('#martillo', {rotation:0, svgOrigin:'75 128', duration:.3, ease:'back.out(3)'}, tCd + .08);
+[['#p1','exministro',2.2],['#p2','numero',3.6],['#p3','villarejo',6.5]].forEach(([id,w,fb]) => {
+  const t = T(4, w, 1, s5 + fb);
+  pop(id, t - .3, {de:{x:-60}, a:{x:0}});
+  tl.to(id + ' .rejas', {scaleX:1, duration:.7, ease:'power2.out'}, t + .1); });
+pop('#recurrir', T(4,'recurrir',1,fin(4)-.8) - .3);
+
+// ---------- 6. ¿Y Rajoy? ----------
+const s6 = ini(5);
+gsap.set(['.paso6','#sincomp','#noinv'], {autoAlpha:0});
+tl.fromTo('#tit6', {autoAlpha:0, scale:.7}, {autoAlpha:1, scale:1, duration:.4, ease:'back.out(2.5)'}, s6 + .05);
+pop('#q1', T(5,'testigo',1,s6+1) - .2, {de:{x:-80}, a:{x:0}});
+pop('#q2', T(5,'sentencia',1,s6+3) - .2, {de:{x:-80}, a:{x:0}});
+pop('#q3', T(5,'audios',1,s6+5) - .2, {de:{x:-80}, a:{x:0}});
+tl.fromTo('#sincomp', {autoAlpha:0, scale:2, rotation:-10}, {autoAlpha:1, scale:1, rotation:5, duration:.3, ease:'back.out(2.5)', immediateRender:false}, T(5,'version',1,fin(5)-2.5) - .1);
+pop('#noinv', T(5,'investigado',1,fin(5)-1) - .5);
+
+// ---------- 7. Opinión ----------
+const s7 = ini(6);
+hud(true, s7);
+gsap.set(['.ecu .chip','.ecu .op','#grave','#pagado'], {autoAlpha:0});
+tl.fromTo('#s7 .opi', {autoAlpha:0, scale:.6}, {autoAlpha:1, scale:1, duration:.35, ease:'back.out(2.5)'}, s7 + .05);
+pop('#e1', T(6,'policia',1,s7+1.5) - .15);
+pop('#o1', T(6,'dinero',1,s7+2.2) - .35);
+pop('#e2', T(6,'dinero',1,s7+2.2) - .15);
+pop('#o2', T(6,'encubrir',1,s7+3.4) - .35);
+pop('#e3', T(6,'encubrir',1,s7+3.4) - .15);
+tl.to('#e3', {scale:1.08, duration:.18, yoyo:true, repeat:1}, T(6,'encubrir',1,s7+3.4) + .4);
+const tGr = T(6,'grave',1,s7+5);
+pop('#grave', tGr - .6);
+tl.fromTo('#grave u', {backgroundSize:'0% 100%'}, {backgroundSize:'100% 100%', duration:.5, immediateRender:false}, tGr);
+pop('#pagado', T(6,'rajoy',1,fin(6)-2.5) - .2);
+
+// ---------- 8. Cierre ----------
+const s8 = ini(7);
+gsap.set(['#preg','.rama','#verg','#s8 .fuente'], {autoAlpha:0});
+const raya = (sel, t, d) => { const p = document.querySelector(sel), L = p.getTotalLength();
+  gsap.set(p, {strokeDasharray:L, strokeDashoffset:L}); tl.to(p, {strokeDashoffset:0, duration:d, ease:'power1.inOut'}, t); };
+tl.fromTo('#s8 .opi', {autoAlpha:0}, {autoAlpha:1, duration:.3}, s8 + .05);
+pop('#preg', s8 + .1);
+const tNo = T(7,'sabia',1,s8+.8);
+raya('#ra1', tNo - .1, .4);
+pop('#r-no', tNo + .2);
+const tSi = T(7,'sabia',2,s8+3.5);
+raya('#ra2', tSi - .1, .4);
+pop('#r-si', tSi + .2);
+tl.to('#r-si', {borderColor:'#d63b2f', scale:1.05, duration:.25}, T(7,'peor',1,tSi+.8));
+sello('#verg', T(7,'vergonzoso',1,fin(7)-1.8) - .1, -6);
+tl.to('#s8', {x:12, duration:.05, yoyo:true, repeat:5, ease:'none'}, T(7,'vergonzoso',1,fin(7)-1.8) + .18).set('#s8', {x:0}, T(7,'vergonzoso',1,fin(7)-1.8) + .5);
+tl.fromTo('#s8 .fuente', {autoAlpha:0}, {autoAlpha:1, duration:.4, immediateRender:false}, T(7,'vergonzoso',1,fin(7)-1.8) + .4);
+
+tl.seek(0, false);
+})();
+</script>
+</body></html>
