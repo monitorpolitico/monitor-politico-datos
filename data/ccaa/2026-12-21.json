@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-21",
- "generado": "2026-12-21T06:29:51+00:00",
+ "generado": "2026-12-21T08:26:50+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -412,8 +412,16 @@
   "castillayleon": {
    "boletin": "BOCYL",
    "portada": "https://bocyl.jcyl.es/",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "Boletín del día 21/12/2026 edición 244",
+     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=21/12/2026&edicion=244",
+     "fecha": "2026-12-21",
+     "seccion": "I. Comunidad de Castilla y León",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "cataluna": {
    "boletin": "DOGC",
@@ -793,8 +801,513 @@
   "madrid": {
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "Convocatoria proceso selectivo – Orden 2753/2026, de 2 de diciembre, de la Consejería de Economía, Hacienda y Empleo, por la que se modifica la Orden 2534/2026, de 12 de noviembre, de la Consejería de Economía, Hacienda y Empleo, por la que se convocan pruebas selectivas para el ingreso, por el sistema general de acceso libre y por promoción interna, en el Cuerpo de Técnicos Auxiliares, Escala de Auxiliares de Archivos, Bibliotecas y Museos, de Administración Especial, Grupo C, Subgrupo C1, de la Comunidad de Madrid Orden Nº 1 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-1 publicado el ",
+     "url": "https://www.bocm.es/bocm-20261221-1",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Orden de 11 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Medio Ambiente, Agricultura e Interior, de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación Orden Nº 2 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-2 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-2",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Aspirantes proceso selectivo – Resolución de 10 de diciembre de 2026, de la Dirección General de Función Pública, por la que se aprueban las relaciones provisionales de personas aspirantes admitidas y excluidas en las pruebas selectivas para el ingreso, por el sistema general de acceso libre, en el Cuerpo de Técnicos Superiores Especialistas, Especialidad de Ciencias Humanísticas y Sociales, de Administración Especial, Grupo A, Subgrupo A1, de la Comunidad de Madrid y se publica la relación provisional de personas excluidas y la de aspirantes que han solicitado adaptación, con indicación de si",
+     "url": "https://www.bocm.es/bocm-20261221-3",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Aspirantes proceso selectivo – Resolución de 10 de diciembre de 2026, de la Dirección General de Función Pública, por la que se aprueban las relaciones provisionales de personas aspirantes admitidas y excluidas en las pruebas selectivas para el ingreso, por el sistema general de acceso libre, a plazas de la categoría Conductor (Grupo III, Nivel 5, Área B), y se publica la relación provisional de personas excluidas y la de aspirantes que han solicitado adaptación, con indicación de si deben aportar o no documentación acreditativa de la adaptación solicitada Orden Nº 4 del Boletín Nº 305 / año 2",
+     "url": "https://www.bocm.es/bocm-20261221-4",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Resolución de 11 de diciembre de 2026, de la Dirección General de Recursos Humanos, por la que se resuelve la convocatoria aprobada por Orden de la Consejera de Economía, Hacienda y Empleo de 14 de octubre de 2026 (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 26 de octubre), para la provisión de un puesto de trabajo vacante en la Consejería de Medio Ambiente, Agricultura e Interior (Agencia de Seguridad y Emergencias Madrid 112), de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento d",
+     "url": "https://www.bocm.es/bocm-20261221-5",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Resolución proceso selectivo – Resolución de 16 de diciembre de 2026, de la Dirección General de Función Pública, por la que se resuelve el proceso extraordinario de estabilización de empleo temporal para el acceso a plazas de carácter laboral de la categoría profesional de Técnico en Cuidados Auxiliares de Enfermería (Grupo IV, Nivel 3, Área D) de la Comunidad de Madrid, al amparo de lo recogido en las disposiciones adicionales sexta y octava de la Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público Orden Nº 6 del Boletín Nº 305 / año",
+     "url": "https://www.bocm.es/bocm-20261221-6",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "Convocatoria proceso selectivo – Resolución 78/2026, de 18 de diciembre, del Director del Centro de Enseñanza Superior Cardenal Cisneros, por la que se hace pública la oferta de empleo de una plaza de duración indefinida en la Fundación Universitaria Fray Francisco Jiménez de Cisneros Orden Nº 7 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-7 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-7",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria puesto – Resolución de 16 de diciembre de 2026, de la Dirección Gerencia del Hospital Universitario “Ramón y Cajal” del Servicio Madrileño de Salud, por la que se deja sin efecto la convocatoria de un puesto de Coordinador/a de Urgencias en este centro asistencial para su cobertura mediante nombramiento provisional Orden Nº 8 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-8 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-8",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Concurso de traslados – Resolución de 1 de diciembre de 2026, de la Universidad Politécnica de Madrid, por la que se anuncia convocatoria pública de concurso de traslado para cubrir plazas vacantes en la relación de puestos de trabajo de Personal Técnico, de Gestión y de Administración y Servicios Laboral de esta Universidad Orden Nº 9 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-9 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-9",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Oferta de empleo público – Resolución de 17 de diciembre de 2026, por la que se aprueba la Oferta de Empleo Público de Personal Técnico, de Gestión y Administración y Servicios de la Universidad Rey Juan Carlos para el año 2026 Orden Nº 10 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-10 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-10",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Bases ayudas – Orden 5587/2026, de 2 de diciembre, de la Consejería de Educación, Ciencia y Universidades, por la que se establecen las bases reguladoras de las ayudas para la atracción de talento investigador joven “Amable Liñán” Orden Nº 11 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-11 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-11",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Plan estratégico subvenciones – Orden de 9 de diciembre de 2026, de la Consejería de Vivienda, Transportes e Infraestructuras, por la que se modifica la Orden de 20 de febrero de 2026, de la Consejería de Vivienda, Transportes e Infraestructuras, por la que se aprueba el Plan Estratégico de Subvenciones para el período 2026-2028 Orden Nº 12 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-12 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-12",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Plan estratégico subvenciones – Orden 4995/2026, de 11 de diciembre, de la Consejería de Medio Ambiente, Agricultura e Interior, por la que se modifican las líneas de subvención 5, 6, 7, 8, 9, 10 y 11 del Anexo I del Plan Estratégico de Subvenciones de la Consejería para el período 2024-2027, aprobado mediante Orden 396/2024, de 2 de febrero Orden Nº 13 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-13 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-13",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio ejecución infraestructuras – Convenio de 1 de diciembre de 2026, de ejecución de infraestructuras de alcantarillado Plan Sanea en el municipio de San Sebastián de los Reyes con cargo a cuota suplementaria, entre el Ayuntamiento de San Sebastián de los Reyes, Canal de Isabel II y Canal de Isabel II, Sociedad Anónima, M. P. Orden Nº 14 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-14 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-14",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Presupuesto universidad – Resolución de 11 de diciembre de 2026, de la Universidad Carlos III de Madrid, por la que se acuerda hacer público el Presupuesto de la Universidad para el Ejercicio Económico del año 2027 Orden Nº 15 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-15 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-15",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de cooperación educativa de 1 de diciembre de 2026, entre la Universidad Internacional Villanueva y la Agencia de la Comunidad de Madrid para la Reeducación y Reinserción del Menor Infractor para la realización de prácticas externas Orden Nº 16 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-16 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-16",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 3 de diciembre de 2026, de modificación y segunda prórroga del convenio de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Canal de Isabel II, S. A., M. P., y sus sociedades participadas de nacionalidad española, de 23 de diciembre de 2024 Orden Nº 17 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-17 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-17",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Depósito estatutos – Resolución de 2 de diciembre de 2026, de la Dirección General de Trabajo, de la Consejería de Economía, Hacienda y Empleo, sobre modificación de los estatutos de la asociación denominada Asaja Madrid (Número de depósito 28000332) Orden Nº 18 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-18 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-18",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 9 de diciembre de 2026, de la Secretaría General Técnica de la Consejería de Economía, Hacienda y Empleo, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” en Internet de la formalización del contrato titulado Vigilancia y seguridad en las Oficinas de Empleo de la Consejería de Economía, Hacienda y Empleo de la Comunidad de Madrid Orden Nº 19 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-19 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-19",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Valdepiélagos, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 20 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-20 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-20",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Piñuécar-Gandullas, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 21 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-21 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-21",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Resolución de 2 de diciembre de 2026, del Secretario General Técnico de la Consejería de Educación, Ciencia y Universidades, por la que se dispone la publicación de la convocatoria del contrato de servicios denominado “Limpieza de diferentes inmuebles de la Consejería de Educación, Ciencia y Universidades de la Comunidad de Madrid, dividido en 11 lotes, 2027-2029” Orden Nº 22 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-22 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-22",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Emplazamiento – Resolución de 14 de diciembre de 2026, del Viceconsejero de Política y Organización Educativa de la Consejería de Educación, Ciencia y Universidades, por la que se emplaza a los posibles interesados para que se personen en el recurso contencioso-administrativo interpuesto por la Federación de Servicios a la Ciudadanía de CC OO Orden Nº 23 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-23 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-23",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Emplazamiento – Resolución de 14 de diciembre de 2026, del Viceconsejero de Política y Organización Educativa de la Consejería de Educación y Universidades, por la que se emplaza a os posibles interesados para que se personen en el recurso contencioso-administrativo interpuesto por el Sindicato de Oficios Varios de Villaverde Alto de la CNT, Federación Regional de Enseñanza de Madrid de CC. OO., Sindicato de Enseñanza de la Confederación General del Trabajo CGT de Madrid, Único de Trabajadores Solidaridad Obrera y UGT Servicios Públicos de Madrid Orden Nº 24 del Boletín Nº 305 / año 2026 con C",
+     "url": "https://www.bocm.es/bocm-20261221-24",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 16 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Vivienda, Transportes e Infraestructuras y la Agencia de Vivienda Social de la Comunidad de Madrid, y el Ayuntamiento de Móstoles, por el que se determinan las condiciones para la adjudicación de la promoción de 71 viviendas de protección pública para arrendamiento, trasteros y garaje, situada en la parcela FR-81- PAU 4, de Móstoles (Madrid), cofinanciada con cargo al plan de recuperación, transformación y resiliencia, financiado por la Unión Europea- Next Generation EU Orden Nº 25 del Bo",
+     "url": "https://www.bocm.es/bocm-20261221-25",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Información previa contratación – Resolución de 10 de diciembre de 2026, de la Secretaría General Técnica de la Consejería de Sanidad de la Comunidad de Madrid, por la que se da a conocer mediante anuncio de información previa la contratación prevista del contrato de suministro a adjudicar por procedimiento abierto mediante criterio único denominado “Contrato suministro de preservativos y lubricantes para la prevención del VIH y otras ITS en la Comunidad de Madrid para el año 2027 (3 lotes)”. Expediente: A/SUM-051320/2026 Orden Nº 26 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-26 publi",
+     "url": "https://www.bocm.es/bocm-20261221-26",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 26 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Sanidad, el Servicio Madrileño de Salud y la entidad Sereni Orizzonti 1, S. P. A., sucursal en España para el establecimiento de un depósito de medicamentos vinculado a una oficina de farmacia en centros residenciales Orden Nº 27 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-27 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-27",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 9 de diciembre de 2026, de la Gerencia Asistencial de Atención Primaria del Servicio Madrileño de Salud, por la que se hace pública la formalización del contrato denominado “Acuerdo marco para el suministro de expositores de vacunas y equipos de refrigeración con destino a los Centros dependientes de la Gerencia Asistencial de Atención Primaria del Servicio Madrileño de Salud” Orden Nº 28 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-28 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-28",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 14 de diciembre de 2026, de la Dirección de Gerencia del Centro de Transfusión de la Comunidad de Madrid, por la que se dispone la publicación de la formalización del contrato: “Suministro de sistemas para la determinación de hemoglobina en sangre de donantes” Orden Nº 29 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-29 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-29",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 14 de diciembre de 2026, del Consejero Delegado de la Agencia de Contratación Sanitaria de la Comunidad de Madrid, por la que se hace pública la formalización del contrato: AM PA SUM 45/2025 (A/SUM-003589/2026), denominado “Acuerdo marco para el suministro de dispositivos implantables de neuroestimulación cerebral profunda, nervio vago, seno carotídeo y raíces sacras (5 lotes), con destino a los hospitales pertenecientes al Servicio Madrileño de Salud (SERMAS) Orden Nº 30 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-30 publicado el Lunes, Diciembre",
+     "url": "https://www.bocm.es/bocm-20261221-30",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 11 de diciembre de 2026, de la Dirección Gerencia del Hospital Universitario de “La Princesa”, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del contrato de Suministro, instalación y puesta en funcionamiento de 9 equipos de anestesia de altas prestaciones y de 9 monitores de paciente con destino al bloque quirúrgico, estructurado en dos lotes independientes, para el Hospital Universitario de “La Princesa” de Madrid Orden Nº 31 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-31 publ",
+     "url": "https://www.bocm.es/bocm-20261221-31",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Resolución de 11 de diciembre de 2026, de la Dirección-Gerencia del Hospital Universitario de Getafe, por la que se dispone la publicación en los boletines oficiales de la convocatoria del contrato de “Servicio de Codificación de Episodios Asistenciales del Hospital Universitario de Getafe y Centros Adscritos” Orden Nº 32 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-32 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-32",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 30 de noviembre de 2026, de la Gerencia del Hospital Universitario “Severo Ochoa”, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del contrato de “Servicio de mantenimiento del sistema integral de diagnóstico por imagen (ris/pacs) en el Hospital Universitario “Severo Ochoa” y centro de especialidades María Ángeles López Gómez (A/SER-029158/2026) Orden Nº 33 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-33 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de ",
+     "url": "https://www.bocm.es/bocm-20261221-33",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Declaración ambiental estratégica – Resolución de 10 de diciembre de 2026, de la Directora General de Transición Energética y Economía Circular de la Consejería de Medio Ambiente, Agricultura e Interior, por la que se acuerda hacer público la Declaración Ambiental Estratégica del Plan de Carreteras 2025-2032 de la Comunidad de Madrid, promovido por la Dirección General de Carreteras de la Consejería de Vivienda, Transportes e Infraestructuras. (Expediente: 26-UB2-00042.7/2026, SIA 26/042) Orden Nº 34 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-34 publicado el Lunes, Diciembre 21, 2026 ",
+     "url": "https://www.bocm.es/bocm-20261221-34",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Impacto ambiental – Resolución de 11 de diciembre de 2026, de la Directora General de Transición Energética y Economía Circular de la Consejería de Medio Ambiente, Agricultura e Interior por la que se acuerda hacer público el Informe de Impacto Ambiental del proyecto “Adecuación de Punto Limpio ubicado en Ronda de Valdecarrizo 4” en el término municipal de Tres Cantos, promovido por el Ayuntamiento de Tres Cantos. (Expediente: 26-EIA-00131.1/2025) Orden Nº 35 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-35 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madri",
+     "url": "https://www.bocm.es/bocm-20261221-35",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Vía pecuaria – Resolución de 11 de diciembre de 2026, del Director General de Agricultura, Ganadería y Alimentación, por la que se anuncia la exposición pública relativa a la autorización de ocupación temporal de la vía pecuaria Colada de Valdetorres, Tramo 1, en el término municipal de Fuente el Saz de Jarama, para nueva acometida con n.º de contrato 450139210 en camino de Valdetorres 6G, actuación promovida por Canal de Isabel II, S. A., M. P Orden Nº 36 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-36 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-36",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Plan especial infraestructuras – Publicación de 23 de noviembre de 2026, de la normativa urbanística del PEI “Plan Especial de Infraestructuras PEIPFOT- 172 referente a las plantas solares fotovoltaicas de Quilla Solar, Portalón Solar y Spinnaker Solar y las subestación eléctrica Nimbo y la subestación eléctrica Piñón, así como las líneas eléctricas asociadas” Orden Nº 37 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-37 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-37",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Resolución de 11 de diciembre de 2026, de la Agencia de Seguridad y Emergencias Madrid 112, por la que se anuncia la licitación del contrato “Suministro de dispositivos eléctricos de control para la formación a impartir a policías locales en el Instituto de Formación Integral en Seguridad y Emergencias de la Comunidad de Madrid” Orden Nº 38 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-38 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-38",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Resolución de 11 de diciembre de 2026, de la Agencia de Seguridad y Emergencias Madrid 112 por la que se anuncia la licitación del contrato “Póliza de seguro para el personal incluido en el Acuerdo por el que se regulan las condiciones de trabajo del Cuerpo de Bomberos y para el Cuerpo de Agentes Forestales de la Agencia de Seguridad y Emergencias Madrid 112 (2 lotes)” Orden Nº 39 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-39 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-39",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 27 de noviembre de 2026, de modificación y prórroga del Convenio por el que se articula la Encomienda de Gestión del Ministerio de Agricultura, Pesca y Alimentación al Instituto Madrileño de Investigación y Desarrollo Rural, Agrario y Alimentario, a través del Centro de Selección y Reproducción Animal de Colmenar Viejo para la realización de los trabajos relacionados con la gestión del Banco Nacional de Germoplasma Animal Orden Nº 40 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-40 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-40",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Anuncio de 11 de diciembre de 2026, de Canal de Isabel II, S. A., M. P. por el que se hace pública la convocatoria del contrato por procedimiento abierto para los servicios de asistencia técnica para el desarrollo, seguimiento y mejora del plan de auditoría interna, los sistemas de gestión de riesgos y control interno en Canal de Isabel II, S. A., M. P. Orden Nº 41 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-41 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-41",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 26 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Cultura, Turismo y Deporte, y el Comité Paralímpico Español para la colaboración en la realización del proyecto “Relevo Paralímpico” Orden Nº 42 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-42 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-42",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Madrid. Urbanismo. Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad. Plan especial Orden Nº 43 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-43 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-43",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Algete. Régimen económico. Modificación presupuestaria Orden Nº 44 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-44 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-44",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Aranjuez. Régimen económico. Extracto convocatoria subvenciones Orden Nº 45 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-45 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-45",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Arroyomolinos. Organización y funcionamiento. Delegación funciones Orden Nº 46 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-46 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-46",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Becerril de la Sierra. Régimen económico. Presupuesto general Orden Nº 47 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-47 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-47",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Boadilla del Monte. Ofertas de empleo. Proceso selectivo Orden Nº 48 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-48 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-48",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Boadilla del Monte. Ofertas de empleo. Proceso selectivo Orden Nº 49 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-49 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-49",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Cenicientos. Régimen económico. Calendario fiscal Orden Nº 50 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-50 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-50",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Collado Mediano. Régimen económico. Presupuesto general Orden Nº 51 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-51 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-51",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Fuenlabrada. Régimen económico. Presupuesto general Orden Nº 52 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-52 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-52",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Fuenlabrada. Personal. Relación puestos trabajo Orden Nº 53 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-53 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-53",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Guadalix de la Sierra. Ofertas de empleo. Proceso selectivo Orden Nº 54 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-54 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-54",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– La Serna del Monte. Régimen económico. Presupuesto general Orden Nº 55 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-55 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-55",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Las Rozas de Madrid. Organización y funcionamiento. Informe evaluación edificios Orden Nº 56 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-56 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-56",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Las Rozas de Madrid. Otros anuncios. Autorización demanial Orden Nº 57 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-57 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-57",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Majadahonda. Régimen económico. Presupuesto general Orden Nº 58 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-58 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-58",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Móstoles. Urbanismo. Gerencia Municipal de Urbanismo de Móstoles. Informe evaluación edificios Orden Nº 59 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-59 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-59",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Navarredonda y San Mamés. Régimen económico. Ordenanza Orden Nº 60 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-60 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-60",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Pinto. Ofertas de empleo. Oferta empleo público Orden Nº 61 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-61 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-61",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Pozuelo de Alarcón. Licencias. Licencia actividad Orden Nº 62 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-62 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-62",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Rivas-Vaciamadrid. Urbanismo. Plan urbanístico Orden Nº 63 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-63 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-63",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Torrejón de Velasco. Régimen económico. Calendario fiscal Orden Nº 64 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-64 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-64",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Tres Cantos. Urbanismo. Estudio detalle Orden Nº 65 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-65 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-65",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Villalbilla. Régimen económico. Precio público Orden Nº 66 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-66 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-66",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Villalbilla. Régimen económico. Presupuesto general Orden Nº 67 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-67 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-67",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Villalbilla. Ofertas de empleo. Proceso selectivo Orden Nº 68 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-68 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-68",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Villanueva de la Cañada. Régimen económico. Ordenanza Orden Nº 69 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-69 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-69",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Mancomunidad de Servicios del Suroeste de Madrid. Régimen económico. Presupuesto general Orden Nº 70 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-70 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-70",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Marca Medina, S. Coop. Mad. Disolución cooperativa Orden Nº 71 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-71 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-71",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Consorcio Universitario del Centro Asociado a la UNED en Madrid. Proceso selectivo Orden Nº 72 del Boletín Nº 305 / año 2026 con CVE BOCM-20261221-72 publicado el Lunes, Diciembre 21, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261221-72",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "murcia": {
    "boletin": "BORM",
@@ -809,8 +1322,219 @@
   "paisvasco": {
    "boletin": "BOPV",
    "portada": "https://www.euskadi.eus/bopv/",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "RESOLUCIÓN 916/2026, de 9 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Goierri-Alto Urola, por la que se declara el cese del supervisor del Servicio de Reanimación en la Organización Sanitaria Integrada Goierri-Alto Urola de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605390a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 5112/2026, de 17 de noviembre, del director gerente de la Organización Sanitaria Integrada Araba, por la que se nombra temporalmente, por un plazo de cuatro años prorrogables, jefa de Sección Sanitaria de Neurología en la Organización Sanitaria Integrada Araba de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605391a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 631/2026, de 23 de noviembre, del director gerente de Emergencias por la que se nombra, mediante libre designación, supervisora de Coordinación en Emergencias de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605392a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1929/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de medicina del trabajo, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605393a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1930/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de neurocirugía, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605394a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1931/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de reumatología, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605395a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1932/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a de UGS, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605396a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1933/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista médico/a-técnico/a de unidad de investigación, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605397a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1934/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de diciembre 2025 del concurso de traslados abierto y permanente de la categoría/puesto funcional de facultativo/a especialista técnico/a de farmacia hospitalaria, del grupo profesional de facultativos/as médicos/as y técnicos/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605398a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1935/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de mayo 2026 del concurso de traslados abierto y permanente de la categoría/puesto funcional de técnico/a de dietética, del grupo profesional de técnicos/as especialistas sanitarios/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605399a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1936/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de mayo 2026 del concurso de traslados abierto y permanente de la categoría/puesto funcional de técnico/a de audioprótesis, del grupo profesional de técnicos/as especialistas sanitarios/as, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605400a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1937/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de mayo 2026 del concurso de traslados abierto y permanente de la categoría/puesto funcional de oficial/a de mantenimiento mecánico, del grupo profesional de técnicos/as auxiliares profesionales, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605401a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1938/2026, de 25 de noviembre, de la directora general de Osakidetza-Servicio vasco de salud, por la que se hacen públicas las relaciones de personas admitidas y excluidas y se procede a la asignación definitiva de destinos convocados en el ciclo de mayo 2026 del concurso de traslados abierto y permanente de la categoría/puesto funcional de oficial/a de mantenimiento de carpintería, del grupo profesional de técnicos/as auxiliares profesionales, con destino en las organizaciones de servicios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605402a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "CORRECCIÓN DE ERRORES de la Resolución de 27 de noviembre de 2026, de la directora del Instituto Vasco de Administración Pública, por la que se ordena la publicación de las relaciones definitivas de personas admitidas y excluidas en los procesos selectivos de acceso a determinados cuerpos y escalas de la Administración General de la Comunidad Autónoma del Euskadi.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605403a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 7754/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a de Urgencias Generales de Enfermería (código: 5284) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605404a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 7755/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a UGC PCRON responsable Enfermería (1.ª Amara) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605405a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 7756/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a Hospital Donostia-Hospital de Día Onco-Hematología (código: 14621) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605406a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 7757/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a general de Enfermería (código: 14055) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605407a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 7758/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a Cardiología (Aránzazu 1.ª 4.ª) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605408a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1775/2026, de 12 de noviembre, de la directora de Personas y Talento de Osakidetza-Servicio vasco de salud, por la que se declara desierta la convocatoria realizada mediante la Resolución 1527/2026, de 15 de septiembre, por la que se hace pública la convocatoria para la provisión, mediante el sistema de libre designación, del puesto de jefe/a de Sección Corporativa (Expedientes), en el Servicio de Compra Integrada y Catálogo, en la Subdirección de Análisis Económico y Logística Corporativa, de la Dirección de Estrategia Económica y Transformación, de la Dirección General de Osakidet",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605409a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 1956/2026, de 1 de diciembre, de la directora general de Osakidetza-Servicio vasco de salud, de modificación de la Resolución 1379/2026, de 24 de julio, por la que se nombra el tribunal calificador de las pruebas selectivas para el acceso a la condición de personal estatutario en la categoría de oficial/a (puesto funcional de oficial/a mantenimiento calefactor-fontanero/a) del grupo profesional de técnicos/as auxiliares profesionales con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605410a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 25 de noviembre de 2026, del vicepresidente segundo del Gobierno y consejero de Economía, Trabajo y Empleo, por la que se concede el premio «Juan de los Toyos» al Trabajo correspondiente al año 2026.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605411a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 11 de diciembre de 2026, de la directora general de Osalan-Instituto Vasco de Seguridad y Salud Laborales, por la que se convoca la concesión de las subvenciones para la realización de actividades en el ámbito de la Prevención de Riesgos Laborales en el año 2027.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605412a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "DECRETO 206/2026, de 9 de diciembre, por el que se autoriza a la Administración de la Comunidad Autónoma de Euskadi la toma de participación en la ampliación de capital de la sociedad Bilbao Exhibition Centre, S.A., y se autoriza a la persona representante de las acciones titularidad de la Administración de la Comunidad Autónoma de Euskadi para prestar su conformidad a la modificación del artículo 6 de los estatutos sociales de dicha sociedad.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605413a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 122/2026, de 14 de diciembre, del director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación del Acuerdo de corrección de errores del Acuerdo de Consejo de Gobierno de 9 de junio de 2026, por el que se autoriza la prórroga el Decreto 176/2021, de 6 de julio, por el que se delega la competencia para impartir ciclos formativos de grado básico a ciertos municipios y a una mancomunidad, por un periodo adicional de cinco cursos escolares siendo el primero, el curso 2026-2027 y el último, el curso 2030-2031 y así como la autorización de ",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605414a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 9 de diciembre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se declara el municipio de Deba como zona de mercado residencial tensionado.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605415a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ORDEN de 9 de diciembre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se declara el municipio de Oiartzun como zona de mercado residencial tensionado.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605416a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ACUERDO de 23 de noviembre de 2026, del Consejo de Gobierno de Unibasq-Agencia de Calidad del Sistema Universitario Vasco, por el que acuerda aprobar y publicar la convocatoria ordinaria para la evaluación y acreditación del personal doctor investigador, profesorado agregado, profesorado pleno, profesorado de investigación y del profesorado de las universidades privadas en posesión del título de doctor.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605417a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 3 de diciembre de 2026, de la directora del Instituto Vasco Etxepare, por la que se incrementa la dotación de la convocatoria de subvenciones para la concesión de subvenciones de bolsas de viaje para la internacionalización de personas creadoras y agentes del sector del cine y la literatura fuera del ámbito geográfico del euskera en el año 2026.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605418a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, del director general de la Agencia Vasca del Agua, por la que se anuncia la apertura del período de consulta pública de la Propuesta de Proyecto de revisión del Plan Hidrológico, del período de información pública del Proyecto de revisión del Plan de Gestión del Riesgo de Inundación, de la Propuesta de Plan Especial de actuación ante situaciones de alerta y eventual Sequía y del Estudio Ambiental Estratégico relativo a los citados documentos, correspondientes a la Demarcación Hidrográfica del Cantábrico Oriental en el ámbito de las Cuencas Internas del Pa",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605419a.shtml",
+     "fecha": "2026-12-21",
+     "seccion": "Último boletín",
+     "disposicion": true
+    }
+   ],
+   "estado": "ok"
   },
   "larioja": {
    "boletin": "BOR",

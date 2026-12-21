@@ -1,44 +1,44 @@
 {
- "fecha": "2026-12-19",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261219",
+ "fecha": "2026-12-21",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261221",
  "formato": "json",
- "total_items": 222,
+ "total_items": 306,
  "seccion_I": [
   {
-   "id": "BOE-A-2026-26578",
-   "titulo": "Resolución de 18 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
+   "id": "BOE-A-2026-26656",
+   "titulo": "Acuerdo de Participación para la Encuesta Paris (Patient Reported Indicators Surveys), Encuesta de Resultados y Experiencias de Pacientes con Condiciones Crónicas, hecho en Madrid y París el 7, 28 de septiembre y 5 de octubre de 2026.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE HACIENDA",
-   "epigrafe": "Tabaco. Precios",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26578.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26578"
+   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "epigrafe": "Acuerdos internacionales administrativos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26656.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26656"
   },
   {
-   "id": "BOE-A-2026-26579",
-   "titulo": "Acuerdo de 27 de noviembre de 2026, del Consejo de Gobierno, por el que se fija el calendario de días inhábiles para el año 2027 a efectos del cómputo administrativo.",
+   "id": "BOE-A-2026-26657",
+   "titulo": "Acuerdo suscrito entre el Ministerio del Interior del Reino de España y la Organización Internacional para las Migraciones (OIM) relativo a la realización de proyectos en las áreas temáticas de Retorno Voluntario Asistido y Reintegración y Gestión fronteriza integrada, hecho en Madrid el 3 y 4 de diciembre de 2026.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
-   "epigrafe": "Días inhábiles",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26579.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26579"
+   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "epigrafe": "Acuerdos internacionales administrativos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26657.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26657"
   },
   {
-   "id": "BOE-A-2026-26580",
-   "titulo": "Ley 6/2026, de 7 de octubre, por la que se modifica la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.",
+   "id": "BOE-A-2026-26658",
+   "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Sanidad de la Producción Agroalimentaria y Bienestar Animal, por la que se modifican parcialmente los anexos I, II y III de la Orden APA/2442/2006, de 27 de julio, por la que se establecen medidas específicas de protección en relación con la influenza aviar.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "COMUNIDAD DE MADRID",
-   "epigrafe": "Arrendamientos urbanos. Fianzas",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26580.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26580"
+   "departamento": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+   "epigrafe": "Sanidad animal",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26658.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26658"
   },
   {
-   "id": "BOE-A-2026-26581",
-   "titulo": "Ley 7/2026, de 3 de noviembre, de Defensa del Contribuyente de la Comunidad de Madrid.",
+   "id": "BOE-A-2026-26659",
+   "titulo": "Circular 3/2026, de 14 de diciembre, de la Comisión Nacional del Mercado de Valores, por la que se modifica la Circular 4/2022, de 22 de diciembre, sobre normas contables, cuentas anuales y estados financieros intermedios de las infraestructuras del mercado español de valores.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "COMUNIDAD DE MADRID",
-   "epigrafe": "Defensa del contribuyente",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26581.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26581"
+   "departamento": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
+   "epigrafe": "Mercado de valores",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-A-2026-26659.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26659"
   }
  ],
  "secciones": [
@@ -47,8 +47,10 @@
   "II. Autoridades y personal. - B. Oposiciones y concursos",
   "III. Otras disposiciones",
   "IV. Administración de Justicia",
+  "T.C. Sección del Tribunal Constitucional",
+  "V. Anuncios. - A. Contratación del Sector Público",
   "V. Anuncios. - B. Otros anuncios oficiales",
   "V. Anuncios. - C. Anuncios particulares"
  ],
- "generado": "2026-12-19T08:49+01:00"
+ "generado": "2026-12-21T09:26+01:00"
 }
