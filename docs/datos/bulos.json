@@ -1,58 +1,63 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-21",
  "criterio": "Solo recogemos bulos que ya han revisado verificadores independientes: Maldita.es, Newtral, EFE Verifica y Verificat, miembros de la red internacional de verificadores (IFCN). Lo contamos con nuestras palabras y enlazamos su verificación completa. Elegimos los que más han circulado, sin mirar a qué partido benefician o perjudican.",
  "semana": {
-  "titulo": "Montajes con IA y timos con caras conocidas",
+  "titulo": "Audios trucados, fotos fuera de contexto y falsos avisos de Hacienda y del banco",
   "items": [
    {
-    "id": "feijoo-narcos-ia",
-    "fecha": "2026-12-10",
-    "veredicto": "falso",
+    "id": "aitana-sanchez-audio",
+    "fecha": "2026-12-15",
+    "veredicto": "manipulado",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261210/imagenes-falsas-feijoo-narcotraficantes/",
-    "circula": "Imágenes de Alberto Núñez Feijóo, líder del PP, junto a narcotraficantes como Sito Miñanco o Pablo Escobar, compartidas en redes como si fueran fotos reales.",
-    "explica": "Esas imágenes no son reales. La de Miñanco se hizo con inteligencia artificial: una herramienta de detección encontró la marca de agua invisible que deja el programa que la creó. Las otras son montajes, y Maldita.es ha localizado las fotos originales de las que salen. Lo que sí existe son las fotos de Feijóo con el contrabandista Marcial Dorado en un yate, que publicó El País en 2013.",
-    "pista": "Antes de compartir una foto comprometedora, búscala con Google Lens. Si fuera real, la habrían publicado medios con nombre y fecha. En las imágenes hechas con IA fíjate en manos, letras y fondos: suelen tener fallos."
+    "url": "https://maldita.es/malditobulo/20261215/concierto-aitana-albacete-pedro-sanchez/",
+    "circula": "Un vídeo de un concierto de Aitana en el que el público parece corear un insulto contra Pedro Sánchez. Lo difunde en X y TikTok una cuenta de memes, que dice que fue el 14 de diciembre en La Recueja (Albacete). En 2024 ya circuló situado en otro pueblo.",
+    "explica": "El sonido está cambiado. Las imágenes son del concierto de Aitana en el festival Arenal Sound de Burriana (Castellón), el 1 de agosto de 2024. En el vídeo original, y en otro grabado ese día desde otro ángulo, el público corea “Aitana”. Además, ni su gira actual ni la de 2024 tienen ningún concierto en La Recueja.",
+    "pista": "Si un vídeo de un concierto o de un partido parece demasiado oportuno, busca otras grabaciones del mismo momento: si se oye otra cosa, el audio está montado. Mira también quién lo sube: hay cuentas que solo hacen bromas."
    },
    {
-    "id": "sanchez-dominicana",
-    "fecha": "2026-12-10",
-    "veredicto": "sinpruebas",
+    "id": "hacienda-ciberataque-todos-datos",
+    "fecha": "2026-12-18",
+    "veredicto": "enganoso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261210/cuidado-con-las-afirmaciones-sin-pruebas-sobre-que-pedro-sanchez-ha-huido-a-republica-dominicana-despues-de-renunciar-a-la-secretaria-general-del-psoe/",
-    "circula": "Mensajes en X que aseguran que Pedro Sánchez ya está en República Dominicana, como si hubiera huido después de dejar la dirección del PSOE.",
-    "explica": "No hay ninguna prueba de ese viaje. La agenda oficial de La Moncloa sitúa a Sánchez en España esos días: en el aniversario de la Constitución el 6 de diciembre y en el Consejo de Ministros del 9. Y tenía prevista una reunión con Feijóo en La Moncloa el 14 de diciembre.",
-    "datos": "Sánchez sigue siendo presidente del Gobierno en funciones hasta que tome posesión el nuevo presidente que elija el Congreso.",
+    "url": "https://maldita.es/desinfo/20261218/la-agencia-tributaria-ha-sufrido-un-ciberataque-que-ha-permitido-acceder-a-todos-los-datos-de-los-contribuyentes/",
+    "circula": "Un mensaje que dice que, según los informativos, un ciberataque a la Agencia Tributaria ha dejado al descubierto todos los datos de los contribuyentes, y pide no abrir ningún correo ni SMS.",
+    "explica": "Hubo un ataque, pero no con ese alcance. La Agencia Tributaria detectó accesos no autorizados los días 4 y 9 de diciembre: con consultas masivas a un formulario de su web, los atacantes sacaron nombres y apellidos a partir del NIF. Según Hacienda, no vieron declaraciones, cuentas bancarias ni contraseñas, ni pueden hacer trámites en nombre de nadie. Sí avisa de que puede haber correos y SMS falsos que se hagan pasar por ella.",
+    "datos": "La Agencia Tributaria explicó el 17 de diciembre qué datos se consultaron, bloqueó esos accesos y cerró el formulario. Recuerda que nunca pide contraseñas, códigos ni datos bancarios por correo o SMS.",
     "fdatos": {
-     "t": "Constitución Española, artículo 101",
-     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a101"
+     "t": "Agencia Tributaria, aviso del 17 de diciembre de 2026",
+     "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html"
     },
-    "pista": "Si alguien dice que un político “ha huido”, mira su agenda pública en la web oficial. Un viaje así no pasaría inadvertido para los medios."
+    "pista": "Ante un aviso alarmante “de los informativos”, busca la noticia en un medio o en la web oficial. Y nunca pulses enlaces de un SMS o un correo de Hacienda: entra tú en su sede electrónica."
    },
    {
-    "id": "timo-tiktok-sanchez-feijoo",
-    "fecha": "2026-12-10",
+    "id": "mercado-navidad-utrecht",
+    "fecha": "2026-12-16",
     "veredicto": "falso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261210/pedro-sanchez-promociona-una-plataforma-de-inversion-desarrollada-por-expertos-financieros-en-un-directo-de-tiktok/",
-    "circula": "Anuncios en TikTok en los que Pedro Sánchez o Alberto Núñez Feijóo parecen recomendar una plataforma de inversión llamada QuantumAI: prometen 40.000 euros al mes en el de Sánchez y 1.400 euros al día, “solo para 500 españoles”, en el de Feijóo.",
-    "explica": "Es un timo. Ninguno de los dos ha promocionado nada: los vídeos están hechos con inteligencia artificial, con voz metálica y labios que no van con el sonido. Los enlaces llevan a webs que imitan a El País o al portal oficial Carpeta Ciudadana, y la plataforma no está autorizada por la CNMV.",
-    "datos": "Para ofrecer inversiones en España hay que estar autorizado por la Comisión Nacional del Mercado de Valores (CNMV), que tiene un buscador público de entidades.",
-    "fdatos": {
-     "t": "CNMV, buscador de entidades autorizadas",
-     "url": "https://www.cnmv.es/portal/consultas/busquedaporentidad?tipoBusqueda=ESI&lang=es"
-    },
-    "pista": "Si una cara conocida te promete dinero fácil en un anuncio y te mete prisa (“solo hoy”, “plazas limitadas”), es un timo. Mira la dirección de la web: las del Gobierno acaban en .gob.es."
+    "url": "https://maldita.es/malditobulo/20261216/mercados-navidenos-europa-desinformaciones/",
+    "circula": "Un vídeo que se comparte como si mostrara a sirios protestando en un mercado de Navidad de Alemania, dentro de una ola de mensajes que dicen que en Europa se cancelan o atacan mercados y fiestas navideñas por culpa de los musulmanes.",
+    "explica": "El vídeo se grabó en Utrecht (Países Bajos) el 12 de diciembre, en una celebración del segundo aniversario de la caída del dictador sirio Bashar al Asad; lo confirma la televisión local, RTV Utrecht. No era una protesta ni un mercado navideño. Maldita.es ha desmentido otros mensajes parecidos: la mayoría de los mercados de Alemania se celebran y el Gobierno alemán dice que no se plantea cancelarlos.",
+    "pista": "Si un vídeo de una multitud dice ser de un país, fíjate en carteles, idioma y edificios, y busca la fecha. El mismo vídeo suele aparecer con lugares distintos según quién lo comparta."
    },
    {
-    "id": "muro-ceuta-obra",
-    "fecha": "2026-12-11",
+    "id": "foto-campo-andalucia-mauthausen",
+    "fecha": "2026-12-15",
     "veredicto": "falso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261211/video-de-la-construccion-de-un-muro-en-ceuta-para-impedir-cruces-ilegales-desde-marruecos/",
-    "circula": "Un vídeo compartido en X como si mostrara la construcción de un muro en Ceuta para impedir que se cruce la frontera desde Marruecos.",
-    "explica": "El vídeo es de un muro de las obras de reforma de la zona de La Almadraba, a unos 2 kilómetros de la frontera terrestre. Lo publicó en TikTok el 18 de noviembre la empresa que trabaja en la obra, y El Faro de Ceuta enseñó la misma obra días después.",
-    "pista": "Busca en un mapa el lugar del vídeo: muchas veces está lejos de donde dice el mensaje. Y busca quién lo publicó primero: el vídeo original suele explicar qué es."
+    "url": "https://maldita.es/malditobulo/20261215/una-fotografia-muestra-a-espanoles-en-uno-de-los-52-campos-de-concentracion-de-andalucia/",
+    "circula": "Una foto de prisioneros compartida en X como si mostrara a españoles en uno de los campos de concentración del franquismo en Andalucía.",
+    "explica": "La foto no es de España. Es del campo de Ebensee, que dependía del campo nazi de Mauthausen (Austria), y se tomó el 7 de mayo de 1945, el día de su liberación, según el Museo del Holocausto de Estados Unidos. Los campos de concentración franquistas existieron y están documentados, pero esta imagen no es de ninguno de ellos.",
+    "pista": "Que una causa sea real no hace verdadera cualquier foto que se use para ilustrarla. Busca la imagen con Google Lens: las fotos históricas conocidas suelen estar en archivos y museos con su lugar y su fecha."
+   },
+   {
+    "id": "openbank-llamada-timo",
+    "fecha": "2026-12-18",
+    "veredicto": "falso",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261218/llaman-desde-un-numero-de-movil-haciendose-pasar-por-openbank-para-autorizar-transacciones-bancarias/",
+    "circula": "Llamadas desde un número de móvil en las que alguien dice ser de Openbank y pide autorizar una transacción de 4.000 euros.",
+    "explica": "Es un timo por teléfono, lo que se llama vishing. Openbank dijo el 17 de diciembre que ese número no es suyo y que es un intento de estafa. Ni ese banco ni ningún otro pide claves o códigos por teléfono.",
+    "pista": "Si te llaman “de tu banco” con prisas por una operación que no has hecho, cuelga y llama tú al número oficial de su web o de tu tarjeta. Nunca des claves, PIN ni códigos que te lleguen por SMS."
    }
   ]
  },
