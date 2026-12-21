@@ -1,0 +1,63 @@
+{
+ "fecha": "Lunes, 21 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "¿De verdad el público de Aitana insultó a Pedro Sánchez en un concierto?",
+  "sub": "El bulo de la semana, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "bulo",
+   "etq": "Lo que circula",
+   "titular": "Un vídeo de Aitana con un insulto a Sánchez",
+   "txt": "Lo difunde en X y TikTok una cuenta de memes. Dice que es del 14 de diciembre en La Recueja (Albacete). En 2024 ya circuló, situado en otro pueblo.",
+   "fuente": "Maldita.es"
+  },
+  {
+   "icono": "lupa",
+   "etq": "Veredicto: manipulado",
+   "titular": "El audio está cambiado: el público grita “Aitana”",
+   "txt": "Son imágenes del Arenal Sound en Burriana (Castellón), del 1 de agosto de 2024. En el original se oye “Aitana”. Y no hay ningún concierto suyo en La Recueja.",
+   "fuente": "Maldita.es"
+  },
+  {
+   "icono": "aprende",
+   "etq": "Cómo darte cuenta",
+   "titular": "Busca otra grabación del mismo momento",
+   "txt": "Si un vídeo parece demasiado oportuno, compáralo con otros del mismo concierto o partido: si se oye otra cosa, el audio está montado. Y mira quién lo sube.",
+   "fuente": "Maldita.es"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "Aitana concierto Pedro Sánchez",
+  "gancho": "¿De verdad el público de Aitana insultó a Pedro Sánchez? Lo comprobamos",
+  "sub": "El bulo de la semana, explicado en un minuto.",
+  "claves": [2],
+  "compartir": "Mándaselo a quien te pase el vídeo",
+  "narracion": [
+   "¿De verdad el público de Aitana insultó a Pedro Sánchez? Lo comprobamos.",
+   "No: el audio está cambiado. Son imágenes del Arenal Sound, en Burriana, del uno de agosto de dos mil veinticuatro. En el original, el público grita “Aitana”.",
+   "Mándaselo a quien te pase el vídeo. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Aitana, concierto y Pedro Sánchez: circula un vídeo en el que el público de Aitana parece corear un insulto contra Pedro Sánchez. Es un montaje, según Maldita.es: el audio está manipulado.\n\nLas imágenes son del concierto de Aitana en el Arenal Sound de Burriana (Castellón), el 1 de agosto de 2024. En el vídeo original, y en otro grabado desde otro ángulo, el público corea “Aitana”. El vídeo dice ser del 14 de diciembre en La Recueja (Albacete), pero no hay ningún concierto suyo allí. Lo difunde una cuenta de memes, y ya circuló en 2024 situado en otro pueblo.\n\nCómo darte cuenta: si un vídeo parece demasiado oportuno, busca otras grabaciones del mismo momento. Si se oye otra cosa, el audio está montado.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#bulo #desinformación #Aitana #ArenalSound #política #España",
+  "alt": [
+   "Portada: ¿De verdad el público de Aitana insultó a Pedro Sánchez en un concierto? El bulo de la semana, explicado en un minuto. Lunes, 21 de diciembre.",
+   "Lo que circula: un vídeo de un concierto de Aitana con un insulto a Pedro Sánchez, difundido en X y TikTok por una cuenta de memes. Dice que es del 14 de diciembre en La Recueja (Albacete). En 2024 ya circuló, situado en otro pueblo. Fuente: Maldita.es.",
+   "Veredicto: manipulado. El audio está cambiado: el público grita “Aitana”. Son imágenes del Arenal Sound en Burriana (Castellón), del 1 de agosto de 2024, y no hay ningún concierto suyo en La Recueja. Fuente: Maldita.es.",
+   "Cómo darte cuenta: busca otra grabación del mismo momento. Si un vídeo parece demasiado oportuno y en otras grabaciones se oye otra cosa, el audio está montado. Mira también quién lo sube.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Aitana concierto Pedro Sánchez: el vídeo del insulto tiene el audio trucado",
+  "texto": "Aitana concierto Pedro Sánchez: el vídeo en el que el público parece insultar a Sánchez tiene el audio cambiado, según Maldita.es. Es del Arenal Sound de 2024 y en el original se oye “Aitana”. Fuentes en la web (enlace en la biografía). #bulo #Aitana #ArenalSound #desinformación"
+ }
+}
