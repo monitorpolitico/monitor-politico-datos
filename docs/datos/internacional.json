@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-22",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -7,25 +7,25 @@
    "n": "Gasolina 95",
    "valor": "1,433",
    "u": "€ por litro",
-   "fecha": "2026-12-19",
-   "cambio": "0,1 céntimos menos que el viernes 18 y 2,7 céntimos menos que el miércoles 9",
+   "fecha": "2026-12-20",
+   "cambio": "Igual que el sábado 19 y 1,5 céntimos menos que una semana antes",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica, vía Ballenoil y Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-19-diciembre/"
+    "t": "Ministerio para la Transición Ecológica (Geoportal de Gasolineras), vía Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-domingo-20-de-diciembre-la-gasolina-se-mantiene-en-1433-euros-y-el-diesel-baja-a-1607.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,608",
+   "valor": "1,607",
    "u": "€ por litro",
-   "fecha": "2026-12-19",
-   "cambio": "0,3 céntimos menos que el viernes 18 y 7,8 céntimos menos que el miércoles 9",
+   "fecha": "2026-12-20",
+   "cambio": "0,1 céntimos menos que el sábado 19 y 4,6 céntimos menos que una semana antes",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica, vía Ballenoil y Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-19-diciembre/"
+    "t": "Ministerio para la Transición Ecológica (Geoportal de Gasolineras), vía Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-domingo-20-de-diciembre-la-gasolina-se-mantiene-en-1433-euros-y-el-diesel-baja-a-1607.html"
    }
   },
   {
@@ -45,13 +45,13 @@
    "id": "rebaja",
    "n": "Rebaja del impuesto de los carburantes",
    "valor": "20",
-   "u": "céntimos por litro",
-   "fecha": "2026-12-01",
-   "cambio": "Hasta el 31 de diciembre. Según EFE, el Consejo de Ministros del lunes 21 prevé ampliarla; los céntimos de enero no están decididos",
-   "tend": "igual",
+   "u": "céntimos por litro (15 en la gasolina en enero)",
+   "fecha": "2026-12-22",
+   "cambio": "20 céntimos en la gasolina y el diésel hasta el 31 de diciembre. Prorrogada hasta el 31 de enero: en enero, 15 céntimos en la gasolina y 20 en el diésel",
+   "tend": "baja",
    "fuente": {
-    "t": "Real Decreto-ley 25/2026; prórroga, según la agenda de EFE (Infobae)",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/19/temas-del-dia-de-efe-espana-del-domingo-20-de-diciembre-de-2026/"
+    "t": "Real Decreto-ley 49/2026 (BOE, 22 de diciembre) y La Moncloa",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787"
    }
   },
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "escudo-social-enero-2027",
+   "fecha": "2026-12-22",
+   "region": "Oriente Medio",
+   "tema": "energia",
+   "titular": "La rebaja de los carburantes por la crisis de Oriente Medio sigue en enero, más pequeña en la gasolina",
+   "txt": "El BOE publica hoy el Real Decreto-ley 49/2026, que alarga hasta el 31 de enero de 2027 parte de las medidas aprobadas por la crisis de Oriente Medio. El impuesto de los carburantes seguirá rebajado 15 céntimos por litro en la gasolina y 20 en el diésel, y siguen los descuentos reforzados del bono social de la luz (42,5% y 57,5%).",
+   "claro": "Hasta el 31 de diciembre la rebaja es de 20 céntimos en los dos carburantes; desde el 1 de enero, la de la gasolina baja a 15. Según La Moncloa, la gasolina 95 ha pasado de 1,93 a 1,45 euros por litro de media desde septiembre.",
+   "src": "BOE (Real Decreto-ley 49/2026) y referencia del Consejo de Ministros (La Moncloa)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
+   "tipo": "oficial"
+  },
   {
    "id": "golfo-petroleros-17-diciembre",
    "fecha": "2026-12-17",
@@ -239,18 +251,6 @@
    "ccaa": [
     "ceuta"
    ]
-  },
-  {
-   "id": "tjue-jove-salvado",
-   "fecha": "2026-12-03",
-   "region": "Unión Europea",
-   "tema": "ue",
-   "titular": "La justicia europea no frena la amnistía de Jové y Salvadó",
-   "txt": "El Tribunal de Justicia de la UE ha rechazado las preguntas del Tribunal Superior de Justicia de Cataluña sobre si se puede amnistiar a Josep Maria Jové y Lluís Salvadó, dirigentes de ERC acusados de malversación por el referéndum del 1 de octubre de 2017. Entre otras cosas, dice que no cuenta como daño al dinero de la UE lo que España dejaría de aportarle si una parte del país se independizara.",
-   "claro": "La ley de amnistía no se aplica a delitos que perjudiquen el dinero de la UE. Ahora el tribunal catalán tiene que decidir si les aplica la amnistía; no hay fecha.",
-   "src": "Infobae",
-   "url": "https://www.infobae.com/espana/2026/12/03/el-tribunal-de-justicia-de-la-union-europea-allana-la-amnistia-para-josep-maria-jove-y-lluis-salvado-dos-de-los-principales-organizadores-del-1-o/",
-   "tipo": "prensa"
   }
  ],
  "cadenas": [
@@ -300,8 +300,8 @@
  ],
  "vigilar": [
   {
-   "fecha": "2026-12-31",
-   "txt": "Acaba la rebaja de 20 céntimos por litro en los carburantes, salvo que se prorrogue. Según EFE, el Consejo de Ministros del lunes 21 prevé ampliarla; según Vozpópuli, el diésel podría seguir con 20 céntimos en enero y la gasolina, con menos."
+   "fecha": "2027-01-31",
+   "txt": "Acaba la prórroga del escudo social por la crisis de Oriente Medio: la rebaja de los carburantes (15 céntimos en la gasolina y 20 en el diésel en enero) y los descuentos reforzados del bono social de la luz, salvo nueva prórroga. El nuevo Congreso tiene que convalidar el decreto."
   },
   {
    "fecha": "2027-01-21",
