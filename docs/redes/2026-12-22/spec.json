@@ -1,0 +1,89 @@
+{
+ "fecha": "Martes, 22 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Qué pasa con la gasolina en enero? La rebaja sigue, pero más pequeña",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "15",
+   "unidad": "céntimos por litro",
+   "texto": "de rebaja en la gasolina en enero (ahora son 20)"
+  }
+ },
+ "claves": [
+  {
+   "icono": "energia",
+   "etq": "Gasolina y diésel",
+   "titular": "La rebaja de los carburantes sigue en enero",
+   "txt": "En enero, la rebaja del impuesto será de 15 céntimos por litro en la gasolina y de 20 en el diésel. Ahora son 20 en los dos. Dura hasta el 31 de enero.",
+   "fuente": "BOE y La Moncloa"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Factura de la luz",
+   "titular": "El bono social mantiene su descuento en enero",
+   "txt": "Sigue el descuento del bono social de la luz: 42,5% para hogares vulnerables y 57,5% para los vulnerables severos. Y no se les puede cortar la luz, el agua ni el gas.",
+   "claro": "Sin la prórroga, estos descuentos habrían bajado el 1 de enero.",
+   "fuente": "La Moncloa"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Congreso",
+   "titular": "Hoy se votan las pensiones y los abonos",
+   "txt": "La Diputación Permanente vota cinco decretos que ya se aplican, como la subida del 3,5% de las pensiones y los descuentos del transporte en 2027.",
+   "claro": "Si un decreto no se convalida, deja de valer. Según EITB, la previsión es que salgan los cinco.",
+   "fuente": "EITB y El Español"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Indultos",
+   "titular": "El exfiscal general, indultado en parte",
+   "txt": "Sus dos años de inhabilitación quedan en un mes. El Gobierno en funciones indulta también al maquinista del accidente de Angrois, que no tendrá que entrar en prisión.",
+   "claro": "Un indulto perdona parte de la pena, pero no borra la condena. PP y Vox critican el del exfiscal.",
+   "fuente": "BOE"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "Nuevas Cortes",
+   "titular": "PP y Vox acuerdan el reparto de las Mesas",
+   "txt": "Según fuentes del PP, el PP presidirá el Congreso y el Senado, y Vox tendrá una vicepresidencia y una secretaría en el Congreso. Las nuevas Cortes empiezan mañana.",
+   "claro": "La Mesa decide qué se vota y cuándo. El acuerdo para un Gobierno de Feijóo aún no está cerrado.",
+   "fuente": "Europa Press y Demócrata"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "rebaja gasolina enero 2027",
+  "claves": [
+   1
+  ],
+  "compartir": "Pásaselo a quien tenga coche",
+  "narracion": [
+   "¿Qué pasa con la gasolina en enero? La rebaja sigue, pero más pequeña.",
+   "La rebaja de los carburantes sigue en enero. Será de quince céntimos por litro en la gasolina y de veinte en el diésel. Ahora son veinte en los dos. Dura hasta el treinta y uno de enero.",
+   "Pásaselo a quien tenga coche. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Rebaja de la gasolina en enero de 2027: el descuento en el impuesto de los carburantes se alarga hasta el 31 de enero, pero en la gasolina baja de 20 a 15 céntimos por litro. En el diésel sigue en 20. También sigue un mes más el descuento reforzado del bono social de la luz. Lo publica hoy el BOE.\n\nEn el resto del día: la Diputación Permanente vota la subida del 3,5% de las pensiones y los descuentos de los abonos de transporte de 2027; el BOE publica el indulto parcial al exfiscal general Álvaro García Ortiz, y PP y Vox acuerdan el reparto de las Mesas del Congreso y del Senado, que se constituyen mañana.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#gasolina #carburantes #bonosocial #política #España",
+  "alt": [
+   "Portada: ¿Qué pasa con la gasolina en enero? La rebaja sigue, pero más pequeña. Lo que ha pasado hoy en política, explicado en un minuto. Martes, 22 de diciembre. Gráfico con una cifra grande: 15 céntimos por litro de rebaja en la gasolina en enero; ahora son 20.",
+   "La rebaja de los carburantes sigue en enero: 15 céntimos por litro en la gasolina y 20 en el diésel. Ahora son 20 en los dos. Dura hasta el 31 de enero.",
+   "El bono social de la luz mantiene su descuento en enero: 42,5% para hogares vulnerables y 57,5% para los vulnerables severos. No se les puede cortar la luz, el agua ni el gas.",
+   "Hoy la Diputación Permanente vota cinco decretos, entre ellos la subida del 3,5% de las pensiones y los descuentos del transporte en 2027. Si no se convalidan, dejan de valer.",
+   "El exfiscal general, indultado en parte: sus dos años de inhabilitación quedan en un mes. También se indulta al maquinista del accidente de Angrois.",
+   "PP y Vox acuerdan el reparto de las Mesas: según fuentes del PP, el PP presidirá el Congreso y el Senado y Vox tendrá una vicepresidencia y una secretaría en el Congreso.",
+   "Todo, con sus fuentes, en la web. Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Rebaja gasolina enero 2027: sigue, pero baja de 20 a 15 céntimos",
+  "texto": "Rebaja gasolina enero 2027: el descuento en el impuesto se alarga hasta el 31 de enero, pero en la gasolina baja de 20 a 15 céntimos por litro. En el diésel sigue en 20. Lo publica hoy el BOE. #gasolina #carburantes #diesel #precios"
+ }
+}
