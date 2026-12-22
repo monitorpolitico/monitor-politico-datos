@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 19.5,
+ "caracteres": 309,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Qué pasa con la gasolina en enero? La rebaja sigue, pero más pequeña.",
+   "archivo": "voz/escena-01-ca73b7024478.mp3",
+   "audio_s": 4.36,
+   "pantalla_s": 5.07,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "La rebaja de los carburantes sigue en enero. Será de quince céntimos por litro en la gasolina y de veinte en el diésel. Ahora son veinte en los dos. Dura hasta el treinta y uno de enero.",
+   "archivo": "voz/escena-02-d798f08e3f9c.mp3",
+   "audio_s": 9.82,
+   "pantalla_s": 10.73,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien tenga coche. Enlace en la biografía.",
+   "archivo": "voz/escena-03-d9652c7096e6.mp3",
+   "audio_s": 3.05,
+   "pantalla_s": 3.73,
+   "sincronia": "tts"
+  }
+ ]
+}
