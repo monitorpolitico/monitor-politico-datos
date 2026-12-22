@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-22",
- "generado": "2026-12-22T07:34:52+00:00",
+ "generado": "2026-12-22T08:10:08+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -689,8 +689,695 @@
   "madrid": {
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "Ley – Ley 11/2026, de 18 de diciembre, de la Administración Digital e Inteligencia Artificial de la Comunidad de Madrid Orden Nº 1 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-1 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-1",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "Concurso de méritos – Orden de 15 de diciembre de 2026, del Consejero de Presidencia, Justicia y Administración Local, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Presidencia, Justicia y Administración Local, por el procedimiento de Concurso de Méritos Orden Nº 2 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-2 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-2",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Bolsa de trabajo – Resolución de 14 de diciembre de 2026, del Consejero Delegado de Planifica Madrid, Proyectos y Obras, M. P., S. A., por la que se aprueba y publica la constitución de la bolsa de trabajo de personal laboral temporal, de la categoría profesional de Titulado Superior (Grupo I, Nivel 9, Área A), especialidad Arquitectura, de la empresa pública de la Comunidad de Madrid, Planifica Madrid, Proyectos y Obras, M. P., S. A. Orden Nº 3 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-3 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-3",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Orden de 14 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se resuelve la convocatoria aprobada por Orden de 29 de octubre de 2026 (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 10 de noviembre), para la provisión de puestos de trabajo vacantes en la citada Consejería por el procedimiento de Libre Designación Orden Nº 4 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-4 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-4",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Orden de 14 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se resuelve la convocatoria aprobada por Orden de 8 de octubre de 2026 (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 20 de octubre), para la provisión de varios puestos de trabajo vacantes en la citada Consejería por el procedimiento de Libre Designación Orden Nº 5 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-5 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-5",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Concurso de méritos – Orden de 14 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Economía, Hacienda y Empleo por el procedimiento de Concurso de Méritos Orden Nº 6 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-6 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-6",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Orden de 14 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se resuelve la convocatoria aprobada por Orden de 7 de octubre de 2026 (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 19 de octubre), para la provisión de un puesto de trabajo vacante en la citada Consejería por el procedimiento de Libre Designación Orden Nº 7 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-7 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-7",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Tribunal proceso selectivo – Resolución de 14 de diciembre de 2026, de la Dirección General de Función Pública, por la que se hace pública la composición del Tribunal Calificador de las pruebas selectivas para el ingreso, por el sistema general de acceso libre, en el Cuerpo de Técnicos y Diplomados Especialistas, Escala de Asistentes Sociales, de Administración Especial, Grupo A, Subgrupo A2, de la Comunidad de Madrid, convocadas mediante Orden 1049/2026, de 13 de abril, de la Consejería de Economía, Hacienda y Empleo Orden Nº 8 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-8 publicado e",
+     "url": "https://www.bocm.es/bocm-20261222-8",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Tribunal proceso selectivo – Resolución de 14 de diciembre de 2026, de la Dirección General de Función Pública, por la que se modifica la composición del Tribunal Calificador de las pruebas selectivas para el ingreso, por el sistema general de acceso libre, en el Cuerpo de Subinspección Sanitaria, de Administración Especial, Grupo A, Subgrupo A2, de la Comunidad de Madrid, convocadas mediante Orden 196/2026, de 23 de enero, de la Consejería de Economía, Hacienda y Empleo Orden Nº 9 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-9 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial d",
+     "url": "https://www.bocm.es/bocm-20261222-9",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Tribunal proceso selectivo – Resolución de 14 de diciembre de 2026, de la Dirección General de Función Pública, por la que se modifica la composición del Tribunal Calificador de las pruebas selectivas para el ingreso, por el sistema general de acceso libre, en el Cuerpo de Técnicos Superiores de Salud Pública, Escala de Medicina y Cirugía, de administración especial, Grupo A, Subgrupo A1, de la Comunidad de Madrid, convocadas mediante Orden 395/2026, de 11 de febrero de 2026, de la Consejería de Economía, Hacienda y Empleo Orden Nº 10 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-10 publ",
+     "url": "https://www.bocm.es/bocm-20261222-10",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Resolución de 15 de diciembre de 2026, de la Dirección General de Recursos Humanos, por la que se resuelve la convocatoria aprobada por Orden de la Consejera de Economía, Hacienda y Empleo de 14 de octubre de 2026 (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 26 de octubre), para la provisión de un puesto de trabajo vacante en la Consejería de Vivienda, Transportes e Infraestructuras, de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación Orden Nº 11 del Boletín Nº",
+     "url": "https://www.bocm.es/bocm-20261222-11",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Resolución de 15 de diciembre de 2026, de la Dirección General de Recursos Humanos, por la que se resuelve la convocatoria aprobada por Orden de la Consejera de Economía, Hacienda y Empleo de 15 de septiembre de 2026 (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 25 de septiembre), para la provisión de un puesto de trabajo vacante en la Consejería de Sanidad, de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación Orden Nº 12 del Boletín Nº 306 / año 2026 con CVE BOC",
+     "url": "https://www.bocm.es/bocm-20261222-12",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Orden 5982/2026, de 10 de diciembre, de la Consejera de Educación, Ciencia y Universidades, por la que se resuelve la convocatoria aprobada por Orden 3838/2026, de 11 de septiembre (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 14 de octubre), para la provisión de un puesto de trabajo vacante por el procedimiento de Libre Designación Orden Nº 13 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-13 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-13",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Orden 6010/2026, de 14 de diciembre, de la Consejera de Educación, Ciencia y Universidades, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Educación, Ciencia y Universidades, por el procedimiento de Libre Designación Orden Nº 14 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-14 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-14",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria personal docente – Resolución de 4 de diciembre de 2026, de la Dirección General de Recursos Humanos, por la que se convoca lista extraordinaria permanentemente abierta en determinada especialidad y cuerpo Orden Nº 15 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-15 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-15",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Concurso de méritos – Resolución de 4 de diciembre de 2026, de la Dirección General de Recursos Humanos, por la que se aprueban y publican las listas definitivas de seleccionados con indicación de la plaza adjudicada, en el procedimiento de Concurso de Méritos para la provisión temporal de plazas de Asesor de Formación en el Instituto Superior Madrileño de Innovación Educativa (ISMIE) y en los Centros Territoriales de Innovación y Formación (CTIF) de la Comunidad de Madrid, convocado por Resolución de 10 de septiembre de 2026 Orden Nº 16 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-16 p",
+     "url": "https://www.bocm.es/bocm-20261222-16",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Orden 2011/2026, de 14 de diciembre, de la Consejera de Sanidad, por la que se resuelve la convocatoria aprobada por Orden 812/2026, de 20 de mayo, de esta Consejería de Sanidad (BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de 3 de junio), para la provisión de un puesto de trabajo vacante en la citada Consejería por el procedimiento de Libre Designación Orden Nº 17 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-17 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-17",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Puesto libre designación – Orden 5159/2026, de 14 de diciembre, del Consejero de Medio Ambiente, Agricultura e Interior, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Medio Ambiente, Agricultura e Interior, por el procedimiento de Libre Designación Orden Nº 18 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-18 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-18",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Crédito presupuestario ayudas – Orden de 9 de diciembre de 2026, de la Consejería de Economía, Hacienda y Empleo, por la que se declara el importe de los créditos presupuestarios disponibles, tramitada de forma anticipada, para la concesión directa en el año 2027 de ayudas a personas desempleadas, mayores de 52 años, que cursen Certificados Profesionales en centros con ofertas formativas financiadas por la Comunidad de Madrid Orden Nº 19 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-19 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-19",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Crédito presupuestarios ayudas – Orden de 14 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se declara el importe de la ampliación del crédito presupuestario disponible para financiar la concesión directa, en el año 2026, de subvenciones correspondientes a las ayudas para el crecimiento o consolidación de los trabajadores autónomos y las microempresas madrileñas Orden Nº 20 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-20 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-20",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio colectivo – Resolución de 11 de diciembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del convenio colectivo del Sector de Empleados de Fincas Urbanas, suscrito por la organización empresarial CEIM y por la representación sindical CC. OO., SPCV y UGT (Código número 28008125011993) Orden Nº 21 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-21 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-21",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Concesión subvenciones – Resolución de 14 de diciembre de 2026, de la Dirección General de Ayudas y Acceso a la Vivienda, por la que se aprueba el listado adicional provisional de solicitantes requeridos a subsanar, en el proceso de concurrencia competitiva para la obtención de las subvenciones al alquiler de vivienda en la Comunidad de Madrid convocadas para el año 2025, mediante Orden de 22 de octubre de 2025 Orden Nº 22 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-22 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-22",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Carta de servicios – Resolución de 15 de octubre de 2026, de la Gerencia del Hospital “Gregorio Marañón”, por la que se aprueba la Carta de Servicios del Servicio de Psiquiatría del Adulto Orden Nº 23 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-23 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-23",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Extracto convocatoria subvenciones – Extracto de la Orden 4647/2026, de 25 de noviembre, de la Consejería de Medio Ambiente, Agricultura e Interior, por la que se aprueba la convocatoria de ayudas para actuaciones de eficiencia energética en pyme y gran empresa del sector industrial en la Comunidad de Madrid Orden Nº 24 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-24 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-24",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Concesión subvenciones – Acuerdo de 18 de diciembre de 2026, de Consejo de Administración de la Agencia de Seguridad y Emergencias de Madrid 112, por el que se aprueba la concesión de la subvención de 2026 para la concesión de ayudas a los municipios de la Comunidad de Madrid en materia de protección civil Orden Nº 25 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-25 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-25",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Plan estratégico subvenciones – Orden 4002/2026, de 3 de diciembre, de la Consejería de Familia, Juventud y Asuntos Sociales, por la que se modifica la Orden 300/2026, de 10 de febrero, de la Consejería de Familia, Juventud y Asuntos Sociales, por la que se aprueba el Plan Estratégico de Subvenciones 2026 de la Consejería de Familia, Juventud y Asuntos Sociales de la Comunidad de Madrid, modificada mediante Orden 1122/2026, de 4 de mayo, y mediante Orden 3670/2026, de 5 de noviembre Orden Nº 26 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-26 publicado el Martes, Diciembre 22, 2026 - Bol",
+     "url": "https://www.bocm.es/bocm-20261222-26",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Concesión ayudas – Orden 4207/2026, de 14 de diciembre, de la Consejería de Familia, Juventud y Asuntos Sociales, por la que se concede ayudas del Bono Social Térmico 2025 a 253 beneficiarios (Fase 6) del bono social eléctrico a 31 de diciembre de 2024 en la Comunidad de Madrid Orden Nº 27 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-27 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-27",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 1 de diciembre de 2026, en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y el Ente Público Canal de Isabel II Orden Nº 28 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-28 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-28",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Resolución de 9 de diciembre de 2026, de la Dirección General de Patrimonio y Contratación de la Consejería de Economía, Hacienda y Empleo, por la que se ordena la publicación en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID de la adenda de 1 de diciembre de 2026 al convenio de colaboración suscrito con el Ministerio de Vivienda y Agenda Urbana para la ejecución del programa de impulso a la rehabilitación de edificios públicos Orden Nº 29 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-29 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-29",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 10 de diciembre de 2026, de la Secretaria General Técnica de la Consejería de Economía, Hacienda y Empleo, por la que se hace pública la formalización del acuerdo marco de servicios dirigidos a la compra de espacios en medios de comunicación y demás soportes publicitarios, para la difusión de campañas de publicidad institucional y otros anuncios oficiales de la Comunidad de Madrid Orden Nº 30 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-30 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-30",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Depósito estatutos – Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre modificación de los Estatutos de la Organización Sindical, denominada Sindicato de Médicos de Madrid (N.o de Depósito 28100073) Orden Nº 31 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-31 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-31",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 26 de noviembre de 2026, entre el Instituto de Turismo de España (Turespaña) y la Comunidad de Madrid (Consejería de Economía, Hacienda y Empleo, Dirección General de Formación), para programa de formación en promoción exterior del turismo y generación del conocimiento en el Instituto de Turismo de España y en las Consejerías de Turismo en las Misiones Diplomáticas de España Orden Nº 32 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-32 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-32",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 3 de diciembre de 2026, de la Dirección General de Infraestructuras y Servicios de la Consejería de Educación, Ciencia y Universidades, por la que se dispone la publicación en el “perfil del contratante” de la formalización del acuerdo marco de servicio de supervisión y control de calidad de los proyectos básicos y de ejecución y de control de calidad de las obras de edificaciones dependientes de la Consejería de Educación, Ciencia y Universidades Orden Nº 33 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-33 publicado el Martes, Diciembre 22, 2026 - ",
+     "url": "https://www.bocm.es/bocm-20261222-33",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Emplazamiento – Resolución de 16 de diciembre de 2026, del Viceconsejero de Política y Organización Educativa de la Consejería de Educación, Ciencia y Universidades, por la que se emplaza a los posibles interesados para que se personen en el recurso contencioso-administrativo interpuesto por la Federación Estatal de Trabajadores de las Administraciones Públicas de la CGT y Sindicato de Administración Pública de Madrid de la Confederación General del Trabajo Orden Nº 34 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-34 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunid",
+     "url": "https://www.bocm.es/bocm-20261222-34",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Adjudicación contrato – Anuncio de 17 de diciembre de 2026, de adjudicación del contrato titulado “Servicio de mantenimiento integral de 460 pupitres de control de peaje” (Expediente 6012600218) Orden Nº 35 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-35 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-35",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Emplazamiento – Resolución de 1 de diciembre de 2026, del Director General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que se emplaza a los interesados en el recurso contencioso-administrativo, procedimiento abreviado número 284/2026, a fin de que puedan personarse en autos, si a su derecho conviniere Orden Nº 36 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-36 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-36",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Emplazamiento – Resolución de 3 de diciembre de 2026, del Director General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que se emplaza a los interesados en el recurso contencioso-administrativo, procedimiento abreviado número 562/2026, a fin de que puedan personarse en autos, si a su derecho conviniere Orden Nº 37 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-37 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-37",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 11 de diciembre de 2026, de la Dirección-Gerencia del Hospital General Universitario “Gregorio Marañón”, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del contrato de “Servicio de Dirección Facultativa (Dirección de Obra, Dirección de Ejecución de Obra y Coordinación de Seguridad y Salud en la ejecución de las obras) de la Fase 0 correspondiente a la Primera Fase de las obras del Plan Funcional del Complejo Hospitalario” Orden Nº 38 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-3",
+     "url": "https://www.bocm.es/bocm-20261222-38",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 24 de noviembre de 2026, de la Dirección-Gerencia del Hospital Universitario “12 de Octubre”, por la que se dispone la publicación en los boletines oficiales y en el “Perfil del contratante” de la formalización del contrato 2026-0-03 para el suministro, de cobertura quirúrgica e intervencionista en el Hospital Universitario “12 de Octubre” Orden Nº 39 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-39 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-39",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 1 de diciembre de 2026, de la Dirección-Gerencia del Hospital Universitario “12 de Octubre”, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” de la formalización del contrato 2026-0-27 para el «Suministro para la adquisición de los distractores para Cirugía Craneofacial en el Servicio de Cirugía Oral y Maxilofacial del Hospital Universitario “12 de Octubre”» Orden Nº 40 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-40 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-40",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 14 de diciembre de 2026, de la Dirección Gerencia del Hospital Universitario “12 de Octubre”, por la que se dispone la publicación en los boletines oficiales y en el perfil del contratante de la formalización de la tercera prórroga y modificación del contrato servicio de mantenimiento de los equipos electromédicos de cuidados intensivos de la marca “Dräger”, instalados en el Hospital Universitario “12 de Octubre” Orden Nº 41 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-41 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de ",
+     "url": "https://www.bocm.es/bocm-20261222-41",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 10 de diciembre de 2025, de la Gerencia del Hospital Central Cruz Roja, por la que se dispone la publicación en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID y en el “perfil del contratante” de la formalización del contrato de “Servicio de conductores con vehículo para traslado de personal, correo y transporte de muestras del Hospital Central de la Cruz Roja. PA HCCR 25/2026-SE” Orden Nº 42 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-42 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-42",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 11 de diciembre de 2026, de la Dirección-Gerencia del Hospital Universitario de Fuenlabrada, por la que se dispone la publicación en los boletines oficiales y en el perfil de contratante de la formalización del contrato de servicios de mantenimiento y actualización tecnológica de la plataforma software/hardware utilizada en el Servicio de Banco de Sangre, instalada en el Hospital Universitario de Fuenlabrada. PNSP S 26-004 Orden Nº 43 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-43 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Com",
+     "url": "https://www.bocm.es/bocm-20261222-43",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Resolución de 14 de diciembre de 2026, de la Dirección-Gerencia del Hospital Universitario de Fuenlabrada, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” en Internet de la convocatoria del contrato de servicios de vigilancia y seguridad del Hospital Universitario de Fuenlabrada y Centro de Especialidades “El Arroyo”. PA S 26-010 Orden Nº 44 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-44 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-44",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Resolución de 14 de diciembre de 2026, de la Dirección-Gerencia del Hospital Universitario de Fuenlabrada, por la que se dispone la publicación en los boletines oficiales y en el “perfil del contratante” en Internet de la convocatoria del contrato “Contrato de servicios para la gestión integral de residuos clases I, II, III, V y VI en el Hospital Universitario de Fuenlabrada y el Centro de Especialidades “CEP El Arroyo”. PA S 26-013 Orden Nº 45 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-45 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunida",
+     "url": "https://www.bocm.es/bocm-20261222-45",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 15 de diciembre de 2026, de la Gerencia del Hospital Universitario “Infanta Sofía”, por la que se dispone la publicación en los boletines oficiales y en el perfil de contratante en Internet de la formalización del contrato: «Adquisición de mesas quirúrgicas convencionales para el Hospital Universitario “Infanta Sofía”» Orden Nº 46 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-46 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-46",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 15 de diciembre de 2026, de la Dirección-Gerencia del Hospital Universitario “Infanta Leonor”, por la que se hace pública la formalización del contrato de Acuerdo Marco titulado Adquisición de productos sanitarios de hemostasia para el Hospital Universitario “Infanta Leonor” (20 lotes) Orden Nº 47 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-47 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-47",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 15 de diciembre de 2026, de la Secretaría General Técnica de la Consejería de Medio Ambiente, Agricultura e Interior, por la que se dispone la publicación de la formalización del contrato de suministro denominado “Procesado de imágenes aéreas multivista con la ortorrectificación verdadera y generación de escenas 3D fotorrealistas de la zona central de la Comunidad de Madrid” Orden Nº 48 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-48 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-48",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Autorización instalación fotovoltaica – Anuncio de 2 de diciembre de 2026, de la Dirección General de Transición Energética y Economía Circular, por el que se somete a información pública la solicitud de autorización administrativa previa para la instalación de la planta de almacenamiento en baterías PHFV Piarroyo y su infraestructura de evacuación situados en el término municipal de Móstoles, solicitada por Renew Green Generator VII, S. L. Orden Nº 49 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-49 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-49",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Autorización instalación fotovoltaica – Anuncio de 2 de diciembre de 2026, de la Dirección General de Transición Energética y Economía Circular, por el que se somete a información pública la solicitud de autorización administrativa previa y aprobación del proyecto de ejecución para la instalación de la planta de almacenamiento en baterías PHFV Piarroyo Solar y su infraestructura de evacuación situados en el término municipal de Móstoles, solicitada por Renew Green Generator VIII, S. L. Orden Nº 50 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-50 publicado el Martes, Diciembre 22, 2026 - ",
+     "url": "https://www.bocm.es/bocm-20261222-50",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Formalización contrato – Resolución de 14 de diciembre de 2026, de la Dirección General de la Agencia de Seguridad y Emergencias Madrid 112, por la que se anuncia la formalización del contrato “Suministro de equipos con destino al Cuerpo de Bomberos de la Comunidad de Madrid (7 lotes)” Orden Nº 51 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-51 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-51",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 4 de diciembre de 2026, entre la Agencia de Seguridad y Emergencias Madrid 112 y el Ayuntamiento de Alcobendas, para establecer el régimen de colaboración en materia policial con el Instituto de Formación Integral en Seguridad y Emergencias Orden Nº 52 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-52 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-52",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Anuncio de 15 de diciembre de 2026, de Canal de Isabel II, S. A., M. P., por el que se hace pública la convocatoria del contrato por procedimiento abierto para los servicios para la creación, implantación, operación, supervisión, control, evolución y mejora continua de la Oficina de Control de Calidad y Seguridad de Aplicaciones (OCCSA) de Canal de Isabel II, S. A., M. P. Orden Nº 53 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-53 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-53",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convocatoria contrato – Resolución de 14 de diciembre de 2026, de la Secretaría General Técnica de la Consejería de Familia, Juventud y Asuntos Sociales por la que se anuncia la licitación del contrato “Gestión del Centro de Emergencia para Mujeres Víctimas de Trata con fines de explotación sexual y/o de prostitución forzada, de la Comunidad de Madrid: Centro de Emergencia de Trata N.o1” Orden Nº 54 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-54 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-54",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 27 de noviembre de 2026, de cuarta prórroga del convenio interadministrativo entre la Comunidad de Madrid y el Ayuntamiento de Madrid, para la prestación del servicio de comedor en la Calle Canarias Orden Nº 55 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-55 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-55",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 18 de diciembre de 2026, entre la Comunidad de Madrid y el Ayuntamiento de Madrid, para la atención a las personas en situación de dependencia desde el 1 de noviembre de 2026 hasta el 31 de diciembre de 2026 Orden Nº 56 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-56 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-56",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 30 de noviembre de 2026, entre la Comunidad de Madrid y el Ayuntamiento de Guadalix de la Sierra, para su incorporación a la Red de Oficinas de Información Turística de la Comunidad de Madrid Orden Nº 57 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-57 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-57",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Ministerio de Transportes y Movilidad Sostenible. Demarcación de Carreteras del Estado en Madrid. Expropiación Orden Nº 58 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-58 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-58",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Madrid. Urbanismo. Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad. Plan especial Orden Nº 59 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-59 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-59",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Madrid. Urbanismo. Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad. Plan especial Orden Nº 60 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-60 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-60",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Aldea del Fresno. Organización y funcionamiento. Presupuesto general Orden Nº 61 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-61 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-61",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Brunete. Organización y funcionamiento. Delegación funciones Orden Nº 62 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-62 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-62",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Ciempozuelos. Régimen económico. Modificación presupuestaria Orden Nº 63 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-63 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-63",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Ciempozuelos. Urbanismo. Cambio numeración Orden Nº 64 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-64 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-64",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Colmenar Viejo. Ofertas de empleo. Proceso selectivo Orden Nº 65 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-65 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-65",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Colmenar Viejo. Ofertas de empleo. Proceso selectivo Orden Nº 66 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-66 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-66",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Corpa. Régimen económico. Modificación presupuestaria Orden Nº 67 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-67 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-67",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Corpa. Régimen económico. Modificación presupuestaria Orden Nº 68 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-68 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-68",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Fresnedillas de la Oliva. Régimen económico. Calendario fiscal Orden Nº 69 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-69 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-69",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Fuenlabrada. Régimen económico. Ordenanza Orden Nº 70 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-70 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-70",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Fuente el Saz de Jarama. Otros anuncios. Cambio numeración Orden Nº 71 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-71 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-71",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Getafe. Licencias. Licencia actividad Orden Nº 72 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-72 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-72",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Majadahonda. Personal. Acuerdo Orden Nº 73 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-73 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-73",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Miraflores de la Sierra. Ofertas de empleo. Oferta empleo público Orden Nº 74 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-74 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-74",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Móstoles. Ofertas de empleo. Proceso selectivo Orden Nº 75 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-75 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-75",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Móstoles. Ofertas de empleo. Proceso selectivo Orden Nº 76 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-76 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-76",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Parla. Personal. Nombramiento Orden Nº 77 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-77 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-77",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Pinto. Personal. Cese Orden Nº 78 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-78 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-78",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Puentes Viejas. Régimen económico. Calendario fiscal Orden Nº 79 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-79 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-79",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– San Agstuín del Guadalix. Régimen económico. Ordenanza Orden Nº 80 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-80 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-80",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– San Agustín del Guadalix. Régimen económico. Ordenanza Orden Nº 81 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-81 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-81",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– San Agustín del Guadalix. Régimen económico. Ordenanza Orden Nº 82 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-82 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-82",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– San Fernando de Henares. Organización y funcionamiento. Reglamento Orden Nº 83 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-83 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-83",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– San Fernando de Henares. Ofertas de empleo. Proceso selectivo Orden Nº 84 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-84 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-84",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– San Fernando de Henares. Ofertas de empleo. Proceso selectivo Orden Nº 85 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-85 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-85",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– San Fernando de Henares. Ofertas de empleo. Proceso selectivo Orden Nº 86 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-86 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-86",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– San Sebastián de los Reyes. Ofertas de empleo. Proceso selectivo Orden Nº 87 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-87 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-87",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Sevilla la Nueva. Régimen económico. Presupuesto general Orden Nº 88 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-88 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-88",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Torrejón de Ardoz. Ofertas de empleo. Proceso selectivo Orden Nº 89 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-89 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-89",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Valdepiélagos. Régimen económico. Cuenta general Orden Nº 90 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-90 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-90",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Valdetorres de Jarama. Licencias. Licencia actividad Orden Nº 91 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-91 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-91",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Velilla de San Antonio. Régimen económico. Padrón fiscal Orden Nº 92 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-92 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-92",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Villamanta. Régimen económico. Calendario fiscal Orden Nº 93 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-93 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-93",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Villanueva de la Cañada. Régimen económico. Presupuesto general Orden Nº 94 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-94 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-94",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Mancomunidad del Este. Régimen económico. Precio público Orden Nº 95 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-95 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-95",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Mancomunidad del Sur. Régimen económico. Ordenanza Orden Nº 96 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-96 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-96",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– Mancomunidad del Sur. Ofertas de empleo. Proceso selectivo Orden Nº 97 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-97 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-97",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "• Madrid. Sala de lo Contencioso-Administrativo. Sección Novena. Procedimiento 814/2026 Orden Nº 98 del Boletín Nº 306 / año 2026 con CVE BOCM-20261222-98 publicado el Martes, Diciembre 22, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261222-98",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "murcia": {
    "boletin": "BORM",
