@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 21.2,
+ "caracteres": 332,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Abono de Cercanías en dos mil veintisiete: sigue a veinte euros, y a diez si eres joven.",
+   "archivo": "voz/escena-01-7844a341dc22.mp3",
+   "audio_s": 5.53,
+   "pantalla_s": 6.23,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El abono de Cercanías se queda en veinte euros. Quedan convalidados los descuentos de dos mil veintisiete: el abono mensual de Cercanías y Rodalies cuesta veinte euros, y diez para jóvenes.",
+   "archivo": "voz/escena-02-3306819c5b7f.mp3",
+   "audio_s": 10.18,
+   "pantalla_s": 11.1,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien use Cercanías. Enlace en la biografía.",
+   "archivo": "voz/escena-03-5f9a1d7edfcc.mp3",
+   "audio_s": 3.2,
+   "pantalla_s": 3.87,
+   "sincronia": "tts"
+  }
+ ]
+}
