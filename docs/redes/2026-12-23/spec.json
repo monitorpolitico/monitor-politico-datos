@@ -1,0 +1,89 @@
+{
+ "fecha": "Miércoles, 23 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "Abono de Cercanías 2027: sigue a 20 euros, y a 10 si eres joven",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "10",
+   "unidad": "euros al mes",
+   "texto": "el abono de Cercanías y Rodalies para jóvenes en 2027"
+  }
+ },
+ "claves": [
+  {
+   "icono": "transporte",
+   "etq": "Transporte",
+   "titular": "El abono de Cercanías se queda en 20 euros",
+   "txt": "Quedan convalidados los descuentos de 2027: el abono mensual de Cercanías y Rodalies cuesta 20 euros, y 10 para jóvenes.",
+   "fuente": "Estrella Digital y Capital"
+  },
+  {
+   "icono": "trabajo",
+   "etq": "Permisos",
+   "titular": "20 semanas de permiso por nacimiento",
+   "txt": "Cada progenitor tiene 20 semanas (34 si la familia es monoparental). Y hay 10 días por la muerte de la pareja o de un familiar de primer grado.",
+   "claro": "El decreto ya se aplicaba; ahora queda convalidado. También la subida del 3,5% de las pensiones.",
+   "fuente": "Estrella Digital y EFE"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Créditos",
+   "titular": "Tope del 22% al interés de los créditos",
+   "txt": "Mientras se aprueba el reglamento, un crédito al consumo no puede pasar del 22% de interés anual (TAE).",
+   "claro": "La TAE es lo que te cuesta al año el dinero prestado, con intereses y comisiones.",
+   "fuente": "Capital"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Comunitat Valenciana",
+   "titular": "Suspendida la “prioridad nacional” en vivienda",
+   "txt": "El Constitucional suspende, tras un recurso del Gobierno, la preferencia en vivienda pública y ayudas para quien acredite un arraigo “real, duradero y verificable”.",
+   "claro": "No es una sentencia: tiene hasta cinco meses para mantenerla o levantarla. La Generalitat dice que defenderá la ley.",
+   "fuente": "EFE y La Región"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Nuevas Cortes",
+   "titular": "Hoy empiezan el nuevo Congreso y el Senado",
+   "txt": "Eligen quién los preside. El PP, con el apoyo pactado de Vox, propone a Cayetana Álvarez de Toledo para el Congreso y a Pedro Rollán para el Senado.",
+   "claro": "Quien preside el Congreso convoca los plenos, también el de la investidura.",
+   "fuente": "Infobae"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "abono transporte 2027",
+  "claves": [
+   1
+  ],
+  "compartir": "Pásaselo a quien use Cercanías",
+  "narracion": [
+   "Abono de Cercanías en dos mil veintisiete: sigue a veinte euros, y a diez si eres joven.",
+   "El abono de Cercanías se queda en veinte euros. Quedan convalidados los descuentos de dos mil veintisiete: el abono mensual de Cercanías y Rodalies cuesta veinte euros, y diez para jóvenes.",
+   "Pásaselo a quien use Cercanías. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Abono de transporte 2027: el abono mensual de Cercanías y Rodalies se queda en 20 euros, y en 10 para jóvenes. Ayer, la Diputación Permanente del Congreso convalidó los descuentos del transporte y otros cuatro decretos: la subida del 3,5% de las pensiones, los permisos de 20 semanas por nacimiento, el impuesto a la banca de 2027 y un tope del 22% al interés de los créditos al consumo.\n\nAdemás, el Tribunal Constitucional suspende, tras un recurso del Gobierno, la “prioridad nacional” en vivienda y ayudas de una ley valenciana. Y hoy empiezan el nuevo Congreso y el nuevo Senado: el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#abonotransporte #Cercanías #pensiones #política #España",
+  "alt": [
+   "Portada: Abono de Cercanías 2027: sigue a 20 euros, y a 10 si eres joven. Lo que ha pasado hoy en política, explicado en un minuto. Miércoles, 23 de diciembre. Gráfico con una cifra grande: 10 euros al mes, el abono de Cercanías y Rodalies para jóvenes en 2027.",
+   "El abono de Cercanías se queda en 20 euros: quedan convalidados los descuentos de 2027. El abono mensual de Cercanías y Rodalies cuesta 20 euros, y 10 para jóvenes.",
+   "20 semanas de permiso por nacimiento para cada progenitor, 34 si la familia es monoparental, y 10 días por la muerte de la pareja o de un familiar de primer grado. También queda convalidada la subida del 3,5% de las pensiones.",
+   "Tope del 22% al interés de los créditos: mientras se aprueba el reglamento, un crédito al consumo no puede pasar del 22% de interés anual (TAE).",
+   "Comunitat Valenciana: el Constitucional suspende, tras un recurso del Gobierno, la “prioridad nacional” en vivienda pública y ayudas. No es una sentencia; la Generalitat dice que defenderá la ley.",
+   "Hoy empiezan el nuevo Congreso y el Senado. El PP, con el apoyo pactado de Vox, propone a Cayetana Álvarez de Toledo para presidir el Congreso y a Pedro Rollán para el Senado.",
+   "Todo, con sus fuentes, en la web. Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Abono transporte 2027: Cercanías a 20 euros al mes y a 10 si eres joven",
+  "texto": "Abono transporte 2027: el abono mensual de Cercanías y Rodalies se queda en 20 euros, y en 10 para jóvenes. La Diputación Permanente del Congreso convalidó ayer los descuentos del transporte de 2027. #abonotransporte #Cercanías #Rodalies #transportepublico"
+ }
+}
