@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,433",
+   "valor": "1,432",
    "u": "€ por litro",
-   "fecha": "2026-12-20",
-   "cambio": "Igual que el sábado 19 y 1,5 céntimos menos que una semana antes",
+   "fecha": "2026-12-23",
+   "cambio": "0,7 céntimos menos que una semana antes",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (Geoportal de Gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-domingo-20-de-diciembre-la-gasolina-se-mantiene-en-1433-euros-y-el-diesel-baja-a-1607.html"
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-23-de-diciembre-1432-euros-la-gasolina-y-1602-el-diesel.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,607",
+   "valor": "1,602",
    "u": "€ por litro",
-   "fecha": "2026-12-20",
-   "cambio": "0,1 céntimos menos que el sábado 19 y 4,6 céntimos menos que una semana antes",
+   "fecha": "2026-12-23",
+   "cambio": "2,5 céntimos menos que una semana antes",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (Geoportal de Gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-domingo-20-de-diciembre-la-gasolina-se-mantiene-en-1433-euros-y-el-diesel-baja-a-1607.html"
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-23-de-diciembre-1432-euros-la-gasolina-y-1602-el-diesel.html"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "90,02",
+   "valor": "93,90",
    "u": "dólares por barril",
-   "fecha": "2026-12-18",
-   "cambio": "0,36 dólares más que el jueves 17 (un 0,4% más) y más de 5 dólares más que una semana antes, por el miedo a nuevos incidentes en Ormuz",
+   "fecha": "2026-12-22",
+   "cambio": "3,29 dólares más que el lunes 21 (un 3,63% más), tras nuevas explosiones en petroleros en el estrecho de Ormuz",
    "tend": "sube",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/18/el-barril-de-brent-sube-un-040-y-gana-mas-de-5-dolares-en-una-semana/"
+    "url": "https://www.infobae.com/america/agencias/2026/12/22/el-brent-sube-un-363-hasta-9390-dolares-tras-nueva-escalada-en-oriente-medio/"
    }
   },
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "ormuz-petroleros-22-diciembre",
+   "fecha": "2026-12-22",
+   "region": "Oriente Medio",
+   "tema": "energia",
+   "titular": "Cinco petroleros sufren explosiones en Ormuz y el petróleo sube casi un 4%",
+   "txt": "Según las Fuerzas Armadas de Irán, el martes cinco petroleros sufrieron explosiones e incendios en el estrecho de Ormuz, tres de ellos tras chocar con minas. EFE habla de una nueva escalada de tensión en Oriente Medio, con ataques continuos a barcos en Ormuz y ataques recientes de los hutíes de Yemen contra instalaciones de energía de Arabia Saudí.",
+   "claro": "Cómo afecta a España: el Brent, el precio de referencia del petróleo en Europa, cerró el martes a 93,90 dólares el barril, un 3,63% más que el lunes. Por ahora, en las gasolineras españolas los precios siguen bajando: este miércoles, la gasolina 95 está a 1,432 euros el litro de media y el diésel, a 1,602, menos que hace una semana.",
+   "src": "EFE (Infobae) y Vozpópuli",
+   "url": "https://www.infobae.com/america/agencias/2026/12/22/el-brent-sube-un-363-hasta-9390-dolares-tras-nueva-escalada-en-oriente-medio/",
+   "tipo": "prensa"
+  },
   {
    "id": "escudo-social-enero-2027",
    "fecha": "2026-12-22",
@@ -236,21 +248,6 @@
    "src": "Infobae",
    "url": "https://www.infobae.com/espana/2026/12/04/la-ocde-eleva-su-prevision-del-crecimiento-espanol-al-26-pero-alerta-sobre-una-inflacion-que-escala-al-38-en-2026/",
    "tipo": "prensa"
-  },
-  {
-   "id": "rey-ceuta-regiones",
-   "fecha": "2026-12-03",
-   "region": "Unión Europea",
-   "tema": "migracion",
-   "titular": "Felipe VI y Vivas piden en Bruselas más apoyo europeo para Ceuta",
-   "txt": "En el pleno del Comité Europeo de las Regiones, en Bruselas, el rey Felipe VI llamó “gravísimo atentado” contra las fronteras españolas y europeas a la entrada masiva en Ceuta del verano y pidió solidaridad a la UE. El presidente de Ceuta, Juan Jesús Vivas, pidió apoyo europeo para que la ciudad vuelva a la normalidad, reforzar la frontera con ayuda de Frontex y devolver a quienes entraron de forma irregular.",
-   "claro": "Fue el primer pleno en el que Ceuta participa como miembro de la delegación española, en turnos con Melilla. Por ahora son peticiones: la UE no ha anunciado nuevas ayudas ni medios para Ceuta.",
-   "src": "EFE (Infobae)",
-   "url": "https://www.infobae.com/america/agencias/2026/12/03/felipe-vi-y-vivas-piden-en-bruselas-solidaridad-y-mas-respaldo-de-la-ue-para-ceuta/",
-   "tipo": "prensa",
-   "ccaa": [
-    "ceuta"
-   ]
   }
  ],
  "cadenas": [

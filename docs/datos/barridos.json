@@ -1,5 +1,221 @@
 [
  {
+  "fecha": "2026-12-23",
+  "titular": "Hoy empiezan el nuevo Congreso y el nuevo Senado: el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso. Siguen en vigor la subida de las pensiones y el abono de transporte de 20 euros.",
+  "resumen": [
+   "Hoy, a las 10.00, empiezan el nuevo Congreso y el nuevo Senado y eligen sus Mesas. El PP, con el apoyo pactado de Vox, propone a Cayetana Álvarez de Toledo para presidir el Congreso y a Pedro Rollán para el Senado.",
+   "Ayer, la Diputación Permanente convalidó los cinco últimos decretos del Gobierno en funciones: la subida del 3,5% de las pensiones, el abono de Cercanías de 20 euros (10 para jóvenes), los permisos de 20 semanas por nacimiento, el impuesto a la banca de 2027 y un tope al interés de los créditos al consumo.",
+   "El Tribunal Constitucional ha suspendido de forma cautelar la “prioridad nacional” en la vivienda y las ayudas de una ley valenciana, tras un recurso del Gobierno. No es una sentencia.",
+   "Cantabria empezará 2027 con los presupuestos prorrogados: PRC, PSOE y Vox rechazaron ayer los de 2027. Extremadura vota hoy los suyos.",
+   "Feijóo dice que la negociación con Vox avanza; el acuerdo de programa no llegará antes de la semana que viene."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El BOE publica el nuevo Plan Director de la Red de Parques Nacionales, que el Consejo de Ministros aprobó el lunes. Sustituye al de 2016, que caducó en octubre, y fija las normas comunes para los 16 parques nacionales. Según el Ministerio para la Transición Ecológica, amplía mucho lo que regula sobre el mar, quiere implicar más a los pueblos de alrededor y ordenar mejor las visitas, “ahondando en la calidad de la visita”.",
+      "claro": "Cada parque nacional, como Doñana, los Picos de Europa o el Teide, tendrá que adaptar a este plan sus propias normas de uso y gestión. La nota del Ministerio no da cifras de visitantes ni medidas concretas.",
+      "src": "BOE (Real Decreto 1109/2026) y Ministerio para la Transición Ecológica",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26918",
+      "tipo": "oficial",
+      "temas": [
+       "medioambiente"
+      ]
+     },
+     {
+      "txt": "El BOE publica también otro real decreto que aprobó el lunes el Gobierno en funciones, a propuesta del Ministerio de Derechos Sociales, Consumo y Agenda 2030, sobre la seguridad general de los productos. Y una ley de la Región de Murcia que sube lo que la comunidad paga por las plazas y los servicios para personas mayores que concierta con otras entidades.",
+      "claro": "La ley murciana afecta a las residencias y otros servicios para mayores que paga la comunidad pero gestionan empresas o asociaciones. No hemos podido abrir el texto completo de estas normas.",
+      "src": "BOE (Real Decreto 1111/2026 y Ley 4/2026 de la Región de Murcia) y Demócrata",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26921",
+      "tipo": "oficial",
+      "temas": [
+       "dinero",
+       "salud"
+      ],
+      "ccaa": [
+       "murcia"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Hoy, a las 10.00, se constituyen el Congreso y el Senado elegidos el 29 de noviembre: empieza la XVI legislatura. Diputados y senadores juran o prometen la Constitución y cada cámara elige su Mesa, el grupo que la dirige. Para presidir el Congreso hace falta mayoría absoluta (176 de 350) en la primera votación; si nadie la tiene, se repite entre los dos más votados. Según Infobae, el PP ha confirmado que propone a Cayetana Álvarez de Toledo, portavoz adjunta de su grupo, y no a Cuca Gamarra, que sonaba como favorita. En el Senado repetirá Pedro Rollán.",
+      "claro": "PP, Vox y UPN suman 186 diputados, así que pueden elegir a quien presida el Congreso. Por el acuerdo del 21 de diciembre, Vox tendrá una vicepresidencia y una secretaría. Según Tribuna Valladolid, la Mesa tendrá 5 miembros de PP y Vox, 3 del PSOE y 1 de ERC. Quien preside el Congreso convoca los plenos, también el de la investidura.",
+      "src": "Infobae, Tribuna Valladolid y Demócrata",
+      "url": "https://www.infobae.com/espana/2026/12/23/constitucion-del-congreso-y-el-senado-en-directo-ultima-hora-sobre-los-nuevos-diputados-la-mayoria-pp-vox-y-cayetana-alvarez-de-toledo/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Ayer, la Diputación Permanente, el órgano que hacía las veces del Congreso mientras estaba disuelto, convalidó el decreto que sube las pensiones en 2027. Votaron a favor 63 diputados (PP, PSOE, Sumar, ERC, EH Bildu, Grupo Mixto, PNV y Junts) y en contra 6 (Vox).",
+      "claro": "Desde el 1 de enero, las pensiones contributivas suben un 3,5%; las mínimas, entre un 8,8% y un 14,2%, y las no contributivas y el ingreso mínimo vital, un 14,1%. Según EFE, la pensión media de jubilación será de unos 775 euros más al año.",
+      "src": "EFE (Infobae) y Estrella Digital",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/22/congreso-convalida-la-subida-del-35-de-pensiones-con-el-apoyo-de-todos-grupos-menos-vox/",
+      "tipo": "prensa",
+      "temas": [
+       "pensiones",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "También quedaron convalidados los otros cuatro decretos: los descuentos del transporte en 2027; los permisos por nacimiento y por fallecimiento; el impuesto especial a la banca en 2027, cuyo dinero irá a vivienda, junto con la opción de que los autónomos que facturan hasta 85.000 euros declaren el IVA una vez al año; y las nuevas reglas de los créditos al consumo. Tres salieron con 36 votos a favor y 6 en contra (Vox), y el de permisos, con 34 a favor, 6 en contra y 2 abstenciones. El PP no votó en estos cuatro: dijo que es “una completa anomalía” que decida un órgano que ya no representa a la Cámara.",
+      "claro": "Todo sigue en vigor. El abono mensual de Cercanías y Rodalies cuesta 20 euros (10 para jóvenes). Cada progenitor tiene 20 semanas de permiso por nacimiento (34 si la familia es monoparental) y hay 10 días por la muerte del cónyuge, la pareja o un familiar de primer grado. Mientras se aprueba el reglamento, un crédito al consumo no puede pasar del 22% de interés anual (TAE).",
+      "src": "Estrella Digital, Capital y EFE (Infobae)",
+      "url": "https://www.estrelladigital.es/espana/decretos-diputacion-permanente-pensiones-permisos-abono-transporte-que-cambia/20261222175000455492.html",
+      "tipo": "prensa",
+      "temas": [
+       "transporte",
+       "trabajo",
+       "dinero",
+       "impuestos"
+      ]
+     },
+     {
+      "txt": "Feijóo dijo ayer que la negociación con Vox avanza tras el acuerdo de las Mesas: “El primer hito lo hemos cumplido”. Los dos partidos ya descartaron cerrar hoy su acuerdo de programa; según Artículo 14, citado por Mundiario, se pasa a la semana que viene. Siguen sin acuerdo en inmigración: Vox quiere incluir la “prioridad nacional” y la “remigración”, y el PP dice que no las entienden igual. Según Que.es, Vox ha dicho que sin acuerdo de programa no entrará en el Gobierno.",
+      "claro": "Sin fecha oficial, Infobae y Mundiario sitúan la ronda de consultas del Rey con los partidos el 28 y el 29 de diciembre. Después, el Rey propone un candidato a la investidura. Según Que.es, el PP ve difícil que sea el 4 o el 5 de enero y apunta a la segunda o la tercera semana de enero.",
+      "src": "EFE (Infobae), Mundiario y Que.es",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/22/feijoo-dice-que-la-negociacion-con-vox-avanza-tras-el-acuerdo-en-congreso-y-senado-el-primer-hito-lo-hemos-cumplido/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Comunitat Valenciana y Madrid: el Tribunal Constitucional admitió ayer el recurso del Gobierno contra unos 20 artículos de la ley que acompaña a los presupuestos valencianos de 2026, aprobada por PP y Vox, y los suspende todos menos uno mientras decide. Entre ellos está la “prioridad nacional”, que da preferencia en la vivienda pública y en ayudas sociales a quien acredite un arraigo “real, duradero y verificable”, y la obligación de ir con la cara descubierta en el transporte público y en centros sanitarios y educativos. El BOE publica hoy este recurso y el del Gobierno contra la ley madrileña que cuenta al concebido como un miembro más de la familia para recibir ayudas, suspendida desde el 15 de diciembre.",
+      "claro": "No es una sentencia: el Tribunal todavía no ha decidido si las leyes son constitucionales. La suspensión llega porque el Gobierno la pidió, y el Tribunal tiene como mucho cinco meses para mantenerla o levantarla. Según La Región, la ley valenciana podía pedir hasta diez años de empadronamiento para una vivienda pública. El Gobierno dice que vulnera la igualdad; la Generalitat, que es “un nuevo ataque” a su autogobierno y que la defenderá.",
+      "src": "EFE (Infobae), La Región, El Debate, Demócrata y BOE",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/22/el-tc-suspende-varios-articulos-de-la-ley-valenciana-que-recoge-la-prioridad-nacional/",
+      "tipo": "prensa",
+      "temas": [
+       "vivienda",
+       "justicia",
+       "igualdad"
+      ],
+      "ccaa": [
+       "valenciana",
+       "madrid"
+      ]
+     },
+     {
+      "txt": "Andalucía: el boletín andaluz publica una orden con medidas sobre el uso de mascarillas en centros sanitarios y sociosanitarios durante la temporada de virus respiratorios 2026-2027. También convoca la Beca Andalucía Segunda Oportunidad, para que jóvenes que dejaron los estudios vuelvan y saquen un título de Educación Secundaria, y permite nombrar de forma temporal a médicos especialistas y personal de enfermería sin cumplir el requisito de nacionalidad de la ley andaluza de función pública.",
+      "claro": "Si vas a un hospital, un centro de salud o una residencia en Andalucía este invierno, puede haber normas sobre la mascarilla: no hemos podido abrir la orden para saber en qué casos es obligatoria. La beca es para jóvenes que quieren volver a estudiar.",
+      "src": "Boletín Oficial de la Junta de Andalucía",
+      "url": "https://www.juntadeandalucia.es/boja/2026/246/2.html",
+      "tipo": "oficial",
+      "temas": [
+       "salud",
+       "educacion"
+      ],
+      "ccaa": [
+       "andalucia"
+      ]
+     },
+     {
+      "txt": "Galicia: el Diario Oficial de Galicia convoca para 2027 las ayudas para rehabilitar viviendas en el rural y la prestación periódica para mujeres que sufren violencia de género. También convoca, para marzo y junio, las pruebas para que los mayores de 18 años saquen el título de la ESO, y un concurso para hacer listas de profesorado sustituto.",
+      "claro": "Quien tenga 18 años o más y no tenga la ESO puede sacarla con estas pruebas, sin volver a clase. Los plazos y requisitos de cada ayuda están en el boletín.",
+      "src": "Diario Oficial de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261223/AnuncioG0761-111226-0007_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "educacion",
+       "vivienda",
+       "igualdad"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "País Vasco: el Ente Vasco de la Energía anuncia en el boletín vasco que se ha acabado el dinero de sus dos líneas de ayudas para el autoconsumo eléctrico y para pasar a electricidad renovable la calefacción y otros consumos de calor. El boletín convoca también procesos selectivos para entrar en la Administración vasca.",
+      "claro": "Ya no se pueden pedir esas dos ayudas del Ente Vasco de la Energía, salvo que se abra una convocatoria nueva.",
+      "src": "Boletín Oficial del País Vasco",
+      "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605435a.shtml",
+      "tipo": "oficial",
+      "temas": [
+       "energia",
+       "trabajo"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Cantabria: el Parlamento rechazó ayer, en la votación final, los presupuestos de 2027 del Gobierno de María José Sáenz de Buruaga (PP): 4.136 millones, un 6% más que este año. Votaron en contra PRC, PSOE y Vox; a favor, el PP y el diputado no adscrito Cristóbal Palacio. El PP, que gobierna en minoría, acusa a la oposición de anteponer sus intereses electorales; la oposición le reprocha falta de diálogo.",
+      "claro": "Cantabria empezará 2027 con los presupuestos de 2026 prorrogados: se pueden pagar sueldos y servicios, pero es más difícil gastar en cosas nuevas. Es el segundo año seguido sin cuentas nuevas a tiempo. En mayo hay elecciones autonómicas.",
+      "src": "EFE (Infobae), Demócrata y Cantabria Económica",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/22/cantabria-tendra-que-prorrogar-sus-presupuestos-tras-el-rechazo-a-las-cuentas-para-2027/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "cantabria"
+      ]
+     },
+     {
+      "txt": "Extremadura: la Asamblea vota hoy los presupuestos de 2027 del Gobierno de PP y Vox de María Guardiola: 9.254 millones, un 4,8% más. PP y Vox tienen mayoría y han anunciado que rechazarán las más de 1.100 enmiendas de PSOE y Unidas por Extremadura. Lo más discutido es la rebaja, para la central nuclear de Almaraz, del impuesto autonómico sobre la producción de electricidad: según el PSOE, ahorra 28 millones a las eléctricas; PP y Vox la defienden.",
+      "claro": "Si salen adelante, se aplicarán desde el 1 de enero. Son los segundos presupuestos de este Gobierno en menos de seis meses.",
+      "src": "Onda Cero Sur y Moncloa.com",
+      "url": "https://ondacerosur.es/2026/12/pp-y-vox-aprobaran-hoy-miercoles-los-presupuestos-de-extremadura-para-2027-que-ascienden-a-9-254-millones-de-euros/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "energia"
+      ],
+      "ccaa": [
+       "extremadura"
+      ]
+     },
+     {
+      "txt": "Ceuta: según Mundiario, el PP de Juan Jesús Vivas ha decidido abrir conversaciones con Vox para aprobar los presupuestos de 2027, de 448,48 millones, aunque ya tenía apoyos suficientes sin Vox. También busca más dinero del Estado: la consejera de Hacienda, Kissy Chandiramani, calcula en unos 45 millones el coste extra de la presión migratoria.",
+      "claro": "Hasta ahora, el PP de Ceuta no negociaba con Vox. Las cuentas tienen la aprobación inicial desde el 10 de noviembre; falta la definitiva.",
+      "src": "Mundiario",
+      "url": "https://www.mundiario.com/politica/pp-vox-acercan-posiciones-formar-gobierno-acuerdo-ceuta-allana-camino/20261223013758460036.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "migracion"
+      ],
+      "ccaa": [
+       "ceuta"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "Cuando escribimos esto no ha empezado la sesión constitutiva: no sabemos quién saldrá elegido para presidir el Congreso y el Senado ni cómo quedarán las Mesas, ni el resultado de los presupuestos de Extremadura. No hemos podido abrir el texto del BOE de hoy ni el de la orden andaluza de mascarillas: lo que contamos sale de sus títulos, de la nota del Ministerio para la Transición Ecológica y de la prensa. En el decreto de permisos, unos medios atribuyen las dos abstenciones al PNV y otros al PNV y a Junts. Tampoco hemos encontrado el número exacto de votos de los presupuestos de Cantabria.",
+      "claro": "Mañana contaremos los resultados de hoy con su fuente. Lo que vale es lo publicado en el BOE, en los boletines autonómicos y en la web del Congreso.",
+      "src": "Congreso de los Diputados",
+      "url": "https://www.congreso.es/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-22",
   "titular": "La rebaja de los carburantes sigue en enero, con 15 céntimos en la gasolina y 20 en el diésel. Hoy se votan la subida de las pensiones y los descuentos del transporte de 2027.",
   "resumen": [
