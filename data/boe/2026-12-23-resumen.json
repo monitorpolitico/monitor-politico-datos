@@ -1,0 +1,108 @@
+{
+ "fecha": "2026-12-23",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261223",
+ "formato": "json",
+ "total_items": 290,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-26912",
+   "titulo": "Recurso de inconstitucionalidad n.º 7784-2026, en relación con determinados preceptos de la Ley 5/2026, de 31 de julio, de medidas fiscales, de gestión administrativa y financiera y de organización de la Generalitat.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "TRIBUNAL CONSTITUCIONAL",
+   "epigrafe": "Recursos de inconstitucionalidad",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26912.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26912"
+  },
+  {
+   "id": "BOE-A-2026-26913",
+   "titulo": "Recurso de inconstitucionalidad n.º 8285-2026, contra la Ley 5/2026, de 7 de julio, de reconocimiento del concebido en la aplicación de las medidas de apoyo a la familia en la Comunidad de Madrid.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "TRIBUNAL CONSTITUCIONAL",
+   "epigrafe": "Recursos de inconstitucionalidad",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26913.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26913"
+  },
+  {
+   "id": "BOE-A-2026-26914",
+   "titulo": "Cuestión de inconstitucionalidad n.º 7500-2026, en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el Gobierno de la Generalitat de Cataluña.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "TRIBUNAL CONSTITUCIONAL",
+   "epigrafe": "Cuestiones de inconstitucionalidad",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26914.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26914"
+  },
+  {
+   "id": "BOE-A-2026-26915",
+   "titulo": "Orden DEF/1380/2026, de 17 de diciembre, por la que se modifica la Orden DEF/710/2020, de 27 de julio, por la que se desarrolla la organización básica del Estado Mayor de la Defensa.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE DEFENSA",
+   "epigrafe": "Organización",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26915.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26915"
+  },
+  {
+   "id": "BOE-A-2026-26916",
+   "titulo": "Orden HAC/1381/2026, de 15 de diciembre, por la que se modifica la Orden HFP/1480/2021, de 28 de diciembre, por la que se aprueban el contenido y los plazos de presentación de la declaración de intercambio de bienes dentro de la Unión Europea (Intrastat) y se determinan las condiciones generales y el procedimiento para su presentación por medios telemáticos.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Comercio intracomunitario. Estadísticas",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26916.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26916"
+  },
+  {
+   "id": "BOE-A-2026-26917",
+   "titulo": "Orden HAC/1382/2026, de 15 de diciembre, por la que se aprueba el modelo 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», se determinan la forma y procedimiento para su presentación, y se modifican: la Orden EHA/1981/2005, de 21 de junio; Orden EHA/3851/2007, de 26 de diciembre; Orden EHA/3496/2009, de 17 de diciembre, y Orden HAC/171/2021, de 25 de febrero.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Impuestos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26917.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26917"
+  },
+  {
+   "id": "BOE-A-2026-26918",
+   "titulo": "Real Decreto 1109/2026, de 22 de diciembre, por el que se aprueba el Plan Director de la Red de Parques Nacionales.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Plan Director de la Red de Parques Nacionales",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26918.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26918"
+  },
+  {
+   "id": "BOE-A-2026-26919",
+   "titulo": "Real Decreto 1111/2026, de 22 de diciembre, relativo a la seguridad general de los productos.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+   "epigrafe": "Seguridad de los productos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26919.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26919"
+  },
+  {
+   "id": "BOE-A-2026-26920",
+   "titulo": "Real Decreto 1112/2026, de 22 de diciembre, por el que se regula la concesión directa de una subvención a la entidad Diálogo, Asociación de Amistad Hispano-Francesa para la realización de actuaciones de interés público para la incentivación de estudios de grado y postgrado en España.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Subvenciones",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26920.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26920"
+  },
+  {
+   "id": "BOE-A-2026-26921",
+   "titulo": "Ley 4/2026, de 13 de noviembre, de incremento del importe de las plazas y servicios en los conciertos sociales y convenios de los sectores de personas mayores.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD AUTÓNOMA DE LA REGIÓN DE MURCIA",
+   "epigrafe": "Asistencia social",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26921.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26921"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-23T08:35+01:00"
+}

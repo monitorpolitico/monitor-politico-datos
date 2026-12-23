@@ -1,71 +1,98 @@
 {
- "fecha": "2026-12-22",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261222",
+ "fecha": "2026-12-23",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261223",
  "formato": "json",
- "total_items": 308,
+ "total_items": 290,
  "seccion_I": [
   {
-   "id": "BOE-A-2026-26785",
-   "titulo": "Real Decreto-ley 47/2026, de 21 de diciembre, de medidas urgentes en materia económica y empresarial.",
+   "id": "BOE-A-2026-26912",
+   "titulo": "Recurso de inconstitucionalidad n.º 7784-2026, en relación con determinados preceptos de la Ley 5/2026, de 31 de julio, de medidas fiscales, de gestión administrativa y financiera y de organización de la Generalitat.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "JEFATURA DEL ESTADO",
-   "epigrafe": "Medidas urgentes",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26785.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26785"
+   "departamento": "TRIBUNAL CONSTITUCIONAL",
+   "epigrafe": "Recursos de inconstitucionalidad",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26912.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26912"
   },
   {
-   "id": "BOE-A-2026-26786",
-   "titulo": "Real Decreto-ley 48/2026, de 21 de diciembre, para garantizar la prestación del servicio público encomendado a la Corporación Radio Televisión Española, S.A., S.M.E.",
+   "id": "BOE-A-2026-26913",
+   "titulo": "Recurso de inconstitucionalidad n.º 8285-2026, contra la Ley 5/2026, de 7 de julio, de reconocimiento del concebido en la aplicación de las medidas de apoyo a la familia en la Comunidad de Madrid.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "JEFATURA DEL ESTADO",
-   "epigrafe": "Medidas urgentes",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26786.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26786"
+   "departamento": "TRIBUNAL CONSTITUCIONAL",
+   "epigrafe": "Recursos de inconstitucionalidad",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26913.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26913"
   },
   {
-   "id": "BOE-A-2026-26787",
-   "titulo": "Real Decreto-ley 49/2026, de 21 de diciembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+   "id": "BOE-A-2026-26914",
+   "titulo": "Cuestión de inconstitucionalidad n.º 7500-2026, en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el Gobierno de la Generalitat de Cataluña.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "JEFATURA DEL ESTADO",
-   "epigrafe": "Medidas urgentes",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26787.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787"
+   "departamento": "TRIBUNAL CONSTITUCIONAL",
+   "epigrafe": "Cuestiones de inconstitucionalidad",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26914.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26914"
   },
   {
-   "id": "BOE-A-2026-26788",
-   "titulo": "Real Decreto 1098/2026, de 16 de diciembre, por el que se regula el Registro Central de información sobre violencia contra la infancia y la adolescencia.",
+   "id": "BOE-A-2026-26915",
+   "titulo": "Orden DEF/1380/2026, de 17 de diciembre, por la que se modifica la Orden DEF/710/2020, de 27 de julio, por la que se desarrolla la organización básica del Estado Mayor de la Defensa.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "departamento": "MINISTERIO DE DEFENSA",
    "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26788.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26788"
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26915.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26915"
   },
   {
-   "id": "BOE-A-2026-26789",
-   "titulo": "Resolución de 3 de diciembre de 2026, del Consejo de Gobierno del Banco de España, por la que se aprueba la modificación del Reglamento Interno del Banco de España, de 28 de marzo de 2000.",
+   "id": "BOE-A-2026-26916",
+   "titulo": "Orden HAC/1381/2026, de 15 de diciembre, por la que se modifica la Orden HFP/1480/2021, de 28 de diciembre, por la que se aprueban el contenido y los plazos de presentación de la declaración de intercambio de bienes dentro de la Unión Europea (Intrastat) y se determinan las condiciones generales y el procedimiento para su presentación por medios telemáticos.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "BANCO DE ESPAÑA",
-   "epigrafe": "Banco de España. Reglamento",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26789.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26789"
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Comercio intracomunitario. Estadísticas",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26916.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26916"
   },
   {
-   "id": "BOE-A-2026-26790",
-   "titulo": "Corrección de errores de la Circular 2/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, por la que se modifican la Circular 4/2008, de 11 de septiembre, la Circular 6/2009, de 9 de diciembre, la Circular 3/2022, de 21 de julio y la Circular 1/2014, de 26 de febrero.",
+   "id": "BOE-A-2026-26917",
+   "titulo": "Orden HAC/1382/2026, de 15 de diciembre, por la que se aprueba el modelo 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», se determinan la forma y procedimiento para su presentación, y se modifican: la Orden EHA/1981/2005, de 21 de junio; Orden EHA/3851/2007, de 26 de diciembre; Orden EHA/3496/2009, de 17 de diciembre, y Orden HAC/171/2021, de 25 de febrero.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
-   "epigrafe": "Instituciones de inversión colectiva",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26790.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26790"
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Impuestos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26917.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26917"
   },
   {
-   "id": "BOE-A-2026-26791",
-   "titulo": "Resolución 6302E/2026, de 16 de diciembre, de la Dirección del Servicio de Tráfico, del Departamento de Interior, Función Pública y Justicia, por la que se establecen medidas especiales de regulación de tráfico y restricciones temporales complementarias a la circulación en la Comunidad Foral de Navarra con motivo de las obras del tramo entre túneles en la duplicación de los túneles de Belate y Almandoz.",
+   "id": "BOE-A-2026-26918",
+   "titulo": "Real Decreto 1109/2026, de 22 de diciembre, por el que se aprueba el Plan Director de la Red de Parques Nacionales.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "COMUNIDAD FORAL DE NAVARRA",
-   "epigrafe": "Circulación. Medidas especiales",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26791.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26791"
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Plan Director de la Red de Parques Nacionales",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26918.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26918"
+  },
+  {
+   "id": "BOE-A-2026-26919",
+   "titulo": "Real Decreto 1111/2026, de 22 de diciembre, relativo a la seguridad general de los productos.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+   "epigrafe": "Seguridad de los productos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26919.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26919"
+  },
+  {
+   "id": "BOE-A-2026-26920",
+   "titulo": "Real Decreto 1112/2026, de 22 de diciembre, por el que se regula la concesión directa de una subvención a la entidad Diálogo, Asociación de Amistad Hispano-Francesa para la realización de actuaciones de interés público para la incentivación de estudios de grado y postgrado en España.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Subvenciones",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26920.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26920"
+  },
+  {
+   "id": "BOE-A-2026-26921",
+   "titulo": "Ley 4/2026, de 13 de noviembre, de incremento del importe de las plazas y servicios en los conciertos sociales y convenios de los sectores de personas mayores.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD AUTÓNOMA DE LA REGIÓN DE MURCIA",
+   "epigrafe": "Asistencia social",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26921.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26921"
   }
  ],
  "secciones": [
@@ -73,10 +100,9 @@
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
   "III. Otras disposiciones",
-  "IV. Administración de Justicia",
   "V. Anuncios. - A. Contratación del Sector Público",
   "V. Anuncios. - B. Otros anuncios oficiales",
   "V. Anuncios. - C. Anuncios particulares"
  ],
- "generado": "2026-12-22T09:10+01:00"
+ "generado": "2026-12-23T08:35+01:00"
 }
