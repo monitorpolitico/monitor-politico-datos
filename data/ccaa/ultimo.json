@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-24",
- "generado": "2026-12-24T07:43:34+00:00",
+ "generado": "2026-12-24T08:11:27+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -751,8 +751,114 @@
   "madrid": {
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "Calendario días inhábiles – Acuerdo de 23 de diciembre de 2026, del Consejo de Gobierno, por el que se fija el calendario para el año 2027 de días inhábiles a efectos del cómputo de plazos administrativos en la Comunidad de Madrid Orden Nº 1 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-1 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-1",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 17 de junio de 2026, entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y la Fundación A la Par para promover y divulgar el conocimiento de la figura del facilitador judicial en apoyo a las personas con discapacidad a través del apoyo a la producción y difusión del documental “¿Me crees ahora? Ignorar el mal es convertirse en cómplice” Orden Nº 2 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-2 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-2",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Pozuelo de Alarcón, para el refuerzo de la seguridad en su relación electrónica con la Comunidad de Madrid Orden Nº 3 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-3 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-3",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Horcajo de la Sierra-Aoslos, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 4 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-4 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-4",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Navas del Rey, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 5 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-5 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-5",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 6 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Fuenlabrada, con población igual o superior a 20.000 habitantes, para el refuerzo de la seguridad en su relación electrónica con la Comunidad de Madrid Orden Nº 6 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-6 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-6",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 7 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de El Vellón, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 7 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-7 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-7",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Alameda del Valle, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 8 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-8 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-8",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Alpedrete, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 9 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-9 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-9",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Ambite, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la Administración electrónica municipal Orden Nº 10 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-10 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-10",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Lozoyuela-Navas-Sieteiglesias, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la Administración Electrónica Municipal Orden Nº 11 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-11 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-11",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Moralzarzal, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 12 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-12 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-12",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 30 de noviembre de 2026, para la prórroga y modificación del convenio interadministrativo entre la Comunidad de Madrid y el Ayuntamiento de Alcobendas, para el sostenimiento de la Escuela Municipal de Educación de Personas Adultas “Universidad Popular Miguel Delibes” Orden Nº 13 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-13 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-13",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 2 de diciembre de 2026, entre la Comunidad de Madrid (Consejería de Medio Ambiente, Agricultura e Interior) y la Mancomunidad del Este, en virtud del cual se instrumenta la concesión directa de una subvención por importe total de 2.934.768 euros para minimizar el vertido de residuos sin tratamiento previo durante el año 2026 Orden Nº 14 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-14 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-14",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 2 de diciembre de 2026, de modificación y prórroga del convenio entre la Comunidad de Madrid a través de la Consejería de Familia, Juventud y Asuntos Sociales, la Consejería de Digitalización, el Servicio Madrileño de Salud y el Ilustre Colegio Oficial de Médicos de Madrid, para el apoyo técnico en la emisión de informes médicos de valoración del grado de discapacidad Orden Nº 15 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-15 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261224-15",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "murcia": {
    "boletin": "BORM",
