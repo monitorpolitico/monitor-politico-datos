@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 18.7,
+ "caracteres": 285,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Tienes menos de veintiún años y vives en Galicia? El bus sigue gratis en dos mil veintisiete.",
+   "archivo": "voz/escena-01-5f7851525ebf.mp3",
+   "audio_s": 5.16,
+   "pantalla_s": 5.87,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "La Shunta alarga a dos mil veintisiete la tarifa Shente Nova. Ahora da hasta sesenta viajes gratis al mes en bus, barco y tren.",
+   "archivo": "voz/escena-02-3f1102579f6d.mp3",
+   "audio_s": 7.71,
+   "pantalla_s": 8.63,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien coja el bus en Galicia. Enlace en la biografía.",
+   "archivo": "voz/escena-03-1c93d8254a39.mp3",
+   "audio_s": 3.49,
+   "pantalla_s": 4.17,
+   "sincronia": "tts"
+  }
+ ]
+}
