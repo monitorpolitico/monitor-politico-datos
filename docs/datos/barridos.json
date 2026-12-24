@@ -1,5 +1,253 @@
 [
  {
+  "fecha": "2026-12-24",
+  "titular": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso con 186 votos; Pedro Rollán repite en el Senado. El Rey recibirá a los partidos el 28 y el 29 de diciembre.",
+  "resumen": [
+   "Cayetana Álvarez de Toledo (PP) preside el nuevo Congreso: la eligieron ayer 186 diputados de PP, Vox y UPN, frente a 157 que votaron a Francina Armengol (PSOE). En el Senado repite Pedro Rollán (PP), con 156 votos.",
+   "Vox tiene la vicepresidencia primera del Congreso, con Pepa Millán. PP y Vox suman 5 de los 9 puestos de la Mesa; el PSOE tiene 3 y ERC, 1.",
+   "El Rey recibirá a los partidos el lunes 28 y el martes 29 de diciembre. Después propondrá un candidato a la investidura, que todavía no tiene fecha.",
+   "El BOE publica la convalidación de los cinco decretos-ley del martes: la subida de las pensiones, los descuentos del transporte de 2027, los nuevos permisos, el impuesto a la banca y las reglas de los créditos al consumo.",
+   "Extremadura aprobó ayer sus presupuestos de 2027. Esta semana también los han aprobado Canarias, Andalucía, Aragón y La Rioja."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El BOE publica el real decreto de la Tarjeta Europea de Discapacidad y la Tarjeta Europea de Estacionamiento, que aprobó el lunes el Gobierno en funciones. La de discapacidad será para quien tenga reconocido un grado de discapacidad del 33% o más, o una situación de dependencia de cualquier grado. Servirá para acceder a condiciones especiales o trato preferente, por ejemplo en el transporte público, la cultura, el ocio o el deporte, en estancias de hasta tres meses en cualquier país de la Unión Europea.",
+      "claro": "Las dos tarjetas no funcionarán hasta junio de 2028; hasta entonces se siguen usando los documentos de ahora, como la tarjeta de estacionamiento actual. La de estacionamiento europea permitirá usar las plazas y facilidades para aparcar en toda la UE. Según el Ministerio de Derechos Sociales, España es el primer país de la UE que adapta esta norma europea.",
+      "src": "BOE (Real Decreto 1105/2026), Ministerio de Derechos Sociales y Qué!",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044",
+      "tipo": "oficial",
+      "temas": [
+       "igualdad",
+       "transporte"
+      ]
+     },
+     {
+      "txt": "El BOE publica también un real decreto que cambia el estatuto del Consejo Superior de Investigaciones Científicas (CSIC), el mayor organismo público de investigación, y una orden con las cuotas de 2027 de CORES, la corporación que mantiene las reservas de petróleo y carburantes para emergencias.",
+      "claro": "Las cuotas de CORES las pagan las empresas que venden carburantes y gas. No hemos podido abrir el texto de estas dos normas para saber qué cambia.",
+      "src": "BOE (Real Decreto 1106/2026 y Orden TED/1383/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27046",
+      "tipo": "oficial",
+      "temas": [
+       "energia",
+       "educacion"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Cayetana Álvarez de Toledo (PP) es la nueva presidenta del Congreso. Ayer, en la sesión constitutiva de la XVI legislatura, la eligieron en la primera votación, que es secreta, 186 diputados de PP, Vox y UPN: más que la mayoría absoluta, de 176. Francina Armengol (PSOE), que presidía la cámara, tuvo 157 votos, y hubo 7 en blanco. En su primer discurso anunció una reforma del Reglamento del Congreso para reforzar el control al Gobierno: “El Parlamento es el contrapeso democrático por excelencia”, dijo.",
+      "claro": "Quien preside el Congreso dirige los debates y convoca los plenos, también el de la investidura. Ayer por la tarde, Álvarez de Toledo y Pedro Rollán, presidente del Senado, informaron al Rey en la Zarzuela de cómo han quedado las cámaras: es el paso previo a la ronda de consultas.",
+      "src": "Qué!, El Constitucional, Infobae y El Plural",
+      "url": "https://www.que.es/2026/12/23/alvarez-toledo-presidenta-congreso/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Así queda la Mesa del Congreso. Vicepresidencias: Pepa Millán (Vox), con 128 votos; Francina Armengol (PSOE), con 80; Rafael Simancas (PSOE), con 74, y Jaime de Olano (PP), con 58. Secretarías: Carmen Navarro (PP), con 129; José Zaragoza (PSC-PSOE), con 80; Inés Granollers (ERC), con 73, y Juanjo Aizcorbe (Vox), con 57. Cada diputado vota a un solo candidato, y el orden lo dan los votos.",
+      "claro": "PP y Vox tienen 5 de los 9 puestos (la presidencia, dos vicepresidencias y dos secretarías), así que tienen mayoría en la Mesa, que decide qué se tramita y cuándo. El PSOE tiene 3 y ERC, 1. Según El Constitucional, es la primera vez que ERC entra en la Mesa del Congreso.",
+      "src": "El Constitucional y Moncloa.com",
+      "url": "https://www.elconstitucional.es/es/nacional/cuatro-vicepresidentes-mesa-congreso-son-pepa-millan-vox-francina-armengol-psoe-rafael-simancas-psoe-jaime-olano-pp_12823_102.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Pedro Rollán (PP) seguirá presidiendo el Senado: lo reeligieron ayer con 156 votos; según Europa Press, hubo 108 papeletas en blanco. La vicepresidencia primera es para Enrique García-Máiquez, independiente elegido en la candidatura de Cádiz, y la segunda, para María Jesús Montero (PSOE). Las cuatro secretarías son para PP, Vox, PSOE e Izquierda Unida.",
+      "claro": "El PP tiene mayoría absoluta en el Senado. De los 269 senadores, juraron o prometieron ayer 267: faltan los que tienen que designar la Comunidad de Madrid y Cataluña.",
+      "src": "Senado y Europa Press (Infobae)",
+      "url": "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_12_23_SCONSTI",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "La Casa del Rey ha fijado la ronda de consultas. El lunes 28 de diciembre, Felipe VI recibirá en la Zarzuela a UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio. El martes 29, a Vox (10.00), al PSOE (11.00) y, el último, al PP (12.00), el partido más votado. ERC, Junts, EH Bildu, BNG y Adelante Andalucía no irán, como suelen hacer.",
+      "claro": "Después de escuchar a todos, el Rey propone un candidato a la investidura; según elDiario.es, el previsible es Feijóo. El PP sigue negociando con Vox: según ese medio, Abascal ve “muy improbable” cerrar el acuerdo la semana que viene, y según Infobae, Vox dirá en la primera quincena de enero si entra en el Gobierno. Esta noche el Rey da su mensaje de Navidad.",
+      "src": "Libertad Digital, elDiario.es e Infobae",
+      "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Los partidos tienen hasta el 4 de enero para registrar sus grupos en el Congreso, y la Mesa prevé validarlos el 7, según Demócrata. Según Europa Press, se prevén diez, uno más que en la legislatura anterior: PP, PSOE, Vox, Frente Amplio, ERC, EH Bildu, Junts, uno de PNV y Coalición Canaria, otro de Adelante Andalucía y BNG, y el Grupo Mixto, con Compromís, Podemos y UPN.",
+      "claro": "Los diputados trabajan en el Congreso por grupos. Tener grupo propio da más tiempo para hablar en los plenos, más dinero y más puestos en las comisiones; quien no lo consigue va al Grupo Mixto.",
+      "src": "Demócrata y Europa Press (Infobae)",
+      "url": "https://www.democrata.es/politica/congreso-y-senado/el-congreso-da-hasta-el-4-de-enero-para-formar-grupos-y-preve-validar-las-peticiones-el-dia-7/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El BOE publica hoy que la Diputación Permanente convalidó el martes los cinco decretos-ley que quedaban: la subida de las pensiones de 2027, los descuentos de los abonos de transporte de 2027, los permisos más largos por nacimiento y por fallecimiento, el impuesto a la banca de 2027 y las nuevas reglas de los créditos al consumo.",
+      "claro": "Con esta publicación quedan confirmados de forma oficial. Desde el 1 de enero, las pensiones contributivas suben un 3,5%, y el abono mensual de Cercanías y Rodalies sigue costando 20 euros (10 para jóvenes).",
+      "src": "BOE (convalidación de los Reales Decretos-leyes 42 a 46/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27037",
+      "tipo": "oficial",
+      "temas": [
+       "pensiones",
+       "transporte",
+       "trabajo",
+       "dinero"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Galicia: el Diario Oficial de Galicia alarga a 2027 la tarifa Xente Nova del transporte público interurbano de la Xunta, y también la tarifa +65. Según la Xunta, en 2026 Xente Nova permite a los menores de 21 años hacer hasta 60 viajes gratis al mes en el autobús interurbano, el transporte marítimo de la ría de Vigo y los trenes metropolitanos de la zona de Ferrol; la +65 da lo mismo a los mayores de 65.",
+      "claro": "Si tienes menos de 21 años y usas el bus de la Xunta, podrás seguir viajando gratis en 2027. El viaje se paga con la tarjeta y la Xunta devuelve el dinero en ella el mes siguiente. No hemos podido abrir la resolución para confirmar si cambia alguna condición.",
+      "src": "Diario Oficial de Galicia, Xunta de Galicia y El Debate",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261224/AnuncioG0759-171226-0002_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Galicia: el Diario Oficial publica también el decreto por el que la Xunta asume del Estado las funciones sobre los aeropuertos y helipuertos que no son de interés general y los deportivos.",
+      "claro": "Los aeropuertos de interés general, como los de A Coruña, Santiago y Vigo, quedan fuera y siguen siendo del Estado.",
+      "src": "Diario Oficial de Galicia (Decreto 149/2026)",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261224/AnuncioG0759-171226-0004_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "transporte",
+       "instituciones"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Andalucía: el boletín andaluz convoca para el curso 2026-2027 la Beca 6000, para que el alumnado de Bachillerato y de FP de grado medio no deje los estudios, y la Beca Adriano, con el mismo fin para otras enseñanzas. También convoca ayudas para empresas del programa de incubación espacial ESA BIC Andalucía.",
+      "claro": "Si estudias Bachillerato o FP de grado medio en Andalucía, mira si cumples los requisitos de la Beca 6000. No hemos podido abrir el texto: la cuantía, los requisitos y el plazo están en el boletín.",
+      "src": "Boletín Oficial de la Junta de Andalucía",
+      "url": "https://www.juntadeandalucia.es/boja/2026/247/3.html",
+      "tipo": "oficial",
+      "temas": [
+       "educacion"
+      ],
+      "ccaa": [
+       "andalucia"
+      ]
+     },
+     {
+      "txt": "País Vasco: el boletín vasco declara Hondarribia (Gipuzkoa) zona de mercado residencial tensionado y empieza el trámite para declarar también Ermua (Bizkaia). Además, suspende la campaña de pesca de la angula de 2026-2027.",
+      "claro": "En una zona tensionada se aplican límites a la renta de los nuevos contratos de alquiler, según la ley estatal de vivienda. Afecta a quien alquile piso en Hondarribia.",
+      "src": "Boletín Oficial del País Vasco",
+      "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605442a.shtml",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda",
+       "medioambiente"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
+     },
+     {
+      "txt": "Castilla y León y Madrid: el BOE publica que el Tribunal Constitucional admitió el 15 de diciembre la impugnación del Gobierno contra las ayudas de Castilla y León a los cortometrajes, en la parte que dejaba sin dinero los proyectos que supusieran “adoctrinamiento ideológico”. Esa parte queda suspendida mientras decide. El BOE publica también un anuncio del Tribunal sobre el recurso del Gobierno contra la ley madrileña que permite a la Comunidad acusar en juicios por incendios, daños al patrimonio o desórdenes públicos, suspendida desde que el Tribunal admitió el recurso, en septiembre.",
+      "claro": "Admitir un recurso no es una sentencia. Según Demócrata, la Junta de Castilla y León ya había concedido el 15 de diciembre 468.750 euros a 25 proyectos, y dice que cumplirá lo que decida el Tribunal. No hemos podido abrir el texto sobre la ley madrileña para saber qué decide ahora.",
+      "src": "BOE, Demócrata, Artículo 14 y LegalToday (Europa Press)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27043",
+      "tipo": "oficial",
+      "temas": [
+       "cultura",
+       "justicia"
+      ],
+      "ccaa": [
+       "castillayleon",
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Extremadura: la Asamblea aprobó ayer los presupuestos de 2027 del Gobierno de María Guardiola, con los 40 votos de PP y Vox. PSOE y Unidas por Extremadura votaron en contra, y no salió adelante ninguna de sus más de 1.100 enmiendas. Son 9.254 millones, un 4,8% más que en 2026: 3.544 millones para sanidad y 1.733 para educación.",
+      "claro": "Extremadura empezará 2027 con presupuestos nuevos. Para jóvenes, según la consejera Elena Manzano, baja hasta el 3,5% el impuesto al comprar vivienda (transmisiones patrimoniales) y hay una deducción de hasta el 40% del alquiler.",
+      "src": "Extremadura7dias, Demócrata y Onda Cero Sur",
+      "url": "https://www.extremadura7dias.com/noticia/extremadura-aprueba-presupuestos-2027-pp-vox",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "vivienda"
+      ],
+      "ccaa": [
+       "extremadura"
+      ]
+     },
+     {
+      "txt": "Andalucía y Aragón aprobaron el martes sus presupuestos de 2027, los dos con los votos de PP y Vox. Andalucía tendrá 54.716 millones; votaron en contra PSOE, Adelante Andalucía y Por Andalucía. Aragón tendrá 9.594,7 millones, un 12,3% más que en 2024, sus últimos presupuestos aprobados; votaron en contra PSOE, CHA, Aragón-Teruel Existe e Izquierda Unida.",
+      "claro": "En Andalucía, el impuesto al comprar vivienda usada baja del 7% al 6,75% en 2027, y el precio máximo de la vivienda habitual para pagar los tipos reducidos (6% y 3,5%) sube a 200.000 euros. Aragón aplicará la “prioridad nacional” en muchas ayudas públicas, según elDiario.es y Moncloa.com, y rebaja el IRPF. Los dos empiezan 2027 con presupuestos nuevos.",
+      "src": "ESdiario, Moncloa.com y elDiario.es",
+      "url": "https://www.esdiario.com/andalucia/261222/206348/pp-vox-aprueban-primeros-presupuestos-andalucia-rechazo-psoe-izquierda.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "vivienda",
+       "impuestos"
+      ],
+      "ccaa": [
+       "andalucia",
+       "aragon"
+      ]
+     },
+     {
+      "txt": "Canarias aprobó el lunes sus presupuestos de 2027: 13.209 millones, un 5,7% más. Votaron a favor 39 diputados (CC, PP, ASG, AHI y la diputada no adscrita) y en contra 28 (PSOE, Nueva Canarias y Vox). La Rioja aprobó los suyos el martes, con 18 enmiendas pactadas con Vox y PSOE.",
+      "claro": "Canarias sube un 26% el dinero para vivienda, hasta más de 316 millones, y aplica un IGIC del 0% al alojamiento y la comida en residencias de estudiantes y colegios mayores, pero no baja el tipo general del 7% al 5% que habían prometido CC y PP. En La Rioja se duplican las deducciones por nacimiento o adopción: 1.200 euros por el primer hijo.",
+      "src": "EFE (Canarias Ahora), El Faro de La Palma y Europa Press (elDiario.es)",
+      "url": "https://www.eldiario.es/canariasahora/economia/parlamento-aprueba-presupuestos-canarias-recogen-ano-rebaja-igic-prometida-cc-pp_1_13751574.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "vivienda",
+       "impuestos"
+      ],
+      "ccaa": [
+       "canarias",
+       "larioja"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos podido abrir los textos de los boletines autonómicos de hoy: lo que contamos de Galicia, Andalucía y País Vasco sale de sus títulos y, en Galicia, de la Xunta. Tampoco el texto del Constitucional sobre la ley madrileña. Los medios no dan los votos exactos de los presupuestos de Andalucía, Aragón y La Rioja, ni cuántos votaron en contra en Extremadura. Las cifras de las votaciones del Congreso salen de la prensa: no las hemos podido comprobar en la web del Congreso. La investidura no tiene fecha.",
+      "claro": "Lo que vale es lo publicado en el BOE, en los boletines autonómicos y en las webs del Congreso y del Senado. Lo actualizaremos cuando se publique.",
+      "src": "Congreso de los Diputados",
+      "url": "https://www.congreso.es/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-23",
   "titular": "Hoy empiezan el nuevo Congreso y el nuevo Senado: el PP propone a Cayetana Álvarez de Toledo para presidir el Congreso. Siguen en vigor la subida de las pensiones y el abono de transporte de 20 euros.",
   "resumen": [

@@ -3,7 +3,7 @@
   "fecha": "2026-12-07",
   "total": 350,
   "provisional": true,
-  "nota": "Resultado del escrutinio oficial, que terminó el 7 de diciembre y suma el voto desde el extranjero: solo cambia un escaño de A Coruña, del BNG al PSOE. La Junta Electoral Central rechazó el 11 y el 12 de diciembre los recursos de PP y Vox (Melilla y voto exterior) y ordenó proclamar a los elegidos; falta que cada junta provincial lo haga. Son escaños por partido; los grupos parlamentarios se forman cuando se constituye el Congreso.",
+  "nota": "Resultado del escrutinio oficial, que terminó el 7 de diciembre y suma el voto desde el extranjero: solo cambia un escaño de A Coruña, del BNG al PSOE. La Junta Electoral Central rechazó el 11 y el 12 de diciembre los recursos de PP y Vox (Melilla y voto exterior). El Congreso se constituyó el 23 de diciembre. Son escaños por partido: los grupos parlamentarios se registran hasta el 4 de enero y la Mesa los valida el 7.",
   "grupos": [
    {
     "id": "bildu",

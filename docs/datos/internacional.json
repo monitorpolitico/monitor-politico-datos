@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -31,14 +31,14 @@
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "93,90",
+   "valor": "90,65",
    "u": "dólares por barril",
-   "fecha": "2026-12-22",
-   "cambio": "3,29 dólares más que el lunes 21 (un 3,63% más), tras nuevas explosiones en petroleros en el estrecho de Ormuz",
-   "tend": "sube",
+   "fecha": "2026-12-23",
+   "cambio": "3,25 dólares menos que el martes 22 (un 3,46% menos), después de que Trump dijera que no hay un plan inmediato de atacar a Irán",
+   "tend": "baja",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/22/el-brent-sube-un-363-hasta-9390-dolares-tras-nueva-escalada-en-oriente-medio/"
+    "url": "https://www.infobae.com/america/agencias/2026/12/23/el-brent-cae-hasta-90-dolares-tras-rechazo-de-trump-a-una-accion-militar-inmediata-en-iran/"
    }
   },
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "brent-trump-iran-23-diciembre",
+   "fecha": "2026-12-23",
+   "region": "Oriente Medio",
+   "tema": "energia",
+   "titular": "El petróleo baja un 3,5% después de que Trump descarte un ataque inmediato a Irán",
+   "txt": "El presidente de Estados Unidos, Donald Trump, dijo el miércoles, tras su primera reunión con el primer ministro de Israel, Gadi Eisenkot, que no hay “ningún plan inmediato” contra Irán. Según EFE, las negociaciones de paz siguen estancadas y la Guardia Revolucionaria iraní dice que otros cuatro petroleros sufrieron explosiones tras chocar con minas.",
+   "claro": "Cómo afecta a España: el Brent, el precio de referencia del petróleo en Europa, cerró el miércoles a 90,65 dólares el barril y perdió casi toda la subida del martes. En las gasolineras, el último dato es del miércoles: la gasolina 95 está a 1,432 euros el litro de media y el diésel, a 1,602.",
+   "src": "EFE (Infobae)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/23/el-brent-cae-hasta-90-dolares-tras-rechazo-de-trump-a-una-accion-militar-inmediata-en-iran/",
+   "tipo": "prensa"
+  },
   {
    "id": "ormuz-petroleros-22-diciembre",
    "fecha": "2026-12-22",
@@ -235,18 +247,6 @@
    "claro": "Cómo afecta a España: el BCE fija los tipos de interés del euro, que marcan lo que se paga por las hipotecas variables y los préstamos. Sería el primer español al frente. Dijo que su prioridad es controlar la inflación, que en la zona euro fue del 3,7% en noviembre, sobre todo por la energía. PP y PSOE apoyan su candidatura.",
    "src": "Europa Press (Infobae) y Estrella Digital",
    "url": "https://www.infobae.com/america/agencias/2026/12/07/la-eurocamara-avala-a-hernandez-de-cos-para-presidir-el-bce/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "ocde-previsiones-dic-2026",
-   "fecha": "2026-12-04",
-   "region": "Mundo",
-   "tema": "otros",
-   "titular": "La OCDE prevé que España crezca un 2,6% este año, pero con precios más altos",
-   "txt": "La OCDE, la organización de los países más ricos, publicó el viernes sus previsiones. Para España calcula un crecimiento del 2,6% en 2026, del 1,9% en 2027 y del 1,8% en 2028. La inflación media subiría al 3,8% en 2026 por el encarecimiento de la energía, y bajaría al 3,6% en 2027 y al 2,6% en 2028.",
-   "claro": "Cómo afecta a España: la economía sigue creciendo gracias al consumo, al empleo y a la llegada de inmigrantes, pero los precios suben más que los últimos años. La OCDE avisa de que el gasto público crece más de lo pactado con la UE en 2026 y 2027, y prevé que la deuda baje poco a poco hasta el 95% del PIB.",
-   "src": "Infobae",
-   "url": "https://www.infobae.com/espana/2026/12/04/la-ocde-eleva-su-prevision-del-crecimiento-espanol-al-26-pero-alerta-sobre-una-inflacion-que-escala-al-38-en-2026/",
    "tipo": "prensa"
   }
  ],
