@@ -1,0 +1,87 @@
+{
+ "fecha": "Jueves, 24 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Tienes menos de 21 y vives en Galicia? El bus sigue gratis en 2027",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "mapa",
+   "ccaa": "galicia"
+  }
+ },
+ "claves": [
+  {
+   "icono": "transporte",
+   "etq": "Galicia",
+   "titular": "Bus gratis en 2027 si tienes menos de 21 años",
+   "txt": "La Xunta alarga a 2027 la tarifa Xente Nova. Ahora da hasta 60 viajes gratis al mes en bus interurbano, barco de la ría de Vigo y tren de Ferrol.",
+   "fuente": "Diario Oficial de Galicia y Xunta"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Congreso",
+   "titular": "Cayetana Álvarez de Toledo preside el Congreso",
+   "txt": "La eligieron 186 diputados de PP, Vox y UPN, más que la mayoría absoluta (176). Francina Armengol, del PSOE, tuvo 157 votos.",
+   "claro": "Quien preside el Congreso dirige los debates y convoca los plenos, también el de la investidura.",
+   "fuente": "Qué! y El Constitucional"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "Mesa y Senado",
+   "titular": "PP y Vox, mayoría en la Mesa del Congreso",
+   "txt": "Tienen 5 de los 9 puestos; Vox, la vicepresidencia primera. En el Senado repite Pedro Rollán (PP), con 156 votos.",
+   "claro": "La Mesa decide qué se vota en el Congreso y cuándo.",
+   "fuente": "El Constitucional y Senado"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "28 y 29 de diciembre",
+   "titular": "El Rey recibe a los partidos la semana que viene",
+   "txt": "Es la ronda de consultas. Después, el Rey propone un candidato a presidente del Gobierno, que tendrá que pasar la investidura.",
+   "claro": "La investidura aún no tiene fecha. El PP sigue negociando con Vox.",
+   "fuente": "Libertad Digital y elDiario.es"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Presupuestos 2027",
+   "titular": "Cinco comunidades aprueban sus cuentas",
+   "txt": "Esta semana, Extremadura, Andalucía, Aragón, La Rioja y Canarias han aprobado sus presupuestos de 2027. Cantabria empezará el año con los de 2026.",
+   "claro": "En Extremadura, según su consejera, los jóvenes pagarán menos impuesto al comprar casa: hasta el 3,5%.",
+   "fuente": "Extremadura7dias, ESdiario y EFE"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "instagram": {
+  "texto": "Bus gratis en Galicia en 2027: la Xunta alarga la tarifa Xente Nova para menores de 21 años. Ahora permite hasta 60 viajes gratis al mes en el bus interurbano, el barco de la ría de Vigo y el tren de Ferrol.\n\nHoy también: Cayetana Álvarez de Toledo (PP) es la nueva presidenta del Congreso, con 186 votos; Pedro Rollán repite en el Senado; el Rey recibe a los partidos el 28 y el 29 de diciembre, y cinco comunidades ya tienen presupuestos de 2027.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#XenteNova #Galicia #transportepúblico #política #España",
+  "alt": [
+   "Portada: ¿Tienes menos de 21 y vives en Galicia? El bus sigue gratis en 2027. Lo que ha pasado hoy en política, explicado en un minuto. Mapa de España con Galicia destacada.",
+   "Galicia: bus gratis en 2027 si tienes menos de 21 años. La Xunta alarga la tarifa Xente Nova, que ahora da hasta 60 viajes gratis al mes en bus interurbano, barco de la ría de Vigo y tren de Ferrol.",
+   "Cayetana Álvarez de Toledo preside el Congreso: la eligieron 186 diputados de PP, Vox y UPN. Francina Armengol, del PSOE, tuvo 157 votos.",
+   "PP y Vox tienen mayoría en la Mesa del Congreso: 5 de los 9 puestos. En el Senado repite Pedro Rollán, con 156 votos.",
+   "28 y 29 de diciembre: el Rey recibe a los partidos en la ronda de consultas. Después propone un candidato a la investidura, que aún no tiene fecha.",
+   "Cinco comunidades aprueban sus presupuestos de 2027: Extremadura, Andalucía, Aragón, La Rioja y Canarias.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Bus gratis Galicia 2027: Xente Nova sigue para menores de 21",
+  "texto": "Bus gratis Galicia 2027: la Xunta alarga la tarifa Xente Nova para menores de 21 años. Ahora da hasta 60 viajes gratis al mes en bus interurbano, barco de la ría de Vigo y tren de Ferrol. #XenteNova #Galicia #busgratis #transportepublico"
+ },
+ "video": {
+  "busqueda": "bus gratis Galicia 2027",
+  "claves": [
+   1
+  ],
+  "compartir": "Pásaselo a quien coja el bus en Galicia",
+  "narracion": [
+   "¿Tienes menos de veintiún años y vives en Galicia? El bus sigue gratis en dos mil veintisiete.",
+   "La Shunta alarga a dos mil veintisiete la tarifa Shente Nova. Ahora da hasta sesenta viajes gratis al mes en bus, barco y tren.",
+   "Pásaselo a quien coja el bus en Galicia. Enlace en la biografía."
+  ]
+ }
+}
