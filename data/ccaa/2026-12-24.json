@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-24",
- "generado": "2026-12-24T06:22:25+00:00",
+ "generado": "2026-12-24T07:43:34+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -369,6 +369,13 @@
    "portada": "https://www.caib.es/eboibfront/es",
    "items": [
     {
+     "titulo": "BOIB Núm 164/2026",
+     "url": "https://www.caib.es/eboibfront/es/2026/12378",
+     "fecha": "2026-12-24",
+     "seccion": "Boletines publicados",
+     "disposicion": false
+    },
+    {
      "titulo": "BOIB Núm 163/2026",
      "url": "https://www.caib.es/eboibfront/es/2026/12377",
      "fecha": "2026-12-22",
@@ -399,9 +406,9 @@
    "portada": "https://bocyl.jcyl.es/",
    "items": [
     {
-     "titulo": "Boletín del día 23/12/2026 edición 246",
-     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=23/12/2026&edicion=246",
-     "fecha": "2026-12-23",
+     "titulo": "Boletín del día 24/12/2026 edición 247",
+     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=24/12/2026&edicion=247",
+     "fecha": "2026-12-24",
      "seccion": "I. Comunidad de Castilla y León",
      "disposicion": false
     }
@@ -762,100 +769,72 @@
    "portada": "https://www.euskadi.eus/bopv/",
    "items": [
     {
-     "titulo": "RESOLUCIÓN de 15 de diciembre de 2026, de la directora general de Osalan-Instituto Vasco de Seguridad y Salud Laborales, por la que se convocan, para el año 2027, las subvenciones destinadas a las entidades públicas o privadas que impartan durante este ejercicio formación de nivel básico para la capacitación de los delegados y delegadas de prevención de las empresas o centros de trabajo de la Comunidad Autónoma del País Vasco.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605439a.shtml",
-     "fecha": "2026-12-23",
+     "titulo": "ORDEN de 16 de diciembre de 2026, del consejero de Industria, Transición Energética y Sostenibilidad, por la que se aprueban las bases y se convocan las ayudas a la investigación colaborativa ? Programa Elkartek 2027.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605453a.shtml",
+     "fecha": "2026-12-24",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la delegada territorial de Industria, Transición Energética y Sostenibilidad de Bizkaia, por la que se renueva el reconocimiento de I.P. Control, S.L. como centro examinador para la obtención del carné de maquinista minero de maquinaria fija y móvil.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605440a.shtml",
-     "fecha": "2026-12-23",
+     "titulo": "RESOLUCIÓN de 16 de diciembre de 2026, de la directora de Infraestructuras del Transporte, por la que se aprueba el «Proyecto Constructivo de la ampliación del tranvía de Vitoria-Gasteiz a Zabalgana: ramal Centro».",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605454a.shtml",
+     "fecha": "2026-12-24",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "ORDEN de 10 de diciembre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se inicia el procedimiento de declaración del municipio de Ermua como zona de mercado residencial tensionado.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605441a.shtml",
-     "fecha": "2026-12-23",
+     "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, del director general de la Agencia Vasca del Agua, por el que se resuelve el trámite de información pública y se aprueba definitivamente el «Proyecto de defensa contra inundaciones del río Oria a su paso por el municipio de Tolosa».",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605455a.shtml",
+     "fecha": "2026-12-24",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "ORDEN de 11 diciembre de 2026, del consejero de Vivienda y Agenda Urbana, por la que se declara el municipio de Hondarribia como zona de mercado residencial tensionado.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605442a.shtml",
-     "fecha": "2026-12-23",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 11 de diciembre de 2026, del viceconsejero de Salud y Transformación Digital, por la que se conceden ayudas dirigidas al desarrollo de proyectos participativos orientados a la promoción de la salud en el ámbito local de la Comunidad Autónoma del País Vasco, durante el ejercicio 2026.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605443a.shtml",
-     "fecha": "2026-12-23",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN de 10 de diciembre de 2026, de la consejera de Bienestar, Juventud y Reto Demográfico, por la que se aprueban las bases y se convoca el procedimiento para la concesión de las ayudas, cofinanciadas por el Fondo Social Europeo Plus 2021-2027 (FSE+), de asistencia material básica en 2027.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605444a.shtml",
-     "fecha": "2026-12-23",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN de 9 de diciembre de 2026, del consejero de Ciencia, Universidades e Innovación, por la que se aprueban las bases reguladoras de las ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge y su convocatoria para el curso académico 2027-2028.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605445a.shtml",
-     "fecha": "2026-12-23",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN de 15 de diciembre de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, por la que se aprueban las bases reguladoras de las ayudas extraordinarias a empresas pesqueras que utilizan artes diferentes al arrastre y al cerco, afectadas por la disminución de capturas durante la costera de la caballa de 2026, y se realiza la convocatoria anticipada para el ejercicio 2027.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605446a.shtml",
-     "fecha": "2026-12-23",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 14 de diciembre de 2026, de la directora de Pesca y Acuicultura, por la que se suspende temporalmente la campaña de pesca de la angula para el período 2026-2027.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605447a.shtml",
-     "fecha": "2026-12-23",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 10 de diciembre de 2026, del viceconsejero de Justicia, por la que se concede el Premio «Francisco Javier Gómez Elosegui» al trabajo y la investigación en materia penitenciaria, para el ejercicio 2026.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605448a.shtml",
-     "fecha": "2026-12-23",
-     "seccion": "Último boletín",
-     "disposicion": true
-    },
-    {
-     "titulo": "ANUNCIO por el que se notifican resoluciones del registrador territorial de la Propiedad Intelectual de la Comunidad Autónoma del País Vasco, por la que se ordena la inscripción de derechos.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605449a.shtml",
-     "fecha": "2026-12-23",
+     "titulo": "EDICTO dimanante del procedimiento ordinario 274/2023 de la Sección Tercera de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia del País Vasco.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605456a.shtml",
+     "fecha": "2026-12-24",
      "seccion": "Último boletín",
      "disposicion": false
     },
     {
-     "titulo": "ANUNCIO por el que se emplaza a las personas interesadas en el procedimiento ordinario 817/2026, seguido ante la Sección 2.ª de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia del País Vasco.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605450a.shtml",
-     "fecha": "2026-12-23",
+     "titulo": "ANUNCIO por el que se notifican resoluciones del director de Coordinación de Seguridad, incoatorias de varios expedientes sancionadores, con relación a infracciones de la Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana (LOPSC).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605457a.shtml",
+     "fecha": "2026-12-24",
      "seccion": "Último boletín",
      "disposicion": false
     },
     {
-     "titulo": "ANUNCIO de propuesta de transmisión de una oficina de farmacia en la Zona Farmaceutica Zarautz (Gipuzkoa).",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605451a.shtml",
-     "fecha": "2026-12-23",
+     "titulo": "ANUNCIO por el que se notifica requerimiento de retirada de un vehículo presuntamente abandonado en la vía pública.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605458a.shtml",
+     "fecha": "2026-12-24",
      "seccion": "Último boletín",
      "disposicion": false
     },
     {
-     "titulo": "ANUNCIO del director de Puertos, Asuntos Marítimos y Litoral, sobre resolución de otorgamiento de concesión administrativa de dominio público marítimo-terrestre, con destino a las obras de naturalización de la margen izquierda del Canal Dumboa a su paso por el ámbito «5.3.13 Korrokoitz», en el término municipal de Irun (Gipuzkoa).",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605452a.shtml",
-     "fecha": "2026-12-23",
+     "titulo": "ANUNCIO de 17 de diciembre de 2026, del delegado territorial de Vivienda de Gipuzkoa, por el que se deja sin efecto la adjudicación de una vivienda en arrendamiento.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605459a.shtml",
+     "fecha": "2026-12-24",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO por el que se notifica resolución del procedimiento sancionador 5/2026 dictada por el director de Salud Pública y Adicciones.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605460a.shtml",
+     "fecha": "2026-12-24",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 14 de diciembre de 2026, del director general de Lanbide-Servicio Público Vasco de Empleo, relativo a notificaciones n.º 5401 sobre procedimientos de tramitación de la prestación del Ingreso Mínimo Vital.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605461a.shtml",
+     "fecha": "2026-12-24",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 14 de diciembre de 2026, del director general de Lanbide-Servicio Público Vasco de Empleo, relativo a notificaciones n.º 5402 sobre procedimientos de solicitud de fraccionamiento de pago de deuda.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605462a.shtml",
+     "fecha": "2026-12-24",
      "seccion": "Último boletín",
      "disposicion": false
     }
