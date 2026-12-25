@@ -1,0 +1,77 @@
+{
+ "fecha": "Viernes, 25 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "Discurso del Rey: ¿qué dijo de la vivienda y de los jóvenes?",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "vivienda",
+   "etq": "Discurso del Rey",
+   "titular": "La vivienda, un problema para los jóvenes",
+   "txt": "Dijo que la crisis de la vivienda impide tener un techo y hace casi imposible empezar planes de vida y de familia, sobre todo a los más jóvenes.",
+   "fuente": "Casa del Rey"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "A los jóvenes",
+   "titular": "“No merecéis heredar un país enfadado y dividido”",
+   "txt": "Pidió que en la nueva legislatura “prevalezcan el respeto y la concordia, sin renunciar al debate de ideas”. No citó a ningún partido.",
+   "fuente": "Casa del Rey e Infobae",
+   "claro": "Es un discurso: no cambia leyes. Las medidas las deciden el Gobierno, el Congreso y las comunidades."
+  },
+  {
+   "icono": "dinero",
+   "etq": "Tu bolsillo",
+   "titular": "Habló de la pérdida de poder adquisitivo",
+   "txt": "Dijo que hay distancia entre la vida diaria y los grandes números de la economía, y que preocupa la sensación de deterioro del Estado de bienestar.",
+   "claro": "Pierdes poder adquisitivo cuando los precios suben más que tu sueldo: con el mismo dinero compras menos.",
+   "fuente": "Casa del Rey"
+  },
+  {
+   "icono": "inmigracion",
+   "etq": "Inmigración",
+   "titular": "Pide debatirla “con profundidad y sosiego”",
+   "txt": "Cumpliendo la ley, respetando la dignidad y los derechos de las personas inmigrantes y escuchando a los ciudadanos. Recordó lo ocurrido en la frontera de Ceuta.",
+   "fuente": "Casa del Rey"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "28 y 29 de diciembre",
+   "titular": "El Rey recibe a los partidos",
+   "txt": "Es la ronda de consultas. Después, el Rey propone un candidato a presidente del Gobierno, que tiene que pasar la investidura en el Congreso.",
+   "claro": "La votación de investidura todavía no tiene fecha.",
+   "fuente": "elDiario.es"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "instagram": {
+  "texto": "Discurso del Rey 2026: en su mensaje de Navidad, Felipe VI dijo que la crisis de la vivienda impide tener un techo y hace casi imposible empezar planes de vida y de familia, sobre todo a los más jóvenes. A ellos les dijo: “No merecéis heredar un país enfadado y dividido”.\n\nTambién pidió que en la nueva legislatura “prevalezcan el respeto y la concordia”, habló de la pérdida de poder adquisitivo y pidió debatir la inmigración “con profundidad y sosiego”. Es un discurso: no cambia leyes. El lunes 28 y el martes 29, el Rey recibe a los partidos para la investidura.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#DiscursoDelRey #vivienda #jóvenes #política #España",
+  "alt": [
+   "Portada: Discurso del Rey: ¿qué dijo de la vivienda y de los jóvenes? Lo que ha pasado hoy en política, explicado en un minuto.",
+   "Discurso del Rey: la vivienda, un problema para los jóvenes. Dijo que la crisis de la vivienda impide tener un techo y hace casi imposible empezar planes de vida y de familia, sobre todo a los más jóvenes.",
+   "A los jóvenes: “No merecéis heredar un país enfadado y dividido”. Pidió respeto y concordia en la nueva legislatura, sin renunciar al debate de ideas. No citó a ningún partido. Es un discurso: no cambia leyes.",
+   "Tu bolsillo: habló de la pérdida de poder adquisitivo y de la distancia entre la vida diaria y los grandes números de la economía.",
+   "Inmigración: pide debatirla con profundidad y sosiego, cumpliendo la ley y respetando la dignidad y los derechos de las personas inmigrantes.",
+   "28 y 29 de diciembre: el Rey recibe a los partidos en la ronda de consultas. Después propone un candidato a la investidura, que aún no tiene fecha.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Discurso del Rey 2026: qué dijo de la vivienda y de los jóvenes",
+  "texto": "Discurso del Rey 2026: Felipe VI dijo en su mensaje de Navidad que la crisis de la vivienda impide tener un techo y hace casi imposible empezar planes de vida y de familia, sobre todo a los más jóvenes. Es un discurso: no cambia leyes. #discursodelrey #vivienda #jovenes #felipevi"
+ },
+ "video": {
+  "busqueda": "discurso del Rey",
+  "claves": [
+   1
+  ],
+  "compartir": "Pásaselo a quien no vio el discurso"
+ }
+}
