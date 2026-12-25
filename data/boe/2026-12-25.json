@@ -1,0 +1,1392 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20261225"
+   },
+   "diario": [
+    {
+     "numero": "319",
+     "sumario_diario": {
+      "identificador": "BOE-S-2026-319",
+      "url_pdf": {
+       "szBytes": "259363",
+       "szKBytes": "253",
+       "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-S-2026-319.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Situaciones",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27151",
+             "control": "2026/20293",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de don Antonio González Fernández, Fiscal con destino en la Fiscalía Provincial de Málaga.",
+             "url_pdf": {
+              "szBytes": "192580",
+              "szKBytes": "188",
+              "pagina_inicial": "176790",
+              "pagina_final": "176790",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27151.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27151",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27151"
+            },
+            {
+             "identificador": "BOE-A-2026-27152",
+             "control": "2026/20294",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de don Juan Antonio Llusar Martí, Fiscal con destino en la Fiscalía Provincial de Castellón.",
+             "url_pdf": {
+              "szBytes": "192416",
+              "szKBytes": "188",
+              "pagina_inicial": "176791",
+              "pagina_final": "176791",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27152.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27152",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27152"
+            },
+            {
+             "identificador": "BOE-A-2026-27153",
+             "control": "2026/20295",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de doña Isabel Bienvenida Vázquez Berdugo, Fiscal con destino en la Fiscalía Provincial de Sevilla.",
+             "url_pdf": {
+              "szBytes": "192787",
+              "szKBytes": "188",
+              "pagina_inicial": "176792",
+              "pagina_final": "176792",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27153.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27153",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27153"
+            },
+            {
+             "identificador": "BOE-A-2026-27154",
+             "control": "2026/20369",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de doña María Carmen Rubio Insúa, Fiscal con destino en la Fiscalía Provincial de Barcelona.",
+             "url_pdf": {
+              "szBytes": "192695",
+              "szKBytes": "188",
+              "pagina_inicial": "176793",
+              "pagina_final": "176793",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27154.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27154",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27154"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9590",
+         "nombre": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-27155",
+            "control": "2026/20712",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 2 de septiembre de 2026.",
+            "url_pdf": {
+             "szBytes": "206485",
+             "szKBytes": "202",
+             "pagina_inicial": "176794",
+             "pagina_final": "176795",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27155.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27155",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27155"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4620",
+         "nombre": "MINISTERIO DE IGUALDAD",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-27156",
+            "control": "2026/20370",
+            "titulo": "Resolución de 18 de diciembre de 2026, de la Presidencia de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 4 de noviembre de 2026.",
+            "url_pdf": {
+             "szBytes": "208567",
+             "szKBytes": "204",
+             "pagina_inicial": "176796",
+             "pagina_final": "176797",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27156.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27156",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27156"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2B",
+       "nombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+       "departamento": [
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "epigrafe": [
+          {
+           "nombre": "Reservistas voluntarios",
+           "item": {
+            "identificador": "BOE-A-2026-27157",
+            "control": "2026/20165",
+            "titulo": "Resolución 452/38495/2026, de 11 de diciembre, de la Subsecretaría, por la que se modifica la Resolución 452/38402/2026, de 25 de septiembre, de la Subsecretaría, por la que se convoca proceso de selección para el ingreso en los centros docentes militares de formación para la adquisición de la condición de reservista voluntario de las Fuerzas Armadas.",
+            "url_pdf": {
+             "szBytes": "192613",
+             "szKBytes": "188",
+             "pagina_inicial": "176798",
+             "pagina_final": "176798",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27157.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27157",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27157"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9579",
+         "nombre": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo Administrativo de la Administración de la Seguridad Social",
+           "item": {
+            "identificador": "BOE-A-2026-27158",
+            "control": "2026/20325",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación definitiva de aspirantes que han aprobado en el proceso selectivo para ingreso, por promoción interna, en el Cuerpo Administrativo de la Administración de la Seguridad Social, convocado por Resolución de 22 de diciembre de 2025.",
+            "url_pdf": {
+             "szBytes": "373380",
+             "szKBytes": "365",
+             "pagina_inicial": "176799",
+             "pagina_final": "176803",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27158.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27158",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27158"
+           }
+          },
+          {
+           "nombre": "Cuerpo de Gestión de la Administración de la Seguridad Social",
+           "item": {
+            "identificador": "BOE-A-2026-27159",
+            "control": "2026/20099",
+            "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Gestión de la Administración de la Seguridad Social.",
+            "url_pdf": {
+             "szBytes": "455092",
+             "szKBytes": "444",
+             "pagina_inicial": "176804",
+             "pagina_final": "176838",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27159.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27159",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27159"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9525",
+         "nombre": "ADMINISTRACIÓN LOCAL",
+         "epigrafe": [
+          {
+           "nombre": "Personal funcionario y laboral",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27160",
+             "control": "2026/106942",
+             "titulo": "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Sigüenza (Guadalajara), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191013",
+              "szKBytes": "187",
+              "pagina_inicial": "176839",
+              "pagina_final": "176839",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27160.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27160",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27160"
+            },
+            {
+             "identificador": "BOE-A-2026-27161",
+             "control": "2026/106945",
+             "titulo": "Resolución de 14 de diciembre de 2026, del Ayuntamiento de Illescas (Toledo), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190187",
+              "szKBytes": "186",
+              "pagina_inicial": "176840",
+              "pagina_final": "176840",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27161.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27161",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27161"
+            },
+            {
+             "identificador": "BOE-A-2026-27162",
+             "control": "2026/106949",
+             "titulo": "Resolución de 17 de diciembre de 2026, del Ayuntamiento de Ribeira (A Coruña), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191220",
+              "szKBytes": "187",
+              "pagina_inicial": "176841",
+              "pagina_final": "176841",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27162.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27162",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27162"
+            },
+            {
+             "identificador": "BOE-A-2026-27163",
+             "control": "2026/106915",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Jaén, referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "191017",
+              "szKBytes": "187",
+              "pagina_inicial": "176842",
+              "pagina_final": "176842",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27163.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27163",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27163"
+            },
+            {
+             "identificador": "BOE-A-2026-27164",
+             "control": "2026/106923",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Jaén, referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190509",
+              "szKBytes": "186",
+              "pagina_inicial": "176843",
+              "pagina_final": "176843",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27164.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27164",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27164"
+            },
+            {
+             "identificador": "BOE-A-2026-27165",
+             "control": "2026/106931",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Villacarrillo (Jaén), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190792",
+              "szKBytes": "186",
+              "pagina_inicial": "176844",
+              "pagina_final": "176844",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27165.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27165",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27165"
+            },
+            {
+             "identificador": "BOE-A-2026-27166",
+             "control": "2026/106932",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Villacarrillo (Jaén), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190775",
+              "szKBytes": "186",
+              "pagina_inicial": "176845",
+              "pagina_final": "176845",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27166.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27166",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27166"
+            },
+            {
+             "identificador": "BOE-A-2026-27167",
+             "control": "2026/106933",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Los Realejos (Santa Cruz de Tenerife), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "191248",
+              "szKBytes": "187",
+              "pagina_inicial": "176846",
+              "pagina_final": "176846",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27167.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27167",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27167"
+            },
+            {
+             "identificador": "BOE-A-2026-27168",
+             "control": "2026/106935",
+             "titulo": "Resolución de 18 de diciembre de 2026, de la Diputación Provincial de Valencia/València, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190579",
+              "szKBytes": "186",
+              "pagina_inicial": "176847",
+              "pagina_final": "176847",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27168.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27168",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27168"
+            },
+            {
+             "identificador": "BOE-A-2026-27169",
+             "control": "2026/106936",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Llanera (Asturias), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190681",
+              "szKBytes": "186",
+              "pagina_inicial": "176848",
+              "pagina_final": "176848",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27169.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27169",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27169"
+            },
+            {
+             "identificador": "BOE-A-2026-27170",
+             "control": "2026/106939",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Torrox (Málaga), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191506",
+              "szKBytes": "187",
+              "pagina_inicial": "176849",
+              "pagina_final": "176849",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27170.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27170",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27170"
+            },
+            {
+             "identificador": "BOE-A-2026-27171",
+             "control": "2026/106951",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Pravia (Asturias), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190128",
+              "szKBytes": "186",
+              "pagina_inicial": "176850",
+              "pagina_final": "176850",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27171.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27171",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27171"
+            },
+            {
+             "identificador": "BOE-A-2026-27172",
+             "control": "2026/106975",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de María de Huerva (Zaragoza), de corrección de errores de la de 19 de noviembre de 2026, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191632",
+              "szKBytes": "187",
+              "pagina_inicial": "176851",
+              "pagina_final": "176851",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27172.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27172",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27172"
+            },
+            {
+             "identificador": "BOE-A-2026-27173",
+             "control": "2026/106976",
+             "titulo": "Resolución de 19 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), de corrección de errores de la de 4 de diciembre de 2026, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190861",
+              "szKBytes": "186",
+              "pagina_inicial": "176852",
+              "pagina_final": "176852",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27173.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27173",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27173"
+            },
+            {
+             "identificador": "BOE-A-2026-27174",
+             "control": "2026/106934",
+             "titulo": "Resolución de 20 de diciembre de 2026, del Ayuntamiento de Canet de Mar (Barcelona), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190946",
+              "szKBytes": "186",
+              "pagina_inicial": "176853",
+              "pagina_final": "176853",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27174.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27174",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27174"
+            },
+            {
+             "identificador": "BOE-A-2026-27175",
+             "control": "2026/106937",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Almería, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190420",
+              "szKBytes": "186",
+              "pagina_inicial": "176854",
+              "pagina_final": "176854",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27175.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27175",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27175"
+            },
+            {
+             "identificador": "BOE-A-2026-27176",
+             "control": "2026/106938",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Vila-seca (Tarragona), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190745",
+              "szKBytes": "186",
+              "pagina_inicial": "176855",
+              "pagina_final": "176855",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27176.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27176",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27176"
+            },
+            {
+             "identificador": "BOE-A-2026-27177",
+             "control": "2026/106940",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de San Juan de Aznalfarache (Sevilla), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191660",
+              "szKBytes": "187",
+              "pagina_inicial": "176856",
+              "pagina_final": "176856",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27177.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27177",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27177"
+            },
+            {
+             "identificador": "BOE-A-2026-27178",
+             "control": "2026/106941",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Cornellà de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190757",
+              "szKBytes": "186",
+              "pagina_inicial": "176857",
+              "pagina_final": "176857",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27178.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27178",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27178"
+            },
+            {
+             "identificador": "BOE-A-2026-27179",
+             "control": "2026/106943",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Teguise (Las Palmas), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190462",
+              "szKBytes": "186",
+              "pagina_inicial": "176858",
+              "pagina_final": "176858",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27179.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27179",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27179"
+            },
+            {
+             "identificador": "BOE-A-2026-27180",
+             "control": "2026/106944",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Moralzarzal (Madrid), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190171",
+              "szKBytes": "186",
+              "pagina_inicial": "176859",
+              "pagina_final": "176859",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27180.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27180",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27180"
+            },
+            {
+             "identificador": "BOE-A-2026-27181",
+             "control": "2026/106946",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Cabildo Insular de Tenerife (Santa Cruz de Tenerife), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190420",
+              "szKBytes": "186",
+              "pagina_inicial": "176860",
+              "pagina_final": "176860",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27181.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27181",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27181"
+            },
+            {
+             "identificador": "BOE-A-2026-27182",
+             "control": "2026/106947",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Deifontes (Granada), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190369",
+              "szKBytes": "186",
+              "pagina_inicial": "176861",
+              "pagina_final": "176861",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27182.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27182",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27182"
+            },
+            {
+             "identificador": "BOE-A-2026-27183",
+             "control": "2026/106948",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Córdoba, referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190325",
+              "szKBytes": "186",
+              "pagina_inicial": "176862",
+              "pagina_final": "176862",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27183.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27183",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27183"
+            },
+            {
+             "identificador": "BOE-A-2026-27184",
+             "control": "2026/106950",
+             "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Massalfassar (Valencia/València), que deja sin efecto la de 5 de noviembre de 2026, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "189925",
+              "szKBytes": "185",
+              "pagina_inicial": "176863",
+              "pagina_final": "176863",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27184.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27184",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27184"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Personal técnico, de gestión y de administración y servicios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27185",
+             "control": "2026/19894",
+             "titulo": "Resolución de 14 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Especialista en Delineación.",
+             "url_pdf": {
+              "szBytes": "401715",
+              "szKBytes": "392",
+              "pagina_inicial": "176864",
+              "pagina_final": "176875",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27185.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27185",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27185"
+            },
+            {
+             "identificador": "BOE-A-2026-27186",
+             "control": "2026/20119",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad Jaume I, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, promoción interna y de reserva para personas con diversidad funcional, a la Escala Administrativa.",
+             "url_pdf": {
+              "szBytes": "317257",
+              "szKBytes": "310",
+              "pagina_inicial": "176876",
+              "pagina_final": "176891",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27186.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27186",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27186"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "3",
+       "nombre": "III. Otras disposiciones",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Recursos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27187",
+             "control": "2026/20376",
+             "titulo": "Resolución de 8 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "258075",
+              "szKBytes": "252",
+              "pagina_inicial": "176892",
+              "pagina_final": "176902",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27187.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27187",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27187"
+            },
+            {
+             "identificador": "BOE-A-2026-27188",
+             "control": "2026/20144",
+             "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255160",
+              "szKBytes": "249",
+              "pagina_inicial": "176903",
+              "pagina_final": "176913",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27188.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27188",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27188"
+            },
+            {
+             "identificador": "BOE-A-2026-27189",
+             "control": "2026/20145",
+             "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254337",
+              "szKBytes": "248",
+              "pagina_inicial": "176914",
+              "pagina_final": "176924",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27189.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27189",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27189"
+            },
+            {
+             "identificador": "BOE-A-2026-27190",
+             "control": "2026/20146",
+             "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "256782",
+              "szKBytes": "251",
+              "pagina_inicial": "176925",
+              "pagina_final": "176935",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27190.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27190",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27190"
+            },
+            {
+             "identificador": "BOE-A-2026-27191",
+             "control": "2026/20147",
+             "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación negativa del registrador de la propiedad accidental de Bilbao n.º 6 de una escritura de novación de préstamo hipotecario, por razón de faltar el consentimiento de la entidad acreedora a la subrogación del comprador en la posición jurídica del primitivo prestatario, y por la existencia de un error matemático en el cálculo de la nueva responsabilidad hipotecaria.",
+             "url_pdf": {
+              "szBytes": "236437",
+              "szKBytes": "231",
+              "pagina_inicial": "176936",
+              "pagina_final": "176943",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27191.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27191",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27191"
+            },
+            {
+             "identificador": "BOE-A-2026-27192",
+             "control": "2026/20148",
+             "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa del registrador de la propiedad de Villajoyosa n.º 1 a inscribir una escritura de partición de herencia.",
+             "url_pdf": {
+              "szBytes": "238483",
+              "szKBytes": "233",
+              "pagina_inicial": "176944",
+              "pagina_final": "176952",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27192.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27192",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27192"
+            },
+            {
+             "identificador": "BOE-A-2026-27193",
+             "control": "2026/20149",
+             "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Santa María de Guía de Gran Canaria, por la que se deniega la tramitación del expediente del artículo 199 de la Ley Hipotecaria, por dudas en la identidad de la finca.",
+             "url_pdf": {
+              "szBytes": "237169",
+              "szKBytes": "232",
+              "pagina_inicial": "176953",
+              "pagina_final": "176961",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27193.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27193",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27193"
+            },
+            {
+             "identificador": "BOE-A-2026-27194",
+             "control": "2026/20152",
+             "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Eivissa n.º 4, por la que se suspende la inmatriculación de una finca, mediante escritura de rectificación, sin acompañar el título previo y el inmatriculador.",
+             "url_pdf": {
+              "szBytes": "232651",
+              "szKBytes": "227",
+              "pagina_inicial": "176962",
+              "pagina_final": "176969",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27194.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27194",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27194"
+            },
+            {
+             "identificador": "BOE-A-2026-27195",
+             "control": "2026/20377",
+             "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255501",
+              "szKBytes": "250",
+              "pagina_inicial": "176970",
+              "pagina_final": "176980",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27195.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27195",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27195"
+            },
+            {
+             "identificador": "BOE-A-2026-27196",
+             "control": "2026/20401",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "257580",
+              "szKBytes": "252",
+              "pagina_inicial": "176981",
+              "pagina_final": "176991",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27196.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27196",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27196"
+            },
+            {
+             "identificador": "BOE-A-2026-27197",
+             "control": "2026/20180",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de San Bartolomé de Tirajana n.º 1, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "256023",
+              "szKBytes": "250",
+              "pagina_inicial": "176992",
+              "pagina_final": "177002",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27197.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27197",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27197"
+            },
+            {
+             "identificador": "BOE-A-2026-27198",
+             "control": "2026/20181",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255593",
+              "szKBytes": "250",
+              "pagina_inicial": "177003",
+              "pagina_final": "177013",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27198.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27198",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27198"
+            },
+            {
+             "identificador": "BOE-A-2026-27199",
+             "control": "2026/20182",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "253935",
+              "szKBytes": "248",
+              "pagina_inicial": "177014",
+              "pagina_final": "177024",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27199.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27199",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27199"
+            },
+            {
+             "identificador": "BOE-A-2026-27200",
+             "control": "2026/20183",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255817",
+              "szKBytes": "250",
+              "pagina_inicial": "177025",
+              "pagina_final": "177035",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27200.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27200",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27200"
+            },
+            {
+             "identificador": "BOE-A-2026-27201",
+             "control": "2026/20184",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "258879",
+              "szKBytes": "253",
+              "pagina_inicial": "177036",
+              "pagina_final": "177046",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27201.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27201",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27201"
+            },
+            {
+             "identificador": "BOE-A-2026-27202",
+             "control": "2026/20185",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "259734",
+              "szKBytes": "254",
+              "pagina_inicial": "177047",
+              "pagina_final": "177057",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27202.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27202",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27202"
+            },
+            {
+             "identificador": "BOE-A-2026-27203",
+             "control": "2026/20186",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254114",
+              "szKBytes": "248",
+              "pagina_inicial": "177058",
+              "pagina_final": "177068",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27203.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27203",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27203"
+            },
+            {
+             "identificador": "BOE-A-2026-27204",
+             "control": "2026/20187",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "256050",
+              "szKBytes": "250",
+              "pagina_inicial": "177069",
+              "pagina_final": "177079",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27204.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27204",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27204"
+            },
+            {
+             "identificador": "BOE-A-2026-27205",
+             "control": "2026/20188",
+             "titulo": "Resolución de 14 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254858",
+              "szKBytes": "249",
+              "pagina_inicial": "177080",
+              "pagina_final": "177090",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27205.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27205",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27205"
+            },
+            {
+             "identificador": "BOE-A-2026-27206",
+             "control": "2026/20189",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de San Bartolomé de Tirajana n.º 1, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255190",
+              "szKBytes": "249",
+              "pagina_inicial": "177091",
+              "pagina_final": "177101",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27206.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27206",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27206"
+            },
+            {
+             "identificador": "BOE-A-2026-27207",
+             "control": "2026/20190",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de San Bartolomé de Tirajana n.º 1, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254348",
+              "szKBytes": "248",
+              "pagina_inicial": "177102",
+              "pagina_final": "177112",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27207.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27207",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27207"
+            },
+            {
+             "identificador": "BOE-A-2026-27208",
+             "control": "2026/20191",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de San Bartolomé de Tirajana n.º 1, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "257226",
+              "szKBytes": "251",
+              "pagina_inicial": "177113",
+              "pagina_final": "177123",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27208.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27208",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27208"
+            },
+            {
+             "identificador": "BOE-A-2026-27209",
+             "control": "2026/20192",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "258181",
+              "szKBytes": "252",
+              "pagina_inicial": "177124",
+              "pagina_final": "177134",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27209.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27209",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27209"
+            },
+            {
+             "identificador": "BOE-A-2026-27210",
+             "control": "2026/20193",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "258116",
+              "szKBytes": "252",
+              "pagina_inicial": "177135",
+              "pagina_final": "177145",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27210.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27210",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27210"
+            },
+            {
+             "identificador": "BOE-A-2026-27211",
+             "control": "2026/20194",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254855",
+              "szKBytes": "249",
+              "pagina_inicial": "177146",
+              "pagina_final": "177156",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27211.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27211",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27211"
+            },
+            {
+             "identificador": "BOE-A-2026-27212",
+             "control": "2026/20195",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "256766",
+              "szKBytes": "251",
+              "pagina_inicial": "177157",
+              "pagina_final": "177167",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27212.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27212",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27212"
+            },
+            {
+             "identificador": "BOE-A-2026-27213",
+             "control": "2026/20196",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254065",
+              "szKBytes": "248",
+              "pagina_inicial": "177168",
+              "pagina_final": "177178",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27213.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27213",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27213"
+            },
+            {
+             "identificador": "BOE-A-2026-27214",
+             "control": "2026/20197",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "260153",
+              "szKBytes": "254",
+              "pagina_inicial": "177179",
+              "pagina_final": "177189",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27214.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27214",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27214"
+            },
+            {
+             "identificador": "BOE-A-2026-27215",
+             "control": "2026/20198",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255242",
+              "szKBytes": "249",
+              "pagina_inicial": "177190",
+              "pagina_final": "177200",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27215.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27215",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27215"
+            },
+            {
+             "identificador": "BOE-A-2026-27216",
+             "control": "2026/20199",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255746",
+              "szKBytes": "250",
+              "pagina_inicial": "177201",
+              "pagina_final": "177211",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27216.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27216",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27216"
+            },
+            {
+             "identificador": "BOE-A-2026-27217",
+             "control": "2026/20200",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255156",
+              "szKBytes": "249",
+              "pagina_inicial": "177212",
+              "pagina_final": "177222",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27217.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27217",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27217"
+            },
+            {
+             "identificador": "BOE-A-2026-27218",
+             "control": "2026/20201",
+             "titulo": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "260384",
+              "szKBytes": "254",
+              "pagina_inicial": "177223",
+              "pagina_final": "177233",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27218.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27218",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27218"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "6110",
+         "nombre": "MINISTERIO DE DEFENSA",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad de Madrid. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27219",
+            "control": "2026/19994",
+            "titulo": "Resolución 420/38493/2026, de 15 de diciembre, de la Secretaría General Técnica, por la que se publica el Convenio entre el Instituto Nacional de Técnica Aeroespacial «Esteban Terradas» y la Universidad de Alcalá, para la temática de eliminación de efectos de cargas dinámicas de vibración-microvibración en sistemas espaciales.",
+            "url_pdf": {
+             "szBytes": "253484",
+             "szKBytes": "248",
+             "pagina_inicial": "177234",
+             "pagina_final": "177243",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27219.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27219",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27219"
+           }
+          },
+          {
+           "nombre": "Encomienda de gestión",
+           "item": {
+            "identificador": "BOE-A-2026-27220",
+            "control": "2026/20334",
+            "titulo": "Resolución 500/38497/2026, de 17 de diciembre, del Estado Mayor de la Defensa, por la que se publica el Acuerdo de encomienda de gestión al Instituto Nacional de Técnica Aeroespacial «Esteban Terradas», para la realización de actividades de carácter material y técnico.",
+            "url_pdf": {
+             "szBytes": "274470",
+             "szKBytes": "268",
+             "pagina_inicial": "177244",
+             "pagina_final": "177256",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27220.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27220",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27220"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "7320",
+         "nombre": "MINISTERIO DEL INTERIOR",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma de Canarias. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27221",
+            "control": "2026/19971",
+            "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y la Comunidad Autónoma de Canarias, para la incorporación de sus unidades competentes al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+            "url_pdf": {
+             "szBytes": "236238",
+             "szKBytes": "231",
+             "pagina_inicial": "177257",
+             "pagina_final": "177264",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27221.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27221",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27221"
+           }
+          },
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-27222",
+            "control": "2026/20060",
+            "titulo": "Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y el Ayuntamiento de As Pontes de García Rodríguez, para la incorporación de los Cuerpos de Policía Locales al Sistema de Seguimiento Integral de los casos de Violencia de Género.",
+            "url_pdf": {
+             "szBytes": "231608",
+             "szKBytes": "226",
+             "pagina_inicial": "177265",
+             "pagina_final": "177271",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27222.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27222",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27222"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9573",
+         "nombre": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+         "epigrafe": [
+          {
+           "nombre": "Convenios colectivos de trabajo",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27223",
+             "control": "2026/19979",
+             "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del III Convenio colectivo profesional entre la Entidad Pública Empresarial ENAIRE y el colectivo de controladores de tránsito aéreo.",
+             "url_pdf": {
+              "szBytes": "330637",
+              "szKBytes": "323",
+              "pagina_inicial": "177272",
+              "pagina_final": "177289",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27223.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27223"
+            },
+            {
+             "identificador": "BOE-A-2026-27224",
+             "control": "2026/19980",
+             "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica la Sentencia de la Sala de lo Social de la Audiencia Nacional relativa al I Convenio colectivo de Ryanair DAC en España, para el colectivo de tripulantes de cabina de pasajeros.",
+             "url_pdf": {
+              "szBytes": "341122",
+              "szKBytes": "333",
+              "pagina_inicial": "177290",
+              "pagina_final": "177315",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27224.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27224"
+            },
+            {
+             "identificador": "BOE-A-2026-27225",
+             "control": "2026/19981",
+             "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo Marco de Sidenor Aceros Especiales, SLU, Sidenor Bright Steels, SL, y Sidenor Investigación y Desarrollo, SA.",
+             "url_pdf": {
+              "szBytes": "284424",
+              "szKBytes": "278",
+              "pagina_inicial": "177316",
+              "pagina_final": "177330",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27225.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27225",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27225"
+            },
+            {
+             "identificador": "BOE-A-2026-27226",
+             "control": "2026/19982",
+             "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el V Convenio colectivo de Cash Converters España, SL, y sociedades vinculadas.",
+             "url_pdf": {
+              "szBytes": "578100",
+              "szKBytes": "565",
+              "pagina_inicial": "177331",
+              "pagina_final": "177380",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27226.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27226",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27226"
+            },
+            {
+             "identificador": "BOE-A-2026-27227",
+             "control": "2026/19983",
+             "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del II Convenio colectivo de pilotos de Norwegian Air Resources Spain, SL.",
+             "url_pdf": {
+              "szBytes": "206726",
+              "szKBytes": "202",
+              "pagina_inicial": "177381",
+              "pagina_final": "177383",
+              "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27227.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27227",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27227"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "4110",
+         "nombre": "MINISTERIO DE CULTURA",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad de Castilla y León. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27228",
+            "control": "2026/20066",
+            "titulo": "Resolución de 15 de diciembre de 2026, del Instituto Nacional de las Artes Escénicas y de la Música, por la que se publica el Convenio con la Fundación Siglo para el Turismo y las Artes de Castilla y León, para la organización conjunta de varios conciertos comprendidos en el ciclo «Recitales y Música de Cámara», programados por la Fundación y el Centro Nacional de Difusión Musical para su temporada 2026-2027.",
+            "url_pdf": {
+             "szBytes": "244138",
+             "szKBytes": "238",
+             "pagina_inicial": "177384",
+             "pagina_final": "177391",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27228.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27228",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27228"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma de Andalucía. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27229",
+            "control": "2026/20067",
+            "titulo": "Resolución de 15 de diciembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica el Convenio con la Junta de Andalucía, para la realización de actividades conjuntas y apoyo mutuo para potenciar y promover la internacionalización de la economía española.",
+            "url_pdf": {
+             "szBytes": "253472",
+             "szKBytes": "248",
+             "pagina_inicial": "177392",
+             "pagina_final": "177401",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27229.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27229",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27229"
+           }
+          },
+          {
+           "nombre": "Comunidad Autónoma del Principado de Asturias. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27230",
+            "control": "2026/19989",
+            "titulo": "Resolución de 15 de diciembre de 2026, de ICEX España Exportación e Inversiones, E.P.E., por la que se publica la segunda Adenda de modificación del Convenio con la Sociedad de Promoción Exterior Principado de Asturias, SA, Asturex, para la organización de extensiones de misiones inversas de compradores y prescriptores de opinión del sector alimentos y bebidas a celebrar en el Principado de Asturias.",
+            "url_pdf": {
+             "szBytes": "211688",
+             "szKBytes": "207",
+             "pagina_inicial": "177402",
+             "pagina_final": "177405",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27230.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27230",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27230"
+           }
+          },
+          {
+           "nombre": "Entidades de seguros",
+           "item": {
+            "identificador": "BOE-A-2026-27231",
+            "control": "2026/19988",
+            "titulo": "Orden ECM/1385/2026, de 10 de diciembre, de autorización administrativa a Iris Global Soluciones de Protección Seguros y Reaseguros, SA, para ampliar la actividad aseguradora al ramo de responsabilidad civil en general.",
+            "url_pdf": {
+             "szBytes": "197078",
+             "szKBytes": "192",
+             "pagina_inicial": "177406",
+             "pagina_final": "177407",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27231.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27231",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27231"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9588",
+         "nombre": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+         "epigrafe": [
+          {
+           "nombre": "Comunitat Valenciana. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27232",
+            "control": "2026/20069",
+            "titulo": "Resolución de 15 de diciembre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se publica el Convenio con la Generalitat Valenciana, para el desarrollo del Marco de cooperación interadministrativa previsto en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia y para el establecimiento y financiación del nivel de protección acordado para el ejercicio 2026.",
+            "url_pdf": {
+             "szBytes": "339603",
+             "szKBytes": "332",
+             "pagina_inicial": "177408",
+             "pagina_final": "177423",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27232.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27232",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27232"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9565",
+         "nombre": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma de Galicia. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27233",
+            "control": "2026/19992",
+            "titulo": "Resolución de 14 de diciembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica la Adenda modificativa del Convenio entre la Xunta de Galicia y el Instituto de Investigaciones Marinas, para la realización del proyecto «Estudio integral de las condiciones sedimentarias óptimas para la mejora de la productividad de bivalvos en bancos marisqueros: condiciones hidrodinámicas, geomorfológicas, texturales y biogeoquímicas. Marislab».",
+            "url_pdf": {
+             "szBytes": "239940",
+             "szKBytes": "234",
+             "pagina_inicial": "177424",
+             "pagina_final": "177426",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27233.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27233",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27233"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9595",
+         "nombre": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+         "epigrafe": [
+          {
+           "nombre": "Recursos",
+           "item": {
+            "identificador": "BOE-A-2026-27234",
+            "control": "2026/20614",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 459/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Octava.",
+            "url_pdf": {
+             "szBytes": "191811",
+             "szKBytes": "187",
+             "pagina_inicial": "177427",
+             "pagina_final": "177427",
+             "texto": "https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27234.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27234",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27234"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

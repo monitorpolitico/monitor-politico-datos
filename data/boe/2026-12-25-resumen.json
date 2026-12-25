@@ -1,0 +1,13 @@
+{
+ "fecha": "2026-12-25",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261225",
+ "formato": "json",
+ "total_items": 84,
+ "seccion_I": [],
+ "secciones": [
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones"
+ ],
+ "generado": "2026-12-25T09:11+01:00"
+}

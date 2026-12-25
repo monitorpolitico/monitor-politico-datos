@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-25",
- "generado": "2026-12-25T06:25:22+00:00",
+ "generado": "2026-12-25T08:11:37+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -473,10 +473,7 @@
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
    "items": [],
-   "errores": [
-    "https://www.bocm.es/ultimo-boletin.xml: The read operation timed out"
-   ],
-   "estado": "error"
+   "estado": "vacio"
   },
   "murcia": {
    "boletin": "BORM",
