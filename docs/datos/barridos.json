@@ -1,5 +1,121 @@
 [
  {
+  "fecha": "2026-12-25",
+  "titular": "El Rey pide en su mensaje de Navidad que en la nueva legislatura “prevalezcan el respeto y la concordia” y habla de la vivienda y de los jóvenes. Hoy no hay BOE.",
+  "resumen": [
+   "Anoche, en su mensaje de Navidad, el Rey pidió que en la nueva legislatura “prevalezcan el respeto y la concordia, sin renunciar al debate de ideas”.",
+   "A los jóvenes les dijo que no merecen “heredar un país enfadado y dividido”. Habló de la crisis de la vivienda, de la pérdida de poder adquisitivo y de la “sensación de deterioro del Estado de bienestar”.",
+   "Pidió debatir la inmigración “con profundidad y sosiego”. Según Infobae, no citó a ningún partido ni a ningún líder.",
+   "Hoy, día de Navidad, no se publica el BOE. El lunes 28 y el martes 29, el Rey recibe a los partidos antes de proponer un candidato a la investidura.",
+   "Asturias vota el lunes sus presupuestos de 2027. Ya los tienen aprobados diez comunidades."
+  ],
+  "secciones": [
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "El Rey Felipe VI dio anoche, desde el Palacio Real de Madrid, su mensaje de Navidad, el primero de la XVI legislatura, que empezó el miércoles. Pidió que en esta etapa “prevalezcan el respeto y la concordia, sin renunciar al debate de ideas”, y avisó de que, si se normaliza “el clima de enfrentamiento y división”, es que “en algo estamos fallando como sociedad”. Según Infobae, no citó a ningún partido ni a ningún líder.",
+      "claro": "El mensaje de Navidad es un discurso, no una norma: no cambia leyes ni aprueba medidas. Llega cuatro días antes de que el Rey reciba a los partidos para la investidura.",
+      "src": "Casa de Su Majestad el Rey (texto del mensaje) e Infobae",
+      "url": "https://www.casareal.es/ES/Actividades/Paginas/actividades_actividades_detalle.aspx?data=17196",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "A los jóvenes les dijo: “No merecéis heredar un país enfadado y dividido”. Habló de la crisis de la vivienda, que “impide atender la necesidad básica de un techo donde cobijarse” y, según dijo, hace casi imposible empezar planes de vida y de familia, sobre todo a los más jóvenes. También mencionó la pérdida de poder adquisitivo, la distancia entre la vida diaria y “los grandes números macroeconómicos” y la “sensación de deterioro del Estado de bienestar”.",
+      "claro": "Son los problemas que el Rey eligió destacar. Las medidas sobre vivienda, sueldos o servicios públicos las deciden el Gobierno, el Congreso y las comunidades autónomas, no el Rey.",
+      "src": "Casa de Su Majestad el Rey (texto del mensaje)",
+      "url": "https://www.casareal.es/ES/Actividades/Paginas/actividades_actividades_detalle.aspx?data=17196",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Pidió abordar “con profundidad y sosiego” el debate sobre la inmigración: cumplir la ley, respetar la dignidad y los derechos de las personas inmigrantes, integrarlas y escuchar a los ciudadanos, sin que se rompa nunca el respeto a la convivencia. Recordó “el asalto masivo a nuestra frontera en Ceuta”, su viaje con la Reina a Ceuta y Melilla, los accidentes de tren de Adamuz y Urda y los incendios forestales. Y señaló que en junio de 2027 se cumplen 50 años de las primeras elecciones de la democracia.",
+      "claro": "El Rey no propone medidas: la política de inmigración la deciden el Gobierno y el Congreso. Las primeras elecciones democráticas tras la dictadura fueron el 15 de junio de 1977.",
+      "src": "Casa de Su Majestad el Rey (texto del mensaje) e Infobae",
+      "url": "https://www.casareal.es/ES/Actividades/Paginas/actividades_actividades_detalle.aspx?data=17196",
+      "tipo": "oficial",
+      "temas": [
+       "migracion",
+       "instituciones"
+      ],
+      "ccaa": [
+       "ceuta",
+       "melilla"
+      ]
+     },
+     {
+      "txt": "La semana que viene sigue el camino hacia la investidura. El lunes 28, el Rey recibe en la Zarzuela a UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio; el martes 29, a Vox, al PSOE y, el último, al PP, el partido más votado. ERC, Junts, EH Bildu, BNG y Adelante Andalucía no irán. Después, el Rey propondrá un candidato.",
+      "claro": "La votación de investidura todavía no tiene fecha. Antes, los partidos tienen hasta el 4 de enero para registrar sus grupos en el Congreso, y la Mesa prevé validarlos el 7.",
+      "src": "elDiario.es y Demócrata",
+      "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "País Vasco: el boletín vasco de ayer aprueba el proyecto para ampliar el tranvía de Vitoria-Gasteiz hasta Zabalgana (ramal Centro). También publica las bases y la convocatoria de las ayudas Elkartek 2027 a la investigación colaborativa, y aprueba de forma definitiva el proyecto contra las inundaciones del río Oria en Tolosa.",
+      "claro": "Aprobar el proyecto constructivo, el plan detallado de la obra, es un paso de trámite que va antes de contratarla. Lo que contamos sale de los títulos del boletín.",
+      "src": "Boletín Oficial del País Vasco",
+      "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605454a.shtml",
+      "tipo": "oficial",
+      "temas": [
+       "transporte",
+       "medioambiente"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Asturias: la Junta General vota el lunes 28 los presupuestos de 2027 del Gobierno de PSOE e IU, de 7.254 millones, un 3,7% más. El 16 de diciembre superaron el debate de totalidad por 23 votos contra 22.",
+      "claro": "Si salen adelante, Asturias empezará 2027 con presupuestos nuevos. Ya los tienen aprobados diez comunidades; Cantabria los rechazó y el Estado empezará el año con los de 2023 prorrogados.",
+      "src": "Demócrata",
+      "url": "https://www.democrata.es/principado-de-asturias/la-junta-general-rechaza-las-enmiendas-de-totalidad-a-las-cuentas-de-2027-que-votara-el-dia-28/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "asturias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos encontrado todavía, en fuentes que podamos comprobar, las reacciones de los partidos al mensaje del Rey. Lo que contamos del boletín vasco sale de los títulos de las disposiciones. Los boletines de Aragón y de Madrid dieron error al descargarlos; el resto no trae nada nuevo hoy, día de Navidad.",
+      "claro": "Lo que vale es el texto publicado por la Casa del Rey y lo que publiquen el BOE y los boletines autonómicos. Lo actualizaremos cuando haya datos.",
+      "src": "Casa de Su Majestad el Rey",
+      "url": "https://www.casareal.es/ES/Actividades/Paginas/actividades_actividades_detalle.aspx?data=17196",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-24",
   "titular": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso con 186 votos; Pedro Rollán repite en el Senado. El Rey recibirá a los partidos el 28 y el 29 de diciembre.",
   "resumen": [
