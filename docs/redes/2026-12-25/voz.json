@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 20.4,
+ "caracteres": 307,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Discurso del Rey: ¿qué dijo de la vivienda y de los jóvenes?",
+   "archivo": "voz/escena-01-4e2b579b7f36.mp3",
+   "audio_s": 3.56,
+   "pantalla_s": 4.27,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "La vivienda, un problema para los jóvenes. Dijo que la crisis de la vivienda impide tener un techo y hace casi imposible empezar planes de vida y de familia, sobre todo a los más jóvenes.",
+   "archivo": "voz/escena-02-126b57ad0674.mp3",
+   "audio_s": 10.91,
+   "pantalla_s": 11.83,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien no vio el discurso. Enlace en la biografía.",
+   "archivo": "voz/escena-03-7bfcb521b39b.mp3",
+   "audio_s": 3.64,
+   "pantalla_s": 4.3,
+   "sincronia": "tts"
+  }
+ ]
+}
