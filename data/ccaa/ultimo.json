@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-24",
- "generado": "2026-12-24T08:11:27+00:00",
+ "fecha": "2026-12-25",
+ "generado": "2026-12-25T06:25:22+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -103,261 +103,11 @@
   "aragon": {
    "boletin": "BOA",
    "portada": "https://www.boa.aragon.es/",
-   "items": [
-    {
-     "titulo": "RESOLUCIÓN de 3 de diciembre de 2026, de las Cortes de Aragón, por la que se ordena la publicación del Acuerdo de convalidación del Decreto-ley 3/2026, de 18 de noviembre, del Gobierno de Aragón, de medidas urgentes, en el trasporte público urbano de viajeros en vehículos de hasta nueve plazas, incluido el conductor.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480806970404",
-     "fecha": "2026-12-24",
-     "seccion": "I. Disposiciones Generales",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN DBF/1804/2026, de 15 de diciembre, por la que se modifica la Orden CDS/329/2023, de 21 de marzo, por la que se establecen las bases reguladoras para la concesión de subvenciones en el ámbito del Instituto Aragonés de Servicios Sociales.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480808990404",
-     "fecha": "2026-12-24",
-     "seccion": "I. Disposiciones Generales",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN HAP/1805/2026, de 3 de diciembre, por la que se modifica la Relación de Puestos de Trabajo del Departamento de Medio Ambiente y Turismo.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480810010505",
-     "fecha": "2026-12-24",
-     "seccion": "I. Disposiciones Generales",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 2 de diciembre de 2026, de la Directora General de Personal, por la que, en ejecución de la sentencia dictada por la Sección de lo Contencioso-administrativo del Tribunal de Instancia de Zaragoza, plaza 5, en el Procedimiento Abreviado 79/2026, anula en parte la Resolución de 6 de mayo de 2025, del Director General de Personal, Formación e Innovación, por la que se ordenó la exposición de la adjudicación definitiva de destinos en el concurso de traslados del personal docente no universitario.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480812030505",
-     "fecha": "2026-12-24",
-     "seccion": "I. Disposiciones Generales",
-     "disposicion": true
-    },
-    {
-     "titulo": "CORRECCIÓN de errores de la Orden HAP/1713/2026, de 13 de noviembre, por la que se nombran funcionarios de carrera del Cuerpo Auxiliar de la Administración de la Comunidad Autónoma de Aragón, Escala Auxiliar Administrativa, Auxiliares Administrativos. (Código de convocatoria 260055).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480814050505",
-     "fecha": "2026-12-24",
-     "seccion": "II. Autoridades y Personal",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la Dirección Gerencia del Servicio Aragonés de Salud, por la que se nombra personal estatutario fijo y se adjudican plazas a las personas aspirantes aprobadas en el proceso selectivo, convocado por Resolución de 3 de abril de 2025, de la Dirección Gerencia del Servicio Aragonés de Salud, de la categoría de Médico/a de Admisión y Documentación Clínica en centros del Servicio Aragonés de Salud de la Comunidad Autónoma de Aragón para su provisión por promoción interna.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480816070505",
-     "fecha": "2026-12-24",
-     "seccion": "II. Autoridades y Personal",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la Dirección Gerencia del Servicio Aragonés de Salud, por la que se nombra personal estatutario fijo y se adjudican plazas a las personas aspirantes aprobadas en el proceso selectivo, convocado por Resoluciones de 3 de abril y 25 de julio de 2025, de la Dirección Gerencia del Servicio Aragonés de Salud, de la categoría de Médico/a de Admisión y Documentación Clínica en centros del Servicio Aragonés de Salud de la Comunidad Autónoma de Aragón para su provisión por turno libre.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480818090606",
-     "fecha": "2026-12-24",
-     "seccion": "II. Autoridades y Personal",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la Dirección Gerencia del Servicio Aragonés de Salud, por la que se nombra personal estatutario fijo y se adjudican plazas a las personas aspirantes aprobadas en el proceso selectivo, convocado por Resoluciones de 3 de abril y 25 de julio de 2025, de la Dirección Gerencia del Servicio Aragonés de Salud, de la categoría de Odontoestomatólogo/a en centros del Servicio Aragonés de Salud de la Comunidad Autónoma de Aragón para su provisión por promoción interna.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480820110606",
-     "fecha": "2026-12-24",
-     "seccion": "II. Autoridades y Personal",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la Dirección Gerencia del Servicio Aragonés de Salud, por la que se nombra personal estatutario fijo y se adjudican plazas a las personas aspirantes aprobadas en el proceso selectivo, convocado por Resoluciones de 3 de abril y 25 de julio de 2025, de la Dirección Gerencia del Servicio Aragonés de Salud, de la categoría de Odontoestomatólogo/a en centros del Servicio Aragonés de Salud de la Comunidad Autónoma de Aragón para su provisión por turno libre.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480822130606",
-     "fecha": "2026-12-24",
-     "seccion": "II. Autoridades y Personal",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, del Director General de la Función Pública, por la que se modifica la composición del Tribunal calificador de las pruebas selectivas para ingreso en el Cuerpo de Funcionarios Técnicos de la Administración de la Comunidad Autónoma de Aragón, Escala Técnica Facultativa, Arquitectos Técnicos. (Código de convocatoria 250078).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480824150606",
-     "fecha": "2026-12-24",
-     "seccion": "II. Autoridades y Personal",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 1 de diciembre de 2026, de la Gerencia de Sector de Calatayud, por la que se convoca procedimiento de provisión, por el sistema de libre designación, de un puesto de Coordinador/a de Técnicos/as Superiores Sanitarios/as en el Servicio de Laboratorio de Bioquímica Clínica en el Hospital \"Ernest Lluch\" de Calatayud.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480826170707",
-     "fecha": "2026-12-24",
-     "seccion": "II. Autoridades y Personal",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 1 de diciembre de 2026, de la Gerencia de Sector de Calatayud, por la que se convoca procedimiento de provisión, por el sistema de libre designación, de un puesto de Coordinador/a de Técnicos/as Superiores Sanitarios/as en el Servicio de Radiodiagnóstico en el Hospital \"Ernest Lluch\" de Calatayud.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480828190707",
-     "fecha": "2026-12-24",
-     "seccion": "II. Autoridades y Personal",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN PJC/1806/2026, de 3 de diciembre, por la que se delegan competencias para ordenar desplazamientos que por razón del servicio y con derecho a indemnización deban realizar los Directores Generales y quienes dependan directamente del titular del Departamento de Presidencia, Justicia, Cultura y Deporte, así como autorizar los que tengan por finalidad la participación en congresos, seminarios, tribunales u otras actividades profesionales.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480830210707",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN PJC/1807/2026, de 10 de diciembre, por la que se conceden subvenciones para entidades formadas por mujeres.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480832230707",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN PJC/1808/2026, de 10 de diciembre, por la que se conceden subvenciones para entidades sin ánimo de lucro para prevención, sensibilización y erradicación de la violencia de género.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480834250808",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN PJC/1809/2026, de 11 de diciembre, por la que se dispone la publicación del Convenio de colaboración entre el Gobierno de Aragón y el Consejo de Colegios de Abogados de Aragón, para la prestación del Servicio de Asistencia y Orientación jurídica a menores internos en centros de reforma en la Comunidad Autónoma de Aragón, en el año 2026.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480836270808",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN PJC/1810/2026, de 11 de diciembre, por la que se dispone la publicación del Convenio de colaboración entre el Gobierno de Aragón y la entidad Fundación Federico Ozanam para el apoyo a recursos de alojamiento para mujeres sin hogar en situación de alta vulnerabilidad.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480838290808",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN PJC/1811/2026, de 11 de diciembre, por la que se dispone la publicación del Convenio de colaboración entre la Agencia de Calidad y Prospectiva Universitaria de Aragón y la Universidad San Jorge para la evaluación de la actividad docente de su personal docente e investigador.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480840310808",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN PJC/1812/2026, de 11 de diciembre, por la que se dispone la publicación del Convenio de colaboración suscrito entre el Instituto Aragonés del Agua y el Ayuntamiento de Santa Cruz de la Serós para la gestión de las estaciones depuradoras de aguas residuales de Santa Cruz de la Serós (Huesca).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480842330909",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN PJC/1813/2026, de 11 de diciembre, por la que se dispone la publicación del Convenio entre el Gobierno de Aragón, el Consejo de Colegios de Abogados de Aragón, el Colegio de Abogados de Zaragoza y el Colegio de Abogados de Teruel relativo a la orientación jurídica penitenciaria a las personas que se encuentren internadas en los centros penitenciarios de la Comunidad Autónoma de Aragón.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480844350909",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ACUERDO de 18 de diciembre de 2026, del Director Gerente del Instituto Aragonés de Empleo y la Consejera de Educación, Ciencia y Universidades, por el que se formaliza una encomienda de gestión del Instituto Aragonés de Empleo a favor del Departamento de Educación, Ciencia y Universidades del Gobierno de Aragón para la impartición de acciones formativas dirigidas a personas trabajadoras, ocupadas y desempleadas, durante el período 2026-2028.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480846370909",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN ECU/1814/2026, de 9 de diciembre, por la que se modifica la configuración y capacidad de la Escuela de Educación Infantil de Primer Ciclo \"Baltasar González\" de Borja, de titularidad del Ayuntamiento de Borja, Zaragoza.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480848390909",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "ORDEN ECU/1815/2026, de 9 de diciembre, por la que se modifica la denominación específica del Colegio de Educación Infantil y Primaria \"El Justicia de Aragón\", que se denominará colegio de Educación Infantil y Primaria \"Justicia de Aragón\".",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480850411010",
-     "fecha": "2026-12-24",
-     "seccion": "III. Otras Disposiciones y Acuerdos",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 3 de diciembre de 2026, del Director General de Cultura y Patrimonio Cultural, por la que se declara la caducidad y se desiste en la tramitación en relación con el expediente incoado para la declaración del paisaje cultural del Moncayo en el arte y la literatura como Bien de Interés Cultural Inmaterial.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480852431010",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 30 de octubre de 2026, de la Directora General de Energía y Minas, por la que se otorga la autorización administrativa previa y autorización de construcción de las instalaciones de evacuación compartida Ampliación CS Los Vientos y modificación del tramo 2 de la Variante LAAT 220 kV SET Cabezo de San Roque - SET Los Vientos en el término municipal de Muel (Zaragoza).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480854451010",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": true
-    },
-    {
-     "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, de la Dirección General de Innovación y Promoción Alimentaria, por la que se da publicidad a la solicitud de modificación del pliego de condiciones de la denominación de origen protegida \"Campo de Borja\".",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480856471010",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": true
-    },
-    {
-     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se somete a información pública el expediente para la autorización de concesión de uso privativo para la ocupación temporal de terrenos en el dominio público forestal del Monte de Utilidad Pública Z000307 - Común o Blanco, ubicado en el municipio de Villanueva de Huerva, provincia de Zaragoza, y titularidad del Ayuntamiento de Villanueva de Huerva. (Número de Expediente: INAGA G500100/44/2026/0040).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480858491111",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se somete a información pública el expediente para la autorización de concesión de uso privativo para la ocupación temporal de terrenos en el dominio público forestal del Monte de Utilidad Pública Z000314 - El Común, ubicado en el municipio de Tosos provincia de Zaragoza y titularidad del Ayuntamiento de Tosos. (Número de Expediente: INAGA G500100/44/2026/0042).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480860511111",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se somete a información pública el expediente para la autorización de concesión de uso privativo para la ocupación temporal de terrenos en el dominio público forestal del Monte de Utilidad Pública Z000314 - El Común, ubicado en el municipio de Tosos provincia de Zaragoza y titularidad del Ayuntamiento de Tosos. (Número de Expediente: INAGA G500100/44/2026/0043).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480862531111",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 31 de julio de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se procede a la corrección de errores de la Resolución de 28 de enero de 2026, del Instituto Aragonés de Gestión Ambiental. (Número de Expediente: INAGA 500306/01/2025/03332).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480864551212",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 1 de diciembre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se considera modificación no sustancial la modificación prevista por Derichebourg España, SAU en su planta de valorización integral de baterías y compuestos de plomo, ubicada en el término municipal de Albalate del Arzobispo (Teruel) y se modifica puntualmente la autorización ambiental integrada de dicha planta. (Número de Expediente: INAGA 500301/02/2026/11178).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480866571212",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 30 de noviembre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se modifica puntualmente la autorización ambiental integrada de la planta de fabricación y tratamiento térmico de poliéster PET, situada en el polígono industrial \"Valle del Cinca\", en el término municipal de Barbastro (Huesca), promovida por Novapet, SA. (Número de Expediente: INAGA/500301/02/2024/11366).",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480868591212",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 11 de diciembre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se otorga la concesión de prórroga de la vigencia de la declaración de impacto ambiental formulada con fecha 10 de junio de 2022 del Instituto Aragonés de Gestión Ambiental, para la planta solar fotovoltaica \"San Pedro\" y línea de evacuación subterránea, en el término municipal de Andorra (Teruel), promovido por Energías Renovables de Egeón, SL. Número de expediente: INAGA 500306/01/2026/04166.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480870611212",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO del Instituto Aragonés de Gestión Ambiental, por el que se da publicidad a la Resolución de 9 de diciembre de 2026, del Instituto Aragonés de Gestión Ambiental, por la que se otorga concesión de la prórroga de la vigencia de la declaración de impacto ambiental, formulada con fecha 9 de junio de 2022 del Instituto Aragonés de Gestión Ambiental, para el proyecto de parque eólico \"Armillas\", de 34,66 MW, Set \"Armillas\" y LAAT SET \"Armillas - SET Casting\", en los términos municipales de Vivel del Río Martin, La Hoz de la Vieja, Martín del Río, Utrillas y Montalbán (Teruel), promovido por S",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480872631212",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO de la Tesorería de la Diputación Provincial de Huesca, sobre aceptación de la delegación efectuada por el Ayuntamiento de Albalate de Cinca.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480874651313",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    },
-    {
-     "titulo": "ANUNCIO del Ayuntamiento de La Portellada, por la que se acuerda someter a exposición pública el proyecto y el estudio de impacto ambiental.",
-     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1480876671313",
-     "fecha": "2026-12-24",
-     "seccion": "V. Anuncios",
-     "disposicion": false
-    }
+   "items": [],
+   "errores": [
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-200&SEC=OPENDATABOAXML&OUTPUTMODE=XML&SEPARADOR=&PUBL-C={AAAAMMDD}: undefined entity: line 4, column 12"
    ],
-   "estado": "ok"
+   "estado": "error"
   },
   "asturias": {
    "boletin": "BOPA",
@@ -372,13 +122,6 @@
      "titulo": "BOIB Núm 164/2026",
      "url": "https://www.caib.es/eboibfront/es/2026/12378",
      "fecha": "2026-12-24",
-     "seccion": "Boletines publicados",
-     "disposicion": false
-    },
-    {
-     "titulo": "BOIB Núm 163/2026",
-     "url": "https://www.caib.es/eboibfront/es/2026/12377",
-     "fecha": "2026-12-22",
      "seccion": "Boletines publicados",
      "disposicion": false
     }
@@ -429,30 +172,8 @@
   "extremadura": {
    "boletin": "DOE",
    "portada": "https://doe.juntaex.es/",
-   "items": [
-    {
-     "titulo": "Decreto 203/2026, de 21 de diciembre, por el que se modifican el Decreto 18/2026, de 30 de abril, por el que se establece la estructura orgánica básica de la Administración de la Comunidad Autónoma de Extremadura, el Decreto 104/2026, de 26 de mayo, por el que se establece la estructura orgánica de la Vicepresidencia y Consejería de Desregulación, Servicios Sociales y Familia y el Decreto 160/2008, de 1 de agosto, por el que se aprueban los Estatutos de la Agencia Extremeña de Cooperación Internacional para el Desarrollo.",
-     "url": "http://doe.juntaex.es/pdfs/doe/2026/2460o/26040265.pdf",
-     "fecha": "2026-12-24",
-     "seccion": "I. Disposiciones generales",
-     "disposicion": true
-    },
-    {
-     "titulo": "Decreto 204/2026, de 21 de diciembre, por el que se modifica el Decreto 106/2026, de 26 de mayo, por el que se establece la estructura orgánica de la Consejería de Hacienda, Administración Pública y Diálogo Social.",
-     "url": "http://doe.juntaex.es/pdfs/doe/2026/2460o/26040266.pdf",
-     "fecha": "2026-12-24",
-     "seccion": "I. Disposiciones generales",
-     "disposicion": true
-    },
-    {
-     "titulo": "Decreto 201/2026, de 15 de diciembre, de fomento de la contratación de seguros agrarios combinados y convocatoria para la anualidad 2027.",
-     "url": "http://doe.juntaex.es/pdfs/doe/2026/2460o/26040262.pdf",
-     "fecha": "2026-12-24",
-     "seccion": "I. Disposiciones generales",
-     "disposicion": true
-    }
-   ],
-   "estado": "ok"
+   "items": [],
+   "estado": "vacio"
   },
   "galicia": {
    "boletin": "DOG",
@@ -751,114 +472,11 @@
   "madrid": {
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
-   "items": [
-    {
-     "titulo": "Calendario días inhábiles – Acuerdo de 23 de diciembre de 2026, del Consejo de Gobierno, por el que se fija el calendario para el año 2027 de días inhábiles a efectos del cómputo de plazos administrativos en la Comunidad de Madrid Orden Nº 1 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-1 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-1",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de 17 de junio de 2026, entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y la Fundación A la Par para promover y divulgar el conocimiento de la figura del facilitador judicial en apoyo a las personas con discapacidad a través del apoyo a la producción y difusión del documental “¿Me crees ahora? Ignorar el mal es convertirse en cómplice” Orden Nº 2 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-2 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-2",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Pozuelo de Alarcón, para el refuerzo de la seguridad en su relación electrónica con la Comunidad de Madrid Orden Nº 3 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-3 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-3",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Horcajo de la Sierra-Aoslos, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 4 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-4 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-4",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Navas del Rey, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 5 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-5 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-5",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 6 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Fuenlabrada, con población igual o superior a 20.000 habitantes, para el refuerzo de la seguridad en su relación electrónica con la Comunidad de Madrid Orden Nº 6 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-6 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-6",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 7 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de El Vellón, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 7 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-7 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-7",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Alameda del Valle, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 8 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-8 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-8",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Alpedrete, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 9 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-9 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-9",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Ambite, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la Administración electrónica municipal Orden Nº 10 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-10 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-10",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Lozoyuela-Navas-Sieteiglesias, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la Administración Electrónica Municipal Orden Nº 11 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-11 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-11",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de colaboración de 2 de noviembre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Moralzarzal, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 12 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-12 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-12",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Adenda de 30 de noviembre de 2026, para la prórroga y modificación del convenio interadministrativo entre la Comunidad de Madrid y el Ayuntamiento de Alcobendas, para el sostenimiento de la Escuela Municipal de Educación de Personas Adultas “Universidad Popular Miguel Delibes” Orden Nº 13 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-13 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-13",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Convenio de 2 de diciembre de 2026, entre la Comunidad de Madrid (Consejería de Medio Ambiente, Agricultura e Interior) y la Mancomunidad del Este, en virtud del cual se instrumenta la concesión directa de una subvención por importe total de 2.934.768 euros para minimizar el vertido de residuos sin tratamiento previo durante el año 2026 Orden Nº 14 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-14 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-14",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    },
-    {
-     "titulo": "Convenio – Adenda de 2 de diciembre de 2026, de modificación y prórroga del convenio entre la Comunidad de Madrid a través de la Consejería de Familia, Juventud y Asuntos Sociales, la Consejería de Digitalización, el Servicio Madrileño de Salud y el Ilustre Colegio Oficial de Médicos de Madrid, para el apoyo técnico en la emisión de informes médicos de valoración del grado de discapacidad Orden Nº 15 del Boletín Nº 308 / año 2026 con CVE BOCM-20261224-15 publicado el Jueves, Diciembre 24, 2026 - Boletín Oficial de la Comunidad de Madrid.",
-     "url": "https://www.bocm.es/bocm-20261224-15",
-     "fecha": null,
-     "seccion": "Último boletín",
-     "disposicion": false
-    }
+   "items": [],
+   "errores": [
+    "https://www.bocm.es/ultimo-boletin.xml: The read operation timed out"
    ],
-   "estado": "ok"
+   "estado": "error"
   },
   "murcia": {
    "boletin": "BORM",
