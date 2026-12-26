@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 18.5,
+ "caracteres": 304,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Cuánto te costará el abono de Cercanías en dos mil veintisiete?",
+   "archivo": "voz/escena-01-98b76d9d30c4.mp3",
+   "audio_s": 3.13,
+   "pantalla_s": 3.83,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El abono de Cercanías seguirá a veinte euros, diez si eres joven. Es el abono mensual de Cercanías y Rodalies. Lo confirmó la Diputación Permanente, que hacía las veces del Congreso.",
+   "archivo": "voz/escena-02-0142eaeb8264.mp3",
+   "audio_s": 9.67,
+   "pantalla_s": 10.6,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien va en Cercanías. Enlace en la biografía.",
+   "archivo": "voz/escena-03-ff659c88fb1f.mp3",
+   "audio_s": 3.42,
+   "pantalla_s": 4.1,
+   "sincronia": "tts"
+  }
+ ]
+}
