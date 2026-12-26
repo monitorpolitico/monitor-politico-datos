@@ -1,31 +1,31 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,432",
+   "valor": "1,436",
    "u": "€ por litro",
-   "fecha": "2026-12-23",
-   "cambio": "0,7 céntimos menos que una semana antes",
-   "tend": "baja",
+   "fecha": "2026-12-24",
+   "cambio": "Igual que una semana antes; 0,4 céntimos más que el día anterior",
+   "tend": "igual",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (Geoportal de Gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-23-de-diciembre-1432-euros-la-gasolina-y-1602-el-diesel.html"
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-jueves-24-de-diciembre-la-gasolina-sube-a-1436-euros-y-el-diesel-se-mantiene-en-1603.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,602",
+   "valor": "1,603",
    "u": "€ por litro",
-   "fecha": "2026-12-23",
-   "cambio": "2,5 céntimos menos que una semana antes",
+   "fecha": "2026-12-24",
+   "cambio": "1,4 céntimos menos que una semana antes",
    "tend": "baja",
    "fuente": {
     "t": "Ministerio para la Transición Ecológica (Geoportal de Gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-miercoles-23-de-diciembre-1432-euros-la-gasolina-y-1602-el-diesel.html"
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-jueves-24-de-diciembre-la-gasolina-sube-a-1436-euros-y-el-diesel-se-mantiene-en-1603.html"
    }
   },
   {

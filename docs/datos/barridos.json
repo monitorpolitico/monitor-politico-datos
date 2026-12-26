@@ -1,5 +1,141 @@
 [
  {
+  "fecha": "2026-12-26",
+  "titular": "PP y Vox paran su negociación por Navidad: según El Español, Feijóo reserva la semana del 11 de enero para la investidura. El lunes, el Rey empieza a recibir a los partidos.",
+  "resumen": [
+   "PP y Vox han parado por Navidad la negociación de su acuerdo. Según El Español, Feijóo ha dicho a los suyos que no habrá pacto antes de Nochevieja y reserva la semana del 11 de enero para la investidura.",
+   "El lunes 28 y el martes 29, el Rey recibe a los partidos en la Zarzuela. Después propondrá un candidato a la investidura.",
+   "Según El Debate, La Moncloa da por terminado el traspaso de poderes y ha convocado otro Consejo de Ministros el viernes 8 de enero.",
+   "PP y PSOE respaldaron el mensaje de Navidad del Rey; ERC, Frente Amplio, IU y BNG lo criticaron.",
+   "El BOE publica los convenios de vivienda con Aragón, La Rioja, Castilla y León y la Comunitat Valenciana. Asturias vota el lunes sus presupuestos de 2027."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El BOE publica los convenios del Ministerio de Vivienda con Aragón, La Rioja, Castilla y León y la Comunitat Valenciana para aplicar en esas comunidades el Plan Estatal de Vivienda 2026-2030. También publica otro con Castilla-La Mancha sobre el Sistema de Información Urbana.",
+      "claro": "El plan tiene 7.000 millones de euros para cinco años: el Estado pone el 60% y las comunidades, el 40%. Incluye, por ejemplo, ayudas de hasta 15.000 euros para que menores de 35 años compren o construyan su primera vivienda en pueblos de hasta 10.000 habitantes, y ayudas para rehabilitar casas. Según La Moncloa, triplica el dinero que gestionan las comunidades.",
+      "src": "BOE (convenios del Plan Estatal de Vivienda) y La Moncloa",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27307",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "aragon",
+       "larioja",
+       "castillayleon",
+       "valenciana",
+       "castillalamancha"
+      ]
+     },
+     {
+      "txt": "El Gobierno en funciones da por terminadas las reuniones del traspaso de poderes con PP y Vox, según El Debate, que cita fuentes de La Moncloa. Hubo una primera reunión el 17 de diciembre y dos técnicas el 22, sobre política exterior y economía. El 18 de diciembre, el Gobierno envió 28 documentos, unas 2.200 páginas, sin los informes del CNI. El PP dice en un comunicado que 23 de esos documentos ya eran públicos.",
+      "claro": "El traspaso sirve para que el nuevo Gobierno sepa cómo están los asuntos pendientes cuando llegue. Según El Debate, La Moncloa ha convocado otro Consejo de Ministros el viernes 8 de enero, con asuntos de trámite y algunos nombramientos, aunque el del 21 de diciembre parecía el último.",
+      "src": "El Debate",
+      "url": "https://www.eldebate.com/espana/20261226/moncloa-da-concluidas-reuniones-traspaso-teatral-real_495216.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El BOE publica también los nuevos precios de venta de algunas labores de tabaco, que fija el Comisionado para el Mercado de Tabacos, y un acuerdo del Ministerio de Asuntos Exteriores con la Escuela Superior del Personal del Sistema de las Naciones Unidas, firmado en Madrid el 17 de diciembre.",
+      "claro": "Si fumas, alguna marca puede cambiar de precio: la lista está en el BOE. No hemos podido abrir los textos para ver qué marcas cambian ni qué incluye el acuerdo.",
+      "src": "BOE (Comisionado para el Mercado de Tabacos y Ministerio de Asuntos Exteriores)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27236",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "PP y Vox han parado por Navidad la negociación de su acuerdo de programa, según El Español. Feijóo dijo a su grupo que no habrá pacto antes de Nochevieja y reserva la semana del 11 de enero para la investidura. Vox sitúa el acuerdo en la primera quincena de enero y, según el diario, ve al 50% la posibilidad de un Gobierno de coalición.",
+      "claro": "Según El Español, ya coinciden en prohibir el burka, en exigir “arraigo” para recibir ayudas sociales y en dar prioridad a devolver a su país, con sus padres, a los menores extranjeros que llegan solos. Chocan en la inmigración legal, en la “prioridad nacional” y en las normas europeas del clima. Abascal ha dicho que la investidura de Feijóo está asegurada.",
+      "src": "El Español",
+      "url": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "migracion"
+      ]
+     },
+     {
+      "txt": "El lunes 28 empieza en la Zarzuela la ronda de consultas del Rey. Ese día recibe a Cristina Ibarrola (UPN), Cristina Valido (Coalición Canaria), Teodoro Claret Sosa (Primero Canarias), Maribel Vaquero (PNV), Àgueda Micó (Compromís) y Ada Colau (Frente Amplio). El martes 29, a Vox, al PSOE y, el último, al PP. ERC, Junts, EH Bildu, BNG y Adelante Andalucía no irán.",
+      "claro": "Después, el Rey propone un candidato a presidente del Gobierno. En la primera votación de investidura necesita 176 votos; si no los tiene, 48 horas después le basta con más síes que noes. PP y Vox suman 186 diputados.",
+      "src": "Estrella Digital y Moncloa.com",
+      "url": "https://www.estrelladigital.es/espana/ronda-consultas-rey-orden-partidos-feijoo-ultimo-martes-29-diciembre/20261225123000455657.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y PSOE respaldaron el mensaje de Navidad del Rey. Feijóo lo llamó “lúcido y reconfortante”, y Juan Espadas, portavoz del PSOE en el Senado, dijo: “Nos sumamos a esas reflexiones”. Lo criticaron ERC, Frente Amplio, IU y BNG: Antonio Maíllo (IU) lo llamó “vacuo” y Gabriel Rufián (ERC) dijo que el principio parecía “un vídeo de Idealista”. EH Bildu no quiso valorarlo y Vox no se había pronunciado en las primeras horas.",
+      "claro": "La ministra de Igualdad en funciones, Ana Redondo, lamentó que el Rey no hablara de las mujeres asesinadas por violencia de género. El PNV echó de menos que reconociera el derecho a decidir de naciones como Euskadi.",
+      "src": "Moncloa.com y Demócrata",
+      "url": "https://www.moncloa.com/2026/12/25/reacciones-discurso-navidad-rey-partidos-3493601/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Asturias: la Junta General vota el lunes 28 los presupuestos de 2027 del Gobierno de PSOE e IU: 7.254 millones, un 3,7% más. El 16 de diciembre superaron el debate de totalidad por 23 votos contra 22.",
+      "claro": "Si se aprueban, Asturias tendrá presupuestos nuevos desde el 1 de enero. Ya los han aprobado diez comunidades; Cantabria los rechazó y empezará el año con los prorrogados.",
+      "src": "Demócrata",
+      "url": "https://www.democrata.es/principado-de-asturias/la-junta-general-rechaza-las-enmiendas-de-totalidad-a-las-cuentas-de-2027-que-votara-el-dia-28/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "asturias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos podido abrir los textos del BOE de hoy: no sabemos qué marcas de tabaco cambian de precio ni cuánto dinero recibe cada comunidad con los convenios de vivienda. Lo del traspaso y el Consejo de Ministros del 8 de enero viene de fuentes de La Moncloa citadas por El Debate, y lo de la negociación de PP y Vox, de El Español: no lo hemos visto confirmado en fuentes oficiales. No hemos encontrado una reacción de Vox al mensaje del Rey.",
+      "claro": "Los boletines de Aragón y de Madrid dieron error al descargarlos; los demás no traen nada nuevo hoy. El BOE de hoy tardó en publicarse y lo descargamos más tarde de lo habitual.",
+      "src": "BOE",
+      "url": "https://www.boe.es/boe/dias/2026/12/26/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ],
+  "semana": {
+   "desde": "2026-12-21",
+   "hasta": "2026-12-26",
+   "titular": "Empiezan el nuevo Congreso y el nuevo Senado, se confirman la subida de las pensiones y el abono de transporte barato, y el Rey recibe a los partidos el lunes.",
+   "puntos": [
+    "El miércoles 23 empezaron el nuevo Congreso y el nuevo Senado. Cayetana Álvarez de Toledo (PP) preside el Congreso, elegida con 186 votos de PP, Vox y UPN, y Pedro Rollán (PP) repite en el Senado. Vox tiene la vicepresidencia primera del Congreso.",
+    "El martes 22, la Diputación Permanente convalidó los cinco últimos decretos del Gobierno en funciones: la subida del 3,5% de las pensiones en 2027, el abono de Cercanías y Rodalies a 20 euros (10 para jóvenes), los permisos de 20 semanas por nacimiento, el impuesto a la banca y un tope al interés de los créditos al consumo.",
+    "El lunes 21, el Gobierno en funciones alargó hasta el 31 de enero la rebaja de los carburantes (en enero, 15 céntimos por litro en la gasolina y 20 en el diésel) y el bono social reforzado de la luz. También indultó parcialmente al exfiscal general Álvaro García Ortiz.",
+    "El Rey recibe a los partidos el lunes 28 y el martes 29 y después propondrá un candidato a la investidura. PP y Vox siguen sin acuerdo de programa; según El Español, Feijóo reserva la semana del 11 de enero para la investidura.",
+    "Andalucía, Aragón, Canarias, Extremadura, La Rioja y el País Vasco aprobaron sus presupuestos de 2027; Cantabria los rechazó. En su mensaje de Navidad, el Rey pidió que en la nueva legislatura “prevalezcan el respeto y la concordia” y habló de la vivienda y de los jóvenes."
+   ]
+  }
+ },
+ {
   "fecha": "2026-12-25",
   "titular": "El Rey pide en su mensaje de Navidad que en la nueva legislatura “prevalezcan el respeto y la concordia” y habla de la vivienda y de los jóvenes. Hoy no hay BOE.",
   "resumen": [
