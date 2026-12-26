@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-25",
- "generado": "2026-12-25T08:11:37+00:00",
+ "fecha": "2026-12-26",
+ "generado": "2026-12-26T06:11:48+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -473,7 +473,10 @@
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
    "items": [],
-   "estado": "vacio"
+   "errores": [
+    "https://www.bocm.es/ultimo-boletin.xml: <urlopen error [Errno 104] Connection reset by peer>"
+   ],
+   "estado": "error"
   },
   "murcia": {
    "boletin": "BORM",
