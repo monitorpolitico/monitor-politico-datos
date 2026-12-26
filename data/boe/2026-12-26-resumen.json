@@ -1,0 +1,45 @@
+{
+ "fecha": "2026-12-26",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261226",
+ "formato": "json",
+ "total_items": 187,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-27235",
+   "titulo": "Acuerdo internacional administrativo entre el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación del Reino de España y la Escuela Superior del Personal del Sistema de las Naciones Unidas, hecho en Madrid el 17 de diciembre de 2026.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "epigrafe": "Acuerdos internacionales administrativos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27235.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27235"
+  },
+  {
+   "id": "BOE-A-2026-27236",
+   "titulo": "Resolución de 23 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Tabaco. Precios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27236.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27236"
+  },
+  {
+   "id": "BOE-A-2026-27237",
+   "titulo": "Corrección de errores de la Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
+   "epigrafe": "Mercado de valores",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27237.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27237"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "IV. Administración de Justicia",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-26T08:36+01:00"
+}

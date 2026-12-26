@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26T06:11:48+00:00",
+ "generado": "2026-12-26T07:36:17+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -118,6 +118,13 @@
    "boletin": "BOIB",
    "portada": "https://www.caib.es/eboibfront/es",
    "items": [
+    {
+     "titulo": "BOIB Núm 165/2026",
+     "url": "https://www.caib.es/eboibfront/es/2026/12379",
+     "fecha": "2026-12-26",
+     "seccion": "Boletines publicados",
+     "disposicion": false
+    },
     {
      "titulo": "BOIB Núm 164/2026",
      "url": "https://www.caib.es/eboibfront/es/2026/12378",
@@ -473,10 +480,7 @@
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
    "items": [],
-   "errores": [
-    "https://www.bocm.es/ultimo-boletin.xml: <urlopen error [Errno 104] Connection reset by peer>"
-   ],
-   "estado": "error"
+   "estado": "vacio"
   },
   "murcia": {
    "boletin": "BORM",
