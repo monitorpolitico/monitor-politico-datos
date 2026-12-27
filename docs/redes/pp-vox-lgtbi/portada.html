@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<style>
+@font-face{font-family:A;src:url('{{FUENTE}}') format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:A,sans-serif;color:#17191f;background:#f6f1e7;
+ background-image:radial-gradient(circle at 10% 78%,rgba(115,41,130,.12) 0 360px,transparent 361px),radial-gradient(circle at 94% 24%,rgba(214,59,47,.10) 0 300px,transparent 301px)}
+.c{position:absolute;left:0;right:0;margin:0 auto;width:fit-content}
+#t1{top:300px;font-size:80px;font-weight:800;letter-spacing:.08em;line-height:1}
+#t2{top:382px;font-size:138px;font-weight:800;letter-spacing:.01em;line-height:1;color:#d63b2f}
+#arco{position:absolute;left:150px;right:150px;top:540px;height:20px;border-radius:10px;
+ background:linear-gradient(90deg,#e40303 0 16.6%,#ff8c00 16.6% 33.3%,#ffed00 33.3% 50%,#008026 50% 66.6%,#24408e 66.6% 83.3%,#732982 83.3%)}
+#preg{top:612px;font-size:56px;font-weight:800;color:#fff;background:#17191f;border-radius:24px;padding:14px 34px}
+.voto{position:absolute;left:100px;width:880px;height:150px;background:#fff;border-radius:30px;box-shadow:0 18px 40px rgba(23,25,31,.14);display:flex;align-items:center;padding:0 30px;gap:24px}
+#v1{top:780px} #v2{top:956px}
+.partido{font-size:70px;font-weight:800;color:#fff;border-radius:20px;padding:2px 32px}
+.pp{background:#1d6fb8} .vox{background:#4f9d2a}
+.vm{margin-left:auto;display:inline-flex;align-items:center;gap:14px;font-size:52px;font-weight:800;color:#fff;background:#d63b2f;border-radius:18px;padding:10px 24px;letter-spacing:.02em}
+.vm.abs{background:#8a8f9b}
+.vm svg{width:48px;height:48px}
+#fecha{position:absolute;right:84px;top:742px;font-size:36px;font-weight:800;background:#ffd84a;border-radius:18px;padding:10px 22px;transform:rotate(5deg);box-shadow:0 12px 26px rgba(23,25,31,.2);z-index:3}
+#txt{position:absolute;left:60px;right:60px;top:1215px;text-align:center;font-size:70px;line-height:1.12;font-weight:800}
+#txt em{font-style:normal;background:linear-gradient(transparent 58%,#ffd84a 58%,#ffd84a 92%,transparent 92%)}
+#marca{top:1540px;display:flex;align-items:center;gap:16px;font-size:44px;font-weight:700}
+#marca svg{width:76px;height:50px}
+</style>
+<body>
+ <div class="c" id="t1">TERAPIAS DE</div>
+ <div class="c" id="t2">CONVERSIÓN</div>
+ <div id="arco"></div>
+ <div class="c" id="preg">¿Castigarlas con cárcel?</div>
+ <div id="fecha">Congreso · junio de 2026</div>
+ <div class="voto" id="v1"><span class="partido vox">Vox</span><span class="vm"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg>EN CONTRA</span></div>
+ <div class="voto" id="v2"><span class="partido pp">PP</span><span class="vm abs"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 16h16"/></svg>SE ABSTUVO</span></div>
+ <div id="txt">Ni PP ni Vox votaron<br>a favor de <em>castigarlas</em></div>
+ <div class="c" id="marca"><svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="#17191f"/></svg>Monitor político</div>
+</body></html>
