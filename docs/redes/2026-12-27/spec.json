@@ -1,0 +1,91 @@
+{
+ "fecha": "Domingo, 27 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "¿Cobras el salario mínimo? Sube a 1.286 euros al mes el 1 de enero",
+  "sub": "Lo que se decide esta semana en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "1.286",
+   "unidad": "euros al mes",
+   "texto": "Salario mínimo desde el 1 de enero de 2027, un 5,3% más"
+  }
+ },
+ "claves": [
+  {
+   "icono": "trabajo",
+   "etq": "Viernes 1 de enero",
+   "titular": "El salario mínimo sube a 1.286 euros al mes",
+   "txt": "Es un 5,3% más que en 2026 y ya está publicado en el BOE. En un año, nadie con jornada completa puede cobrar menos de 18.004 euros.",
+   "claro": "Si cobras el mínimo, tu sueldo no puede bajar de eso desde enero. Y no pagarás IRPF por ese sueldo.",
+   "fuente": "BOE (Real Decreto 1013/2026)"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "Lunes 28 y martes 29",
+   "titular": "El Rey recibe a los partidos",
+   "txt": "Es la ronda de consultas. El lunes van UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio. El martes, Vox, PSOE y PP.",
+   "claro": "Después, el Rey propone un candidato a presidente, sin plazo fijo. La investidura aún no tiene fecha.",
+   "fuente": "Moncloa.com"
+  },
+  {
+   "icono": "energia",
+   "etq": "Jueves 31",
+   "titular": "Último día con 20 céntimos menos en la gasolina",
+   "txt": "Desde el 1 de enero, la rebaja de la gasolina baja a 15 céntimos por litro. En el diésel sigue en 20 hasta el 31 de enero.",
+   "claro": "Llenar el depósito de gasolina puede salir algo más caro en enero; también depende del petróleo.",
+   "fuente": "BOE (Real Decreto-ley 49/2026)"
+  },
+  {
+   "icono": "pensiones",
+   "etq": "Viernes 1 de enero",
+   "titular": "Suben las pensiones y el abono de Cercanías no cambia",
+   "txt": "Las pensiones contributivas suben un 3,5%. El abono mensual de Cercanías y Rodalies sigue a 20 euros, y a 10 si eres joven.",
+   "claro": "El Estado y Cantabria empiezan 2027 con los presupuestos prorrogados. Asturias vota los suyos el lunes.",
+   "fuente": "BOE (Real Decreto-ley 46/2026) y Demócrata"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Sin fecha cerrada",
+   "titular": "PP y Vox siguen negociando",
+   "txt": "Todavía no tienen acuerdo de programa. Según Europa Press, Vox calcula decidir en la primera quincena de enero si entra en el Gobierno.",
+   "claro": "Abascal garantiza sus votos para que Feijóo sea investido en enero.",
+   "fuente": "Europa Press"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "salario mínimo 2027",
+  "claves": [
+   1
+  ],
+  "completo": false,
+  "compartir": "Compártelo con quien cobre el salario mínimo",
+  "narracion": [
+   "¿Cobras el salario mínimo? Sube a mil doscientos ochenta y seis euros al mes el uno de enero.",
+   "Si cobras el mínimo, tu sueldo no puede bajar de eso desde enero. Y no pagarás el impuesto sobre la renta por ese sueldo.",
+   "Compártelo con quien cobre el salario mínimo. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Salario mínimo 2027, ronda de consultas del Rey, rebaja de la gasolina y pensiones: esto es lo que se decide esta semana en política. El viernes 1 de enero, el salario mínimo sube a 1.286 euros al mes, un 5,3% más. Ya está publicado en el BOE, y quien lo cobre no pagará IRPF por ese sueldo.\n\nEl lunes 28 y el martes 29, el Rey recibe a los partidos antes de proponer un candidato a la investidura. El jueves 31 es el último día con 20 céntimos de rebaja en la gasolina: en enero serán 15. Y el 1 de enero las pensiones suben un 3,5%.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#salariominimo #SMI2027 #rondadeconsultas #política #España",
+  "alt": [
+   "Portada: ¿Cobras el salario mínimo? Sube a 1.286 euros al mes el 1 de enero. Cifra destacada: 1.286 euros al mes, el salario mínimo desde el 1 de enero de 2027, un 5,3% más. Lo que se decide esta semana en política, explicado en un minuto. Domingo, 27 de diciembre.",
+   "Viernes 1 de enero: el salario mínimo sube a 1.286 euros al mes, un 5,3% más que en 2026, según el Real Decreto 1013/2026 publicado en el BOE. En un año, nadie con jornada completa puede cobrar menos de 18.004 euros. Quien cobre el mínimo no pagará IRPF por ese sueldo.",
+   "Lunes 28 y martes 29: el Rey recibe a los partidos en la ronda de consultas. El lunes, UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio; el martes, Vox, PSOE y PP. Después propone un candidato a presidente, sin plazo fijo.",
+   "Jueves 31: último día con 20 céntimos menos por litro en la gasolina. Desde el 1 de enero, la rebaja de la gasolina baja a 15 céntimos; en el diésel sigue en 20 hasta el 31 de enero.",
+   "Viernes 1 de enero: las pensiones contributivas suben un 3,5% y el abono mensual de Cercanías y Rodalies sigue a 20 euros, 10 para jóvenes. El Estado y Cantabria empiezan 2027 con los presupuestos prorrogados; Asturias vota los suyos el lunes.",
+   "Sin fecha cerrada: PP y Vox siguen negociando su acuerdo de programa. Según Europa Press, Vox calcula decidir en la primera quincena de enero si entra en el Gobierno. Abascal garantiza sus votos para investir a Feijóo en enero.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Salario mínimo 2027: sube a 1.286 euros al mes el 1 de enero",
+  "texto": "Salario mínimo 2027: desde el 1 de enero sube a 1.286 euros al mes, un 5,3% más que en 2026. Ya está publicado en el BOE. Si lo cobras, tu sueldo no puede bajar de eso y no pagarás IRPF por él. #salariominimo #SMI2027 #sueldo #trabajo"
+ }
+}
