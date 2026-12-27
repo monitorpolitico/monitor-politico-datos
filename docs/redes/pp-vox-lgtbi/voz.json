@@ -1,0 +1,73 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 68.2,
+ "caracteres": 944,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Votaste a PP o a Vox el veintinueve de noviembre? Mira qué votaron ellos cuando tocaba defender a tus amigos LGTBI.",
+   "archivo": "voz/escena-01-6f1a6b65f186.mp3",
+   "audio_s": 7.13,
+   "pantalla_s": 7.83,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Ley Zerolo, contra la discriminación, en dos mil veintidós: PP y Vox votaron en contra. Vox la llevó al Constitucional, y perdió.",
+   "archivo": "voz/escena-02-abcad86f2120.mp3",
+   "audio_s": 8.22,
+   "pantalla_s": 9.13,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Ley trans y de derechos LGTBI, en diciembre de dos mil veintidós: PP y Vox, otra vez en contra.",
+   "archivo": "voz/escena-03-781e2573f46a.mp3",
+   "audio_s": 7.42,
+   "pantalla_s": 8.33,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Junio de dos mil veintiséis: castigar con cárcel las terapias de conversión. Vox votó en contra. El PP dice que las rechaza, pero se abstuvo.",
+   "archivo": "voz/escena-04-94b41d223efb.mp3",
+   "audio_s": 9.09,
+   "pantalla_s": 10.0,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "En el Senado, el PP propuso castigar solo las terapias “coercitivas”. Y con el adelanto electoral, la ley decayó: hay que empezar de cero.",
+   "archivo": "voz/escena-05-2fbde3d7c6fb.mp3",
+   "audio_s": 8.07,
+   "pantalla_s": 9.0,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "En la Comunitat Valenciana, el PP pactó con Vox rebajar la prohibición de esas terapias. El Constitucional ha frenado el cambio.",
+   "archivo": "voz/escena-06-7b9bc66b3e95.mp3",
+   "audio_s": 7.56,
+   "pantalla_s": 8.47,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Ahora, Vox ya ha garantizado sus votos para que Feijóo sea presidente.",
+   "archivo": "voz/escena-07-c17ef32ee3a3.mp3",
+   "audio_s": 4.73,
+   "pantalla_s": 5.63,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Nuestra opinión: quien votó a PP o a Vox ha votado un Gobierno en contra de sus amigos LGTBI. Mira sus votos, no sus discursos.",
+   "archivo": "voz/escena-08-98e687c1e713.mp3",
+   "audio_s": 9.16,
+   "pantalla_s": 9.83,
+   "sincronia": "tts"
+  }
+ ]
+}
