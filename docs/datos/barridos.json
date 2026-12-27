@@ -1,5 +1,125 @@
 [
  {
+  "fecha": "2026-12-27",
+  "titular": "Semana de la ronda de consultas: el Rey recibe a los partidos el lunes y el martes antes de proponer un candidato. El viernes 1 de enero suben el salario mínimo, hasta 1.286 euros al mes, y las pensiones, un 3,5%.",
+  "resumen": [
+   "Fin de semana sin decisiones oficiales. PP y Vox siguen sin cerrar su acuerdo; según fuentes del PP citadas por Europa Press, “no hay ningún calendario”.",
+   "El lunes 28 y el martes 29, el Rey recibe a los partidos en la Zarzuela. Después propondrá un candidato a la investidura, sin un plazo fijo.",
+   "El lunes, Asturias vota sus presupuestos de 2027. El jueves 31 es el último día con 20 céntimos de rebaja en la gasolina; en enero serán 15.",
+   "El viernes 1 de enero, el salario mínimo sube a 1.286 euros al mes, un 5,3% más, y las pensiones, un 3,5%.",
+   "El Estado y Cantabria empiezan 2027 con los presupuestos prorrogados."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El viernes 1 de enero entra en vigor el salario mínimo de 2027: 1.286 euros al mes, un 5,3% más que en 2026. Lo fija el Real Decreto 1013/2026, publicado en el BOE el 19 de noviembre. Son 42,87 euros por día, y en un año nadie puede cobrar menos de 18.004 euros por una jornada completa. Las empleadas de hogar que trabajan por horas cobrarán al menos 10,06 euros la hora.",
+      "claro": "Si cobras el salario mínimo, desde enero tu sueldo no puede bajar de esa cantidad. Además, un decreto de noviembre establece que quien cobre el salario mínimo de 2027 no pague IRPF por ese sueldo. La subida ya está aprobada y publicada: no depende del nuevo Gobierno.",
+      "src": "BOE (Real Decreto 1013/2026)",
+      "url": "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "El 1 de enero también suben un 3,5% las pensiones contributivas y las de clases pasivas (Real Decreto-ley 46/2026). Y el abono mensual de Cercanías y Rodalies sigue costando 20 euros, y 10 para jóvenes, en 2027. La Diputación Permanente convalidó los dos decretos el 22 de diciembre.",
+      "claro": "Si cobras una pensión, la subida llega en la nómina de enero. Si usas el tren de Cercanías o Rodalies, el precio del abono no cambia el año que viene.",
+      "src": "BOE (Real Decreto-ley 46/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+      "tipo": "oficial",
+      "temas": [
+       "pensiones",
+       "transporte"
+      ]
+     },
+     {
+      "txt": "El jueves 31 es el último día con 20 céntimos de rebaja por litro en la gasolina y el diésel. Del 1 al 31 de enero, la rebaja será de 15 céntimos en la gasolina y seguirá en 20 en el diésel (Real Decreto-ley 49/2026). El mismo decreto alarga hasta el 31 de enero los descuentos reforzados del bono social de la luz y la prohibición de cortar la luz, el agua y el gas a los hogares vulnerables.",
+      "claro": "Con 5 céntimos menos de rebaja, la gasolina puede costar algo más en enero; el precio final depende también del petróleo. El decreto ya se aplica, pero el nuevo Congreso tiene que convalidarlo.",
+      "src": "BOE (Real Decreto-ley 49/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
+      "tipo": "oficial",
+      "temas": [
+       "energia",
+       "transporte"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "El lunes 28 y el martes 29, el Rey recibe a los partidos en la Zarzuela, una hora a cada uno. El lunes: UPN (10.30), Coalición Canaria (11.30), Teodoro Claret Sosa, de Primero Canarias (12.30), PNV (13.30), Compromís (16.30) y Frente Amplio (17.30). El martes: Vox, con Santiago Abascal (10.00); el PSOE, con Francina Armengol, presidenta de su gestora (11.00), y el PP, con Alberto Núñez Feijóo (12.00). ERC, Junts, EH Bildu, BNG y Adelante Andalucía no irán.",
+      "claro": "Después, el Rey propone un candidato a presidente del Gobierno; no tiene un plazo fijo. Luego, la presidenta del Congreso pone fecha a la votación de investidura. Si el candidato pierde, empiezan a contar dos meses: si nadie consigue la investidura en ese tiempo, hay que repetir las elecciones.",
+      "src": "Moncloa.com (calendario de la Casa del Rey)",
+      "url": "https://www.moncloa.com/2026/12/24/ronda-consultas-rey-upn-feijoo-3493327/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen sin cerrar su acuerdo de programa. Fuentes de la dirección del PP dijeron a Europa Press que “no hay ningún calendario” ni plazos. Santiago Abascal dijo esta semana que Vox decidirá si entra en el Gobierno según la “fortaleza” y el “alcance” del acuerdo, y garantiza sus votos para investir a Feijóo en enero. Los dos partidos dan por hecho que la ronda de consultas empezará sin un pacto firmado.",
+      "claro": "Se negocia el programa de un Gobierno de Feijóo y si Vox tendrá ministros. Feijóo quería el acuerdo para el 23 de diciembre y no llegó. Según Europa Press, Vox calcula anunciar su decisión en la primera quincena de enero.",
+      "src": "Europa Press (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Hasta el lunes 4 de enero, los partidos pueden registrar sus grupos parlamentarios en el Congreso; la Mesa los validará el 7. Según EFE, PP y Vox, que tienen la mayoría en la Mesa, preparan también el reparto del dinero de los grupos y la reforma del Reglamento del Congreso.",
+      "claro": "Tener grupo propio da a un partido más tiempo para hablar en el Pleno, más dinero y más puestos en las comisiones.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/26/temas-del-dia-de-efe-espana-del-domingo-27-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Asturias: el lunes 28, la Junta General vota los presupuestos de 2027 del Gobierno de PSOE e IU: 7.254 millones, un 3,7% más. El 16 de diciembre pasaron el debate de totalidad por 23 votos contra 22. El viernes 1 de enero, el Estado empieza el año con los presupuestos de 2023 prorrogados, y Cantabria, con los de 2026.",
+      "claro": "Con los presupuestos prorrogados se siguen usando las cuentas anteriores hasta que se aprueben unas nuevas. Diez comunidades ya han aprobado las suyas para 2027.",
+      "src": "Demócrata",
+      "url": "https://www.democrata.es/principado-de-asturias/la-junta-general-rechaza-las-enmiendas-de-totalidad-a-las-cuentas-de-2027-que-votara-el-dia-28/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "asturias",
+       "cantabria"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "Según El Periódico, citado por Qué!, el pacto que ultiman PP y Vox daría a Vox peso en el Consejo de Ministros; en público, Abascal sigue diciendo que esa decisión no está tomada. Irán dice que seis petroleros chocaron con minas en el estrecho de Ormuz el viernes, pero EFE no ha podido comprobarlo. La fecha de la investidura no es oficial: la pondrá la presidenta del Congreso cuando el Rey proponga un candidato.",
+      "claro": "Hoy, domingo, no se publican el BOE ni los boletines autonómicos. Lo actualizaremos cuando haya datos oficiales.",
+      "src": "Qué! (citando a El Periódico) y EFE",
+      "url": "https://www.que.es/2026/12/26/pacto-pp-vox-consejo-ministros/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-26",
   "titular": "PP y Vox paran su negociación por Navidad: según El Español, Feijóo reserva la semana del 11 de enero para la investidura. El lunes, el Rey empieza a recibir a los partidos.",
   "resumen": [

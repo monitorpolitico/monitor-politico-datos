@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "ormuz-minas-26-diciembre",
+   "fecha": "2026-12-26",
+   "region": "Oriente Medio",
+   "tema": "energia",
+   "titular": "Irán dice que seis petroleros chocaron con minas en Ormuz; no está confirmado",
+   "txt": "Las Fuerzas Armadas de Irán dicen que el viernes 25 seis petroleros chocaron con minas en el estrecho de Ormuz y que dos de ellos se incendiaron. Según su versión, algunos navegaban con protección de aviones de Estados Unidos. No han dicho qué barcos eran ni si hubo víctimas, y EFE no ha podido comprobarlo de forma independiente. La agencia marítima británica UKMTO cuenta 37 incidentes en la zona en diciembre, frente a 34 en noviembre.",
+   "claro": "Cómo afecta a España: el mercado del petróleo no abre hasta el lunes 28, así que todavía no se sabe si el precio reaccionará. Tras los ataques del 22 de diciembre, el Brent subió casi un 4%. Cuando el petróleo sube o baja, la gasolina y el diésel suelen seguirlo días después.",
+   "src": "EFE (Infobae)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/26/iran-afirma-que-seis-petroleros-chocaron-contra-minas-en-el-estrecho-de-ormuz/",
+   "tipo": "prensa"
+  },
   {
    "id": "oman-petroleros-24-diciembre",
    "fecha": "2026-12-24",
@@ -235,18 +247,6 @@
    "claro": "Cómo afecta a España: Israel es uno de los países en guerra con Irán, que mantiene cerrado el estrecho de Ormuz. Parte del mercado lo leyó como una señal de menos tensión y el petróleo bajó, pero los analistas avisan de que no garantiza el fin de la guerra ni la reapertura de Ormuz.",
    "src": "EFE (Diario Libre), The National y Bloomberg (La República)",
    "url": "https://www.diariolibre.com/mundo/medio-oriente/2026/12/10/benjamin-netanyahu-deja-gobierno-de-israel-tras-dos-decadas/3745939",
-   "tipo": "prensa"
-  },
-  {
-   "id": "gibraltar-aplazamiento",
-   "fecha": "2026-12-09",
-   "region": "Unión Europea",
-   "tema": "ue",
-   "titular": "El Parlamento Europeo aplaza sin fecha el voto final del acuerdo sobre Gibraltar",
-   "txt": "El Partido Popular Europeo, con los grupos Patriotas por Europa (en el que está Vox) y Conservadores y Reformistas, logró el miércoles aplazar sin fecha la votación final del Parlamento Europeo sobre el acuerdo entre la UE y el Reino Unido sobre Gibraltar. Estaba prevista para la semana que viene en Estrasburgo. Según Europa Press, no se espera antes de febrero.",
-   "claro": "Cómo afecta a España: según el Ministerio de Asuntos Exteriores, el acuerdo se aplica desde el 15 de julio, sin Verja ni controles de pasaporte entre Gibraltar y el Campo de Gibraltar, por donde cruzan unos 15.000 trabajadores cada día. La votación del Parlamento Europeo es el trámite formal que falta.",
-   "src": "Demócrata (Europa Press) y Ministerio de Asuntos Exteriores",
-   "url": "https://www.democrata.es/en/politics/the-ppe-and-the-far-right-force-in-the-european-parliament-an-indefinite-postponement-of-the-agreement-on-gibraltar/",
    "tipo": "prensa"
   }
  ],
