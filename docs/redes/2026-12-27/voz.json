@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 17.6,
+ "caracteres": 283,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Cobras el salario mínimo? Sube a mil doscientos ochenta y seis euros al mes el uno de enero.",
+   "archivo": "voz/escena-01-85e35edbef6f.mp3",
+   "audio_s": 5.09,
+   "pantalla_s": 5.8,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Si cobras el mínimo, tu sueldo no puede bajar de eso desde enero. Y no pagarás el impuesto sobre la renta por ese sueldo.",
+   "archivo": "voz/escena-02-f67191554b5c.mp3",
+   "audio_s": 6.47,
+   "pantalla_s": 7.4,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Compártelo con quien cobre el salario mínimo. Enlace en la biografía.",
+   "archivo": "voz/escena-03-6e4974aae1cd.mp3",
+   "audio_s": 3.78,
+   "pantalla_s": 4.43,
+   "sincronia": "tts"
+  }
+ ]
+}
