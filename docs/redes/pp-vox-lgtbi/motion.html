@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<style>
+@font-face{font-family:A;src:url('{{FUENTE}}') format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f6f1e7}
+body{font-family:A,sans-serif;color:#17191f}
+:root{--tq:#13a89e;--tqo:#0a6f69;--tqc:#4fd6cb;--mo:#7b3fe4;--tinta:#17191f;--rojo:#d63b2f;--am:#ffd84a;--crema:#f6f1e7;--azul:#1d3557;--pp:#1d6fb8;--vox:#4f9d2a;--gris:#8a8f9b;
+ --arco:linear-gradient(90deg,#e40303 0 16.6%,#ff8c00 16.6% 33.3%,#ffed00 33.3% 50%,#008026 50% 66.6%,#24408e 66.6% 83.3%,#732982 83.3%)}
+.esc{position:absolute;inset:0;overflow:hidden;visibility:hidden;opacity:0}
+.mancha{position:absolute;border-radius:50%;filter:blur(30px)}
+.hud{position:absolute;left:90px;right:90px;top:196px;z-index:30}
+.prog{height:9px;border-radius:5px;background:rgba(23,25,31,.12);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--tq);transform-origin:left;transform:scaleX(0)}
+.marca{margin-top:22px;display:flex;align-items:center;justify-content:center;gap:14px;font-size:34px;font-weight:700}
+.marca svg{width:58px;height:38px}
+.subs{position:absolute;left:130px;right:130px;top:1290px;height:150px;z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.linea{position:absolute;bottom:0;display:none;max-width:820px;text-align:center;font-size:50px;line-height:1.16;font-weight:800;color:#fff;
+ background:rgba(23,25,31,.9);border-radius:26px;padding:14px 26px 18px}
+.linea span{display:inline-block}
+.cortina{position:absolute;left:-40px;width:1160px;height:2300px;top:1920px;border-radius:220px;z-index:25}
+.etq{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:316px;font-size:40px;font-weight:800;color:var(--tqo);background:#fff;border-radius:99px;padding:10px 28px;box-shadow:0 6px 24px rgba(23,25,31,.08)}
+.fuente{position:absolute;left:130px;right:130px;font-size:30px;color:#5a5f6b;text-align:center}
+.num{font-variant-numeric:tabular-nums;font-weight:800}
+.chip{display:inline-flex;align-items:center;gap:12px;font-size:36px;font-weight:800;background:#fff;border-radius:20px;padding:12px 22px;box-shadow:0 10px 26px rgba(23,25,31,.12)}
+.chip svg{width:46px;height:46px}
+.cc{position:absolute;left:0;right:0;margin:0 auto;width:fit-content}
+.sello{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;font-weight:800;color:var(--rojo);border:7px solid var(--rojo);border-radius:14px;padding:6px 22px;letter-spacing:.05em;background:rgba(255,255,255,.88);white-space:nowrap;z-index:4}
+.tarjeta{position:absolute;background:#fff;border-radius:28px;box-shadow:0 14px 34px rgba(23,25,31,.13)}
+.ley{left:150px;width:780px;top:330px;padding:22px 28px;display:flex;align-items:center;gap:24px}
+.ley svg{flex:0 0 100px;height:100px}
+.ley b{display:block;font-size:54px;font-weight:800;line-height:1.05}
+.ley span{display:block;font-size:34px;font-weight:700;color:#5a5f6b;margin-top:4px}
+.voto{position:absolute;left:150px;width:780px;height:108px;background:#fff;border-radius:24px;box-shadow:0 10px 26px rgba(23,25,31,.1);display:flex;align-items:center;padding:0 22px;gap:18px}
+.partido{font-size:46px;font-weight:800;color:#fff;border-radius:16px;padding:4px 24px}
+.pp{background:var(--pp)} .vox{background:var(--vox)}
+.voto small{font-size:32px;font-weight:700;color:#6a6f7b}
+.vm{margin-left:auto;display:inline-flex;align-items:center;gap:10px;font-size:36px;font-weight:800;color:#fff;background:var(--rojo);border-radius:14px;padding:8px 18px;letter-spacing:.03em}
+.vm svg{width:34px;height:34px}
+.vm.abs{background:var(--gris)}
+.marcador{font-size:34px}
+.marcador .si{color:var(--tqo)} .marcador .no{color:var(--rojo)} .marcador .ab{color:#6a6f7b}
+/* 1 */
+#s1{background:var(--crema)}
+#s1 .etq{color:var(--azul)}
+#urna{position:absolute;left:0;right:0;margin:0 auto;top:396px;width:300px;height:290px}
+#tit1{position:absolute;left:90px;right:90px;top:716px;text-align:center;font-size:74px;font-weight:800;line-height:1.1}
+#tit1 .partido{font-size:66px;padding:0 20px;display:inline-block}
+#mira{position:absolute;left:130px;right:130px;top:842px;text-align:center;font-size:42px;line-height:1.2;font-weight:700;color:#3d414c}
+#amigos{position:absolute;left:0;right:0;top:978px;display:flex;justify-content:center;gap:24px}
+#amigos svg{width:120px;height:150px}
+#lgtbi{top:1146px;font-size:58px;font-weight:800;position:absolute}
+#lgtbi i{position:absolute;left:0;right:0;bottom:-8px;height:14px;border-radius:7px;background:var(--arco);transform-origin:left;transform:scaleX(0)}
+/* 2 y 3 */
+#s2{background:#fff} #s3{background:#f4f2ff}
+#s2 .ley,#s3 .ley,#s4 .ley{background:#fff}
+#s2 .voto,#s3 .voto,#s4 .voto{background:#fff}
+#s2 .voto{background:#f6f1e7;box-shadow:none}
+#z1,#t1{top:530px} #z2,#t2{top:660px}
+#z-m,#t-m{top:800px}
+#z-tc{top:920px}
+#perdio{top:1050px;font-size:58px;transform:rotate(-4deg)}
+#otra{top:960px;font-size:62px;transform:rotate(-4deg)}
+/* 4 */
+#s4{background:var(--crema)}
+#c1{top:530px} #c2{top:660px}
+#burbuja{position:absolute;left:300px;top:796px;width:480px;background:#fff;border:4px solid var(--pp);border-radius:26px;padding:16px 24px;font-size:38px;font-weight:800;color:var(--pp);text-align:center}
+#burbuja:before{content:"";position:absolute;left:60px;top:-30px;border:14px solid transparent;border-bottom:16px solid var(--pp)}
+#pero{top:930px;font-size:54px;transform:rotate(-4deg)}
+#c-m{top:1080px;font-size:30px}
+/* 5 */
+#s5{background:#f2f4f8}
+#doc{position:absolute;left:190px;top:500px;width:700px;height:330px;background:#fff;border:3px solid #d6d9e0;border-radius:18px;box-shadow:0 14px 30px rgba(23,25,31,.12);padding:26px 34px}
+#doc small{display:block;font-size:28px;font-weight:800;color:var(--pp);letter-spacing:.05em}
+#doc p{font-size:40px;font-weight:700;line-height:1.25;margin-top:14px}
+#doc .ins{display:inline-block;color:var(--rojo);font-weight:800;font-style:italic}
+#doc .ins:before{content:"+ "}
+#doc i{display:block;height:12px;border-radius:5px;background:#e1e4ea;margin-top:16px}
+#decae{top:620px;font-size:64px;transform:rotate(-6deg)}
+#adel{top:876px}
+#cero{top:1000px;background:var(--tinta);color:#fff}
+#cero svg{stroke:#fff}
+/* 6 */
+#s6{background:var(--crema)}
+#s6 .etq{color:var(--rojo)}
+#pacto{position:absolute;left:0;right:0;top:420px;display:flex;justify-content:center;align-items:center;gap:22px}
+#pacto .partido{font-size:52px;padding:8px 30px}
+#mano{width:90px;height:90px}
+#presu{top:540px;font-size:34px}
+#barra6{position:absolute;left:150px;width:780px;top:650px}
+#barra6 b{display:block;font-size:34px;font-weight:800;text-align:center;margin-bottom:12px}
+#barra6 .pista{height:70px;border-radius:35px;background:#e3e0d8;overflow:hidden;position:relative}
+#barra6 .pista i{position:absolute;left:0;top:0;bottom:0;width:100%;background:var(--arco);transform-origin:left}
+#rebaja{top:780px;font-size:36px;color:var(--rojo)}
+#tc6{top:880px}
+#susp{top:1000px;font-size:58px;transform:rotate(-4deg)}
+/* 7 */
+#s7{background:#fff}
+#s7 .etq{color:var(--azul);background:#f2f4f8;box-shadow:none}
+#hemi{position:absolute;left:130px;width:820px;top:510px}
+#hemi .pista{height:86px;border-radius:20px;background:#e9ebf0;position:relative;overflow:hidden}
+#hemi .pista i{position:absolute;top:0;bottom:0;left:0;transform-origin:left;transform:scaleX(0)}
+#f-pp{width:38%;background:var(--pp)} #hemi #f-vox{left:38%;width:14.9%;background:var(--vox)}
+#linea176{position:absolute;left:50.3%;top:-22px;height:130px;width:6px;margin-left:-3px;background:var(--tinta);border-radius:3px}
+#lab176{position:absolute;left:50.3%;top:-70px;transform:translateX(-50%);white-space:nowrap;font-size:28px;font-weight:800}
+#hemi .eti{position:relative;height:50px;margin-top:12px;font-size:34px;font-weight:800}
+#hemi .eti span{position:absolute;transform:translateX(-50%)}
+#e-pp{left:19%;color:var(--pp)} #e-vox{left:45.4%;color:var(--vox)}
+#mayo{top:700px;background:var(--tinta);color:#fff}
+#garan{left:150px;width:780px;top:810px;padding:22px 28px;display:flex;align-items:center;gap:22px}
+#garan svg{flex:0 0 90px;height:90px}
+#garan b{display:block;font-size:42px;font-weight:800;line-height:1.1}
+#garan span{display:block;font-size:30px;font-weight:700;color:#5a5f6b;margin-top:4px}
+#inves{top:1000px;font-size:32px}
+#nodec{top:1094px;font-size:30px;background:#f2f4f8;box-shadow:none;color:#4a4f5b}
+/* 8 */
+#s8{background:#17191f;color:#fff}
+.opi{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:318px;font-size:34px;font-weight:800;letter-spacing:.08em;color:var(--tinta);background:var(--am);border-radius:99px;padding:10px 26px}
+#tab{position:absolute;left:150px;width:780px;top:410px}
+#tab .fila{position:relative;height:84px;display:flex;align-items:center;border-bottom:2px solid #303542;font-size:36px;font-weight:800}
+#tab .cab{height:56px;font-size:30px;color:#a3a9b6;border-bottom:none}
+#tab .col{position:absolute;width:110px;text-align:center;transform:translateX(-50%)}
+#tab .c1{left:570px} #tab .c2{left:700px}
+#tab .m{display:inline-flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:50%;background:var(--rojo)}
+#tab .m.abs{background:#555b68}
+#tab .m svg{width:34px;height:34px}
+#frase{position:absolute;left:100px;right:100px;top:772px;text-align:center;font-size:56px;line-height:1.14;font-weight:800}
+#frase u{text-decoration:none;padding-bottom:4px;background-image:linear-gradient(90deg,#e40303,#ff8c00,#ffed00,#008026,#24408e,#732982);background-repeat:no-repeat;background-position:0 100%;background-size:0% 12px}
+#votos8{top:1032px;font-size:38px;background:var(--am);color:var(--tinta);transform:rotate(-2deg)}
+#s8 .fuente{top:1140px;color:#a3a9b6;font-size:24px;line-height:1.35}
+</style>
+<body>
+
+<!-- 1. Gancho -->
+<section class="esc" id="s1">
+ <span class="etq">Elecciones del 29 de noviembre</span>
+ <svg id="urna" viewBox="0 0 300 290">
+  <g id="sobre"><rect x="100" y="0" width="100" height="70" rx="6" fill="#fff" stroke="#17191f" stroke-width="5"/><path d="M100 4l50 36 50-36" fill="none" stroke="#17191f" stroke-width="5" stroke-linejoin="round"/></g>
+  <path d="M30 110h240l-14 170H44z" fill="#d9ecf6" stroke="#17191f" stroke-width="6" stroke-linejoin="round" opacity=".95"/>
+  <rect x="20" y="96" width="260" height="28" rx="8" fill="#fff" stroke="#17191f" stroke-width="6"/>
+  <rect x="104" y="104" width="92" height="12" rx="5" fill="#17191f"/>
+  <path d="M110 190h80M110 222h56" stroke="#9cc7de" stroke-width="10" stroke-linecap="round"/>
+ </svg>
+ <div id="tit1">¿Votaste a <span class="partido pp" id="ch-pp">PP</span> o a <span class="partido vox" id="ch-vox">Vox</span>?</div>
+ <div id="mira">Mira qué votaron ellos<br>cuando tocaba defender a…</div>
+ <div id="amigos"></div>
+ <div class="cc" id="lgtbi">tus amigos LGTBI<i></i></div>
+</section>
+
+<!-- 2. Ley Zerolo -->
+<section class="esc" id="s2">
+ <div class="tarjeta ley" id="z0"><svg viewBox="0 0 64 64" fill="none" stroke="#0a6f69" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8v48M18 56h28M12 16h40"/><path d="M12 16 4 34h16zM52 16l-8 18h16z"/><path d="M4 34a8 5 0 0 0 16 0M44 34a8 5 0 0 0 16 0"/></svg><div><b>Ley Zerolo · 2022</b><span>contra la discriminación</span></div></div>
+ <div class="voto" id="z1"><span class="partido pp">PP</span><small>votó</small><span class="vm"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg>EN CONTRA</span></div>
+ <div class="voto" id="z2"><span class="partido vox">Vox</span><small>votó</small><span class="vm"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg>EN CONTRA</span></div>
+ <span class="chip marcador cc" id="z-m">Votación final en el Congreso: <b class="si num" id="z-si">0</b> sí · <b class="no num" id="z-no">0</b> no</span>
+ <span class="chip cc" id="z-tc"><svg viewBox="0 0 64 64" fill="none" stroke="#1d3557" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24 32 10l26 14z"/><path d="M12 28v22M24 28v22M40 28v22M52 28v22M6 54h52"/></svg>Vox la recurrió al Constitucional</span>
+ <div class="sello" id="perdio">Y PERDIÓ: LEY AVALADA</div>
+</section>
+
+<!-- 3. Ley trans -->
+<section class="esc" id="s3">
+ <div class="tarjeta ley" id="t0"><svg viewBox="0 0 64 64" fill="none" stroke="#7b3fe4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="34" r="12"/><path d="M32 46v14M25 54h14M41 25l12-12M44 13h9v9M23 25 11 13M11 22v-9h9M16 18l5-5"/></svg><div><b>Ley trans y LGTBI</b><span>diciembre de 2022 · Congreso</span></div></div>
+ <div class="voto" id="t1"><span class="partido pp">PP</span><small>votó</small><span class="vm"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg>EN CONTRA</span></div>
+ <div class="voto" id="t2"><span class="partido vox">Vox</span><small>votó</small><span class="vm"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg>EN CONTRA</span></div>
+ <span class="chip marcador cc" id="t-m">Resultado: <b class="si num" id="t-si">0</b> sí · <b class="no num" id="t-no">0</b> no</span>
+ <div class="sello" id="otra">OTRA VEZ EN CONTRA</div>
+</section>
+
+<!-- 4. Terapias de conversión -->
+<section class="esc" id="s4">
+ <div class="tarjeta ley" id="c0"><svg viewBox="0 0 64 64" fill="none" stroke="#d63b2f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="48" height="44" rx="4"/><path d="M20 10v44M32 10v44M44 10v44"/></svg><div><b>Terapias de conversión</b><span>castigarlas con cárcel · junio de 2026</span></div></div>
+ <div class="voto" id="c1"><span class="partido vox">Vox</span><small>votó</small><span class="vm"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg>EN CONTRA</span></div>
+ <div class="voto" id="c2"><span class="partido pp">PP</span><small>votó</small><span class="vm abs" id="c2-q">?</span><span class="vm abs" id="c2-a" style="display:none"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 16h16"/></svg>ABSTENCIÓN</span></div>
+ <div id="burbuja">Dice que las rechaza…</div>
+ <div class="sello" id="pero">PERO SE ABSTUVO</div>
+ <span class="chip marcador cc" id="c-m">Congreso: <b class="si">179 sí</b> · <b class="no">32 no</b> · <b class="ab">137 abstenciones</b></span>
+</section>
+
+<!-- 5. Senado -->
+<section class="esc" id="s5">
+ <span class="etq" style="color:#1d3557">Senado · septiembre de 2026</span>
+ <div id="doc"><small>ENMIENDA DEL PP</small><p>Castigar las terapias que buscan cambiar o negar la orientación sexual <span class="ins">“de forma coercitiva”</span></p><i style="width:70%"></i></div>
+ <div class="sello" id="decae">LEY DECAÍDA</div>
+ <span class="chip cc" id="adel"><svg viewBox="0 0 64 64" fill="none" stroke="#d63b2f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="48" height="44" rx="6"/><path d="M8 26h48M20 6v12M44 6v12"/><path d="M24 36l16 12M40 36 24 48"/></svg>Adelanto electoral: Cortes disueltas</span>
+ <span class="chip cc" id="cero"><svg viewBox="0 0 64 64" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 32a18 18 0 1 0 6-13"/><path d="M12 10v12h12"/></svg>Hay que empezar de cero</span>
+</section>
+
+<!-- 6. Comunitat Valenciana -->
+<section class="esc" id="s6">
+ <span class="etq">Comunitat Valenciana</span>
+ <div id="pacto"><span class="partido pp" id="pa-pp">PP</span><svg id="mano" viewBox="0 0 64 64" fill="none" stroke="#17191f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 30l10-10 10 4 8-6 8 6 10-4 10 10"/><path d="M14 20l14 18c2 3 6 3 8 0l2-3M24 42l4 4M30 44l4 4"/><path d="M50 20 38 35"/></svg><span class="partido vox" id="pa-vox">Vox</span></div>
+ <span class="chip cc" id="presu">Pacto de los presupuestos de 2025</span>
+ <div id="barra6"><b>Prohibición de las terapias de conversión</b><div class="pista"><i id="b6"></i></div></div>
+ <span class="chip cc" id="rebaja">Rebajada</span>
+ <span class="chip cc" id="tc6"><svg viewBox="0 0 64 64" fill="none" stroke="#1d3557" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24 32 10l26 14z"/><path d="M12 28v22M24 28v22M40 28v22M52 28v22M6 54h52"/></svg>Tribunal Constitucional</span>
+ <div class="sello" id="susp">CAMBIO SUSPENDIDO</div>
+</section>
+
+<!-- 7. Lo que viene -->
+<section class="esc" id="s7">
+ <span class="etq">Congreso · 350 escaños</span>
+ <div id="hemi"><div class="pista"><i id="f-pp"></i><i id="f-vox"></i></div><span id="linea176"></span><span id="lab176">mayoría absoluta: 176</span>
+  <div class="eti"><span id="e-pp">PP</span><span id="e-vox">Vox</span></div></div>
+ <span class="chip cc" id="mayo">PP + Vox: mayoría absoluta</span>
+ <div class="tarjeta" id="garan"><svg viewBox="0 0 64 64" fill="none" stroke="#4f9d2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="26" width="44" height="32" rx="4"/><path d="M24 26V12h16v14"/><path d="M24 40l6 6 12-12"/></svg><div><b>Vox garantiza sus votos para que Feijóo sea presidente</b><span>Lo ha confirmado Abascal</span></div></div>
+ <span class="chip cc" id="inves">Prevista: semana del 11 de enero</span>
+ <span class="chip cc" id="nodec">¿Vox en el Gobierno? Aún no lo ha decidido</span>
+</section>
+
+<!-- 8. Opinión -->
+<section class="esc" id="s8">
+ <div class="mancha" style="width:760px;height:760px;right:-320px;top:160px;background:rgba(115,41,130,.3)"></div>
+ <div class="mancha" style="width:700px;height:700px;left:-320px;top:1000px;background:rgba(214,59,47,.2)"></div>
+ <span class="opi">NUESTRA LECTURA · OPINIÓN</span>
+ <div id="tab">
+  <div class="fila cab"><span class="col c1">PP</span><span class="col c2">Vox</span></div>
+  <div class="fila" id="f1">Ley Zerolo<span class="col c1"><span class="m"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg></span></span><span class="col c2"><span class="m"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg></span></span></div>
+  <div class="fila" id="f2">Ley trans<span class="col c1"><span class="m"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg></span></span><span class="col c2"><span class="m"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg></span></span></div>
+  <div class="fila" id="f3">Terapias de conversión<span class="col c1"><span class="m abs"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 16h16"/></svg></span></span><span class="col c2"><span class="m"><svg viewBox="0 0 32 32" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M8 8l16 16M24 8 8 24"/></svg></span></span></div>
+ </div>
+ <div id="frase">Quien votó a PP o a Vox ha votado un Gobierno <u>en&nbsp;contra de sus amigos LGTBI</u></div>
+ <span class="chip cc" id="votos8">Mira sus votos, no sus discursos</span>
+ <div class="fuente">Fuentes: Congreso (votaciones del 30-6-2022, el 22-12-2022 y el 25-6-2026), Senado (BOCG del 14-9-2026) y Tribunal Constitucional (auto 45/2026). ✗ en contra · – abstención</div>
+</section>
+
+<div class="cortina" id="cortina"></div>
+<div class="hud"><div class="prog"><i id="prog"></i></div><div class="marca"><svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="currentColor"/></svg>Monitor político</div></div>
+<div class="subs" id="subs"></div>
+
+<script>window.DATOS = {{DATOS}};</script>
+<script src="{{GSAP}}"></script>
+<script>
+(function(){
+const D = window.DATOS, E = D.escenas;
+window.__faltan = [];
+const norm = w => String(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ]/g,'');
+function T(s, palabra, n, fb){ n = n||1; let c = 0;
+  for (const w of E[s].palabras){ if (norm(w.p) === norm(palabra) && ++c === n) return w.i; }
+  window.__faltan.push(s+':'+palabra); return fb !== undefined ? fb : E[s].inicio + 0.5; }
+const ini = s => E[s].inicio, fin = s => E[s].inicio + E[s].dur;
+const fmt = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const tl = gsap.timeline({paused:true}); window.__tl = tl;
+function cuenta(sel, hasta, t, dur){ const el = document.querySelector(sel), o = {v:0}; el.textContent = '0';
+  tl.to(o, {v:hasta, duration:dur||1, ease:'power2.out', onUpdate:()=>{ el.textContent = fmt(o.v); }}, t); }
+
+tl.to('#prog', {scaleX:1, ease:'none', duration:D.total}, 0);
+function hud(osc, t){ tl.set('.marca', {color: osc ? '#ffffff' : '#17191f'}, t)
+  .set('.prog', {backgroundColor: osc ? 'rgba(255,255,255,.18)' : 'rgba(23,25,31,.12)'}, t)
+  .set('#prog', {backgroundColor: osc ? '#4fd6cb' : '#13a89e'}, t); }
+const ESC = ['#s1','#s2','#s3','#s4','#s5','#s6','#s7','#s8'];
+gsap.set(ESC[0], {autoAlpha:1});
+const COLORES = ['#e40303','#7b3fe4','#d63b2f','#1d3557','#ff8c00','#1d6fb8','#732982'];
+for (let k = 1; k < ESC.length; k++){
+  const B = ini(k);
+  tl.fromTo('#cortina', {y:0, backgroundColor:COLORES[k-1]}, {y:-1920-190, duration:.34, ease:'power2.in', immediateRender:false}, B-.34);
+  tl.set(ESC[k-1], {autoAlpha:0}, B).set(ESC[k], {autoAlpha:1}, B);
+  tl.to('#cortina', {y:-1920-2300-200, duration:.34, ease:'power2.out'}, B);
+}
+
+const subs = document.getElementById('subs');
+E.forEach((e, s) => {
+  let trozo = [];
+  const cierra = () => { if (!trozo.length) return;
+    const div = document.createElement('div'); div.className = 'linea';
+    trozo.forEach((w, k) => { const sp = document.createElement('span'); sp.textContent = w.p; div.appendChild(sp);
+      if (k < trozo.length - 1) div.appendChild(document.createTextNode(' ')); w.el = sp; });
+    subs.appendChild(div); div._ws = trozo.slice(); trozo = []; };
+  e.palabras.forEach(w => { trozo.push(w); const largo = trozo.map(x => x.p).join(' ').length;
+    if (/[.?!:,…]$/.test(w.p) && trozo.length >= 3 || trozo.length >= 5 || largo > 24) cierra(); });
+  cierra();
+});
+const lineas = [...subs.children];
+lineas.forEach((div, k) => {
+  const ws = div._ws, a = ws[0].i - .05, sig = lineas[k+1] ? lineas[k+1]._ws[0].i - .05 : D.total;
+  const b = Math.min(sig, ws[ws.length-1].f + .7);
+  tl.set(div, {display:'block'}, a).set(div, {display:'none'}, b);
+  tl.fromTo(div, {scale:.92}, {scale:1, duration:.18, ease:'back.out(3)', immediateRender:false}, a);
+  ws.forEach(w => { tl.fromTo(w.el, {color:'#ffffff'}, {color:'#4fd6cb', duration:.06, immediateRender:false}, w.i)
+                      .to(w.el, {color:'#ffffff', duration:.2}, Math.max(w.f, w.i + .15)); });
+});
+const pop = (sel, t, extra) => tl.fromTo(sel, Object.assign({autoAlpha:0, y:30, scale:.9}, extra && extra.de), Object.assign({autoAlpha:1, y:0, scale:1, duration:.35, ease:'back.out(2)', immediateRender:false}, extra && extra.a), t);
+const sello = (sel, t, rot) => tl.fromTo(sel, {autoAlpha:0, scale:2.6, rotation:(rot||-5) - 14}, {autoAlpha:1, scale:1, rotation:rot||-5, duration:.26, ease:'power4.in', immediateRender:false}, t);
+const tiembla = (sel, t) => tl.to(sel, {x:10, duration:.05, yoyo:true, repeat:5, ease:'none'}, t).set(sel, {x:0}, t + .32);
+// una fila de voto entra de lado y su marca cae como un sello
+function voto(fila, tFila, tMarca, lado){
+  pop(fila, tFila, {de:{x:lado*120, y:0, scale:1}, a:{x:0}});
+  tl.fromTo(fila + ' .vm', {autoAlpha:0, scale:2.2, rotation:-12}, {autoAlpha:1, scale:1, rotation:0, duration:.24, ease:'power4.in', immediateRender:false}, tMarca);
+}
+
+// ---------- 1. Gancho ----------
+const AM = document.getElementById('amigos');
+['#e40303','#ff8c00','#f2c200','#008026','#24408e','#732982'].forEach(c => {
+  AM.insertAdjacentHTML('beforeend', `<svg viewBox="0 0 120 150"><circle cx="60" cy="42" r="30" fill="${c}"/><path d="M12 146c0-32 22-56 48-56s48 24 48 56z" fill="${c}"/><circle cx="50" cy="40" r="4" fill="#fff"/><circle cx="70" cy="40" r="4" fill="#fff"/><path d="M50 54q10 8 20 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`); });
+gsap.set('#amigos svg', {width:104, height:130});
+gsap.set(['#tit1','#ch-pp','#ch-vox','#mira','#amigos svg','#lgtbi'], {autoAlpha:0});
+tl.fromTo('#s1 .etq', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35}, .05);
+tl.fromTo('#urna', {autoAlpha:0, scale:.8}, {autoAlpha:1, scale:1, duration:.45, ease:'back.out(2)'}, .1);
+const tVo = T(0,'votaste',1,.4);
+tl.fromTo('#sobre', {y:-60}, {y:70, duration:.55, ease:'power2.in', immediateRender:false}, tVo + .1)
+  .to('#sobre', {autoAlpha:0, duration:.1}, tVo + .62)
+  .to('#urna', {scaleY:.94, transformOrigin:'50% 100%', duration:.08, yoyo:true, repeat:1}, tVo + .62);
+pop('#tit1', tVo - .15);
+pop('#ch-pp', T(0,'pp',1,tVo+.6) - .1, {de:{scale:.3}});
+pop('#ch-vox', T(0,'vox',1,tVo+1) - .1, {de:{scale:.3}});
+pop('#mira', T(0,'mira',1,tVo+2.5) - .2);
+const tAm = T(0,'defender',1,fin(0)-2);
+tl.fromTo('#amigos svg', {autoAlpha:0, y:60, scale:.6}, {autoAlpha:1, y:0, scale:1, duration:.4, ease:'back.out(2.4)', stagger:.08, immediateRender:false}, tAm);
+const tLg = T(0,'lgtbi',1,fin(0)-.8);
+pop('#lgtbi', T(0,'amigos',1,tLg-.4) - .15);
+tl.to('#lgtbi i', {scaleX:1, duration:.5, ease:'power2.out'}, tLg);
+tl.to('#amigos svg', {y:-18, duration:.2, yoyo:true, repeat:1, stagger:.06, ease:'power1.out'}, tLg + .1);
+
+// ---------- 2. Ley Zerolo ----------
+const s2 = ini(1);
+gsap.set(['#z1','#z2','#z1 .vm','#z2 .vm','#z-m','#z-tc','#perdio'], {autoAlpha:0});
+pop('#z0', s2 + .1);
+const tZc = T(1,'contra',1,s2+3.5);
+voto('#z1', T(1,'pp',1,tZc-1) - .2, tZc - .1, -1);
+voto('#z2', T(1,'vox',1,tZc-.6) - .1, tZc + .05, 1);
+tiembla('#s2', tZc + .25);
+pop('#z-m', tZc + .5);
+cuenta('#z-si', 191, tZc + .6, .9); cuenta('#z-no', 141, tZc + .6, .9);
+pop('#z-tc', T(1,'constitucional',1,fin(1)-2) - .5);
+sello('#perdio', T(1,'perdio',1,fin(1)-.8) - .05, -4);
+
+// ---------- 3. Ley trans ----------
+const s3 = ini(2);
+gsap.set(['#t1','#t2','#t1 .vm','#t2 .vm','#t-m','#otra'], {autoAlpha:0});
+pop('#t0', s3 + .1);
+const tTp = T(2,'pp',1,fin(2)-2.4);
+voto('#t1', tTp - .25, tTp + .5, -1);
+voto('#t2', T(2,'vox',1,tTp+.4) - .2, tTp + .65, 1);
+const tOt = T(2,'otra',1,fin(2)-1.4);
+pop('#t-m', T(2,'diciembre',1,s3+1.5) - .1);
+cuenta('#t-si', 188, T(2,'diciembre',1,s3+1.5), 1); cuenta('#t-no', 150, T(2,'diciembre',1,s3+1.5), 1);
+sello('#otra', tOt - .05, -4);
+tiembla('#s3', tOt + .2);
+
+// ---------- 4. Terapias de conversión ----------
+const s4 = ini(3);
+gsap.set(['#c1','#c2','#c1 .vm','#c2 .vm','#burbuja','#pero','#c-m'], {autoAlpha:0});
+pop('#c0', s4 + .1);
+tl.fromTo('#c0 svg path', {scaleY:0, transformOrigin:'50% 0%'}, {scaleY:1, duration:.4, stagger:.08, ease:'power2.out', immediateRender:false}, T(3,'carcel',1,s4+2) - .2);
+const tCv = T(3,'contra',1,s4+4.5);
+voto('#c1', T(3,'vox',1,tCv-.7) - .2, tCv - .05, 1);
+const tCp = T(3,'pp',1,tCv+1);
+pop('#c2', tCp - .25, {de:{x:-120, y:0, scale:1}, a:{x:0}});
+tl.fromTo('#c2-q', {autoAlpha:0}, {autoAlpha:1, duration:.2, immediateRender:false}, tCp);
+pop('#burbuja', T(3,'rechaza',1,tCp+.8) - .3, {de:{scale:.5, y:-10}});
+const tAb = T(3,'abstuvo',1,fin(3)-.9);
+tl.set('#c2-q', {display:'none'}, tAb - .05).set('#c2-a', {display:'inline-flex', opacity:1, visibility:'inherit'}, tAb - .05);
+tl.fromTo('#c2-a', {scale:2.2, rotation:-12}, {scale:1, rotation:0, duration:.24, ease:'power4.in', immediateRender:false}, tAb - .05);
+sello('#pero', tAb + .1, -4);
+pop('#c-m', tAb + .5);
+
+// ---------- 5. Senado ----------
+const s5 = ini(4);
+gsap.set(['#doc','#doc .ins','#decae','#adel','#cero'], {autoAlpha:0});
+tl.fromTo('#s5 .etq', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35, immediateRender:false}, s5 + .05);
+pop('#doc', T(4,'propuso',1,s5+1.2) - .4, {de:{rotation:-4}, a:{rotation:0}});
+const tCo = T(4,'coercitivas',1,s5+3);
+tl.fromTo('#doc .ins', {autoAlpha:0, scale:1.6, rotation:-6}, {autoAlpha:1, scale:1, rotation:0, duration:.3, ease:'back.out(2)', immediateRender:false}, tCo - .1);
+pop('#adel', T(4,'adelanto',1,tCo+1.5) - .2);
+const tDe = T(4,'decayo',1,fin(4)-2);
+tl.to('#doc', {opacity:.35, rotation:3, duration:.35}, tDe - .1);
+sello('#decae', tDe - .05, -6);
+pop('#cero', T(4,'cero',1,fin(4)-.8) - .35);
+tl.fromTo('#cero svg', {rotation:0}, {rotation:-360, duration:.8, ease:'power2.out', immediateRender:false}, T(4,'cero',1,fin(4)-.8) - .1);
+
+// ---------- 6. Comunitat Valenciana ----------
+const s6 = ini(5);
+gsap.set(['#pa-pp','#pa-vox','#mano','#presu','#barra6','#rebaja','#tc6','#susp'], {autoAlpha:0});
+tl.fromTo('#s6 .etq', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35, immediateRender:false}, s6 + .05);
+const tPa = T(5,'pacto',1,s6+1.5);
+tl.fromTo('#pa-pp', {autoAlpha:0, x:-200}, {autoAlpha:1, x:0, duration:.4, ease:'back.out(1.6)', immediateRender:false}, tPa - .5);
+tl.fromTo('#pa-vox', {autoAlpha:0, x:200}, {autoAlpha:1, x:0, duration:.4, ease:'back.out(1.6)', immediateRender:false}, T(5,'vox',1,tPa+.4) - .3);
+pop('#mano', T(5,'vox',1,tPa+.4), {de:{scale:.3}});
+pop('#presu', T(5,'vox',1,tPa+.4) + .3);
+const tRe = T(5,'rebajar',1,tPa+1.2);
+pop('#barra6', tRe - .45);
+tl.fromTo('#b6', {scaleX:1}, {scaleX:.38, duration:.8, ease:'power3.inOut', immediateRender:false}, tRe);
+pop('#rebaja', tRe + .5);
+pop('#tc6', T(5,'constitucional',1,fin(5)-2) - .4);
+const tFr = T(5,'frenado',1,fin(5)-1.2);
+sello('#susp', tFr - .05, -4);
+tl.to('#b6', {scaleX:1, duration:.7, ease:'power3.out'}, tFr + .2);
+tl.to('#rebaja', {autoAlpha:0, duration:.2}, tFr + .2);
+
+// ---------- 7. Lo que viene ----------
+const s7 = ini(6);
+gsap.set(['#e-pp','#e-vox','#linea176','#lab176','#mayo','#garan','#inves','#nodec'], {autoAlpha:0});
+tl.fromTo('#s7 .etq', {autoAlpha:0, y:-30}, {autoAlpha:1, y:0, duration:.35, immediateRender:false}, s7 + .05);
+tl.fromTo(['#linea176','#lab176'], {autoAlpha:0}, {autoAlpha:1, duration:.3, immediateRender:false}, s7 + .2);
+tl.to('#f-pp', {scaleX:1, duration:.7, ease:'power2.out'}, s7 + .35);
+pop('#e-pp', s7 + .6);
+const tV7 = T(6,'vox',1,s7+.9);
+tl.to('#f-vox', {scaleX:1, duration:.5, ease:'power2.out'}, tV7);
+pop('#e-vox', tV7 + .2);
+tl.to('#linea176', {scaleY:1.15, backgroundColor:'#ffd84a', duration:.15, yoyo:true, repeat:1}, tV7 + .45);
+pop('#mayo', tV7 + .6);
+pop('#garan', T(6,'garantizado',1,tV7+.8) - .2);
+const tPr = T(6,'presidente',1,fin(6)-1.2);
+pop('#inves', tPr - .1);
+pop('#nodec', tPr + .35);
+
+// ---------- 8. Opinión ----------
+const s8 = ini(7);
+hud(true, s8);
+gsap.set(['#tab .fila','#tab .m','#frase','#votos8','#s8 .fuente'], {autoAlpha:0});
+tl.fromTo('#s8 .opi', {autoAlpha:0, scale:.6}, {autoAlpha:1, scale:1, duration:.35, ease:'back.out(2.5)', immediateRender:false}, s8 + .05);
+tl.fromTo('#tab .fila', {autoAlpha:0, x:-40}, {autoAlpha:1, x:0, duration:.3, stagger:.12, immediateRender:false}, s8 + .2);
+tl.fromTo('#tab .m', {autoAlpha:0, scale:2}, {autoAlpha:1, scale:1, duration:.2, ease:'power4.in', stagger:.11, immediateRender:false}, s8 + .5);
+pop('#frase', T(7,'voto',1,s8+1.4) - .3);
+const tCt = T(7,'contra',1,fin(7)-4);
+tl.fromTo('#frase u', {backgroundSize:'0% 12px'}, {backgroundSize:'100% 12px', duration:.9, ease:'power1.inOut', immediateRender:false}, tCt);
+const tMi = T(7,'mira',1,fin(7)-2);
+pop('#votos8', tMi - .2, {de:{rotation:-10}, a:{rotation:-2}});
+tl.fromTo('#s8 .fuente', {autoAlpha:0}, {autoAlpha:1, duration:.4, immediateRender:false}, tMi + .4);
+
+tl.seek(0, false);
+})();
+</script>
+</body></html>
