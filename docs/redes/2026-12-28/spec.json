@@ -1,0 +1,93 @@
+{
+ "serie": "naciste",
+ "anio": 2005,
+ "fecha": "Lunes, 28 de diciembre",
+ "portada": {
+  "titular": "Si naciste en 2005, mira cuánto ha cambiado todo",
+  "sub": "Alquiler, vivienda, sueldos y paro: de 2005 a 2025, con datos oficiales.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "152 €",
+   "unidad": "por cada 100 € de 2005",
+   "texto": "Lo que costaba 100 € en 2005 costaba 152 € en 2025, según el IPC."
+  }
+ },
+ "claves": [
+  {
+   "icono": "vivienda",
+   "etq": "Alquiler",
+   "titular": "El alquiler ha subido un 35%",
+   "txt": "Es lo que pagan de media quienes ya viven de alquiler, según el IPC. En los contratos nuevos la subida ha sido mayor.",
+   "fuente": "Eurostat, IPC armonizado"
+  },
+  {
+   "icono": "vivienda",
+   "etq": "Comprar casa",
+   "titular": "Comprar una casa cuesta un 33% más",
+   "txt": "Precio medio de las viviendas nuevas y usadas que se venden. Desde 2006, el primer año con este dato.",
+   "fuente": "Eurostat con datos del INE"
+  },
+  {
+   "icono": "trabajo",
+   "etq": "Sueldos",
+   "titular": "El sueldo medio ha subido un 63%",
+   "txt": "De 21.505 € a 35.125 € brutos al año por un empleo a jornada completa.",
+   "claro": "Los precios han subido un 52% en ese tiempo: con el sueldo medio se compra un 7% más que entonces.",
+   "fuente": "Eurostat"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Salario mínimo",
+   "titular": "El salario mínimo ha subido un 131%",
+   "txt": "De 599 € a 1.381 € al mes, contando 12 pagas al año.",
+   "fuente": "Eurostat"
+  },
+  {
+   "icono": "trabajo",
+   "etq": "Paro joven",
+   "titular": "Paro de menores de 25: del 19,7% al 24,9%",
+   "txt": "Media de los cuatro trimestres del año, según la Encuesta de Población Activa.",
+   "fuente": "INE, EPA"
+  }
+ ],
+ "cierre": {
+  "titular": "Busca tu año en la web",
+  "txt": "En la sección de economía eliges el año en que naciste y lo comparas tú. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Datos del INE y de Eurostat. Lo prepara una inteligencia artificial a partir de fuentes públicas."
+ },
+ "variante": "claro",
+ "instagram": {
+  "texto": "Si naciste en 2005, esto es lo que ha cambiado hasta 2025: el alquiler ha subido un 35%, el sueldo medio un 63% y el salario mínimo un 131%. Y los precios, un 52%.\n\nEn el carrusel tienes también cuánto más cuesta comprar casa y cómo está el paro joven. En la web puedes elegir tu año y compararlo tú.\n\nFuentes y más detalle en la web (enlace en la biografía). Datos del INE y de Eurostat. Contenido elaborado con IA a partir de fuentes públicas.\n\n#alquiler #sueldos #salariominimo #política #España",
+  "alt": [
+   "Portada: si naciste en 2005, mira cuánto ha cambiado todo. Cifra destacada: lo que costaba 100 € en 2005 costaba 152 € en 2025, según el IPC.",
+   "El alquiler ha subido un 35%. Es lo que pagan de media quienes ya viven de alquiler, según el IPC. En los contratos nuevos la subida ha sido mayor.",
+   "Comprar una casa cuesta un 33% más. Precio medio de las viviendas nuevas y usadas que se venden. Desde 2006, el primer año con este dato.",
+   "El sueldo medio ha subido un 63%. De 21.505 € a 35.125 € brutos al año por un empleo a jornada completa.",
+   "El salario mínimo ha subido un 131%. De 599 € a 1.381 € al mes, contando 12 pagas al año.",
+   "Paro de menores de 25: del 19,7% al 24,9%. Media de los cuatro trimestres del año, según la Encuesta de Población Activa.",
+   "Busca tu año en la web. Enlace en la biografía."
+  ]
+ },
+ "video": {
+  "busqueda": "si naciste en 2005",
+  "claves": [
+   1,
+   3,
+   4
+  ],
+  "breve": true,
+  "compartir": "Mándaselo a alguien de tu quinta",
+  "narracion": [
+   "Si naciste en el dos mil cinco, mira cuánto ha cambiado todo.",
+   "El alquiler ha subido un treinta y cinco por ciento.",
+   "El sueldo medio ha subido un sesenta y tres por ciento.",
+   "El salario mínimo ha subido un ciento treinta y uno por ciento.",
+   "Mándaselo a alguien de tu quinta. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Si naciste en 2005: cuánto han subido el alquiler, los sueldos y el salario mínimo",
+  "texto": "Si naciste en 2005: así han subido el alquiler, el sueldo medio y el salario mínimo hasta 2025, con datos oficiales del INE y Eurostat. Busca tu año en la web (enlace en la biografía). #alquiler #sueldos #salariominimo #economía"
+ }
+}
