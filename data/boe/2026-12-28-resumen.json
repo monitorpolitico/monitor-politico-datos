@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-28",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261228",
+ "formato": "json",
+ "total_items": 387,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-27315",
+   "titulo": "Circular 3/2026, de 21 de diciembre, del Banco de España, por la que se modifican la Circular 4/2017, de 27 de noviembre, a entidades de crédito, sobre normas de información financiera pública y reservada, y modelos de estados financieros; la Circular 4/2019, de 26 de noviembre, a establecimientos financieros de crédito, sobre normas de información financiera pública y reservada, y modelos de estados financieros, y la Circular 5/2020, de 25 de noviembre, a entidades de pago y a entidades de dinero electrónico, sobre normas de información financiera pública y reservada, y modelos de estados financieros.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "BANCO DE ESPAÑA",
+   "epigrafe": "Entidades de crédito",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27315.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27315"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "IV. Administración de Justicia",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-28T08:35+01:00"
+}
