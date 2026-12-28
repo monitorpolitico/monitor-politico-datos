@@ -1,0 +1,65 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 64.7,
+ "caracteres": 951,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Solo fue un “pico”? El Tribunal Supremo acaba de contestar. Spoiler: no.",
+   "archivo": "voz/escena-01-c844ea5bd512.mp3",
+   "audio_s": 5.31,
+   "pantalla_s": 6.03,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Agosto de dos mil veintitrés. España gana el Mundial y, en la entrega de medallas, Rubiales agarra la cabeza de Jenni Hermoso y le da un beso en la boca. Sin preguntar, claro.",
+   "archivo": "voz/escena-02-6ef5366aef68.mp3",
+   "audio_s": 10.18,
+   "pantalla_s": 11.1,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Esa misma noche, ella lo dijo en directo: no le gustó. Cinco días después, él lo llamó beso “mutuo, eufórico y consentido”. Y gritó cinco veces: “¡No voy a dimitir!”.",
+   "archivo": "voz/escena-03-b2c2e1ba3727.mp3",
+   "audio_s": 10.62,
+   "pantalla_s": 11.53,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Spoiler: dimitió dieciséis días después, con la FIFA ya suspendiéndole. Qué cosas.",
+   "archivo": "voz/escena-04-257a8fe9720c.mp3",
+   "audio_s": 5.24,
+   "pantalla_s": 6.17,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "En febrero de dos mil veinticinco llegó la condena por agresión sexual: diez mil ochocientos euros de multa, tres mil para ella y doscientos metros de distancia. De las coacciones, absuelto.",
+   "archivo": "voz/escena-05-9e51c433c5bb.mp3",
+   "audio_s": 10.47,
+   "pantalla_s": 11.4,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Y ahora el Supremo lo deja firme. ¿Que era euforia? No vale. ¿Que fue cortito? Tampoco. ¿Que no había intención sexual? No hace falta.",
+   "archivo": "voz/escena-06-6c806b083ccc.mp3",
+   "audio_s": 8.15,
+   "pantalla_s": 9.07,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Nuestra opinión: no era tan difícil. Si ella no quiere, no es un pico: es agresión. Jenni lo ha resumido en dos palabras: se acabó.",
+   "archivo": "voz/escena-07-e9073994d776.mp3",
+   "audio_s": 8.73,
+   "pantalla_s": 9.4,
+   "sincronia": "tts"
+  }
+ ]
+}
