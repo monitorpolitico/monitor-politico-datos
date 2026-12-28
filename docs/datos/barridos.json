@@ -1,8 +1,9 @@
 [
  {
   "fecha": "2026-12-28",
-  "titular": "El Rey empieza hoy a recibir a los partidos antes de proponer un candidato a la investidura. Asturias vota sus presupuestos de 2027 y Galicia no sube en 2027 los peajes de la AG-55 y la AG-57.",
+  "titular": "Estados Unidos ataca el puerto de La Habana, en Cuba, y Trump amenaza con otro golpe mayor. En España, el Rey empieza hoy a recibir a los partidos antes de proponer un candidato a la investidura.",
   "resumen": [
+   "Estados Unidos ha atacado hoy el puerto de La Habana (Cuba), de madrugada allí y a las 8.00 en la península. Trump dice que ha destruido una instalación militar y un astillero. Todavía no hay datos de víctimas ni una comprobación independiente de los daños.",
    "Hoy y mañana, el Rey recibe a los partidos en la Zarzuela. Hoy van UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio; mañana, Vox, PSOE y PP.",
    "Después, el Rey propondrá un candidato a la investidura. PP, Vox y UPN suman 186 de los 350 diputados.",
    "PP y Vox siguen sin cerrar su acuerdo. Feijóo quiere la investidura en la semana del 11 de enero; según elDiario.es, Vox dice que no tiene prisa.",
@@ -13,6 +14,16 @@
    {
     "t": "Congreso y Senado",
     "items": [
+     {
+      "txt": "Frente Amplio ha condenado el ataque de Estados Unidos a Cuba. Antonio Maíllo, coordinador de Izquierda Unida, lo llama “crimen de guerra” y pide que lo condenen el Gobierno de España y la Unión Europea; el Movimiento Sumar habla de “terrorismo de Estado”. A primera hora de la mañana no habíamos encontrado una reacción del Gobierno en funciones, del PSOE, del PP ni de Vox. En Internacional contamos qué se sabe del ataque.",
+      "claro": "El ataque coincide con la ronda del Rey con los partidos. El Gobierno está en funciones: sigue al frente de la política exterior hasta que haya uno nuevo.",
+      "src": "Demócrata",
+      "url": "https://www.democrata.es/politica/frente-amplio-condena-el-bombardeo-de-eeuu-en-la-habana-iu-y-sumar-denuncian-el-ataque/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
      {
       "txt": "Hoy y mañana, el Rey Felipe VI recibe a los partidos en la Zarzuela para saber quién tiene apoyos para ser presidente del Gobierno. Hoy abre Cristina Ibarrola (UPN), a las 10.30; después van Cristina Valido (Coalición Canaria), Teodoro Claret (Primero Canarias) y Maribel Vaquero (PNV), y por la tarde, Àgueda Micó (Compromís) y Ada Colau (Frente Amplio). Mañana, martes, van Santiago Abascal (Vox) a las 10.00, Francina Armengol, que dirige la gestora del PSOE, a las 11.00, y Alberto Núñez Feijóo (PP) a las 12.00. ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acuden.",
       "claro": "Cuando acabe la ronda, el Rey comunicará su candidato a la presidenta del Congreso, Cayetana Álvarez de Toledo, y ella fijará la fecha de la votación. Ni la Constitución ni el Reglamento ponen plazo. Según la prensa, todo apunta a Feijóo: PP, Vox y UPN suman 186 de los 350 diputados.",

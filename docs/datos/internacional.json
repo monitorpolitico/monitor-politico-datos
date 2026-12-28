@@ -70,6 +70,18 @@
  ],
  "noticias": [
   {
+   "id": "eeuu-ataca-cuba-28-diciembre",
+   "fecha": "2026-12-28",
+   "region": "Cuba",
+   "tema": "seguridad",
+   "titular": "Estados Unidos ataca el puerto de La Habana y Trump amenaza a Cuba con un golpe mayor",
+   "txt": "Donald Trump anunció a las 8.08, hora peninsular, un “ataque de precisión” contra Cuba. Dice que ha destruido una instalación militar y un astillero en el puerto de La Habana donde, según él, se fabricaban drones de ataque. Funcionarios de Estados Unidos dijeron a CBS News que el objetivo eran cuatro almacenes de drones; el secretario de Guerra, Pete Hegseth, dice que atacaron cazas F-35. Trump avisa de que, si Cuba responde, habrá un ataque mucho más fuerte. El domingo, el presidente cubano, Miguel Díaz-Canel, negó que su país sea una amenaza y dijo que una agresión sería ilegítima. A primera hora no había respuesta oficial de Cuba, ni datos de víctimas, ni una comprobación independiente de los daños.",
+   "claro": "A 1 de enero de 2026 vivían en Cuba 181.384 personas con nacionalidad española, según el Ministerio de Inclusión. Exteriores avisa de que quienes tienen también la nacionalidad cubana no pueden recibir protección consular española allí, porque Cuba los trata solo como cubanos.",
+   "src": "El Cierre Digital, con datos de CBS News, y Demócrata",
+   "url": "https://elcierredigital.com/investigacion/internacional/estados-unidos-ataca-cuba-trump-anuncia-la-destruccion-de-un-astillero-y-amenaza-con-un-golpe-mucho-mas-poderoso",
+   "tipo": "prensa"
+  },
+  {
    "id": "ormuz-ataques-28-diciembre",
    "fecha": "2026-12-28",
    "region": "Oriente Medio",
@@ -296,6 +308,10 @@
   }
  ],
  "vigilar": [
+  {
+   "fecha": "",
+   "txt": "Cuba: si La Habana responde al ataque de Estados Unidos, si se confirman víctimas o daños y qué dicen el Gobierno de España y la Unión Europea."
+  },
   {
    "fecha": "2027-01-31",
    "txt": "Acaba la prórroga del escudo social por la crisis de Oriente Medio: la rebaja de los carburantes (15 céntimos en la gasolina y 20 en el diésel en enero) y los descuentos reforzados del bono social de la luz, salvo nueva prórroga. El nuevo Congreso tiene que convalidar el decreto."
