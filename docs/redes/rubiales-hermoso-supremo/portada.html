@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8">
+<style>
+@font-face{font-family:A;src:url('{{FUENTE}}') format('truetype');font-weight:200 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:A,sans-serif;color:#17191f;background:#f6f1e7;
+ background-image:radial-gradient(circle at 8% 88%,rgba(214,59,47,.10) 0 340px,transparent 341px),radial-gradient(circle at 96% 20%,rgba(19,168,158,.12) 0 300px,transparent 301px)}
+.c{position:absolute;left:0;right:0;margin:0 auto;width:fit-content}
+#t1{top:292px;font-size:84px;font-weight:800;line-height:1}
+#t2{top:372px;font-size:166px;font-weight:800;line-height:1;color:#d63b2f}
+#foto{position:absolute;left:110px;top:566px;width:860px;height:840px;border-radius:36px;overflow:hidden;border:9px solid #fff;box-shadow:0 26px 54px rgba(23,25,31,.28)}
+#foto img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+#ts{position:absolute;right:90px;top:536px;font-size:32px;font-weight:800;background:#ffd84a;border-radius:18px;padding:10px 22px;transform:rotate(4deg);box-shadow:0 12px 26px rgba(23,25,31,.22);z-index:3}
+#spoiler{top:1270px;font-size:84px;font-weight:800;color:#d63b2f;border:8px solid #d63b2f;border-radius:16px;padding:4px 26px;letter-spacing:.05em;background:rgba(255,255,255,.93);transform:rotate(-5deg);white-space:nowrap;z-index:3}
+#txt{position:absolute;left:60px;right:60px;top:1432px;text-align:center;font-size:54px;line-height:1.14;font-weight:800}
+#txt em{font-style:normal;background:linear-gradient(transparent 58%,#ffd84a 58%,#ffd84a 92%,transparent 92%)}
+#marca{top:1576px;display:flex;align-items:center;gap:14px;font-size:38px;font-weight:700}
+#marca svg{width:66px;height:44px}
+</style>
+<body>
+ <div class="c" id="t1">¿Solo fue un</div>
+ <div class="c" id="t2">“pico”?</div>
+ <div id="foto"><img src="portada-base.jpg" alt=""></div>
+ <div id="ts">Tribunal Supremo · 22-12-2026</div>
+ <div class="c" id="spoiler">SPOILER: NO</div>
+ <div id="txt">Rubiales, condenado en firme<br>por <em>agresión sexual</em></div>
+ <div class="c" id="marca"><svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="#17191f"/></svg>Monitor político</div>
+</body></html>
