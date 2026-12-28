@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -7,25 +7,25 @@
    "n": "Gasolina 95",
    "valor": "1,436",
    "u": "€ por litro",
-   "fecha": "2026-12-24",
-   "cambio": "Igual que una semana antes; 0,4 céntimos más que el día anterior",
+   "fecha": "2026-12-25",
+   "cambio": "0,3 céntimos más que una semana antes; una décima de céntimo más que el día anterior",
    "tend": "igual",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica (Geoportal de Gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-jueves-24-de-diciembre-la-gasolina-sube-a-1436-euros-y-el-diesel-se-mantiene-en-1603.html"
+    "t": "LitroBarato (11.559 gasolineras), vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-25-diciembre-2026/amp/"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,603",
+   "valor": "1,602",
    "u": "€ por litro",
-   "fecha": "2026-12-24",
-   "cambio": "1,4 céntimos menos que una semana antes",
+   "fecha": "2026-12-25",
+   "cambio": "0,6 céntimos menos que una semana antes; igual que el día anterior",
    "tend": "baja",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica (Geoportal de Gasolineras), vía Vozpópuli",
-    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-jueves-24-de-diciembre-la-gasolina-sube-a-1436-euros-y-el-diesel-se-mantiene-en-1603.html"
+    "t": "LitroBarato (11.559 gasolineras), vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-25-diciembre-2026/amp/"
    }
   },
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "ormuz-ataques-28-diciembre",
+   "fecha": "2026-12-28",
+   "region": "Oriente Medio",
+   "tema": "energia",
+   "titular": "Más ataques a barcos en Ormuz; el petróleo abre la semana algo más barato",
+   "txt": "La agencia marítima británica UKMTO informó de ataques a barcos en el estrecho de Ormuz el 25 y el 27 de diciembre. Medios iraníes dicen que varios petroleros chocaron con minas y se incendiaron durante el fin de semana. El ministro de Exteriores de Irán, Abbas Araghchi, dice que no hay “ningún proceso de negociación serio en marcha” y que el estrecho no se reabrirá si no se cumplen sus exigencias. Estados Unidos mantiene el bloqueo de los puertos iraníes.",
+   "claro": "Cómo afecta a España: en las primeras horas del lunes, el Brent bajaba un 0,9%, hasta 89,98 dólares, porque los mercados temen que sobre petróleo en el mundo. Cuando el petróleo sube o baja, la gasolina y el diésel suelen seguirlo días después.",
+   "src": "Investing.com",
+   "url": "https://es.investing.com/news/commodities-news/el-petroleo-cae-por-debajo-de-90-dolares-ante-tensiones-en-ormuz-3974601",
+   "tipo": "prensa"
+  },
   {
    "id": "ormuz-minas-26-diciembre",
    "fecha": "2026-12-26",
@@ -224,18 +236,6 @@
    "src": "elDiario.es",
    "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
    "tipo": "prensa"
-  },
-  {
-   "id": "ue-lideres-16-diciembre",
-   "fecha": "2026-12-10",
-   "region": "Unión Europea",
-   "tema": "ue",
-   "titular": "Los líderes de la UE se reúnen el 16 de diciembre, solo un día",
-   "txt": "Tras aplazar a enero el debate del presupuesto europeo, la reunión de líderes de la UE en Bruselas se queda en el miércoles 16 de diciembre. Cenarán con el primer ministro de la India, Narendra Modi, y tomarán las decisiones pendientes, en especial los nombramientos del Banco Central Europeo. La fecha de la reunión de enero se anunciará más adelante.",
-   "claro": "Cómo afecta a España: ese día se decide, entre otros, el nombramiento de Pablo Hernández de Cos para presidir el BCE, que fija los tipos de interés del euro. El presupuesto de 2028 a 2034, del que dependen las ayudas europeas al campo y a las regiones, lo negociará el próximo Gobierno.",
-   "src": "Consejo Europeo (portavoz de António Costa)",
-   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
-   "tipo": "oficial"
   },
   {
    "id": "israel-eisenkot",

@@ -1,63 +1,58 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-28",
  "criterio": "Solo recogemos bulos que ya han revisado verificadores independientes: Maldita.es, Newtral, EFE Verifica y Verificat, miembros de la red internacional de verificadores (IFCN). Lo contamos con nuestras palabras y enlazamos su verificación completa. Elegimos los que más han circulado, sin mirar a qué partido benefician o perjudican.",
  "semana": {
-  "titulo": "Audios trucados, fotos fuera de contexto y falsos avisos de Hacienda y del banco",
+  "titulo": "Capturas y vídeos que imitan a medios, frases inventadas y un médico hecho con IA",
   "items": [
    {
-    "id": "aitana-sanchez-audio",
-    "fecha": "2026-12-15",
-    "veredicto": "manipulado",
-    "verificador": "Maldita.es",
-    "url": "https://maldita.es/malditobulo/20261215/concierto-aitana-albacete-pedro-sanchez/",
-    "circula": "Un vídeo de un concierto de Aitana en el que el público parece corear un insulto contra Pedro Sánchez. Lo difunde en X y TikTok una cuenta de memes, que dice que fue el 14 de diciembre en La Recueja (Albacete). En 2024 ya circuló situado en otro pueblo.",
-    "explica": "El sonido está cambiado. Las imágenes son del concierto de Aitana en el festival Arenal Sound de Burriana (Castellón), el 1 de agosto de 2024. En el vídeo original, y en otro grabado ese día desde otro ángulo, el público corea “Aitana”. Además, ni su gira actual ni la de 2024 tienen ningún concierto en La Recueja.",
-    "pista": "Si un vídeo de un concierto o de un partido parece demasiado oportuno, busca otras grabaciones del mismo momento: si se oye otra cosa, el audio está montado. Mira también quién lo sube: hay cuentas que solo hacen bromas."
-   },
-   {
-    "id": "hacienda-ciberataque-todos-datos",
-    "fecha": "2026-12-18",
-    "veredicto": "enganoso",
-    "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261218/la-agencia-tributaria-ha-sufrido-un-ciberataque-que-ha-permitido-acceder-a-todos-los-datos-de-los-contribuyentes/",
-    "circula": "Un mensaje que dice que, según los informativos, un ciberataque a la Agencia Tributaria ha dejado al descubierto todos los datos de los contribuyentes, y pide no abrir ningún correo ni SMS.",
-    "explica": "Hubo un ataque, pero no con ese alcance. La Agencia Tributaria detectó accesos no autorizados los días 4 y 9 de diciembre: con consultas masivas a un formulario de su web, los atacantes sacaron nombres y apellidos a partir del NIF. Según Hacienda, no vieron declaraciones, cuentas bancarias ni contraseñas, ni pueden hacer trámites en nombre de nadie. Sí avisa de que puede haber correos y SMS falsos que se hagan pasar por ella.",
-    "datos": "La Agencia Tributaria explicó el 17 de diciembre qué datos se consultaron, bloqueó esos accesos y cerró el formulario. Recuerda que nunca pide contraseñas, códigos ni datos bancarios por correo o SMS.",
-    "fdatos": {
-     "t": "Agencia Tributaria, aviso del 17 de diciembre de 2026",
-     "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html"
-    },
-    "pista": "Ante un aviso alarmante “de los informativos”, busca la noticia en un medio o en la web oficial. Y nunca pulses enlaces de un SMS o un correo de Hacienda: entra tú en su sede electrónica."
-   },
-   {
-    "id": "mercado-navidad-utrecht",
-    "fecha": "2026-12-16",
+    "id": "abascal-voluntarios-israel-captura",
+    "fecha": "2026-12-21",
     "veredicto": "falso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/malditobulo/20261216/mercados-navidenos-europa-desinformaciones/",
-    "circula": "Un vídeo que se comparte como si mostrara a sirios protestando en un mercado de Navidad de Alemania, dentro de una ola de mensajes que dicen que en Europa se cancelan o atacan mercados y fiestas navideñas por culpa de los musulmanes.",
-    "explica": "El vídeo se grabó en Utrecht (Países Bajos) el 12 de diciembre, en una celebración del segundo aniversario de la caída del dictador sirio Bashar al Asad; lo confirma la televisión local, RTV Utrecht. No era una protesta ni un mercado navideño. Maldita.es ha desmentido otros mensajes parecidos: la mayoría de los mercados de Alemania se celebran y el Gobierno alemán dice que no se plantea cancelarlos.",
-    "pista": "Si un vídeo de una multitud dice ser de un país, fíjate en carteles, idioma y edificios, y busca la fecha. El mismo vídeo suele aparecer con lugares distintos según quién lo comparta."
+    "url": "https://maldita.es/desinfo/20261221/abascal-enviar-voluntarios-espanoles-combatir-israel-iran-vox-gana-elecciones-2027/",
+    "circula": "Una captura con el aspecto de una noticia de El País según la cual Santiago Abascal (Vox) promete mandar “voluntarios” españoles a luchar junto a Israel en Irán si Vox gobierna en 2027. Maldita.es la desmintió en marzo y ha actualizado su artículo el 21 de diciembre.",
+    "explica": "El País no ha publicado esa noticia: no sale en su buscador ni en Google, y Prisa, la empresa del periódico, confirmó a Maldita.es que es falsa. Tampoco hay rastro de esas palabras en las redes de Abascal ni en las de Vox. La foto es real, pero de otro momento: una reunión de Abascal con Benjamin Netanyahu en mayo de 2024, que El País sí usó en otras noticias con otros titulares.",
+    "pista": "Una captura de un titular no es la noticia. Antes de compartirla, busca ese titular en la web del periódico: si no aparece, desconfía. Que la foto sea real no hace verdadero el texto que va con ella."
    },
    {
-    "id": "foto-campo-andalucia-mauthausen",
-    "fecha": "2026-12-15",
-    "veredicto": "falso",
+    "id": "colau-viva-espana-congreso",
+    "fecha": "2026-12-24",
+    "veredicto": "sinpruebas",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/malditobulo/20261215/una-fotografia-muestra-a-espanoles-en-uno-de-los-52-campos-de-concentracion-de-andalucia/",
-    "circula": "Una foto de prisioneros compartida en X como si mostrara a españoles en uno de los campos de concentración del franquismo en Andalucía.",
-    "explica": "La foto no es de España. Es del campo de Ebensee, que dependía del campo nazi de Mauthausen (Austria), y se tomó el 7 de mayo de 1945, el día de su liberación, según el Museo del Holocausto de Estados Unidos. Los campos de concentración franquistas existieron y están documentados, pero esta imagen no es de ninguno de ellos.",
-    "pista": "Que una causa sea real no hace verdadera cualquier foto que se use para ilustrarla. Busca la imagen con Google Lens: las fotos históricas conocidas suelen estar en archivos y museos con su lugar y su fecha."
+    "url": "https://maldita.es/desinfo/20261224/ada-colau-exige-que-no-se-vuelva-a-decir-viva-espana-en-el-congreso-y-afirma-que-se-sintio-violada-y-que-cree-que-es-un-acto-de-machismo/",
+    "circula": "Un mensaje en X que dice que Ada Colau (Frente Amplio) exigió que no se vuelva a gritar “viva España” en el Congreso y que dijo sentirse “violada” cuando se gritó en la sesión del 23 de diciembre.",
+    "explica": "No hay rastro de esas palabras. Es cierto que el 23 de diciembre, en la primera sesión del nuevo Congreso, Alberto Asarta (Vox), que presidía la Mesa de Edad, acabó su discurso con “¡Viva España!”. Pero Maldita.es no encontró esas declaraciones de Colau en sus redes, en las de su partido, en los medios ni en la grabación de la sesión. La foto del mensaje sale de un vídeo del día anterior en el que no dice nada parecido.",
+    "pista": "Si una frase de un político te indigna mucho, busca dónde la dijo: un vídeo, una entrevista o el diario de sesiones. Si nadie da la fuente y solo hay una foto con texto, lo más probable es que sea inventada."
    },
    {
-    "id": "openbank-llamada-timo",
-    "fecha": "2026-12-18",
+    "id": "arbol-navidad-mexico-incendio",
+    "fecha": "2026-12-23",
     "veredicto": "falso",
     "verificador": "Maldita.es",
-    "url": "https://maldita.es/desinfo/20261218/llaman-desde-un-numero-de-movil-haciendose-pasar-por-openbank-para-autorizar-transacciones-bancarias/",
-    "circula": "Llamadas desde un número de móvil en las que alguien dice ser de Openbank y pide autorizar una transacción de 4.000 euros.",
-    "explica": "Es un timo por teléfono, lo que se llama vishing. Openbank dijo el 17 de diciembre que ese número no es suyo y que es un intento de estafa. Ni ese banco ni ningún otro pide claves o códigos por teléfono.",
-    "pista": "Si te llaman “de tu banco” con prisas por una operación que no has hecho, cuelga y llama tú al número oficial de su web o de tu tarjeta. Nunca des claves, PIN ni códigos que te lleguen por SMS."
+    "url": "https://maldita.es/desinfo/20261223/inmigrantes-ilegales-musulmanes-incendian-un-arbol-de-navidad-en-europa/",
+    "circula": "Un vídeo de un árbol de Navidad en llamas que se comparte en X como si “inmigrantes ilegales musulmanes” le hubieran prendido fuego en Europa.",
+    "explica": "Pasó en México y fue un accidente. Fue el 17 de diciembre en la Facultad de Artes Visuales de la Universidad Autónoma de Nuevo León. Según la universidad, al encender el árbol, unas chispas prendieron la nieve artificial que soltaba una máquina y el fuego cayó sobre el árbol. En los vídeos de quienes estaban allí se ve que no había nadie cerca cuando empezaron las llamas.",
+    "pista": "Busca el vídeo con Google Lens o con palabras clave en otros idiomas: muchas veces aparece en medios locales del país donde pasó, con la fecha y la explicación."
+   },
+   {
+    "id": "zelenski-video-falso-bbc",
+    "fecha": "2026-12-24",
+    "veredicto": "falso",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261224/zelensky-amaso-una-fortuna-de-30-000-millones-de-dolares-gracias-al-desvio-de-fondos-de-ayuda-exterior/",
+    "circula": "Un vídeo con el formato de la BBC según el cual un exministro de Defensa de Ucrania acusa a Volodímir Zelenski de haber reunido una fortuna de más de 30.000 millones de dólares desviando ayudas del extranjero.",
+    "explica": "La BBC no emitió ese vídeo y le dijo a Maldita.es que es falso. La entrevista que cita se atribuye a The Kyiv Independent, que dice que no la hizo: sale de una web que copia la suya y cuyo dominio se registró el 11 de diciembre. Según el grupo de investigación Gnida Project, es parte de una campaña prorrusa, llamada Storm-1516, que imita a medios conocidos.",
+    "pista": "Si un vídeo dice ser de un gran medio, búscalo en su web o en sus redes oficiales. Fíjate también en la dirección de la web que se cita: las copias cambian una letra o la terminación (.eu en vez de .com)."
+   },
+   {
+    "id": "barbacid-artritis-ia",
+    "fecha": "2026-12-22",
+    "veredicto": "ia",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261222/mariano-barbacid-promociona-un-remedio-natural-que-cura-la-artritis/",
+    "circula": "Anuncios en Instagram con un vídeo en el que el investigador Mariano Barbacid parece recomendar en televisión un “remedio natural” que cura la artritis. Llevan a páginas de venta.",
+    "explica": "El vídeo está modificado con inteligencia artificial a partir de una intervención real de Barbacid de febrero de 2026, en la que hablaba de investigar el cáncer de páncreas. Los labios no van al ritmo de la voz, que suena metálica, y los “estudios” que se citan no aparecen por ningún lado. Hay dos versiones con productos distintos, y las dos llevan a webs de venta fraudulentas.",
+    "pista": "Desconfía de los anuncios en los que un médico o un famoso vende un remedio milagroso. Mira si la boca va con la voz y busca el producto en la web oficial de quien supuestamente lo recomienda."
    }
   ]
  },

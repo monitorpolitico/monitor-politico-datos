@@ -1,5 +1,151 @@
 [
  {
+  "fecha": "2026-12-28",
+  "titular": "El Rey empieza hoy a recibir a los partidos antes de proponer un candidato a la investidura. Asturias vota sus presupuestos de 2027 y Galicia no sube en 2027 los peajes de la AG-55 y la AG-57.",
+  "resumen": [
+   "Hoy y mañana, el Rey recibe a los partidos en la Zarzuela. Hoy van UPN, Coalición Canaria, Primero Canarias, PNV, Compromís y Frente Amplio; mañana, Vox, PSOE y PP.",
+   "Después, el Rey propondrá un candidato a la investidura. PP, Vox y UPN suman 186 de los 350 diputados.",
+   "PP y Vox siguen sin cerrar su acuerdo. Feijóo quiere la investidura en la semana del 11 de enero; según elDiario.es, Vox dice que no tiene prisa.",
+   "Asturias vota hoy sus presupuestos de 2027: 7.254 millones, del Gobierno de PSOE e IU.",
+   "Galicia paga para que los peajes de la AG-55 y la AG-57 no suban en 2027. El BOE trae pocas novedades: un cambio técnico para los bancos y la prórroga de descuentos en la autopista R-2."
+  ],
+  "secciones": [
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Hoy y mañana, el Rey Felipe VI recibe a los partidos en la Zarzuela para saber quién tiene apoyos para ser presidente del Gobierno. Hoy abre Cristina Ibarrola (UPN), a las 10.30; después van Cristina Valido (Coalición Canaria), Teodoro Claret (Primero Canarias) y Maribel Vaquero (PNV), y por la tarde, Àgueda Micó (Compromís) y Ada Colau (Frente Amplio). Mañana, martes, van Santiago Abascal (Vox) a las 10.00, Francina Armengol, que dirige la gestora del PSOE, a las 11.00, y Alberto Núñez Feijóo (PP) a las 12.00. ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acuden.",
+      "claro": "Cuando acabe la ronda, el Rey comunicará su candidato a la presidenta del Congreso, Cayetana Álvarez de Toledo, y ella fijará la fecha de la votación. Ni la Constitución ni el Reglamento ponen plazo. Según la prensa, todo apunta a Feijóo: PP, Vox y UPN suman 186 de los 350 diputados.",
+      "src": "Europa Press (Infobae) y Estrella Digital",
+      "url": "https://www.infobae.com/america/agencias/2026/12/28/el-rey-abre-este-lunes-las-consultas-con-los-partidos-para-la-investidura-de-feijoo-en-plenas-negociaciones-con-vox/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen sin cerrar su acuerdo de programa. Feijóo quiere ser investido en la semana que empieza el lunes 11 de enero, antes de la cumbre europea del 21 y el 22, y dice que las conversaciones van “bien”; fuentes del PP dicen que no hay plazos. Según elDiario.es, Vox dice que no tiene prisa y sus fuentes hablan de “un 50%” de opciones de entrar en el Gobierno. El PP quiere que Vox entre en el Consejo de Ministros y se comprometa a apoyar cuatro presupuestos.",
+      "claro": "Abascal ya ha dicho que la investidura “está hecha”: Vox votará a favor de Feijóo. Lo que falta por decidir es si Vox estará dentro del Gobierno o lo apoyará desde fuera, y con qué programa.",
+      "src": "elDiario.es y Europa Press (Infobae)",
+      "url": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El BOE de hoy trae una sola disposición general: una circular del Banco de España que cambia las normas con las que los bancos, los establecimientos financieros de crédito y las entidades de pago y de dinero electrónico presentan sus cuentas, tanto las públicas como las que envían al propio Banco de España (Circular 3/2026).",
+      "claro": "Es una norma técnica para las entidades: trata de cómo informan de sus cuentas, no es una norma dirigida a los clientes.",
+      "src": "BOE (Circular 3/2026 del Banco de España)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27315",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ]
+     },
+     {
+      "txt": "El Ministerio de Transportes autoriza a la empresa pública SEITT a prorrogar los descuentos temporales que aplica en algunos trayectos de la autopista de peaje R-2, entre Madrid y Guadalajara.",
+      "claro": "Si usas la R-2, los descuentos que ya había en algunos tramos se mantienen. El título de la resolución no dice cuánto son ni hasta cuándo; está en el texto del BOE.",
+      "src": "BOE (Secretaría General de Transporte Terrestre)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27400",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "madrid",
+       "castillalamancha"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Galicia: el diario oficial publica el acuerdo de la Xunta con la empresa concesionaria de las autopistas autonómicas AG-55 (A Coruña-Carballo) y AG-57 (Puxeiros-Val Miñor). La Xunta pone dinero para compensar la subida de tarifas de 2027 y mantiene los descuentos de estas dos autopistas. Según el Gobierno gallego, entre no subir los peajes y los descuentos, que llegan hasta el 50%, son unos 8 millones de euros. Lo aprobó el Consello de la Xunta el 14 de diciembre.",
+      "claro": "Si usas estas autopistas, en 2027 pagarás lo mismo que estos últimos años y conservas los descuentos que tengas. Según Alfonso Rueda, las usan casi 30.000 personas al día.",
+      "src": "Diario Oficial de Galicia (Decreto 150/2026) y Diario de Bergantiños",
+      "url": "https://diariodebergantinos.elidealgallego.com/bergantinos/2026-12-14/la-xunta-aprueba-congelar-el-peaje-de-la-ag-55-en-896644.html",
+      "tipo": "prensa",
+      "temas": [
+       "transporte",
+       "dinero"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Galicia convoca también el programa Retorna Talento FP, para gallegos que viven en el extranjero y quieren volver para estudiar algunos ciclos de formación profesional que empiecen en 2027.",
+      "claro": "Si eres de Galicia y vives fuera de España, puedes apuntarte para volver a estudiar FP allí. Qué ciclos entran, los requisitos y el plazo están en la orden publicada hoy.",
+      "src": "Diario Oficial de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261228/AnuncioG0761-151226-0004_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "educacion"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Andalucía abre la convocatoria de 2027 de las ayudas para obras de accesibilidad en edificios de viviendas de varios pisos. También convoca para 2027 las ayudas a la producción de largometrajes, documentales y otras obras audiovisuales en Andalucía.",
+      "claro": "Las ayudas de accesibilidad son para obras que hacen más fácil entrar y moverse por los bloques de viviendas. Quién puede pedirlas, cuánto dan y el plazo están en la orden del boletín andaluz.",
+      "src": "Boletín Oficial de la Junta de Andalucía",
+      "url": "https://www.juntadeandalucia.es/boja/2026/248/2.html",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda",
+       "cultura"
+      ],
+      "ccaa": [
+       "andalucia"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Asturias: la Junta General vota hoy los presupuestos de 2027 del Gobierno de PSOE e IU: 7.254 millones, un 3,7% más. Son los cuartos presupuestos de la legislatura de Adrián Barbón. El Gobierno destaca el gasto social y más de 1.000 millones para inversión; la oposición critica sus previsiones de ingresos, la inversión y lo que se llega a gastar de verdad. El 16 de diciembre superaron el debate de totalidad por 23 votos contra 22.",
+      "claro": "Si se aprueban, Asturias empezará 2027 con presupuestos nuevos. El Estado y Cantabria empezarán el año con los anteriores prorrogados.",
+      "src": "Onda Cero (Beloud) y Demócrata",
+      "url": "https://www.beloud.com/news/154038265",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "asturias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos podido abrir los textos completos del BOE ni de los boletines de Galicia y Andalucía: lo que contamos de ellos sale de sus títulos, salvo los peajes gallegos, que también cuenta la prensa. Las horas de las reuniones de hoy en la Zarzuela no coinciden en todos los medios, así que solo damos las que coinciden. Los boletines de Asturias, Cantabria, Castilla-La Mancha, la Comunitat Valenciana, Murcia, Navarra, La Rioja, Ceuta y Melilla todavía no se descargan solos, y los de Canarias, Cataluña, Extremadura y Madrid no han dado resultados hoy. La descarga del BOE falló a primera hora y se repitió después.",
+      "claro": "Si algo de esto cambia o se aclara, lo contaremos en el próximo barrido.",
+      "src": "BOE",
+      "url": "https://www.boe.es/boe/dias/2026/12/28/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-27",
   "titular": "Semana de la ronda de consultas: el Rey recibe a los partidos el lunes y el martes antes de proponer un candidato. El viernes 1 de enero suben el salario mínimo, hasta 1.286 euros al mes, y las pensiones, un 3,5%.",
   "resumen": [
