@@ -1,0 +1,73 @@
+{
+ "fecha": "2026-12-29",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261229",
+ "formato": "json",
+ "total_items": 220,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-27418",
+   "titulo": "Orden HAC/1394/2026, de 17 de diciembre, por la que se aprueban los precios medios de venta aplicables en la gestión del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, Impuesto sobre Sucesiones y Donaciones e Impuesto Especial sobre Determinados Medios de Transporte.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Impuestos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27418.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27418"
+  },
+  {
+   "id": "BOE-A-2026-27419",
+   "titulo": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Sistema eléctrico",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27419.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27419"
+  },
+  {
+   "id": "BOE-A-2026-27420",
+   "titulo": "Ley 15/2026, de 6 de noviembre, de actualización de la legislación con relación a los términos empleados para referirse a las personas con discapacidad.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "epigrafe": "Personas con discapacidad",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27420.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27420"
+  },
+  {
+   "id": "BOE-A-2026-27421",
+   "titulo": "Ley 16/2026, de 20 de noviembre, de protección de la agricultura profesional directa.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+   "epigrafe": "Agricultura",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27421.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27421"
+  },
+  {
+   "id": "BOE-A-2026-27422",
+   "titulo": "Ley 8/2026, de 4 de noviembre, por la que se modifica la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD DE MADRID",
+   "epigrafe": "Turismo",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27422.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27422"
+  },
+  {
+   "id": "BOE-A-2026-27423",
+   "titulo": "Ley 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD DE MADRID",
+   "epigrafe": "Abogacía",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-A-2026-27423.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27423"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "IV. Administración de Justicia",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-29T07:52+01:00"
+}
