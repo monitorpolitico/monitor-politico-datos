@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 18.8,
+ "caracteres": 294,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Factura de la luz en dos mil veintisiete: ¿te va a bajar?",
+   "archivo": "voz/escena-01-e851b95864f8.mp3",
+   "audio_s": 2.98,
+   "pantalla_s": 3.7,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Los peajes y cargos de la luz, ya en el BOE. Con la propuesta, unos doce euros menos al año en una casa con cuatro kilovatios, según Selectra. Lo que más pesa es la energía.",
+   "archivo": "voz/escena-02-c5ca049b4c83.mp3",
+   "audio_s": 10.04,
+   "pantalla_s": 10.97,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien paga la luz en tu casa. Enlace en la biografía.",
+   "archivo": "voz/escena-03-f32a08be551a.mp3",
+   "audio_s": 3.49,
+   "pantalla_s": 4.17,
+   "sincronia": "tts"
+  }
+ ]
+}
