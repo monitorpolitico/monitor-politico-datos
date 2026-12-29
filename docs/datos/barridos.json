@@ -1,5 +1,174 @@
 [
  {
+  "fecha": "2026-12-29",
+  "titular": "El Rey termina hoy la ronda de consultas con Vox, PSOE y PP y por la tarde comunicará su candidato a la investidura. Asturias ya tiene presupuestos para 2027 y el BOE fija la parte regulada del recibo de la luz.",
+  "resumen": [
+   "Hoy el Rey recibe a Vox (10.00), al PSOE (11.00) y al PP (12.00). Según elDiario.es, por la tarde comunicará su candidato a la presidenta del Congreso, Cayetana Álvarez de Toledo.",
+   "Ayer, UPN dijo que apoyará a Feijóo, y PNV, Compromís y Frente Amplio, que votarán en contra. Coalición Canaria y Primero Canarias esperan a negociar.",
+   "PP, Vox y UPN suman 186 de los 350 diputados. PP y Vox siguen sin cerrar su acuerdo: según elDiario.es, Feijóo cree que no estará hasta después de Reyes.",
+   "El BOE publica los cargos y los peajes de la luz de 2027, la parte del recibo que no depende del precio de la energía. En las propuestas de diciembre, bajaban un poco para los hogares.",
+   "Asturias aprobó ayer sus presupuestos de 2027: 7.254 millones, desde el 1 de enero. Canarias mantiene el IGIC a cero en los carburantes hasta el 31 de marzo."
+  ],
+  "secciones": [
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Hoy termina la ronda de consultas del Rey en la Zarzuela. A las 10.00 recibe a Santiago Abascal (Vox); a las 11.00, a Francina Armengol, presidenta de la gestora del PSOE, y a las 12.00, a Alberto Núñez Feijóo (PP). Según elDiario.es, el Rey comunicará esta misma tarde su candidato a la presidenta del Congreso, Cayetana Álvarez de Toledo. Ella fijará después la fecha del debate de investidura; según EFE, no tiene por qué anunciarla hoy.",
+      "claro": "Si el Rey propone a Feijóo, en la primera votación necesitará más de la mitad del Congreso: 176 diputados. PP, Vox y UPN suman 186. Mientras no haya investidura, el Gobierno de Sánchez sigue en funciones.",
+      "src": "elDiario.es y EFE (Infobae)",
+      "url": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Ayer, lunes, pasaron por la Zarzuela seis partidos. Solo UPN anunció su voto a favor de Feijóo; su presidenta, Cristina Ibarrola, avisó de que no es “un cheque en blanco”. Coalición Canaria y Primero Canarias dijeron que nadie del PP les ha llamado y que, si hay negociación, pondrán sus condiciones, por ejemplo sobre inmigración. PNV, Compromís y Frente Amplio anunciaron su voto en contra; los tres dijeron al Rey que les preocupa que Vox entre en el Gobierno. ERC, EH Bildu, Junts, Adelante Andalucía y BNG no fueron.",
+      "claro": "Vox ha dicho que votará a favor de Feijóo. Con Vox y UPN, a Feijóo le bastan sus votos aunque voten en contra todos los demás.",
+      "src": "EFE (Infobae), elDiario.es y El Debate",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-cierra-con-abascal-armengol-y-feijoo-la-ronda-de-consultas-previa-a-la-investidura/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "PP y Vox siguen negociando su acuerdo de programa. Según elDiario.es, Feijóo ha avisado de que no se cerrará hasta después de Reyes. Quedan por decidir si Vox entrará en el Gobierno, la política exterior después del ataque de Estados Unidos a Cuba y la “remigración” que propone Vox. Abascal dijo: “Donde esté Vox, estaré yo”.",
+      "claro": "La fecha de la investidura depende de ese acuerdo. El PP quiere que sea en la semana del 11 de enero.",
+      "src": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El BOE publica los precios de los cargos del sistema eléctrico para 2027, que fija el Ministerio para la Transición Ecológica (Orden TED/1395/2026), y los peajes de las redes de la luz, que fija la CNMC. Son la parte regulada del recibo, la que no depende del precio de la energía. En las propuestas que se conocieron en diciembre, los cargos bajaban un 5,6% para los hogares y los peajes de la tarifa de los hogares (la 2.0TD), un 2,7%. Se aplican desde el 1 de enero.",
+      "claro": "Según el comparador Selectra, con esas propuestas, una casa con 4 kW de potencia que gasta 270 kWh al mes pagaría unos 12 euros menos al año. Lo que más mueve el recibo sigue siendo el precio de la energía, y el IVA de la luz sigue en el 21%.",
+      "src": "BOE (Orden TED/1395/2026 y resolución de la CNMC), Ara y TarifaLuzHora",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27419",
+      "tipo": "oficial",
+      "temas": [
+       "energia",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Hacienda publica, como cada año, los precios medios de venta para 2027 (Orden HAC/1394/2026). Son las tablas de valores de coches, motos y barcos usados con las que se calculan el impuesto de transmisiones patrimoniales, el de sucesiones y donaciones y el de matriculación.",
+      "claro": "Si compras un coche de segunda mano a otra persona, Hacienda puede usar esta tabla para calcular tu impuesto si el precio que declaras es más bajo.",
+      "src": "BOE (Orden HAC/1394/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27418",
+      "tipo": "oficial",
+      "temas": [
+       "impuestos",
+       "transporte"
+      ]
+     },
+     {
+      "txt": "Sobre el ataque de Estados Unidos a Cuba, La Moncloa y el Ministerio de Asuntos Exteriores no habían publicado ayer un comunicado. La ministra de Sanidad en funciones, Mónica García, lo condenó. Según PR Noticias, la Embajada y el Consulado de España en La Habana han suspendido la atención al público; el teléfono de emergencia consular sigue funcionando las 24 horas.",
+      "claro": "Si tenías cita en el consulado de La Habana, te darán otra; la embajada avisará por sus canales oficiales de cuándo vuelve a atender. En Cuba viven más de 181.000 personas con nacionalidad española.",
+      "src": "Estrella Digital y PR Noticias",
+      "url": "https://www.estrelladigital.es/espana/ataque-estados-unidos-cuba-que-puede-hacer-espana-gobierno-en-funciones-espanoles/20261229070000455883.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Canarias publica el Decreto ley 13/2026. Mantiene el IGIC a cero en la gasolina, el gasóleo, el gas y la leña hasta el 31 de marzo de 2027, y la devolución del impuesto canario de combustibles a agricultores y transportistas. La rebaja se acaba al mes siguiente si la subida de los carburantes en Canarias, comparada con un año antes, no pasa del 15%. También alarga hasta el 30 de junio las rebajas de impuestos para reconstruir casas y coches destruidos por el volcán de La Palma.",
+      "claro": "En Canarias, llenar el depósito sigue sin IGIC mientras los carburantes cuesten más de un 15% más que hace un año. El Parlamento canario tiene que convalidar el decreto.",
+      "src": "Boletín Oficial de Canarias (Decreto ley 13/2026) y Canarias Ahora",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/260/002.html",
+      "tipo": "oficial",
+      "temas": [
+       "energia",
+       "impuestos"
+      ],
+      "ccaa": [
+       "canarias"
+      ]
+     },
+     {
+      "txt": "El BOE publica la Ley 8/2026 de la Comunidad de Madrid, que cambia su ley de turismo. Reconoce como alojamiento turístico los albergues (hostels), las viviendas de uso turístico y las áreas para autocaravanas. Obliga a mostrar el precio total y las condiciones de cancelación antes de reservar por internet, y a tener un seguro de responsabilidad civil. Entra en vigor el 10 de febrero de 2027.",
+      "claro": "Si reservas un alojamiento en Madrid, tendrás que ver el precio total y cómo cancelar antes de pagar. Si algo va mal, primero reclamas a la empresa y después a la Comunidad.",
+      "src": "BOE (Ley 8/2026 de la Comunidad de Madrid) y Comunidad de Madrid",
+      "url": "https://www.comunidad.madrid/consumo/comunidad-madrid-actualiza-su-ley-turismo-cambia-consumidores",
+      "tipo": "oficial",
+      "temas": [
+       "dinero",
+       "vivienda"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     },
+     {
+      "txt": "El BOE publica también dos leyes de Cataluña: una cambia las palabras con las que sus leyes se refieren a las personas con discapacidad y otra protege la agricultura profesional. En los boletines autonómicos, Andalucía convoca para 2027 ayudas de su área de empleo y de cultura; Galicia, ayudas y préstamos para empresas, y Extremadura publica sus precios de referencia de 2027 para coches usados y edificios en suelo rústico, con los que calcula sus impuestos.",
+      "claro": "Son trámites que preparan el año: si tienes una empresa o una asociación cultural en esas comunidades, puede haber ayudas a las que presentarte.",
+      "src": "BOE, Boletín Oficial de la Junta de Andalucía, Diario Oficial de Galicia y Diario Oficial de Extremadura",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27420",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo",
+       "igualdad"
+      ],
+      "ccaa": [
+       "cataluna",
+       "andalucia",
+       "galicia",
+       "extremadura"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Asturias: la Junta General aprobó ayer los presupuestos de 2027, con los votos de PSOE, IU-Convocatoria por Asturias y la diputada del Grupo Mixto Covadonga Tomé; votaron en contra PP, Vox y Foro. Son 7.254 millones, un 3,7% más que en 2026, y se aplican desde el 1 de enero. Para lograr el apoyo de Tomé, el Gobierno se comprometió a declarar nuevas zonas tensionadas de vivienda en los próximos meses y a subir el impuesto de transmisiones patrimoniales según cuántas viviendas tenga el propietario.",
+      "claro": "En las zonas tensionadas se pueden limitar las subidas del alquiler. El proyecto del Gobierno asturiano también duplicaba las ayudas al alquiler, de 15 a 30 millones.",
+      "src": "EFE (Infobae) y Demócrata",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/28/el-gobierno-de-barbon-cierra-la-legislatura-con-su-octavo-presupuesto-consecutivo-aprobado/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "vivienda"
+      ],
+      "ccaa": [
+       "asturias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos podido abrir los textos del BOE de hoy: las cifras de la luz son las de las propuestas de diciembre, y las definitivas pueden cambiar algo. El boletín del País Vasco ha dado error. Sobre Cuba: el presidente Miguel Díaz-Canel dice que el ataque dejó un herido, y según Diario de Cuba, el Gobierno cubano anunció que rompe relaciones con Estados Unidos; no lo hemos confirmado en otras fuentes.",
+      "claro": "Lo actualizaremos cuando podamos comprobarlo en la fuente oficial.",
+      "src": "BOE y Diario de Cuba",
+      "url": "https://www.boe.es/boe/dias/2026/12/29/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-28",
   "titular": "Estados Unidos ataca el puerto de La Habana, en Cuba, y Trump amenaza con otro golpe mayor. En España, el Rey empieza hoy a recibir a los partidos antes de proponer un candidato a la investidura.",
   "resumen": [

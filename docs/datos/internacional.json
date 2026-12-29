@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -7,25 +7,25 @@
    "n": "Gasolina 95",
    "valor": "1,436",
    "u": "€ por litro",
-   "fecha": "2026-12-25",
-   "cambio": "0,3 céntimos más que una semana antes; una décima de céntimo más que el día anterior",
-   "tend": "igual",
+   "fecha": "2026-12-27",
+   "cambio": "Igual que el 25 de diciembre. Según el Boletín Petrolero de la UE del 24 de diciembre, bajó un 1,17% en una semana: el precio más bajo desde septiembre de 2021",
+   "tend": "baja",
    "fuente": {
-    "t": "LitroBarato (11.559 gasolineras), vía Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-25-diciembre-2026/amp/"
+    "t": "Precios comunicados al Ministerio para la Transición Ecológica (QuéCuestaHoy, 11.346 gasolineras), vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-27-diciembre-2026/"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,602",
+   "valor": "1,601",
    "u": "€ por litro",
-   "fecha": "2026-12-25",
-   "cambio": "0,6 céntimos menos que una semana antes; igual que el día anterior",
+   "fecha": "2026-12-27",
+   "cambio": "Una décima de céntimo menos que el 25 de diciembre. Según el Boletín Petrolero de la UE del 24 de diciembre, bajó un 3,25% en una semana",
    "tend": "baja",
    "fuente": {
-    "t": "LitroBarato (11.559 gasolineras), vía Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-25-diciembre-2026/amp/"
+    "t": "Precios comunicados al Ministerio para la Transición Ecológica (QuéCuestaHoy, 11.346 gasolineras), vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-27-diciembre-2026/"
    }
   },
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "cuba-29-diciembre",
+   "fecha": "2026-12-29",
+   "region": "Cuba",
+   "tema": "seguridad",
+   "titular": "Cuba habla de un herido por el ataque de Estados Unidos y Europa recomienda no volar sobre la isla",
+   "txt": "El presidente cubano, Miguel Díaz-Canel, dice que el ataque de Estados Unidos al puerto de La Habana fue “limitado” y dejó un herido. Trump avisa de que, si Cuba responde, sufrirá un ataque de “una fuerza que nunca han visto”. Según EFE, la Agencia de la Unión Europea para la Seguridad Aérea (EASA) recomienda a las aerolíneas no volar sobre Cuba hasta el 4 de enero. Según elDiario.es, la presidenta de la Comisión Europea, Ursula von der Leyen, pidió contención, desescalada y respeto al derecho internacional.",
+   "claro": "Si vas a viajar a Cuba, consulta con tu aerolínea antes de salir. La Embajada de España en La Habana ha suspendido la atención al público, según PR Noticias, pero su teléfono de emergencia consular funciona las 24 horas.",
+   "src": "Diario de Cuba (con EFE), elDiario.es y PR Noticias",
+   "url": "https://diariodecuba.com/cuba/1798450747_70449.html",
+   "tipo": "prensa"
+  },
   {
    "id": "eeuu-ataca-cuba-28-diciembre",
    "fecha": "2026-12-28",
@@ -235,30 +247,6 @@
    "claro": "Cómo afecta a España: un petróleo más barato abre la puerta a nuevas bajadas de la gasolina y el diésel antes de Navidad, aunque en las gasolineras llegan más tarde y son menores. Irán sigue informando de incidentes con barcos en el estrecho de Ormuz.",
    "src": "EFE (Infobae) y El Folio",
    "url": "https://www.infobae.com/america/mundo/2026/12/11/el-petroleo-brent-toco-minimos-desde-agosto-por-las-esperanzas-de-distension-en-medio-oriente/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "ue-presupuesto-enero",
-   "fecha": "2026-12-10",
-   "region": "Unión Europea",
-   "tema": "ue",
-   "titular": "La cumbre europea sobre el presupuesto de la UE pasa a enero, a petición de España",
-   "txt": "El presidente del Consejo Europeo, António Costa, ha aplazado a la segunda quincena de enero la cumbre de líderes sobre el presupuesto de la UE de 2028 a 2034, que iba a ser en diciembre. Lo pidió Pedro Sánchez por carta, porque un Gobierno en funciones no puede tomar decisiones más allá del día a día. Alemania y Países Bajos han lamentado el retraso.",
-   "claro": "Cómo afecta a España: en ese presupuesto se decide cuánto dinero europeo llega para el campo y para las regiones con menos renta. Con el aplazamiento, lo negociará el próximo Gobierno español.",
-   "src": "elDiario.es",
-   "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
-   "tipo": "prensa"
-  },
-  {
-   "id": "israel-eisenkot",
-   "fecha": "2026-12-10",
-   "region": "Oriente Medio",
-   "tema": "seguridad",
-   "titular": "Netanyahu deja de ser primer ministro de Israel: el Parlamento elige a Gadi Eisenkot",
-   "txt": "El Parlamento de Israel (la Knesset) eligió el jueves 10 a Gadi Eisenkot, exjefe del Ejército, como primer ministro, por 58 votos a favor y 50 en contra. Sustituye a Benjamin Netanyahu, que gobernaba casi sin interrupción desde 2009, y su partido, el Likud, pasa a la oposición. Eisenkot gobierna con el apoyo de partidos árabes israelíes y de un partido ultraortodoxo. Sobre Irán, según Bloomberg, dice que su prioridad es acabar con su programa nuclear, no derribar su régimen.",
-   "claro": "Cómo afecta a España: Israel es uno de los países en guerra con Irán, que mantiene cerrado el estrecho de Ormuz. Parte del mercado lo leyó como una señal de menos tensión y el petróleo bajó, pero los analistas avisan de que no garantiza el fin de la guerra ni la reapertura de Ormuz.",
-   "src": "EFE (Diario Libre), The National y Bloomberg (La República)",
-   "url": "https://www.diariolibre.com/mundo/medio-oriente/2026/12/10/benjamin-netanyahu-deja-gobierno-de-israel-tras-dos-decadas/3745939",
    "tipo": "prensa"
   }
  ],
