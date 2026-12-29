@@ -27,5 +27,6 @@
 {"fecha":"2026-12-25","tipo":"diario","variante":"claro"},
 {"fecha":"2026-12-26","tipo":"semana","variante":"oscuro"},
 {"fecha":"2026-12-27","tipo":"diario","variante":"color"},
-{"fecha":"2026-12-28","tipo":"naciste","variante":"claro","anio":2005}
+{"fecha":"2026-12-28","tipo":"naciste","variante":"claro","anio":2005},
+{"fecha":"2026-12-29","tipo":"diario","variante":"color"}
 ]

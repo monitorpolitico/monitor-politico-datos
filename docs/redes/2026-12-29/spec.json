@@ -1,0 +1,83 @@
+{
+ "fecha": "Martes, 29 de diciembre",
+ "variante": "color",
+ "portada": {
+  "titular": "Factura de la luz 2027: ¿te va a bajar? Esto es lo que se sabe",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "energia",
+   "etq": "Luz",
+   "titular": "Los peajes y cargos de la luz, ya en el BOE",
+   "txt": "Son la parte del recibo que no depende del precio de la energía. En la propuesta de diciembre, los cargos bajaban un 5,6% y los peajes, un 2,7%.",
+   "claro": "Con la propuesta, Selectra calcula unos 12 € menos al año en una casa con 4 kW. Lo que más pesa es el precio de la energía.",
+   "fuente": "BOE y TarifaLuzHora"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Investidura",
+   "titular": "El Rey dice hoy su candidato a presidente",
+   "txt": "Hoy recibe a Vox, PSOE y PP. Por la tarde comunicará su candidato a la presidenta del Congreso, que después fijará la fecha de la votación.",
+   "claro": "PP, Vox y UPN suman 186 de 350 diputados. En la primera votación hacen falta 176.",
+   "fuente": "elDiario.es y EFE"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "Consultas",
+   "titular": "Quién apoya a Feijóo y quién no",
+   "txt": "Vox y UPN dicen que votarán a favor. PNV, Compromís y Frente Amplio, en contra. Coalición Canaria y Primero Canarias esperan a negociar.",
+   "claro": "PP y Vox siguen sin cerrar su acuerdo. Según elDiario.es, no estará hasta después de Reyes.",
+   "fuente": "EFE y elDiario.es"
+  },
+  {
+   "icono": "vivienda",
+   "etq": "Asturias",
+   "titular": "Asturias aprueba sus presupuestos de 2027",
+   "txt": "Son 7.254 millones, un 3,7% más. El Gobierno asturiano se compromete a declarar nuevas zonas tensionadas de vivienda.",
+   "claro": "En esas zonas se pueden limitar las subidas del alquiler.",
+   "fuente": "EFE"
+  },
+  {
+   "icono": "transporte",
+   "etq": "Canarias",
+   "titular": "Canarias: gasolina sin IGIC hasta el 31 de marzo",
+   "txt": "Mantiene el IGIC a cero en la gasolina, el gasóleo, el gas y la leña mientras los carburantes cuesten más de un 15% más que hace un año.",
+   "fuente": "Boletín Oficial de Canarias"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "factura de la luz 2027",
+  "claves": [
+   1
+  ],
+  "compartir": "Pásaselo a quien paga la luz en tu casa",
+  "narracion": [
+   "Factura de la luz en dos mil veintisiete: ¿te va a bajar?",
+   "Los peajes y cargos de la luz, ya en el BOE. Con la propuesta, unos doce euros menos al año en una casa con cuatro kilovatios, según Selectra. Lo que más pesa es la energía.",
+   "Pásaselo a quien paga la luz en tu casa. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Factura de la luz 2027: el BOE publica hoy los peajes y cargos, la parte del recibo que no depende del precio de la energía. En la propuesta de diciembre bajaban un poco: según Selectra, unos 12 € al año en una casa con 4 kW.\n\nHoy también: el Rey termina la ronda de consultas y comunica su candidato a la investidura; Asturias aprueba sus presupuestos de 2027, y Canarias mantiene la gasolina sin IGIC hasta el 31 de marzo.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#facturadelaluz #luz2027 #investidura #política #España",
+  "alt": [
+   "Portada: Factura de la luz 2027: ¿te va a bajar? Esto es lo que se sabe. Lo que ha pasado hoy en política, explicado en un minuto.",
+   "Los peajes y cargos de la luz de 2027, ya en el BOE. En la propuesta de diciembre, los cargos bajaban un 5,6% y los peajes, un 2,7%. Según Selectra, unos 12 euros menos al año en una casa con 4 kW.",
+   "El Rey dice hoy su candidato a presidente. Recibe a Vox, PSOE y PP y por la tarde lo comunica a la presidenta del Congreso. PP, Vox y UPN suman 186 de 350 diputados.",
+   "Quién apoya a Feijóo: Vox y UPN, a favor; PNV, Compromís y Frente Amplio, en contra; Coalición Canaria y Primero Canarias esperan a negociar.",
+   "Asturias aprueba sus presupuestos de 2027: 7.254 millones. Se compromete a declarar nuevas zonas tensionadas de vivienda.",
+   "Canarias mantiene la gasolina, el gasóleo, el gas y la leña sin IGIC hasta el 31 de marzo.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Factura de la luz 2027: ¿te va a bajar? Lo que publica hoy el BOE",
+  "texto": "Factura de la luz 2027: el BOE publica hoy los peajes y cargos, la parte del recibo que no depende del precio de la energía. En la propuesta de diciembre bajaban un poco: según Selectra, unos 12 € al año en una casa con 4 kW. #facturadelaluz #luz2027 #preciodelaluz"
+ }
+}
