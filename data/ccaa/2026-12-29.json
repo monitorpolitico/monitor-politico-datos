@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-29",
- "generado": "2026-12-29T06:52:37+00:00",
+ "generado": "2026-12-29T08:13:31+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -332,8 +332,16 @@
   "baleares": {
    "boletin": "BOIB",
    "portada": "https://www.caib.es/eboibfront/es",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "BOIB Núm 166/2026",
+     "url": "https://www.caib.es/eboibfront/es/2026/12380",
+     "fecha": "2026-12-29",
+     "seccion": "Boletines publicados",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "canarias": {
    "boletin": "BOC",
@@ -753,11 +761,79 @@
   "paisvasco": {
    "boletin": "BOPV",
    "portada": "https://www.euskadi.eus/bopv/",
-   "items": [],
-   "errores": [
-    "https://www.euskadi.eus/bopv2/datos/Ultimo.xml: <urlopen error timed out>"
+   "items": [
+    {
+     "titulo": "DECRETO FORAL NORMATIVO 3/2026, de 9 de diciembre, por el que se adoptan y se prorrogan determinadas medidas tributarias en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio y de modificación del impuesto sobre el valor añadido en atención a la función social de la vivienda.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605467a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "DECRETO 219/2026, de 22 de diciembre, por el que se nombra viceconsejero de Planificación Territorial y Agenda Urbana.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605468a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN 2045/2026, de 21 de diciembre, de la directora general de Osakidetza-Servicio vasco de salud, de modificación de la Resolución 1685/2026, de 1 de octubre, por la que se aprueban las bases específicas que han de regir los procesos selectivos para la adquisición del vínculo estatutario fijo en la categoría de inmunólogo/a (puesto funcional de facultativo/a especialista médico/a-técnico/a inmunología) del grupo profesional de facultativos/as médicos/as y técnicos/as con destino en las organizaciones de servicios sanitarios de Osakidetza-Servicio vasco de salud.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605469a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 18 de diciembre de 2026, de la directora del Instituto Vasco de Administración Pública, por la que se aprueban los resultados provisionales de las pruebas de acreditación de perfiles lingüísticos.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605470a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 4 de diciembre de 2026, de la viceconsejera de Derechos Humanos, Memoria y Convivencia, por la que se resuelve la convocatoria de ayudas a municipios y demás entidades locales de la Comunidad Autónoma de Euskadi que realicen proyectos, programas o actividades en materia de derechos humanos, paz y convivencia democrática.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605471a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO del registrador territorial de la Propiedad Intelectual de la Comunidad Autónoma del País Vasco, por la que se notifica a la persona interesada escrito de subsanación.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605472a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 10 de diciembre de 2026, del delegado territorial de Industria, Transición Energética y Sostenibilidad de Álava, por el que se someten a información pública el proyecto y el estudio de impacto ambiental del parque eólico Clúster Gamarra VIII-IX (9,98 MW), así como sus infraestructuras asociadas, en los términos municipales de Arratzua-Ubarrundia, Vitoria-Gasteiz y Elburgo (Álava).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605473a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 10 de diciembre de 2026, del delegado territorial de Industria, Transición Energética y Sostenibilidad de Álava, por el que se someten a información pública el proyecto y el estudio de impacto ambiental del parque eólico Clúster Gamarra I-VII (34,93 MW), así como sus infraestructuras asociadas, en los términos municipales de Arratzua-Ubarrundia y Vitoria-Gasteiz (Álava).",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605474a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO por el que se notifica la propuesta de resolución del expediente sancionador SV-20-2025-227-D en relación con la Ley 19/2007 de 11 de julio, contra la Violencia, el Racismo, la Xenofobia y la Intolerancia en el Deporte.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605475a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "ANUNCIO de 17 de diciembre de 2026, del delegado territorial de Vivienda de Gipuzkoa, por el que se notifican resoluciones de adjudicación de vivienda protegida.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605476a.shtml",
+     "fecha": "2026-12-29",
+     "seccion": "Último boletín",
+     "disposicion": false
+    }
    ],
-   "estado": "error"
+   "estado": "ok"
   },
   "larioja": {
    "boletin": "BOR",
