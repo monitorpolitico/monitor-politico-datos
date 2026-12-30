@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 16.6,
+ "caracteres": 259,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Tarifa regulada del gas: sube un ocho y medio por ciento en enero. ¿Te afecta?",
+   "archivo": "voz/escena-01-cc25dbc72ed3.mp3",
+   "audio_s": 4.58,
+   "pantalla_s": 5.3,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Sin el tope del quince por ciento, habría subido más de un treinta. Lo que no se cobra ahora, se pagará más adelante.",
+   "archivo": "voz/escena-02-d54ed747023b.mp3",
+   "audio_s": 6.04,
+   "pantalla_s": 6.97,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien paga el gas en tu casa. Enlace en la biografía.",
+   "archivo": "voz/escena-03-44ac7c91c71a.mp3",
+   "audio_s": 3.64,
+   "pantalla_s": 4.3,
+   "sincronia": "tts"
+  }
+ ]
+}
