@@ -1,0 +1,80 @@
+{
+ "fecha": "Miércoles, 30 de diciembre",
+ "variante": "claro",
+ "portada": {
+  "titular": "Tarifa regulada del gas: sube un 8,5% en enero. ¿Te afecta?",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "8,5%",
+   "unidad": "de subida media",
+   "texto": "Tarifa regulada del gas (TUR), de enero a marzo de 2027"
+  }
+ },
+ "claves": [
+  {
+   "icono": "energia",
+   "etq": "Gas",
+   "titular": "La tarifa regulada del gas sube un 8,5% de media",
+   "txt": "Es la TUR de enero a marzo, que publica hoy el BOE. En la calefacción de las comunidades de vecinos sube entre un 10,8% y un 14,5%.",
+   "claro": "Sin el tope del 15%, habría subido más de un 30%. Lo que no se cobra ahora se pagará más adelante.",
+   "fuente": "BOE y Canarias7"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Investidura",
+   "titular": "Feijóo, candidato: debate el 12 y el 13 de enero",
+   "txt": "El Rey lo propuso ayer. Vox dice que sus 52 diputados votarán a favor, con o sin acuerdo de Gobierno. El PSOE votará en contra.",
+   "claro": "En la primera votación necesita 176 votos. PP, Vox y UPN suman 186 de 350.",
+   "fuente": "Hoy Aragón y EDATV"
+  },
+  {
+   "icono": "trabajo",
+   "etq": "Extremadura",
+   "titular": "Hasta 10.000 € por teletrabajar desde Extremadura",
+   "txt": "Ayudas a nómadas digitales que se empadronen allí tras 18 meses fuera: 10.000 € si tienes menos de 30 años, eres mujer o vas a un pueblo pequeño.",
+   "claro": "Hay que quedarse al menos 24 meses. Se pide por internet en los 3 meses siguientes a empadronarte.",
+   "fuente": "Diario Oficial de Extremadura"
+  },
+  {
+   "icono": "transporte",
+   "etq": "Galicia",
+   "titular": "El bus interurbano sigue con descuento extra",
+   "txt": "La Xunta mantiene la rebaja extra en sus billetes bonificados del 1 de enero al 30 de junio. También en los barcos Cangas-Vigo y Moaña-Vigo.",
+   "fuente": "Diario Oficial de Galicia"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "tarifa regulada del gas",
+  "claves": [
+   1
+  ],
+  "compartir": "Pásaselo a quien paga el gas en tu casa",
+  "narracion": [
+   "Tarifa regulada del gas: sube un ocho y medio por ciento en enero. ¿Te afecta?",
+   "Sin el tope del quince por ciento, habría subido más de un treinta. Lo que no se cobra ahora, se pagará más adelante.",
+   "Pásaselo a quien paga el gas en tu casa. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Tarifa regulada del gas: la TUR sube de media un 8,5% desde el 1 de enero, según la tarifa que publica hoy el BOE y las cifras del Ministerio para la Transición Ecológica. En la calefacción de las comunidades de vecinos, entre un 10,8% y un 14,5%. Sin el tope del 15%, habría subido más de un 30%.\n\nHoy también: el Rey propone a Feijóo y el debate de investidura será el 12 y el 13 de enero; Extremadura da hasta 10.000 € a quien teletrabaje desde allí, y Galicia mantiene hasta junio el descuento extra del bus interurbano.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#tarifadelgas #facturadelgas #investidura #política #España",
+  "alt": [
+   "Portada: Tarifa regulada del gas: sube un 8,5% en enero. ¿Te afecta? Cifra destacada: 8,5% de subida media de la tarifa regulada del gas (TUR), de enero a marzo de 2027.",
+   "La tarifa regulada del gas sube un 8,5% de media de enero a marzo. En la calefacción de las comunidades de vecinos, entre un 10,8% y un 14,5%. Sin el tope del 15%, habría subido más de un 30%.",
+   "Feijóo, candidato a la investidura: el debate será el 12 y el 13 de enero. Vox votará a favor y el PSOE, en contra. Necesita 176 votos en la primera votación; PP, Vox y UPN suman 186.",
+   "Extremadura da hasta 10.000 euros a nómadas digitales que se empadronen allí: si tienes menos de 30 años, eres mujer o vas a un pueblo pequeño. Hay que quedarse al menos 24 meses.",
+   "Galicia mantiene la rebaja extra del bus interurbano de la Xunta del 1 de enero al 30 de junio, también en los barcos Cangas-Vigo y Moaña-Vigo.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Tarifa regulada del gas: sube un 8,5% en enero. Lo que publica hoy el BOE",
+  "texto": "Tarifa regulada del gas: la TUR sube de media un 8,5% desde el 1 de enero. En la calefacción de las comunidades de vecinos, hasta un 14,5%. Sin el tope del 15%, habría subido más de un 30%. Lo que no se cobra ahora se pagará más adelante. #tarifadelgas #facturadelgas #gas2027"
+ }
+}
