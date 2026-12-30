@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -7,12 +7,12 @@
    "n": "Gasolina 95",
    "valor": "1,436",
    "u": "€ por litro",
-   "fecha": "2026-12-27",
-   "cambio": "Igual que el 25 de diciembre. Según el Boletín Petrolero de la UE del 24 de diciembre, bajó un 1,17% en una semana: el precio más bajo desde septiembre de 2021",
-   "tend": "baja",
+   "fecha": "2026-12-28",
+   "cambio": "Casi igual: 0,4 céntimos más que una semana antes (1,432). El 1 de enero la rebaja del impuesto baja de 20 a 15 céntimos por litro en la gasolina",
+   "tend": "igual",
    "fuente": {
-    "t": "Precios comunicados al Ministerio para la Transición Ecológica (QuéCuestaHoy, 11.346 gasolineras), vía Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-27-diciembre-2026/"
+    "t": "Precios comunicados por las gasolineras (QuéCuestaHoy), vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-28-diciembre-2026/"
    }
   },
   {
@@ -20,25 +20,25 @@
    "n": "Diésel",
    "valor": "1,601",
    "u": "€ por litro",
-   "fecha": "2026-12-27",
-   "cambio": "Una décima de céntimo menos que el 25 de diciembre. Según el Boletín Petrolero de la UE del 24 de diciembre, bajó un 3,25% en una semana",
-   "tend": "baja",
+   "fecha": "2026-12-28",
+   "cambio": "Casi igual: 0,4 céntimos menos que una semana antes (1,605)",
+   "tend": "igual",
    "fuente": {
-    "t": "Precios comunicados al Ministerio para la Transición Ecológica (QuéCuestaHoy, 11.346 gasolineras), vía Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-27-diciembre-2026/"
+    "t": "Precios comunicados por las gasolineras (QuéCuestaHoy), vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-28-diciembre-2026/"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "90,80",
+   "valor": "90,15",
    "u": "dólares por barril",
-   "fecha": "2026-12-24",
-   "cambio": "15 centavos más que el miércoles 23 (un 0,17% más), casi igual. El 25 de diciembre no hay mercado por Navidad",
-   "tend": "igual",
+   "fecha": "2026-12-28",
+   "cambio": "65 centavos menos que el 24 de diciembre (un 0,72% menos), por las dudas sobre el diálogo entre Estados Unidos e Irán",
+   "tend": "baja",
    "fuente": {
-    "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/mundo/2026/12/24/el-petroleo-cerro-a-la-baja-luego-de-que-trump-descartara-una-accion-militar-inmediata-contra-iran/"
+    "t": "EFE (Swissinfo), contrato de febrero en el mercado de Londres",
+    "url": "https://www.swissinfo.ch/spa/el-brent-baja-0%2c72-%25%2c-hasta-90%2c15-d%c3%b3lares%2c-entre-dudas-sobre-el-di%c3%a1logo-entre-eeuu-e-ir%c3%a1n/92607878"
    }
   },
   {
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "cuba-onu-ue-30-diciembre",
+   "fecha": "2026-12-30",
+   "region": "Cuba",
+   "tema": "seguridad",
+   "titular": "La ONU debate el ataque a Cuba y la UE pide “máxima moderación”, con la firma de España",
+   "txt": "El Consejo de Seguridad de la ONU celebró el martes una reunión de urgencia sobre el ataque de Estados Unidos al puerto de La Habana, pedida por Rusia y China; Cuba también la había pedido. China habló de una violación del derecho internacional. La alta representante de la UE, Kaja Kallas, publicó una declaración firmada por 26 de los 27 países, entre ellos España: expresa “preocupación”, pide “máxima moderación” y respeto a la Carta de la ONU, sin condenar a Estados Unidos. Eslovaquia no la firmó.",
+   "claro": "Cómo afecta a España: es la posición común europea y el Gobierno en funciones la ha hecho suya. La agencia europea de seguridad aérea recomienda no volar sobre Cuba hasta el 4 de enero; si tienes un viaje, consulta con tu aerolínea.",
+   "src": "elDiario.es y PR Noticias",
+   "url": "https://www.eldiario.es/internacional/ultima-hora-ataque-eeuu-cuba-onu-convoca-reunion-emergencia-consejo-seguridad_133_13763362.html",
+   "tipo": "prensa"
+  },
   {
    "id": "cuba-29-diciembre",
    "fecha": "2026-12-29",
@@ -235,18 +247,6 @@
    "claro": "Por Ormuz sale buena parte del petróleo del Golfo. Mientras siga bloqueado y con incidentes, el precio del petróleo, y con él el de la gasolina y el diésel en España, depende de lo que pase allí. El viernes, el Brent había bajado a su precio más bajo desde agosto.",
    "src": "EFE (Infobae)",
    "url": "https://www.infobae.com/america/agencias/2026/12/13/ee-uu-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-ormuz-como-afirma-iran/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "brent-cae-agosto",
-   "fecha": "2026-12-11",
-   "region": "Oriente Medio",
-   "tema": "energia",
-   "titular": "El petróleo cae un 6%, hasta su precio más bajo desde agosto",
-   "txt": "El barril de Brent, el petróleo de referencia en Europa, cerró el viernes en 84,77 dólares, 5,41 menos que el día anterior. Según EFE, el mercado espera que bajen las tensiones en Oriente Medio tras los cambios políticos en Israel y una votación de la Cámara de Representantes de Estados Unidos para obligar a Trump a sacar sus tropas de la guerra con Irán, que todavía tiene que pasar por el Senado.",
-   "claro": "Cómo afecta a España: un petróleo más barato abre la puerta a nuevas bajadas de la gasolina y el diésel antes de Navidad, aunque en las gasolineras llegan más tarde y son menores. Irán sigue informando de incidentes con barcos en el estrecho de Ormuz.",
-   "src": "EFE (Infobae) y El Folio",
-   "url": "https://www.infobae.com/america/mundo/2026/12/11/el-petroleo-brent-toco-minimos-desde-agosto-por-las-esperanzas-de-distension-en-medio-oriente/",
    "tipo": "prensa"
   }
  ],

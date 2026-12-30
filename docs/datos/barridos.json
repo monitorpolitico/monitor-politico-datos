@@ -1,5 +1,186 @@
 [
  {
+  "fecha": "2026-12-30",
+  "titular": "El Rey propone a Feijóo y la investidura será el 12 y el 13 de enero. La tarifa regulada del gas sube de media un 8,5% desde el 1 de enero.",
+  "resumen": [
+   "El Rey propuso ayer a Alberto Núñez Feijóo (PP) como candidato a presidente del Gobierno. La presidenta del Congreso fijó el debate de investidura para el 12 y el 13 de enero.",
+   "Vox dice que sus 52 diputados votarán a favor, con o sin acuerdo de Gobierno. El PSOE votará en contra. PP, Vox y UPN suman 186 de los 350 diputados.",
+   "El BOE publica la tarifa regulada del gas (TUR) de enero a marzo: sube de media un 8,5%, y hasta un 14,5% en la calefacción de las comunidades de vecinos.",
+   "Extremadura convoca sus ayudas para teletrabajadores que se muden allí: hasta 10.000 euros para menores de 30 años.",
+   "Galicia mantiene hasta el 30 de junio el descuento extra en los billetes de autobús interurbano de la Xunta."
+  ],
+  "secciones": [
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Ayer por la tarde, al terminar la ronda de consultas, el Rey propuso a Alberto Núñez Feijóo (PP) como candidato a la Presidencia del Gobierno. La presidenta del Congreso, Cayetana Álvarez de Toledo, anunció que el debate de investidura será el 12 y el 13 de enero, después de hablar con Feijóo y de informar a la Mesa y a los portavoces. Feijóo dijo que la investidura “saldrá adelante”.",
+      "claro": "En la primera votación, Feijóo necesita 176 de los 350 votos. Si no los consigue, 48 horas después le basta con tener más síes que noes. PP, Vox y UPN suman 186. Hasta que haya investidura, el Gobierno de Sánchez sigue en funciones.",
+      "src": "Hoy Aragón, EDATV y El Plural",
+      "url": "https://www.hoyaragon.es/espana/fecha-investidura-feijoo-12-13-enero-propuesto-rey/20261229174446156908.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "En la Zarzuela, Santiago Abascal dijo que los 52 diputados de Vox votarán a favor de Feijóo aunque no haya acuerdo de Gobierno. Según EDATV, Abascal ve tres salidas igual de posibles: un Gobierno de coalición de PP y Vox, un apoyo desde fuera con un acuerdo para toda la legislatura o un apoyo solo en la investidura. Feijóo dice que prefiere la coalición. Francina Armengol, presidenta de la gestora del PSOE, confirmó que su partido votará en contra.",
+      "claro": "Con Vox y UPN, a Feijóo le bastan los votos aunque voten en contra todos los demás. Lo que queda por decidir es si Vox entra en el Gobierno o lo apoya desde fuera.",
+      "src": "EDATV y Hoy Aragón",
+      "url": "https://edatv.news/politica/rey-propone-feijoo-investidura-celebrara-12-13-enero",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Feijóo abrirá una ronda de contactos con los demás grupos antes de la investidura, salvo con EH Bildu. Según Europa Press, Vox dice que sus posiciones con el PP sobre el programa “todavía son distantes”. Coalición Canaria y Primero Canarias piden compromisos para Canarias, sobre todo en inmigración, antes de decidir su voto.",
+      "claro": "El acuerdo entre PP y Vox decidirá qué leyes y qué medidas lleva el nuevo Gobierno. Cuando lo firmen, lo contaremos aquí y en el balance de la legislatura.",
+      "src": "Diario de Avisos (Europa Press) y El Plural",
+      "url": "https://diariodeavisos.elespanol.com/2026/12/feijoo-investidura-enero/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "canarias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El BOE publica la tarifa de último recurso (TUR) del gas natural para enero, febrero y marzo, la tarifa regulada que fija el Gobierno. Según el Ministerio para la Transición Ecológica, citado por Canarias7, sube de media un 8,5% desde el 1 de enero: un 7,2% la TUR 1, un 8,1% la TUR 2 y un 8,8% la TUR 3. La tarifa de las comunidades de vecinos con calefacción central sube entre un 10,8% y un 14,5%.",
+      "claro": "Si tienes el gas con tarifa regulada, pagarás algo más este invierno. Sin el tope del 15% a la subida del precio del gas, que aprobó el Gobierno en septiembre, habría subido más de un 30%. Lo que no se cobra ahora se pagará poco a poco en las próximas revisiones; si te cambias al mercado libre antes, irá en tu última factura.",
+      "src": "BOE (Resolución de 23 de diciembre de la Dirección General de Política Energética y Minas) y Canarias7",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27477",
+      "tipo": "oficial",
+      "temas": [
+       "energia",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "España firmó el martes la declaración de la Unión Europea sobre el ataque de Estados Unidos a Cuba. La firmaron 26 de los 27 países; Eslovaquia, no. Pide “máxima moderación”, evitar nuevos ataques y respetar la Carta de la ONU, sin condenar a Estados Unidos. Según PR Noticias, ni Pedro Sánchez ni el ministro de Exteriores, José Manuel Albares, han hablado por su cuenta. Feijóo pidió “contención” y respeto al derecho internacional.",
+      "claro": "Es la posición común de la UE, y el Gobierno en funciones la ha hecho suya. En Cuba viven más de 181.000 personas con nacionalidad española.",
+      "src": "PR Noticias y Público",
+      "url": "https://prnoticias.com/2026/12/30/espana-se-suma-a-la-cautela-europea-ante-el-ataque-a-cuba",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El BOE publica también una orden del Ministerio del Interior con las condiciones para que las policías locales de municipios vecinos de una misma comunidad autónoma presten servicios en común (Orden INT/1397/2026), y el programa de estadísticas oficiales de 2027 (Real Decreto 1110/2026).",
+      "claro": "La orden permite que pueblos que están al lado compartan servicios de su policía local. No hemos podido abrir el texto para ver las condiciones.",
+      "src": "BOE (Orden INT/1397/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27475",
+      "tipo": "oficial",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Extremadura publica las ayudas de 2027 para atraer a nómadas digitales: personas que trabajan a distancia, solo con medios digitales, y se empadronan allí después de vivir al menos 18 meses fuera. Son 10.000 euros si tienes menos de 30 años, eres mujer o te empadronas en un pueblo de menos de 5.000 habitantes, y 8.000 euros en los demás casos. Si sigues allí 12 meses más, hay otra ayuda de 5.000 o 4.000 euros. Hay 4,5 millones en total.",
+      "claro": "Tienes que ser autónomo o tener un contrato a jornada completa y 100% a distancia, cambiar tu domicilio fiscal a Extremadura y seguir empadronado al menos 24 meses. Se pide por internet en los 3 meses siguientes a empadronarte.",
+      "src": "Diario Oficial de Extremadura (Decreto 191/2026 y convocatoria de 2027)",
+      "url": "https://doe.juntaex.es/pdfs/doe/2026/2490o/26040249.pdf",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo",
+       "vivienda"
+      ],
+      "ccaa": [
+       "extremadura"
+      ]
+     },
+     {
+      "txt": "Galicia mantiene del 1 de enero al 30 de junio de 2027 la rebaja extra en los billetes con tarifa bonificada del autobús interurbano que depende de la Xunta. También se aplica en los barcos Cangas-Vigo y Moaña-Vigo y en los trenes del área de Ferrol. La orden permite suspender la rebaja si se acaba el dinero previsto.",
+      "claro": "Si coges el bus entre pueblos y ciudades gallegas, el descuento extra sigue al menos hasta junio. El Estado financia parte de estas rebajas y su aportación podría bajar en la segunda mitad de 2027.",
+      "src": "Diario Oficial de Galicia (Orden de 18 de diciembre de 2026)",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261230/AnuncioG0759-171226-0009_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Galicia convoca también el Plan Renueva tu vehículo 2027, con 2,5 millones, para cambiar un coche de 10 años o más por uno nuevo de pocas emisiones que cueste como mucho 42.000 euros. Se pide en los concesionarios adheridos del 20 de enero al 30 de septiembre, o hasta que se acabe el dinero. Y desde el 1 de enero, el certificado gallego de familia monoparental y el nuevo título estatal se piden en un solo trámite.",
+      "claro": "Si vas a cambiar de coche en Galicia en 2027, la compra y el desguace cuentan desde el 1 de enero. Las ayudas se dan por orden de llegada.",
+      "src": "Diario Oficial de Galicia",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261230/AnuncioG0474-151226-0001_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "transporte",
+       "igualdad"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Extremadura convoca la “Tarifa IT” para autónomos de baja por enfermedad o accidente (incapacidad temporal): 12 euros por día de baja, hasta 60 días, es decir, como mucho 720 euros. Hay que llevar al menos 6 meses seguidos de alta como autónomo y trabajar en Extremadura. Hay 600.000 euros para 2027 y 2028.",
+      "claro": "Es compatible con la prestación de la Seguridad Social por baja. Se pide por internet desde el día siguiente al alta (o desde el día 61 si la baja es más larga), con cinco meses de plazo.",
+      "src": "Diario Oficial de Extremadura (Decreto 196/2026)",
+      "url": "https://doe.juntaex.es/pdfs/doe/2026/2490o/26040257.pdf",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo"
+      ],
+      "ccaa": [
+       "extremadura"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "El Boletín Oficial de Aragón publica hoy la ley de presupuestos de 2027 (Ley 1/2026), que las Cortes aprobaron el 22 de diciembre con los votos de PP y Vox. Son 9.594,7 millones e incluyen una rebaja del IRPF.",
+      "claro": "Ya publicada, Aragón empieza 2027 con presupuestos nuevos, sin prórroga. Se aplican desde el 1 de enero.",
+      "src": "Boletín Oficial de Aragón (Ley 1/2026)",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1481483200404",
+      "tipo": "oficial",
+      "temas": [
+       "dinero",
+       "impuestos"
+      ],
+      "ccaa": [
+       "aragon"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "El BOE de hoy no se había descargado a primera hora y lo hemos descargado después, pero no hemos podido abrir sus textos: los porcentajes del gas son los que da el Ministerio para la Transición Ecológica, según Canarias7. Tampoco sabemos todavía qué día de la investidura es el debate y cuál la votación. Sobre Cuba: no hemos confirmado si Air Europa mantiene sus vuelos ni la ruptura de relaciones de Cuba con Estados Unidos, que solo cuenta Público.",
+      "claro": "Lo actualizaremos cuando podamos comprobarlo en la fuente oficial.",
+      "src": "BOE",
+      "url": "https://www.boe.es/boe/dias/2026/12/30/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-29",
   "titular": "El Rey termina hoy la ronda de consultas con Vox, PSOE y PP y por la tarde comunicará su candidato a la investidura. Asturias ya tiene presupuestos para 2027 y el BOE fija la parte regulada del recibo de la luz.",
   "resumen": [
