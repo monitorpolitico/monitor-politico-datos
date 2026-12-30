@@ -1,0 +1,2283 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20261230"
+   },
+   "diario": [
+    {
+     "numero": "323",
+     "sumario_diario": {
+      "identificador": "BOE-S-2026-323",
+      "url_pdf": {
+       "szBytes": "348647",
+       "szKBytes": "340",
+       "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-S-2026-323.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "1",
+       "nombre": "I. Disposiciones generales",
+       "departamento": [
+        {
+         "codigo": "9562",
+         "nombre": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Tratados internacionales",
+           "item": {
+            "identificador": "BOE-A-2026-27473",
+            "control": "2026/20895",
+            "titulo": "Textos enmendados aprobados en París el 15 de noviembre de 2026 del Anexo I, Listas de sustancias y métodos prohibidos, y del Anexo II, Estándar Internacional para Autorizaciones de Uso Terapéutico, de la Convención Internacional contra el dopaje en el deporte, hecha en París el 18 de noviembre de 2005.",
+            "url_pdf": {
+             "szBytes": "622903",
+             "szKBytes": "608",
+             "pagina_inicial": "181138",
+             "pagina_final": "181172",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27473.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27473",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27473"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "epigrafe": [
+          {
+           "nombre": "Impuestos. Información tributaria",
+           "item": {
+            "identificador": "BOE-A-2026-27474",
+            "control": "2026/21044",
+            "titulo": "Orden HAC/1396/2026, de 23 de diciembre, por la que se modifican la Orden HFP/816/2017, de 28 de agosto, por la que se aprueba el modelo 232 de declaración informativa de operaciones vinculadas y de operaciones y situaciones relacionadas con países o territorios calificados como paraísos fiscales; y la Orden HFP/1430/2021, de 20 de diciembre, por la que se aprueba el modelo 237 «Gravamen especial sobre beneficios no distribuidos por sociedades anónimas cotizadas de inversión en el mercado inmobiliario. Impuesto sobre Sociedades. Autoliquidación» y se determina forma y procedimiento para su presentación.",
+            "url_pdf": {
+             "szBytes": "526937",
+             "szKBytes": "515",
+             "pagina_inicial": "181173",
+             "pagina_final": "181179",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27474.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27474",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27474"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "7320",
+         "nombre": "MINISTERIO DEL INTERIOR",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpos de Policía Local",
+           "item": {
+            "identificador": "BOE-A-2026-27475",
+            "control": "2026/20896",
+            "titulo": "Orden INT/1397/2026, de 23 de diciembre, por la que se establecen las condiciones de colaboración para la prestación de servicios comunes por los Cuerpos de Policía Local dependientes de municipios limítrofes pertenecientes a la misma Comunidad Autónoma.",
+            "url_pdf": {
+             "szBytes": "220076",
+             "szKBytes": "215",
+             "pagina_inicial": "181180",
+             "pagina_final": "181184",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27475.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27475",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27475"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "epigrafe": [
+          {
+           "nombre": "Sistema eléctrico",
+           "item": {
+            "identificador": "BOE-A-2026-27476",
+            "control": "2026/20715",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se aprueba el perfil de consumo y el método de cálculo a efectos de liquidación de energía, aplicables para aquellos puntos de medida tipo 4 y tipo 5 de consumidores que no dispongan de registro horario de consumo, según el Real Decreto 1110/2007, de 24 de agosto, por el que se aprueba el Reglamento Unificado de Puntos de Medida del Sistema Eléctrico, para el año 2027.",
+            "url_pdf": {
+             "szBytes": "16726073",
+             "szKBytes": "16334",
+             "pagina_inicial": "181185",
+             "pagina_final": "181426",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27476.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27476",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27476"
+           }
+          },
+          {
+           "nombre": "Gas natural. Precios",
+           "item": {
+            "identificador": "BOE-A-2026-27477",
+            "control": "2026/20987",
+            "titulo": "Resolución de 23 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural.",
+            "url_pdf": {
+             "szBytes": "242312",
+             "szKBytes": "237",
+             "pagina_inicial": "181427",
+             "pagina_final": "181430",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27477.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27477",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27477"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Plan Estadístico Nacional",
+           "item": {
+            "identificador": "BOE-A-2026-27478",
+            "control": "2026/20986",
+            "titulo": "Real Decreto 1110/2026, de 28 de diciembre, por el que se aprueba el Programa anual 2027 del Plan Estadístico Nacional 2025-2028.",
+            "url_pdf": {
+             "szBytes": "3552370",
+             "szKBytes": "3469",
+             "pagina_inicial": "181431",
+             "pagina_final": "181748",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27478.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27478",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27478"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27479",
+             "control": "2026/20290",
+             "titulo": "Orden PJC/1398/2026, de 16 de diciembre, por la que se nombra personal funcionario de carrera del Cuerpo de Auxilio Judicial de la Administración de Justicia, por el sistema general de acceso libre, a las personas que superaron el proceso selectivo convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "983196",
+              "szKBytes": "960",
+              "pagina_inicial": "181749",
+              "pagina_final": "181766",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27479.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27479",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27479"
+            },
+            {
+             "identificador": "BOE-A-2026-27480",
+             "control": "2026/20291",
+             "titulo": "Orden PJC/1399/2026, de 16 de diciembre, por la que se nombra personal funcionario de carrera del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, por promoción interna, en el ámbito territorial de Navarra, en el proceso selectivo convocado por Orden PJC/150/2024, de 19 de febrero.",
+             "url_pdf": {
+              "szBytes": "197211",
+              "szKBytes": "193",
+              "pagina_inicial": "181767",
+              "pagina_final": "181768",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27480.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27480",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27480"
+            },
+            {
+             "identificador": "BOE-A-2026-27481",
+             "control": "2026/20292",
+             "titulo": "Orden PJC/1400/2026, de 16 de diciembre, por la que se nombra personal funcionario de carrera del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, por el sistema general de acceso libre, a las personas que superaron el proceso selectivo convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "1008206",
+              "szKBytes": "985",
+              "pagina_inicial": "181769",
+              "pagina_final": "181787",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27481.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27481",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27481"
+            },
+            {
+             "identificador": "BOE-A-2026-27482",
+             "control": "2026/20551",
+             "titulo": "Orden PJC/1401/2026, de 16 de diciembre, por la que se nombra personal funcionario de carrera del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, por el sistema general de acceso libre, a las personas que superaron el proceso selectivo convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "684947",
+              "szKBytes": "669",
+              "pagina_inicial": "181788",
+              "pagina_final": "181800",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27482.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27482",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27482"
+            }
+           ]
+          },
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27483",
+             "control": "2026/20435",
+             "titulo": "Real Decreto 1113/2026, de 22 de diciembre, por el que se resuelve concurso de traslados para la cobertura de plazas vacantes en el Ministerio Fiscal.",
+             "url_pdf": {
+              "szBytes": "811258",
+              "szKBytes": "792",
+              "pagina_inicial": "181801",
+              "pagina_final": "181819",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27483.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27483",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27483"
+            },
+            {
+             "identificador": "BOE-A-2026-27484",
+             "control": "2026/20288",
+             "titulo": "Orden PJC/1402/2026, de 16 de diciembre, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo para ingreso, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "290133",
+              "szKBytes": "283",
+              "pagina_inicial": "181820",
+              "pagina_final": "181824",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27484.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27484",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27484"
+            },
+            {
+             "identificador": "BOE-A-2026-27485",
+             "control": "2026/20289",
+             "titulo": "Orden PJC/1403/2026, de 16 de diciembre, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo para ingreso, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "318179",
+              "szKBytes": "311",
+              "pagina_inicial": "181825",
+              "pagina_final": "181830",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27485.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27485",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27485"
+            },
+            {
+             "identificador": "BOE-A-2026-27486",
+             "control": "2026/20367",
+             "titulo": "Orden PJC/1404/2026, de 16 de diciembre, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo para ingreso, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "369204",
+              "szKBytes": "361",
+              "pagina_inicial": "181831",
+              "pagina_final": "181836",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27486.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27486",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27486"
+            },
+            {
+             "identificador": "BOE-A-2026-27487",
+             "control": "2026/20368",
+             "titulo": "Orden PJC/1405/2026, de 17 de diciembre, por la que se resuelve concurso de traslados para la cobertura de plazas en el Ministerio Fiscal.",
+             "url_pdf": {
+              "szBytes": "377929",
+              "szKBytes": "369",
+              "pagina_inicial": "181837",
+              "pagina_final": "181842",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27487.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27487",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27487"
+            },
+            {
+             "identificador": "BOE-A-2026-27488",
+             "control": "2026/20718",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Dirección de la Agencia Estatal Boletín Oficial del Estado, por la que se resuelve el concurso específico, convocado por Resolución de 23 de octubre de 2026.",
+             "url_pdf": {
+              "szBytes": "241504",
+              "szKBytes": "236",
+              "pagina_inicial": "181843",
+              "pagina_final": "181845",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27488.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27488",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27488"
+            }
+           ]
+          },
+          {
+           "nombre": "Situaciones",
+           "item": {
+            "identificador": "BOE-A-2026-27489",
+            "control": "2026/20993",
+            "titulo": "Resolución de 1 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación voluntaria del notario de Grado don Luis Alberto González Fanjul.",
+            "url_pdf": {
+             "szBytes": "191463",
+             "szKBytes": "187",
+             "pagina_inicial": "181846",
+             "pagina_final": "181846",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27489.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27489",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27489"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9534",
+         "nombre": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+         "epigrafe": [
+          {
+           "nombre": "Designaciones",
+           "item": {
+            "identificador": "BOE-A-2026-27490",
+            "control": "2026/20469",
+            "titulo": "Resolución de 22 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se publica el Acuerdo del Consejo por el que se publica la composición de Salas para el año 2027.",
+            "url_pdf": {
+             "szBytes": "192456",
+             "szKBytes": "188",
+             "pagina_inicial": "181847",
+             "pagina_final": "181847",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27490.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27490",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27490"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "8140",
+         "nombre": "COMUNIDAD AUTÓNOMA DEL PAÍS VASCO",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27491",
+             "control": "2026/20470",
+             "titulo": "Orden de 16 de diciembre de 2026, del Departamento de Justicia y Derechos Humanos, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "224874",
+              "szKBytes": "220",
+              "pagina_inicial": "181848",
+              "pagina_final": "181850",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27491.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27491",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27491"
+            },
+            {
+             "identificador": "BOE-A-2026-27492",
+             "control": "2026/20471",
+             "titulo": "Orden de 16 de diciembre de 2026, del Departamento de Justicia y Derechos Humanos, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "242114",
+              "szKBytes": "236",
+              "pagina_inicial": "181851",
+              "pagina_final": "181853",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27492.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27492",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27492"
+            },
+            {
+             "identificador": "BOE-A-2026-27493",
+             "control": "2026/20472",
+             "titulo": "Orden de 16 de diciembre de 2026, del Departamento de Justicia y Derechos Humanos, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "239390",
+              "szKBytes": "234",
+              "pagina_inicial": "181854",
+              "pagina_final": "181856",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27493.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27493",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27493"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8070",
+         "nombre": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27494",
+             "control": "2026/20729",
+             "titulo": "Resolución de 16 de diciembre de 2026, de Departamento de Justicia y Calidad Democrática, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "459085",
+              "szKBytes": "448",
+              "pagina_inicial": "181857",
+              "pagina_final": "181864",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27494.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27494",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27494"
+            },
+            {
+             "identificador": "BOE-A-2026-27495",
+             "control": "2026/20730",
+             "titulo": "Resolución de 16 de diciembre de 2026, de Departamento de Justicia y Calidad Democrática, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "359005",
+              "szKBytes": "351",
+              "pagina_inicial": "181865",
+              "pagina_final": "181870",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27495.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27495",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27495"
+            },
+            {
+             "identificador": "BOE-A-2026-27496",
+             "control": "2026/20731",
+             "titulo": "Resolución de 16 de diciembre de 2026, del Departamento de Justicia y Calidad Democrática, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "277418",
+              "szKBytes": "271",
+              "pagina_inicial": "181871",
+              "pagina_final": "181874",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27496.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27496",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27496"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8090",
+         "nombre": "COMUNIDAD AUTÓNOMA DE GALICIA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27497",
+             "control": "2026/20443",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Justicia, de la Conselleria de Presidencia, Justicia y Deportes, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "235701",
+              "szKBytes": "230",
+              "pagina_inicial": "181875",
+              "pagina_final": "181878",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27497.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27497",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27497"
+            },
+            {
+             "identificador": "BOE-A-2026-27498",
+             "control": "2026/20444",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Justicia, de la Consellería de Presidencia, Justicia y Deportes, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "232850",
+              "szKBytes": "227",
+              "pagina_inicial": "181879",
+              "pagina_final": "181881",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27498.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27498",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27498"
+            },
+            {
+             "identificador": "BOE-A-2026-27499",
+             "control": "2026/20445",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Justicia, de la Consellería de Presidencia, Justicia y Deportes, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "251751",
+              "szKBytes": "246",
+              "pagina_inicial": "181882",
+              "pagina_final": "181885",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27499.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27499",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27499"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8010",
+         "nombre": "COMUNIDAD AUTÓNOMA DE ANDALUCÍA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27500",
+             "control": "2026/20473",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Infraestructuras Judiciales y Recursos Humanos, de la Consejería de Turismo, Justicia, Desregulación y Administración Local, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "240529",
+              "szKBytes": "235",
+              "pagina_inicial": "181886",
+              "pagina_final": "181889",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27500.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27500",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27500"
+            },
+            {
+             "identificador": "BOE-A-2026-27501",
+             "control": "2026/20474",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Infraestructuras Judiciales y Recursos Humanos, de la Consejería de Turismo, Justicia, Desregulación y Administración Local, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "281355",
+              "szKBytes": "275",
+              "pagina_inicial": "181890",
+              "pagina_final": "181894",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27501.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27501",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27501"
+            },
+            {
+             "identificador": "BOE-A-2026-27502",
+             "control": "2026/20475",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Infraestructuras Judiciales y Recursos Humanos, de la Consejería de Turismo, Justicia, Desregulación y Administración Local, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "309933",
+              "szKBytes": "303",
+              "pagina_inicial": "181895",
+              "pagina_final": "181899",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27502.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27502",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27502"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8150",
+         "nombre": "COMUNIDAD AUTÓNOMA DEL PRINCIPADO DE ASTURIAS",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27503",
+             "control": "2026/20446",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Consejería de Hacienda, Justicia y Asuntos Europeos, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "226921",
+              "szKBytes": "222",
+              "pagina_inicial": "181900",
+              "pagina_final": "181902",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27503.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27503",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27503"
+            },
+            {
+             "identificador": "BOE-A-2026-27504",
+             "control": "2026/20447",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Consejería de Hacienda, Justicia y Asuntos Europeos, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "222012",
+              "szKBytes": "217",
+              "pagina_inicial": "181903",
+              "pagina_final": "181905",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27504.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27504",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27504"
+            },
+            {
+             "identificador": "BOE-A-2026-27505",
+             "control": "2026/20448",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Consejería de Hacienda, Justicia y Asuntos Europeos, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "228300",
+              "szKBytes": "223",
+              "pagina_inicial": "181906",
+              "pagina_final": "181908",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27505.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27505",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27505"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8040",
+         "nombre": "COMUNIDAD AUTÓNOMA DE CANTABRIA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27506",
+             "control": "2026/20449",
+             "titulo": "Orden PRE/170/2026 de 16 de diciembre, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "220050",
+              "szKBytes": "215",
+              "pagina_inicial": "181909",
+              "pagina_final": "181912",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27506.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27506",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27506"
+            },
+            {
+             "identificador": "BOE-A-2026-27507",
+             "control": "2026/20450",
+             "titulo": "Orden PRE/171/2026 de 16 de diciembre, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "220039",
+              "szKBytes": "215",
+              "pagina_inicial": "181913",
+              "pagina_final": "181915",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27507.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27507",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27507"
+            },
+            {
+             "identificador": "BOE-A-2026-27508",
+             "control": "2026/20451",
+             "titulo": "Orden PRE/172/2026, de 16 de diciembre, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "238973",
+              "szKBytes": "233",
+              "pagina_inicial": "181916",
+              "pagina_final": "181919",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27508.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27508",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27508"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8110",
+         "nombre": "COMUNIDAD AUTÓNOMA DE LA RIOJA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27509",
+             "control": "2026/20452",
+             "titulo": "Resolución 1835/2026, de 16 de diciembre, de la Dirección General de Justicia e Interior, de la Consejería de Salud y Políticas Sociales, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "229993",
+              "szKBytes": "225",
+              "pagina_inicial": "181920",
+              "pagina_final": "181923",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27509.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27509",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27509"
+            },
+            {
+             "identificador": "BOE-A-2026-27510",
+             "control": "2026/20453",
+             "titulo": "Resolución 1836/2026, de 16 de diciembre de la Dirección General de Justicia e Interior, de la Consejería de Salud y Políticas Sociales, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "221610",
+              "szKBytes": "216",
+              "pagina_inicial": "181924",
+              "pagina_final": "181927",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27510.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27510",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27510"
+            },
+            {
+             "identificador": "BOE-A-2026-27511",
+             "control": "2026/20454",
+             "titulo": "Resolución 1837/2026, de 16 de diciembre, de la Dirección General de Justicia e Interior, de la Consejería de Salud y Políticas Sociales, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "221924",
+              "szKBytes": "217",
+              "pagina_inicial": "181928",
+              "pagina_final": "181931",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27511.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27511",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27511"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8162",
+         "nombre": "COMUNITAT VALENCIANA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27512",
+             "control": "2026/20455",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Justicia y Autogobierno, de la Conselleria de Servicios Sociales y Justicia, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "249032",
+              "szKBytes": "243",
+              "pagina_inicial": "181932",
+              "pagina_final": "181935",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27512.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27512",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27512"
+            },
+            {
+             "identificador": "BOE-A-2026-27513",
+             "control": "2026/20456",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Justicia y Autogobierno, de la Conselleria de Servicios Sociales y Justicia, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "265080",
+              "szKBytes": "259",
+              "pagina_inicial": "181936",
+              "pagina_final": "181940",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27513.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27513",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27513"
+            },
+            {
+             "identificador": "BOE-A-2026-27514",
+             "control": "2026/20457",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Justicia y Autogobierno, de la Conselleria de Servicios Sociales y Justicia, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "268479",
+              "szKBytes": "262",
+              "pagina_inicial": "181941",
+              "pagina_final": "181945",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27514.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27514",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27514"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8020",
+         "nombre": "COMUNIDAD AUTÓNOMA DE ARAGÓN",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27515",
+             "control": "2026/20458",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General de Justicia, del Departamento de Presidencia, Justicia, Cultura y Deporte, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "215277",
+              "szKBytes": "210",
+              "pagina_inicial": "181946",
+              "pagina_final": "181949",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27515.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27515",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27515"
+            },
+            {
+             "identificador": "BOE-A-2026-27516",
+             "control": "2026/20459",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General de Justicia, del Departamento de Presidencia, Justicia, Cultura y Deporte, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "238961",
+              "szKBytes": "233",
+              "pagina_inicial": "181950",
+              "pagina_final": "181953",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27516.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27516",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27516"
+            },
+            {
+             "identificador": "BOE-A-2026-27517",
+             "control": "2026/20460",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General de Justicia, del Departamento de Presidencia, Justicia, Cultura y Deporte, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "245880",
+              "szKBytes": "240",
+              "pagina_inicial": "181954",
+              "pagina_final": "181957",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27517.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27517",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27517"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8170",
+         "nombre": "COMUNIDAD FORAL DE NAVARRA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27518",
+             "control": "2026/20298",
+             "titulo": "Resolución 616/2026, de 16 de diciembre, de la Dirección General de Justicia, del Departamento de Interior, Función Pública y Justicia, por la que se otorga destino a personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo para acceso por promoción interna y sistema de concurso-oposición, convocado por Orden PJC/150/2024, de 19 de febrero.",
+             "url_pdf": {
+              "szBytes": "216332",
+              "szKBytes": "211",
+              "pagina_inicial": "181958",
+              "pagina_final": "181960",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27518.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27518",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27518"
+            },
+            {
+             "identificador": "BOE-A-2026-27519",
+             "control": "2026/20461",
+             "titulo": "Resolución 612/2026, de 16 de diciembre, de la Dirección General de Justicia, del Departamento de Interior, Función Pública y Justicia, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "223706",
+              "szKBytes": "218",
+              "pagina_inicial": "181961",
+              "pagina_final": "181964",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27519.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27519",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27519"
+            },
+            {
+             "identificador": "BOE-A-2026-27520",
+             "control": "2026/20462",
+             "titulo": "Resolución 613/2026, de 16 de diciembre, de la Dirección General de Justicia del Departamento de Interior, Función Pública y Justicia, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "225660",
+              "szKBytes": "220",
+              "pagina_inicial": "181965",
+              "pagina_final": "181968",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27520.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27520",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27520"
+            },
+            {
+             "identificador": "BOE-A-2026-27521",
+             "control": "2026/20463",
+             "titulo": "Resolución 614/2026, de 16 de diciembre, de la Dirección General de Justicia, del Departamento de Interior, Función Pública y Justicia, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "240186",
+              "szKBytes": "235",
+              "pagina_inicial": "181969",
+              "pagina_final": "181972",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27521.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27521",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27521"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "8131",
+         "nombre": "COMUNIDAD DE MADRID",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27522",
+             "control": "2026/20464",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Recursos Humanos y Relaciones con la Administración de Justicia de la Consejería de Presidencia, Justicia y Administración Local, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "286696",
+              "szKBytes": "280",
+              "pagina_inicial": "181973",
+              "pagina_final": "181977",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27522.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27522",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27522"
+            },
+            {
+             "identificador": "BOE-A-2026-27523",
+             "control": "2026/20465",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Recursos Humanos y Relaciones con la Administración de Justicia de la Consejería de Presidencia, Justicia y Administración Local, por la que se otorga destino al personal funcionario del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "405901",
+              "szKBytes": "396",
+              "pagina_inicial": "181978",
+              "pagina_final": "181985",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27523.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27523",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27523"
+            },
+            {
+             "identificador": "BOE-A-2026-27524",
+             "control": "2026/20466",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Recursos Humanos y Relaciones con la Administración de Justicia, de la Consejería de Presidencia, Justicia y Administración Local, por la que se otorga destino al personal funcionario del Cuerpo de Auxilio Judicial de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+             "url_pdf": {
+              "szBytes": "251120",
+              "szKBytes": "245",
+              "pagina_inicial": "181986",
+              "pagina_final": "181989",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27524.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27524",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27524"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27525",
+             "control": "2026/20479",
+             "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad del País Vasco/Euskal Herriko Unibertsitatea, por la que se nombra Profesora Titular de Universidad a doña Itziar Eseberri Barace.",
+             "url_pdf": {
+              "szBytes": "191886",
+              "szKBytes": "187",
+              "pagina_inicial": "181990",
+              "pagina_final": "181990",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27525.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27525",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27525"
+            },
+            {
+             "identificador": "BOE-A-2026-27526",
+             "control": "2026/20303",
+             "titulo": "Resolución de 18 de diciembre de 2026, de la Universidad Jaume I, por la que se nombran Catedráticas y Catedráticos de Universidad.",
+             "url_pdf": {
+              "szBytes": "195877",
+              "szKBytes": "191",
+              "pagina_inicial": "181991",
+              "pagina_final": "181991",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27526.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27526",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27526"
+            },
+            {
+             "identificador": "BOE-A-2026-27527",
+             "control": "2026/20307",
+             "titulo": "Resolución de 18 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Profesor Titular de Universidad a don Jacinto Pérez Arias.",
+             "url_pdf": {
+              "szBytes": "193195",
+              "szKBytes": "189",
+              "pagina_inicial": "181992",
+              "pagina_final": "181992",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27527.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27527",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27527"
+            },
+            {
+             "identificador": "BOE-A-2026-27528",
+             "control": "2026/20308",
+             "titulo": "Resolución de 18 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Profesor Titular de Universidad a don Pedro Francisco Almaida Pagán.",
+             "url_pdf": {
+              "szBytes": "191933",
+              "szKBytes": "187",
+              "pagina_inicial": "181993",
+              "pagina_final": "181993",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27528.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27528",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27528"
+            },
+            {
+             "identificador": "BOE-A-2026-27529",
+             "control": "2026/20309",
+             "titulo": "Resolución de 18 de diciembre de 2026, de la Universidad de Sevilla, por la que se nombra Profesor Titular de Universidad a don Diego Araujo de Souza.",
+             "url_pdf": {
+              "szBytes": "193491",
+              "szKBytes": "189",
+              "pagina_inicial": "181994",
+              "pagina_final": "181994",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27529.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27529",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27529"
+            },
+            {
+             "identificador": "BOE-A-2026-27530",
+             "control": "2026/20310",
+             "titulo": "Resolución de 18 de diciembre de 2026, de la Universidad Jaume I, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+             "url_pdf": {
+              "szBytes": "195474",
+              "szKBytes": "191",
+              "pagina_inicial": "181995",
+              "pagina_final": "181995",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27530.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27530",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27530"
+            },
+            {
+             "identificador": "BOE-A-2026-27531",
+             "control": "2026/20313",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Almería, por la que se nombra Catedrática de Universidad a doña Almudena Guarnido Rueda.",
+             "url_pdf": {
+              "szBytes": "191543",
+              "szKBytes": "187",
+              "pagina_inicial": "181996",
+              "pagina_final": "181996",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27531.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27531",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27531"
+            },
+            {
+             "identificador": "BOE-A-2026-27532",
+             "control": "2026/20314",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de León, por la que se nombra Profesora Titular de Universidad a doña Sheila García Martín.",
+             "url_pdf": {
+              "szBytes": "191969",
+              "szKBytes": "187",
+              "pagina_inicial": "181997",
+              "pagina_final": "181997",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27532.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27532",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27532"
+            },
+            {
+             "identificador": "BOE-A-2026-27533",
+             "control": "2026/20315",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Málaga, por la que se nombra Profesora Titular de Universidad a doña Mariana Alonso Briales.",
+             "url_pdf": {
+              "szBytes": "192910",
+              "szKBytes": "188",
+              "pagina_inicial": "181998",
+              "pagina_final": "181998",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27533.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27533",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27533"
+            },
+            {
+             "identificador": "BOE-A-2026-27534",
+             "control": "2026/20481",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Burgos, por la que se nombra Profesora Titular de Universidad a doña María José Zaparaín Yáñez.",
+             "url_pdf": {
+              "szBytes": "193326",
+              "szKBytes": "189",
+              "pagina_inicial": "181999",
+              "pagina_final": "181999",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27534.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27534",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27534"
+            },
+            {
+             "identificador": "BOE-A-2026-27535",
+             "control": "2026/20482",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Burgos, por la que se nombra Profesora Titular de Universidad a doña María Yolanda González Alonso.",
+             "url_pdf": {
+              "szBytes": "193230",
+              "szKBytes": "189",
+              "pagina_inicial": "182000",
+              "pagina_final": "182000",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27535.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27535",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27535"
+            },
+            {
+             "identificador": "BOE-A-2026-27536",
+             "control": "2026/20483",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Girona, por la que se nombra Catedrática de Universidad a doña Maria dels Dolors Berga Colom.",
+             "url_pdf": {
+              "szBytes": "192896",
+              "szKBytes": "188",
+              "pagina_inicial": "182001",
+              "pagina_final": "182001",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27536.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27536",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27536"
+            },
+            {
+             "identificador": "BOE-A-2026-27537",
+             "control": "2026/20484",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Girona, por la que se nombra Catedrático de Universidad a don Albert Turon Travesa",
+             "url_pdf": {
+              "szBytes": "192474",
+              "szKBytes": "188",
+              "pagina_inicial": "182002",
+              "pagina_final": "182002",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27537.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27537",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27537"
+            },
+            {
+             "identificador": "BOE-A-2026-27538",
+             "control": "2026/20485",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Girona, por la que se nombra Catedrático de Universidad a don Jordi Ferrer Beltran.",
+             "url_pdf": {
+              "szBytes": "192575",
+              "szKBytes": "188",
+              "pagina_inicial": "182003",
+              "pagina_final": "182003",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27538.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27538",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27538"
+            },
+            {
+             "identificador": "BOE-A-2026-27539",
+             "control": "2026/20486",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de La Laguna, por la que se nombra Profesora Titular de Universidad a doña María Magdalena Echezarreta López.",
+             "url_pdf": {
+              "szBytes": "192631",
+              "szKBytes": "188",
+              "pagina_inicial": "182004",
+              "pagina_final": "182004",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27539.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27539",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27539"
+            },
+            {
+             "identificador": "BOE-A-2026-27540",
+             "control": "2026/20487",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de La Laguna, por la que se nombran Profesoras Titulares de Universidad.",
+             "url_pdf": {
+              "szBytes": "193485",
+              "szKBytes": "189",
+              "pagina_inicial": "182005",
+              "pagina_final": "182005",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27540.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27540",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27540"
+            },
+            {
+             "identificador": "BOE-A-2026-27541",
+             "control": "2026/20491",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Santiago de Compostela, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+             "url_pdf": {
+              "szBytes": "201956",
+              "szKBytes": "197",
+              "pagina_inicial": "182006",
+              "pagina_final": "182006",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27541.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27541",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27541"
+            },
+            {
+             "identificador": "BOE-A-2026-27542",
+             "control": "2026/20492",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se nombra Catedrático de Universidad a don Luis Ángel Saúl Gutiérrez.",
+             "url_pdf": {
+              "szBytes": "191342",
+              "szKBytes": "187",
+              "pagina_inicial": "182007",
+              "pagina_final": "182007",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27542.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27542",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27542"
+            },
+            {
+             "identificador": "BOE-A-2026-27543",
+             "control": "2026/20493",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se nombra Catedrático de Universidad a don Mariano Bacigalupo Saggese.",
+             "url_pdf": {
+              "szBytes": "190935",
+              "szKBytes": "186",
+              "pagina_inicial": "182008",
+              "pagina_final": "182008",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27543.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27543",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27543"
+            },
+            {
+             "identificador": "BOE-A-2026-27544",
+             "control": "2026/20494",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Universidad de Burgos, por la que se nombra Profesora Titular de Universidad a doña Olga Valencia García.",
+             "url_pdf": {
+              "szBytes": "194519",
+              "szKBytes": "190",
+              "pagina_inicial": "182009",
+              "pagina_final": "182009",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27544.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27544",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27544"
+            },
+            {
+             "identificador": "BOE-A-2026-27545",
+             "control": "2026/20499",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Universidad de Salamanca, por la que se nombra Catedrático de Universidad a don Antonio Miguel Álvarez Valero.",
+             "url_pdf": {
+              "szBytes": "192320",
+              "szKBytes": "188",
+              "pagina_inicial": "182010",
+              "pagina_final": "182010",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27545.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27545",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27545"
+            },
+            {
+             "identificador": "BOE-A-2026-27546",
+             "control": "2026/20502",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Universitat de València, por la que se nombra Profesora Titular de Universidad a doña Rosa Adam Ortiz.",
+             "url_pdf": {
+              "szBytes": "191295",
+              "szKBytes": "187",
+              "pagina_inicial": "182011",
+              "pagina_final": "182011",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27546.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27546",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27546"
+            },
+            {
+             "identificador": "BOE-A-2026-27547",
+             "control": "2026/20738",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Universitat de València, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+             "url_pdf": {
+              "szBytes": "191922",
+              "szKBytes": "187",
+              "pagina_inicial": "182012",
+              "pagina_final": "182012",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27547.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27547",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27547"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2B",
+       "nombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia",
+           "item": {
+            "identificador": "BOE-A-2026-27548",
+            "control": "2026/20565",
+            "titulo": "Orden PJC/1406/2026, de 21 de diciembre, por la que se convoca proceso selectivo para acceso, por promoción interna y sistema de concurso-oposición, al Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia.",
+            "url_pdf": {
+             "szBytes": "396214",
+             "szKBytes": "387",
+             "pagina_inicial": "182013",
+             "pagina_final": "182039",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27548.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27548",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27548"
+           }
+          },
+          {
+           "nombre": "Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia",
+           "item": {
+            "identificador": "BOE-A-2026-27549",
+            "control": "2026/20505",
+            "titulo": "Orden PJC/1407/2026, de 21 de diciembre, por la que se convoca proceso selectivo para acceso, por promoción interna y sistema de concurso-oposición, al Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia.",
+            "url_pdf": {
+             "szBytes": "400195",
+             "szKBytes": "391",
+             "pagina_inicial": "182040",
+             "pagina_final": "182064",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27549.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27549",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27549"
+           }
+          },
+          {
+           "nombre": "Cuerpo Especial de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses",
+           "item": {
+            "identificador": "BOE-A-2026-27550",
+            "control": "2026/20506",
+            "titulo": "Orden PJC/1408/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, al Cuerpo Especial de Ayudantes de Laboratorio del Instituto Nacional de Toxicología y Ciencias Forenses.",
+            "url_pdf": {
+             "szBytes": "303665",
+             "szKBytes": "297",
+             "pagina_inicial": "182065",
+             "pagina_final": "182081",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27550.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27550",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27550"
+           }
+          },
+          {
+           "nombre": "Cuerpo Especial de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses",
+           "item": {
+            "identificador": "BOE-A-2026-27551",
+            "control": "2026/20507",
+            "titulo": "Orden PJC/1409/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, al Cuerpo Especial de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses.",
+            "url_pdf": {
+             "szBytes": "451575",
+             "szKBytes": "441",
+             "pagina_inicial": "182082",
+             "pagina_final": "182120",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27551.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27551",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27551"
+           }
+          },
+          {
+           "nombre": "Cuerpo Especial de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses",
+           "item": {
+            "identificador": "BOE-A-2026-27552",
+            "control": "2026/20508",
+            "titulo": "Orden PJC/1410/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, al Cuerpo Especial de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses.",
+            "url_pdf": {
+             "szBytes": "333873",
+             "szKBytes": "326",
+             "pagina_inicial": "182121",
+             "pagina_final": "182143",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27552.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27552",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27552"
+           }
+          },
+          {
+           "nombre": "Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia",
+           "item": {
+            "identificador": "BOE-A-2026-27553",
+            "control": "2026/20509",
+            "titulo": "Orden PJC/1411/2026, de 21 de diciembre, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, a los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia.",
+            "url_pdf": {
+             "szBytes": "507742",
+             "szKBytes": "496",
+             "pagina_inicial": "182144",
+             "pagina_final": "182181",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27553.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27553",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27553"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo de Agentes del Servicio de Vigilancia Aduanera",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27554",
+             "control": "2026/20510",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se publica la relación de personas aprobadas en la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Agentes del Servicio de Vigilancia Aduanera, especialidades de Investigación y Marítima, convocado por Resolución de 22 de diciembre de 2025.",
+             "url_pdf": {
+              "szBytes": "406858",
+              "szKBytes": "397",
+              "pagina_inicial": "182182",
+              "pagina_final": "182190",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27554.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27554",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27554"
+            },
+            {
+             "identificador": "BOE-A-2026-27555",
+             "control": "2026/20511",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Agentes del Servicio de Vigilancia Aduanera, especialidades de Investigación y Marítima.",
+             "url_pdf": {
+              "szBytes": "430994",
+              "szKBytes": "421",
+              "pagina_inicial": "182191",
+              "pagina_final": "182219",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27555.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27555",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27555"
+            }
+           ]
+          },
+          {
+           "nombre": "Cuerpo de Arquitectos de la Hacienda Pública",
+           "item": {
+            "identificador": "BOE-A-2026-27556",
+            "control": "2026/20751",
+            "titulo": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Arquitectos de la Hacienda Pública.",
+            "url_pdf": {
+             "szBytes": "526521",
+             "szKBytes": "514",
+             "pagina_inicial": "182220",
+             "pagina_final": "182255",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27556.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27556",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27556"
+           }
+          },
+          {
+           "nombre": "Cuerpo de Arquitectos Técnicos al servicio de la Hacienda Pública",
+           "item": {
+            "identificador": "BOE-A-2026-27557",
+            "control": "2026/20752",
+            "titulo": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Arquitectos Técnicos al Servicio de la Hacienda Pública.",
+            "url_pdf": {
+             "szBytes": "425864",
+             "szKBytes": "416",
+             "pagina_inicial": "182256",
+             "pagina_final": "182284",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27557.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27557",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27557"
+           }
+          },
+          {
+           "nombre": "Cuerpo de Profesores Químicos de Laboratorio de Aduanas",
+           "item": {
+            "identificador": "BOE-A-2026-27558",
+            "control": "2026/20513",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema de acceso libre, en el Cuerpo de Profesores Químicos de Laboratorio de Aduanas.",
+            "url_pdf": {
+             "szBytes": "370500",
+             "szKBytes": "362",
+             "pagina_inicial": "182285",
+             "pagina_final": "182312",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27558.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27558",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27558"
+           }
+          },
+          {
+           "nombre": "Cuerpo Ejecutivo del Servicio de Vigilancia Aduanera",
+           "item": {
+            "identificador": "BOE-A-2026-27559",
+            "control": "2026/20514",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Ejecutivo del Servicio de Vigilancia Aduanera, especialidades de Investigación, Navegación, Propulsión y Comunicaciones.",
+            "url_pdf": {
+             "szBytes": "550480",
+             "szKBytes": "538",
+             "pagina_inicial": "182313",
+             "pagina_final": "182366",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27559.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27559",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27559"
+           }
+          },
+          {
+           "nombre": "Cuerpo Superior de Vigilancia Aduanera",
+           "item": {
+            "identificador": "BOE-A-2026-27560",
+            "control": "2026/20515",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Vigilancia Aduanera, especialidades de Investigación, Navegación, Propulsión y Comunicaciones.",
+            "url_pdf": {
+             "szBytes": "630544",
+             "szKBytes": "616",
+             "pagina_inicial": "182367",
+             "pagina_final": "182431",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27560.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27560",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27560"
+           }
+          },
+          {
+           "nombre": "Cuerpo Técnico de Hacienda",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27561",
+             "control": "2026/20516",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se publica la relación de aspirantes que han aprobado la fase de oposición y las fases de oposición y concurso de los procesos selectivos para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Técnico de Hacienda, convocados por Resolución de 22 de diciembre de 2025.",
+             "url_pdf": {
+              "szBytes": "926971",
+              "szKBytes": "905",
+              "pagina_inicial": "182432",
+              "pagina_final": "182452",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27561.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27561",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27561"
+            },
+            {
+             "identificador": "BOE-A-2026-27562",
+             "control": "2026/20518",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Técnico de Hacienda.",
+             "url_pdf": {
+              "szBytes": "435945",
+              "szKBytes": "426",
+              "pagina_inicial": "182453",
+              "pagina_final": "182487",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27562.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27562",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27562"
+            }
+           ]
+          },
+          {
+           "nombre": "Personal laboral",
+           "item": {
+            "identificador": "BOE-A-2026-27563",
+            "control": "2026/20517",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se aprueba la relación provisional de personas admitidas y excluidas y se anuncia fecha, hora y lugar de celebración del primer o único ejercicio de los procesos selectivos para ingreso, por el sistema general de acceso libre a los grupos profesionales T3 y T5, sujetos al V Convenio Colectivo de personal laboral de la Agencia Estatal de Administración Tributaria, convocados por Resolución de 21 de octubre de 2026.",
+            "url_pdf": {
+             "szBytes": "244980",
+             "szKBytes": "239",
+             "pagina_inicial": "182488",
+             "pagina_final": "182492",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27563.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27563",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27563"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "epigrafe": [
+          {
+           "nombre": "Escala Superior de Especialistas en Transporte, Infraestructuras y Seguridad de los Organismos Autónomos y las Agencias Estatales del Ministerio de Transportes, Movilidad y Agenda Urbana",
+           "item": {
+            "identificador": "BOE-A-2026-27564",
+            "control": "2026/20571",
+            "titulo": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas de las fases de oposición y, en su caso, de concurso, del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Superior de Especialistas en Transporte, Infraestructuras y Seguridad de los Organismos Autónomos y las Agencias Estatales del Ministerio de Transportes, Movilidad y Agenda Urbana, especialidad de Transporte, Movilidad e Infraestructuras, convocado por Resolución de 4 de marzo de 2026.",
+            "url_pdf": {
+             "szBytes": "222270",
+             "szKBytes": "217",
+             "pagina_inicial": "182493",
+             "pagina_final": "182494",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27564.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27564",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27564"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "epigrafe": [
+          {
+           "nombre": "Escala de Agentes Medioambientales de Organismos Autónomos del Ministerio de Medio Ambiente",
+           "item": {
+            "identificador": "BOE-A-2026-27565",
+            "control": "2026/20321",
+            "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para el ingreso en la Escala de Agentes Medioambientales de Organismos Autónomos del Ministerio de Medio Ambiente por el sistema general de acceso libre, promoción interna y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+            "url_pdf": {
+             "szBytes": "489528",
+             "szKBytes": "478",
+             "pagina_inicial": "182495",
+             "pagina_final": "182526",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27565.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27565",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27565"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4110",
+         "nombre": "MINISTERIO DE CULTURA",
+         "epigrafe": [
+          {
+           "nombre": "Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura",
+           "item": {
+            "identificador": "BOE-A-2026-27566",
+            "control": "2026/21009",
+            "titulo": "Resolución de 28 de diciembre de 2026, de la Subsecretaría, por la que se modifica la composición del órgano de selección del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado, convocado por Resolución de 17 de noviembre de 2026.",
+            "url_pdf": {
+             "szBytes": "193415",
+             "szKBytes": "189",
+             "pagina_inicial": "182527",
+             "pagina_final": "182527",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27566.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27566",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27566"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo de Ingenieros Técnicos del SOIVRE",
+           "item": {
+            "identificador": "BOE-A-2026-27567",
+            "control": "2026/20525",
+            "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han aprobado en la fase de oposición del proceso selectivo, para ingreso, por el sistema general de acceso libre, en el Cuerpo de Ingenieros Técnicos del SOIVRE, convocado por Resolución de 22 de diciembre de 2025.",
+            "url_pdf": {
+             "szBytes": "213963",
+             "szKBytes": "209",
+             "pagina_inicial": "182528",
+             "pagina_final": "182529",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27567.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27567",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27567"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4335",
+         "nombre": "MINISTERIO DE SANIDAD",
+         "epigrafe": [
+          {
+           "nombre": "Escala Técnica de Gestión de Organismos Autónomos",
+           "item": {
+            "identificador": "BOE-A-2026-27568",
+            "control": "2026/20573",
+            "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Técnica de Gestión de Organismos Autónomos, especialidad Sanidad y Consumo.",
+            "url_pdf": {
+             "szBytes": "583465",
+             "szKBytes": "570",
+             "pagina_inicial": "182530",
+             "pagina_final": "182583",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27568.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27568",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27568"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9579",
+         "nombre": "MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo Superior de Técnicos de la Administración de la Seguridad Social",
+           "item": {
+            "identificador": "BOE-A-2026-27569",
+            "control": "2026/20574",
+            "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Técnicos de la Administración de la Seguridad Social.",
+            "url_pdf": {
+             "szBytes": "477583",
+             "szKBytes": "466",
+             "pagina_inicial": "182584",
+             "pagina_final": "182624",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27569.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27569",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27569"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "1420",
+         "nombre": "TRIBUNAL DE CUENTAS",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo Superior de Auditores del Tribunal de Cuentas",
+           "item": {
+            "identificador": "BOE-A-2026-27570",
+            "control": "2026/20531",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Auditores del Tribunal de Cuentas.",
+            "url_pdf": {
+             "szBytes": "366298",
+             "szKBytes": "358",
+             "pagina_inicial": "182625",
+             "pagina_final": "182639",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27570.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27570",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27570"
+           }
+          },
+          {
+           "nombre": "Cuerpo Superior de Letrados del Tribunal de Cuentas",
+           "item": {
+            "identificador": "BOE-A-2026-27571",
+            "control": "2026/20532",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Superior de Letrados del Tribunal de Cuentas.",
+            "url_pdf": {
+             "szBytes": "740841",
+             "szKBytes": "723",
+             "pagina_inicial": "182640",
+             "pagina_final": "182654",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27571.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27571",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27571"
+           }
+          },
+          {
+           "nombre": "Cuerpo Técnico de Auditoría y Control Externo del Tribunal de Cuentas",
+           "item": {
+            "identificador": "BOE-A-2026-27572",
+            "control": "2026/20533",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Técnico de Auditoría y Control Externo del Tribunal de Cuentas.",
+            "url_pdf": {
+             "szBytes": "368564",
+             "szKBytes": "360",
+             "pagina_inicial": "182655",
+             "pagina_final": "182669",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27572.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27572",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27572"
+           }
+          },
+          {
+           "nombre": "Personal laboral",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27573",
+             "control": "2026/20534",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convocan pruebas selectivas, por el sistema de concurso-oposición, para provisión de plazas de personal laboral fijo, por promoción interna, en la categoría profesional de Titulado/a Medio/a de Gestión y Servicios Comunes.",
+             "url_pdf": {
+              "szBytes": "317190",
+              "szKBytes": "310",
+              "pagina_inicial": "182670",
+              "pagina_final": "182675",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27573.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27573",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27573"
+            },
+            {
+             "identificador": "BOE-A-2026-27574",
+             "control": "2026/20535",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convocan pruebas selectivas, por el sistema de concurso-oposición, para provisión de plazas de personal laboral fijo, por promoción interna, en la categoría profesional de Técnico/a Superior de Gestión y Servicios Comunes.",
+             "url_pdf": {
+              "szBytes": "328692",
+              "szKBytes": "321",
+              "pagina_inicial": "182676",
+              "pagina_final": "182682",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27574.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27574",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27574"
+            },
+            {
+             "identificador": "BOE-A-2026-27575",
+             "control": "2026/20536",
+             "titulo": "Resolución de 21 de diciembre de 2026, de la Presidencia del Tribunal de Cuentas, por la que se convocan pruebas selectivas, por el sistema de concurso-oposición, para provisión de plazas de personal laboral fijo, por promoción interna, en la categoría profesional de Oficial de Gestión y Servicios Comunes.",
+             "url_pdf": {
+              "szBytes": "322658",
+              "szKBytes": "315",
+              "pagina_inicial": "182683",
+              "pagina_final": "182688",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27575.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27575",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27575"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9525",
+         "nombre": "ADMINISTRACIÓN LOCAL",
+         "epigrafe": [
+          {
+           "nombre": "Personal funcionario y laboral",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27576",
+             "control": "2026/106989",
+             "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Atarfe (Granada), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190568",
+              "szKBytes": "186",
+              "pagina_inicial": "182689",
+              "pagina_final": "182689",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27576.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27576",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27576"
+            },
+            {
+             "identificador": "BOE-A-2026-27577",
+             "control": "2026/106986",
+             "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Cartagena (Murcia), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "192080",
+              "szKBytes": "188",
+              "pagina_inicial": "182690",
+              "pagina_final": "182690",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27577.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27577",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27577"
+            },
+            {
+             "identificador": "BOE-A-2026-27578",
+             "control": "2026/106987",
+             "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Carcaixent (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190881",
+              "szKBytes": "186",
+              "pagina_inicial": "182691",
+              "pagina_final": "182691",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27578.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27578",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27578"
+            },
+            {
+             "identificador": "BOE-A-2026-27579",
+             "control": "2026/106988",
+             "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Portbou (Girona), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "191205",
+              "szKBytes": "187",
+              "pagina_inicial": "182692",
+              "pagina_final": "182692",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27579.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27579",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27579"
+            },
+            {
+             "identificador": "BOE-A-2026-27580",
+             "control": "2026/106990",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Diputación Provincial de Palencia, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190938",
+              "szKBytes": "186",
+              "pagina_inicial": "182693",
+              "pagina_final": "182693",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27580.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27580",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27580"
+            },
+            {
+             "identificador": "BOE-A-2026-27581",
+             "control": "2026/106991",
+             "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Quart de Poblet (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191244",
+              "szKBytes": "187",
+              "pagina_inicial": "182694",
+              "pagina_final": "182694",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27581.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27581",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27581"
+            },
+            {
+             "identificador": "BOE-A-2026-27582",
+             "control": "2026/106999",
+             "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Algar (Cádiz), que deja sin efecto la de 22 de julio de 2026, referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "191038",
+              "szKBytes": "187",
+              "pagina_inicial": "182695",
+              "pagina_final": "182695",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27582.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27582",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27582"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "3",
+       "nombre": "III. Otras disposiciones",
+       "departamento": [
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "epigrafe": [
+          {
+           "nombre": "Subvenciones",
+           "item": {
+            "identificador": "BOE-A-2026-27583",
+            "control": "2026/20590",
+            "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de la Ciudad de Toledo, por la que se modifica la de 6 de julio de 2023, por la que se aprueban las bases reguladoras en régimen de concurrencia competitiva para la concesión de subvenciones en especie, para la rehabilitación de edificios catalogados como bien de interés cultural en la categoría de Monumentos en el casco histórico de Toledo.",
+            "url_pdf": {
+             "szBytes": "198126",
+             "szKBytes": "193",
+             "pagina_inicial": "182696",
+             "pagina_final": "182697",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27583.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27583",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27583"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "7320",
+         "nombre": "MINISTERIO DEL INTERIOR",
+         "epigrafe": [
+          {
+           "nombre": "Subvenciones",
+           "item": {
+            "identificador": "BOE-A-2026-27584",
+            "control": "2026/20772",
+            "titulo": "Orden INT/1412/2026, de 22 de diciembre, por la que se aprueba el Plan Estratégico de Subvenciones del Ministerio del Interior para el período 2027-2029.",
+            "url_pdf": {
+             "szBytes": "6031793",
+             "szKBytes": "5890",
+             "pagina_inicial": "182698",
+             "pagina_final": "182803",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27584.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27584",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27584"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "epigrafe": [
+          {
+           "nombre": "Transporte de mercancías peligrosas por vía aérea",
+           "item": {
+            "identificador": "BOE-A-2026-27585",
+            "control": "2026/20598",
+            "titulo": "Resolución de 16 de diciembre de 2026, de la Dirección General de Aviación Civil, por la que se publican las Instrucciones Técnicas para el transporte seguro de mercancías peligrosas por vía aérea.",
+            "url_pdf": {
+             "szBytes": "83143806",
+             "szKBytes": "81195",
+             "pagina_inicial": "182804",
+             "pagina_final": "183770",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27585.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27585",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27585"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9573",
+         "nombre": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+         "epigrafe": [
+          {
+           "nombre": "Convenios colectivos de trabajo",
+           "item": {
+            "identificador": "BOE-A-2026-27586",
+            "control": "2026/19659",
+            "titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de la Comisión Paritaria en materia de retribuciones en la Comunidad Autónoma de las Islas Baleares, la Comunidad Autónoma del Principado de Asturias y la Comunidad de Madrid, del VII Convenio colectivo de empresas de enseñanza privada sostenidas total o parcialmente con fondos públicos.",
+            "url_pdf": {
+             "szBytes": "269414",
+             "szKBytes": "263",
+             "pagina_inicial": "183771",
+             "pagina_final": "183781",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27586.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27586",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27586"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9593",
+         "nombre": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+         "epigrafe": [
+          {
+           "nombre": "Subvenciones",
+           "item": {
+            "identificador": "BOE-A-2026-27587",
+            "control": "2026/21076",
+            "titulo": "Resolución de 29 de diciembre de 2026, de la Secretaría de Estado de Política Territorial, por la que se acuerda la asignación de las subvenciones para la recuperación de daños en infraestructuras municipales y red viaria provincial e insular, previstas en el apartado tercero del Acuerdo del Consejo de Ministros de 10 de febrero de 2026, en el que se declara zona afectada gravemente por una emergencia de protección civil el territorio afectado por las inundaciones y otros sucesos acaecidos entre el 10 de noviembre de 2025 y el 9 de febrero de 2026.",
+            "url_pdf": {
+             "szBytes": "2095881",
+             "szKBytes": "2047",
+             "pagina_inicial": "183782",
+             "pagina_final": "183829",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27587.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27587",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27587"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9587",
+         "nombre": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+         "epigrafe": [
+          {
+           "nombre": "Ciudad de Ceuta. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27588",
+            "control": "2026/20606",
+            "titulo": "Resolución de 17 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Ciudad de Ceuta, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+            "url_pdf": {
+             "szBytes": "472143",
+             "szKBytes": "461",
+             "pagina_inicial": "183830",
+             "pagina_final": "183846",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27588.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27588",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27588"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4110",
+         "nombre": "MINISTERIO DE CULTURA",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27589",
+             "control": "2026/20608",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Instituto Nacional de las Artes Escénicas y de la Música, por la que se publica el Convenio con el Ayuntamiento de Zaragoza, para la organización conjunta del Encuentro I/2027 y dos conciertos de la Joven Orquesta Nacional de España en Zaragoza.",
+             "url_pdf": {
+              "szBytes": "248796",
+              "szKBytes": "243",
+              "pagina_inicial": "183847",
+              "pagina_final": "183855",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27589.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27589",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27589"
+            },
+            {
+             "identificador": "BOE-A-2026-27590",
+             "control": "2026/20609",
+             "titulo": "Resolución de 18 de diciembre de 2026, del Instituto Nacional de las Artes Escénicas y de la Música, por la que se publica el Convenio con Octubre Producciones, SL, para la coproducción y organización conjunta del espectáculo teatral «Una pequeña historia de superación», escrito y dirigido por Berta Prieto y Lola Rosales.",
+             "url_pdf": {
+              "szBytes": "254294",
+              "szKBytes": "248",
+              "pagina_inicial": "183856",
+              "pagina_final": "183863",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27590.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27590",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27590"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Interés de demora",
+           "item": {
+            "identificador": "BOE-A-2026-27591",
+            "control": "2026/21039",
+            "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General del Tesoro y Financiación Internacional, por la que se publica el tipo legal de interés de demora aplicable a las operaciones comerciales durante el primer semestre natural del año 2027.",
+            "url_pdf": {
+             "szBytes": "191032",
+             "szKBytes": "187",
+             "pagina_inicial": "183864",
+             "pagina_final": "183864",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27591.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27591",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27591"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9588",
+         "nombre": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma del Principado de Asturias. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-27592",
+            "control": "2026/19916",
+            "titulo": "Resolución de 14 de diciembre de 2026, de la Secretaría de Estado de Derechos Sociales, por la que se publica el Convenio con la Comunidad Autónoma del Principado de Asturias, para colaborar en el desarrollo de programas formativos del nuevo modelo de cuidados y apoyos en la Comunidad Autónoma dirigidos a profesionales de derechos sociales.",
+            "url_pdf": {
+             "szBytes": "262387",
+             "szKBytes": "256",
+             "pagina_inicial": "183865",
+             "pagina_final": "183873",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27592.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27592",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27592"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "1020",
+         "nombre": "BANCO DE ESPAÑA",
+         "epigrafe": [
+          {
+           "nombre": "Entidades de crédito",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-27593",
+             "control": "2026/20424",
+             "titulo": "Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publica el alta en el Registro de entidades de crédito de Unicredit, S.p.A., II, Sucursal en España.",
+             "url_pdf": {
+              "szBytes": "190280",
+              "szKBytes": "186",
+              "pagina_inicial": "183874",
+              "pagina_final": "183874",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27593.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27593",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27593"
+            },
+            {
+             "identificador": "BOE-A-2026-27594",
+             "control": "2026/20425",
+             "titulo": "Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publica la baja en el Registro de entidades de crédito de Unicredit, NV/SA, Sucursal en España.",
+             "url_pdf": {
+              "szBytes": "190537",
+              "szKBytes": "186",
+              "pagina_inicial": "183875",
+              "pagina_final": "183875",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27594.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27594",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27594"
+            },
+            {
+             "identificador": "BOE-A-2026-27595",
+             "control": "2026/20426",
+             "titulo": "Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publica la baja en el Registro de entidades de crédito de Unicredit, S.p.A., Sucursal en España.",
+             "url_pdf": {
+              "szBytes": "190236",
+              "szKBytes": "186",
+              "pagina_inicial": "183876",
+              "pagina_final": "183876",
+              "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27595.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27595",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27595"
+            }
+           ]
+          },
+          {
+           "nombre": "Mercado de divisas",
+           "item": {
+            "identificador": "BOE-A-2026-27596",
+            "control": "2026/21042",
+            "titulo": "Resolución de 29 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 29 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+            "url_pdf": {
+             "szBytes": "216226",
+             "szKBytes": "211",
+             "pagina_inicial": "183877",
+             "pagina_final": "183878",
+             "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27596.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27596",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27596"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "5B",
+       "nombre": "V. Anuncios. - B. Otros anuncios oficiales",
+       "departamento": {
+        "codigo": "9586",
+        "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+        "texto": {
+         "item": {
+          "identificador": "BOE-B-2026-42951",
+          "titulo": "Anuncio de la Autoridad Portuaria de A Coruña por la que se somete a información pública la Propuesta de la valoración de terrenos y lámina de agua de la zona de servicio del Puerto Exterior de A Coruña.",
+          "url_pdf": {
+           "szBytes": "202911",
+           "szKBytes": "198",
+           "pagina_inicial": "70251",
+           "pagina_final": "70251",
+           "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-B-2026-42951.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42951",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42951"
+         }
+        }
+       }
+      },
+      {
+       "codigo": "5C",
+       "nombre": "V. Anuncios. - C. Anuncios particulares",
+       "departamento": {
+        "codigo": "9202",
+        "nombre": "ANUNCIOS PARTICULARES",
+        "texto": {
+         "item": {
+          "identificador": "BOE-B-2026-42952",
+          "titulo": "ABANTE SELECCIÓN, FI (FONDO ABSORBENTE) BUCEFALIA INVERSIONES SICAV, S.A. (SOCIEDAD ABSORBIDA).",
+          "url_pdf": {
+           "szBytes": "202947",
+           "szKBytes": "198",
+           "pagina_inicial": "70252",
+           "pagina_final": "70252",
+           "texto": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-B-2026-42952.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42952",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42952"
+         }
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "fecha": "2026-12-30",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261230",
+ "formato": "json",
+ "total_items": 126,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-27473",
+   "titulo": "Textos enmendados aprobados en París el 15 de noviembre de 2026 del Anexo I, Listas de sustancias y métodos prohibidos, y del Anexo II, Estándar Internacional para Autorizaciones de Uso Terapéutico, de la Convención Internacional contra el dopaje en el deporte, hecha en París el 18 de noviembre de 2005.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "epigrafe": "Tratados internacionales",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27473.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27473"
+  },
+  {
+   "id": "BOE-A-2026-27474",
+   "titulo": "Orden HAC/1396/2026, de 23 de diciembre, por la que se modifican la Orden HFP/816/2017, de 28 de agosto, por la que se aprueba el modelo 232 de declaración informativa de operaciones vinculadas y de operaciones y situaciones relacionadas con países o territorios calificados como paraísos fiscales; y la Orden HFP/1430/2021, de 20 de diciembre, por la que se aprueba el modelo 237 «Gravamen especial sobre beneficios no distribuidos por sociedades anónimas cotizadas de inversión en el mercado inmobiliario. Impuesto sobre Sociedades. Autoliquidación» y se determina forma y procedimiento para su presentación.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Impuestos. Información tributaria",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27474.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27474"
+  },
+  {
+   "id": "BOE-A-2026-27475",
+   "titulo": "Orden INT/1397/2026, de 23 de diciembre, por la que se establecen las condiciones de colaboración para la prestación de servicios comunes por los Cuerpos de Policía Local dependientes de municipios limítrofes pertenecientes a la misma Comunidad Autónoma.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DEL INTERIOR",
+   "epigrafe": "Cuerpos de Policía Local",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27475.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27475"
+  },
+  {
+   "id": "BOE-A-2026-27476",
+   "titulo": "Resolución de 21 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se aprueba el perfil de consumo y el método de cálculo a efectos de liquidación de energía, aplicables para aquellos puntos de medida tipo 4 y tipo 5 de consumidores que no dispongan de registro horario de consumo, según el Real Decreto 1110/2007, de 24 de agosto, por el que se aprueba el Reglamento Unificado de Puntos de Medida del Sistema Eléctrico, para el año 2027.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Sistema eléctrico",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27476.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27476"
+  },
+  {
+   "id": "BOE-A-2026-27477",
+   "titulo": "Resolución de 23 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+   "epigrafe": "Gas natural. Precios",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27477.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27477"
+  },
+  {
+   "id": "BOE-A-2026-27478",
+   "titulo": "Real Decreto 1110/2026, de 28 de diciembre, por el que se aprueba el Programa anual 2027 del Plan Estadístico Nacional 2025-2028.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+   "epigrafe": "Plan Estadístico Nacional",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27478.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27478"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-30T08:40+01:00"
+}
