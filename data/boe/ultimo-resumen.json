@@ -1,62 +1,71 @@
 {
- "fecha": "2026-12-30",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261230",
+ "fecha": "2026-12-31",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261231",
  "formato": "json",
- "total_items": 126,
+ "total_items": 164,
  "seccion_I": [
   {
-   "id": "BOE-A-2026-27473",
-   "titulo": "Textos enmendados aprobados en París el 15 de noviembre de 2026 del Anexo I, Listas de sustancias y métodos prohibidos, y del Anexo II, Estándar Internacional para Autorizaciones de Uso Terapéutico, de la Convención Internacional contra el dopaje en el deporte, hecha en París el 18 de noviembre de 2005.",
+   "id": "BOE-A-2026-27597",
+   "titulo": "Adenda n.º 4 al Convenio de 20 de diciembre de 2022, para la explotación y mantenimiento de la sección internacional de una línea ferroviaria de alta velocidad entre Figueres y Perpiñán, hecho en Madrid y París el 10 de noviembre y 3 de diciembre de 2026.",
    "seccion": "I. Disposiciones generales",
    "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-   "epigrafe": "Tratados internacionales",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27473.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27473"
+   "epigrafe": "Acuerdos internacionales administrativos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27597.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27597"
   },
   {
-   "id": "BOE-A-2026-27474",
-   "titulo": "Orden HAC/1396/2026, de 23 de diciembre, por la que se modifican la Orden HFP/816/2017, de 28 de agosto, por la que se aprueba el modelo 232 de declaración informativa de operaciones vinculadas y de operaciones y situaciones relacionadas con países o territorios calificados como paraísos fiscales; y la Orden HFP/1430/2021, de 20 de diciembre, por la que se aprueba el modelo 237 «Gravamen especial sobre beneficios no distribuidos por sociedades anónimas cotizadas de inversión en el mercado inmobiliario. Impuesto sobre Sociedades. Autoliquidación» y se determina forma y procedimiento para su presentación.",
+   "id": "BOE-A-2026-27598",
+   "titulo": "Orden PJC/1413/2026, de 29 de diciembre, por la que se determina la aplicación del Real Decreto 1617/2007, de 7 de diciembre, por el que se establecen medidas para la mejora de la protección de los puertos y del transporte marítimo, al puerto de Ceuta respecto de las instalaciones que presten servicio a buques de pasaje de clase B dedicados al tráfico nacional.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE HACIENDA",
-   "epigrafe": "Impuestos. Información tributaria",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27474.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27474"
+   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+   "epigrafe": "Protección portuaria",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27598.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27598"
   },
   {
-   "id": "BOE-A-2026-27475",
-   "titulo": "Orden INT/1397/2026, de 23 de diciembre, por la que se establecen las condiciones de colaboración para la prestación de servicios comunes por los Cuerpos de Policía Local dependientes de municipios limítrofes pertenecientes a la misma Comunidad Autónoma.",
+   "id": "BOE-A-2026-27599",
+   "titulo": "Real Decreto 1108/2026, de 22 de diciembre, por el que se regula la concesión directa por el Servicio Público de Empleo Estatal, O.A., de subvenciones a determinadas corporaciones locales, no incluidas como destinatarias de las subvenciones directas previstas en el Real Decreto 608/2026, de 22 de julio, para financiar la contratación de personas desempleadas en labores de reconstrucción de las zonas dañadas por diversos fenómenos meteorológicos adversos, de especial afectación en municipios de las comunidades autónomas de Andalucía y Extremadura.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DEL INTERIOR",
-   "epigrafe": "Cuerpos de Policía Local",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27475.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27475"
+   "departamento": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+   "epigrafe": "Subvenciones",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27599.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599"
   },
   {
-   "id": "BOE-A-2026-27476",
-   "titulo": "Resolución de 21 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se aprueba el perfil de consumo y el método de cálculo a efectos de liquidación de energía, aplicables para aquellos puntos de medida tipo 4 y tipo 5 de consumidores que no dispongan de registro horario de consumo, según el Real Decreto 1110/2007, de 24 de agosto, por el que se aprueba el Reglamento Unificado de Puntos de Medida del Sistema Eléctrico, para el año 2027.",
+   "id": "BOE-A-2026-27600",
+   "titulo": "Sentencia de 2 de diciembre de 2026, de la Sala Tercera del Tribunal Supremo, que estima parcialmente el recurso contencioso-administrativo 1/175/2024, interpuesto por la representación de Iberenergia, SAU, contra el Acuerdo del Consejo de Ministros de 27 de diciembre de 2023, por el que se aprueba el 7.º Plan General de Residuos Radiactivos.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
-   "epigrafe": "Sistema eléctrico",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27476.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27476"
+   "departamento": "TRIBUNAL SUPREMO",
+   "epigrafe": "Sentencias",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27600.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27600"
   },
   {
-   "id": "BOE-A-2026-27477",
-   "titulo": "Resolución de 23 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publica la tarifa de último recurso de gas natural.",
+   "id": "BOE-A-2026-27601",
+   "titulo": "Ley Foral 18/2026, de 23 de noviembre, de Industria y de Fomento Empresarial.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
-   "epigrafe": "Gas natural. Precios",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27477.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27477"
+   "departamento": "COMUNIDAD FORAL DE NAVARRA",
+   "epigrafe": "Industria",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27601.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27601"
   },
   {
-   "id": "BOE-A-2026-27478",
-   "titulo": "Real Decreto 1110/2026, de 28 de diciembre, por el que se aprueba el Programa anual 2027 del Plan Estadístico Nacional 2025-2028.",
+   "id": "BOE-A-2026-27602",
+   "titulo": "Ley Foral 19/2026, de 23 de noviembre, por la que se modifica la Ley Foral 14/2007, de 4 de abril, del Patrimonio de Navarra.",
    "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-   "epigrafe": "Plan Estadístico Nacional",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27478.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27478"
+   "departamento": "COMUNIDAD FORAL DE NAVARRA",
+   "epigrafe": "Patrimonio",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27602.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27602"
+  },
+  {
+   "id": "BOE-A-2026-27603",
+   "titulo": "Ley Foral 20/2026, de 23 de noviembre, de reconocimiento y reparación de las víctimas del terrorismo.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD FORAL DE NAVARRA",
+   "epigrafe": "Víctimas del terrorismo",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-A-2026-27603.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27603"
   }
  ],
  "secciones": [
@@ -64,8 +73,8 @@
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
   "III. Otras disposiciones",
-  "V. Anuncios. - B. Otros anuncios oficiales",
-  "V. Anuncios. - C. Anuncios particulares"
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales"
  ],
- "generado": "2026-12-30T09:11+01:00"
+ "generado": "2026-12-31T09:13+01:00"
 }

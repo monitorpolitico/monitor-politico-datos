@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-31",
- "generado": "2026-12-31T06:26:06+00:00",
+ "generado": "2026-12-31T08:13:42+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -404,6 +404,13 @@
    "portada": "https://www.caib.es/eboibfront/es",
    "items": [
     {
+     "titulo": "BOIB Núm 167/2026",
+     "url": "https://www.caib.es/eboibfront/es/2026/12381",
+     "fecha": "2026-12-31",
+     "seccion": "Boletines publicados",
+     "disposicion": false
+    },
+    {
      "titulo": "BOIB Núm 166/2026",
      "url": "https://www.caib.es/eboibfront/es/2026/12380",
      "fecha": "2026-12-29",
@@ -505,9 +512,9 @@
    "portada": "https://bocyl.jcyl.es/",
    "items": [
     {
-     "titulo": "Boletín del día 30/12/2026 edición 250",
-     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=30/12/2026&edicion=250",
-     "fecha": "2026-12-30",
+     "titulo": "Boletín del día 31/12/2026 edición 251",
+     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=31/12/2026&edicion=251",
+     "fecha": "2026-12-31",
      "seccion": "I. Comunidad de Castilla y León",
      "disposicion": false
     }
@@ -840,93 +847,114 @@
    "portada": "https://www.euskadi.eus/bopv/",
    "items": [
     {
-     "titulo": "LEY 8/2026, de 21 de diciembre, por la que se aprueban los Presupuestos Generales de la Comunidad Autónoma de Euskadi para el ejercicio 2027.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605477a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "LEY 7/2026, de 17 de diciembre, de medidas urgentes de simplificación y agilización de la Administración para la actividad económica sostenible.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605490a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN de 9 de diciembre de 2026, del presidente de la Comisión de Precios de Euskadi, por la que se aprueban las tarifas para el servicio público de transporte urbano de viajeros en auto-taxi para el año 2026, presentadas por varios ayuntamientos de la Comunidad Autónoma de Euskadi.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605478a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "ORDEN de 27 de noviembre de 2026, de la consejera de Educación, de modificación de la Orden de 11 de mayo de 2026, por la que se regula la selección y gestión del personal docente temporal en los centros docentes públicos no universitarios de la Comunidad Autónoma del País Vasco.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605491a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "ORDEN de 18 de diciembre de 2026, del consejero de Salud, por la que se dispone el cese de personal eventual del Departamento de Salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605479a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "DECRETO 223/2026, de 29 de diciembre, por el que se nombra viceconsejera de Régimen Jurídico.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605492a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN 7759/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a de Endoscopias (código: 14021) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605480a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "RESOLUCIÓN 142/2026, de 21 de diciembre, de la presidenta del Tribunal Vasco de Cuentas Públicas, por la que se hace público el Acuerdo del Pleno de este Tribunal, por el que se aprueba la Oferta de Empleo Público para el año 2026.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605493a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN 7760/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a UGC Pcron responsable de Enfermería (2.ª Amara) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605481a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "RESOLUCIÓN de 16 de diciembre de 2026, del director general de Lanbide-Servicio Público Vasco de Empleo, por la que se procede a la publicación del Acuerdo del Consejo de Administración de Lanbide-Servicio Público Vasco de Empleo por el que se aprueba la Oferta de Empleo Público para el ejercicio 2026.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605494a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN 7761/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a Quirófano de Urgencias (código: 14044) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605482a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "RESOLUCIÓN 576/2026, de 19 de octubre, del director gerente de Emergencias, por la que se convoca concurso para la provisión de puesto de trabajo de jefe/a de Sección Sanitaria de Emergencias.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605495a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN 7762/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a de la Unidad de Cirugía Vascular y Cardiología (Aránzazu 1.ª 3.ª) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605483a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "RESOLUCIÓN 577/2026, de 19 de octubre, del director gerente de Emergencias, por la que se convoca concurso para la provisión de puesto de trabajo de jefe/a de Servicio Sanitario de Emergencias.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605496a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN 7763/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a de la Unidad de Cirugía Torácica, Cirugía Maxilofacial y ORL (código: 14042) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605484a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "RESOLUCIÓN 579/2026, de 20 de octubre, del director gerente de Emergencias, por la que se convoca concurso para la provisión de puesto de trabajo de jefe/a de Sección Sanitaria de Emergencias.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605497a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN 7764/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a general de Enfermería (código: 14024) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605485a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "RESOLUCIÓN 580/2026, de 20 de octubre, del director gerente de Emergencias, por la que se convoca concurso para la provisión de puesto de trabajo de jefe/a de Servicio Sanitario de Emergencias.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605498a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "RESOLUCIÓN 7765/2026, de 11 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Donostialdea, por la que se convoca la provisión, mediante libre designación, de un puesto de supervisor/a UGC Pcron responsable Enfermería (código: 14031) en la Organización Sanitaria Integrada Donostialdea, de Osakidetza-Servicio vasco de salud.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605486a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "RESOLUCIÓN 127/2026, de 22 de diciembre, del director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone la publicación del Acuerdo por el que se aprueba el incremento adicional del 0,5 % para el año 2026, de las retribuciones del personal al servicio del sector público de la Comunidad Autónoma de Euskadi.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605499a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "ACUERDO de 10 de diciembre de 2026, del Consejo de Gobierno de la Universidad del País Vasco / Euskal Herriko Unibertsitatea, por el que se aprueba la Oferta de Empleo Público del año 2026, para el personal técnico de gestión, de administración y servicios.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605487a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "ORDEN de 22 de diciembre de 2026, del consejero de Industria, Transición Energética y Sostenibilidad, por la que se establecen las bases y se convocan las subvenciones del programa de apoyo a la I+D Empresarial Hazitek 2027.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605500a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "ORDEN de 11 de diciembre de 2026, del consejero de Hacienda y Finanzas, de ceses y nombramientos de vocales del Tribunal Económico-Administrativo de Euskadi.",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605488a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "ORDEN de 15 de diciembre de 2026, de la consejera de Bienestar, Juventud y Reto Demográfico, por la que se aprueban las bases y se convocan, para los años 2027 y 2028, las subvenciones para el fomento de actividades del tercer sector en el ámbito de la intervención social en el País Vasco.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605501a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": true
     },
     {
-     "titulo": "ANUNCIO del director de Administración Ambiental, por el que se somete a información pública el proyecto técnico y estudio de impacto ambiental presentado por la empresa Osmio Data Center, S.L.U. para la obtención de la Autorización Ambiental Integrada para la actividad de centro de procesamiento de datos (Data Center) en el término municipal de Abanto y Ciérvana-Abanto Zierbena (Bizkaia).",
-     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605489a.shtml",
-     "fecha": "2026-12-30",
+     "titulo": "ORDEN de 22 de diciembre de 2026, de la consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca, por la que se aprueban las bases reguladoras de la convocatoria, para el ejercicio 2027, de las ayudas a las operaciones de reestructuración y reconversión del viñedo, incluidas en la Intervención Sectorial Vitivinícola (ISV), en el marco del Plan Estratégico Nacional de la Política Agrícola Común (PAC) 2023-2027.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605502a.shtml",
+     "fecha": "2026-12-31",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 15 de diciembre de 2026, de la directora de Agricultura y Ganadería, por la que se somete a los trámites de audiencia e información pública el proyecto de Decreto por el que se declaran determinadas razas autóctonas vascas Patrimonio Genético y Etnológico de Euskadi y se establece su régimen de protección, conservación y fomento.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605503a.shtml",
+     "fecha": "2026-12-31",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "RESOLUCIÓN de 11 de diciembre de 2026, del director general de Lanbide-Servicio Público Vasco de Empleo, por la que se procede a la publicación del Acuerdo del Consejo de Administración de Lanbide-Servicio Público Vasco de Empleo, por el que se aprueba la nueva relación de puestos de trabajo del ente público de derecho privado Lanbide-Servicio Público Vasco de Empleo.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605504a.shtml",
+     "fecha": "2026-12-31",
+     "seccion": "Último boletín",
+     "disposicion": true
+    },
+    {
+     "titulo": "ANUNCIO de Oarsoaldea, S.A. (Agencia de Desarrollo Comarcal de Oarsoaldea), relativo a la adjudicación de perfiles lingüísticos y fechas de preceptividad a los puestos de trabajo.",
+     "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605505a.shtml",
+     "fecha": "2026-12-31",
      "seccion": "Último boletín",
      "disposicion": false
     }
