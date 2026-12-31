@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 20.0,
+ "caracteres": 321,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "Salario mínimo dos mil veintisiete: mil doscientos ochenta y seis euros al mes desde mañana.",
+   "archivo": "voz/escena-01-72469531193f.mp3",
+   "audio_s": 5.31,
+   "pantalla_s": 6.03,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "El salario mínimo sube a mil doscientos ochenta y seis euros al mes. Tu sueldo de enero no puede bajar de esa cifra, y no pagarás el impuesto sobre la renta por él.",
+   "archivo": "voz/escena-02-1b408b965b43.mp3",
+   "audio_s": 8.65,
+   "pantalla_s": 9.57,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien cobre el salario mínimo. Enlace en la biografía.",
+   "archivo": "voz/escena-03-becce3a762f8.mp3",
+   "audio_s": 3.71,
+   "pantalla_s": 4.37,
+   "sincronia": "tts"
+  }
+ ]
+}
