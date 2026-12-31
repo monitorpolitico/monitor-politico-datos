@@ -1,5 +1,177 @@
 [
  {
+  "fecha": "2026-12-31",
+  "titular": "Último día de 2026: mañana suben el salario mínimo y las pensiones, y la rebaja de la gasolina baja a 15 céntimos. PP y Vox siguen negociando a 12 días de la investidura de Feijóo.",
+  "resumen": [
+   "Desde mañana, 1 de enero, el salario mínimo es de 1.286 euros al mes y las pensiones contributivas suben un 3,5%.",
+   "La rebaja del impuesto de la gasolina baja de 20 a 15 céntimos por litro; el diésel sigue con 20. El abono de Cercanías y Rodalies sigue costando 20 euros, y 10 para jóvenes.",
+   "PP y Vox siguen negociando a 12 días del debate de investidura de Feijóo, el 12 y el 13 de enero. Vox no aclara si entrará en el Gobierno.",
+   "Pedro Sánchez, presidente en funciones, rindió ayer homenaje a Manuel Azaña ante su tumba en Montauban (Francia).",
+   "Galicia, Extremadura, Canarias, el País Vasco y Castilla-La Mancha ya tienen publicada su ley de presupuestos de 2027. Canarias estrena hoy su ley de conciliación."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "Mañana, 1 de enero, empiezan a aplicarse varios cambios que ya están aprobados. El salario mínimo pasa a 1.286 euros al mes en 14 pagas, un 5,3% más que en 2026 (Real Decreto 1013/2026). Las pensiones contributivas y las de clases pasivas suben un 3,5% (Real Decreto-ley 46/2026). Y, según El Debate, la edad ordinaria de jubilación llega a 67 años para quien haya cotizado menos de 38 años y 6 meses: es el último paso de la reforma de 2011.",
+      "claro": "Si cobras el salario mínimo, tu sueldo de enero no puede bajar de esa cifra y, según un decreto de noviembre, no pagarás IRPF por él. Si cobras una pensión, la subida llega en la nómina de enero. Para jubilarte a los 65 años necesitarás haber cotizado 38 años y 6 meses.",
+      "src": "BOE (Real Decreto 1013/2026 y Real Decreto-ley 46/2026) y El Debate",
+      "url": "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo",
+       "pensiones"
+      ]
+     },
+     {
+      "txt": "También desde mañana, la rebaja del impuesto de la gasolina baja de 20 a 15 céntimos por litro; en el diésel sigue en 20 céntimos hasta el 31 de enero (Real Decreto-ley 49/2026). El abono mensual de Cercanías y Rodalies sigue costando 20 euros en 2027, y 10 euros para jóvenes: según TarifaLuzHora, para los nacidos entre 2001 y 2012. La tarifa regulada del gas (TUR) sube de media un 8,5% de enero a marzo.",
+      "claro": "Con los mismos precios, llenar un depósito de 50 litros de gasolina costará unos 3 euros más, según TarifaLuzHora. Si usas Cercanías o Rodalies, el abono no cambia. La rebaja de los carburantes acaba el 31 de enero si nadie la prorroga, y el nuevo Congreso tiene que convalidar el decreto.",
+      "src": "BOE (Real Decreto-ley 49/2026) y TarifaLuzHora",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
+      "tipo": "oficial",
+      "temas": [
+       "transporte",
+       "energia",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "El presidente del Gobierno en funciones, Pedro Sánchez, viajó ayer a Montauban (Francia) para rendir homenaje a Manuel Azaña, presidente de la Segunda República, que murió allí en el exilio en 1940. Con el ministro de Memoria Democrática en funciones, Ángel Víctor Torres, puso una corona de flores en su tumba y visitó la habitación del antiguo hotel donde murió. Asistieron autoridades francesas e historiadores.",
+      "claro": "Fue uno de sus pocos actos públicos desde las elecciones del 29 de noviembre. Según EFE, el último Consejo de Ministros de su Gobierno será previsiblemente el 8 de enero, y Sánchez estará en el Congreso el 13, en la votación de investidura de Feijóo.",
+      "src": "La Moncloa (agenda) y EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/30/sanchez-rinde-homenaje-a-azana-con-una-ofrenda-de-flores-ante-su-tumba-en-francia/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "cultura"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "PP y Vox siguen negociando su acuerdo a 12 días del debate de investidura de Feijóo, el 12 y el 13 de enero. Según El Independiente, Vox dice que ya ha pasado el plazo que puso el PP para cerrar el programa, el 23 de diciembre, y que no entrará en el Gobierno “por dos, cinco o diez sillones ministeriales”. Entre sus condiciones están la “prioridad nacional” en el acceso a las ayudas y quitar normas a la economía. Según fuentes del PP, si no hay acuerdo antes, Feijóo presentará en el debate solo su programa.",
+      "claro": "Los votos de Vox están asegurados: Abascal ha dicho que votará a favor de Feijóo con o sin acuerdo. Lo que se negocia es si Vox tendrá ministros y qué medidas llevará el nuevo Gobierno.",
+      "src": "El Independiente y elDiario.es",
+      "url": "https://www.elindependiente.com/espana/2026/12/30/temor-vox-arrinconado-gobierno-sigue-condicionando-negociacion-feijoo-dos-semanas-investidura/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Según El Independiente, si Feijóo es elegido el miércoles 13 de enero, tomaría posesión ante el Rey el jueves 14. En el debate, le responderá Francina Armengol, presidenta de la gestora del PSOE. Después, el portavoz socialista, Patxi López, se encargará de las sesiones de control al Gobierno. La primera se espera para febrero.",
+      "claro": "Enero no es un mes de sesiones en las Cortes: el Congreso solo se reúne en sesiones extraordinarias, como la de la investidura. Las preguntas semanales al Gobierno empezarían, como pronto, en febrero.",
+      "src": "El Independiente",
+      "url": "https://www.elindependiente.com/espana/2026/12/30/francina-armengol-delegar-patxi-lopez-sesiones-control-congreso-feijoo-tras-investidura/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Canarias publicó ayer su ley de conciliación corresponsable (Ley 9/2026), que entra en vigor hoy. Obliga al Gobierno canario a aprobar en 18 meses un plan para cinco años, con cabildos, ayuntamientos, empresarios y sindicatos, y a dedicarle cada año al menos el 0,2% de su presupuesto. Prevé fomentar los horarios flexibles y el teletrabajo, y ayudas para compensar a quien reduce su jornada o pide una excedencia para cuidar, pero no fija cuantías ni abre convocatorias.",
+      "claro": "Todavía no hay ayudas que pedir: llegarán con el plan y sus convocatorias. Si trabajas para la administración canaria, la ley pide adaptar permisos y horarios para facilitar la conciliación.",
+      "src": "Boletín Oficial de Canarias (Ley 9/2026) y Demócrata",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/262/001.html",
+      "tipo": "oficial",
+      "temas": [
+       "igualdad",
+       "trabajo"
+      ],
+      "ccaa": [
+       "canarias"
+      ]
+     },
+     {
+      "txt": "El boletín de la Junta de Andalucía publica que el Parlamento convalidó por unanimidad el decreto-ley contra las agresiones a los profesionales sanitarios (Decreto-ley 10/2026). Fija multas de 300 a 3.000 euros por insultos, de hasta 15.000 euros por amenazas o acoso, también en redes sociales, y de hasta 60.000 euros por agresiones físicas. La multa se puede cambiar por talleres de hasta 40 horas.",
+      "claro": "Las multas ya se aplican en la sanidad andaluza, también a menores de 14 a 17 años. Con la convalidación, el decreto ya no depende de ninguna votación.",
+      "src": "Boletín Oficial de la Junta de Andalucía y Redacción Médica",
+      "url": "https://www.juntadeandalucia.es/boja/2026/251/1.html",
+      "tipo": "oficial",
+      "temas": [
+       "salud",
+       "justicia"
+      ],
+      "ccaa": [
+       "andalucia"
+      ]
+     },
+     {
+      "txt": "Galicia publica hoy sus presupuestos de 2027 (Ley 7/2026), de 15.158 millones, y su ley de medidas fiscales (Ley 8/2026). Según El Economista, que contó el proyecto cuando se presentó, baja el IRPF en los cuatro primeros tramos para compensar la inflación y rebaja el impuesto por comprar vivienda nueva.",
+      "claro": "Las dos leyes se aplican desde el 1 de enero. No hemos podido abrir el texto publicado para dar la cifra de cada rebaja.",
+      "src": "Diario Oficial de Galicia y El Economista",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0002_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "impuestos",
+       "vivienda"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Extremadura publica hoy su ley de presupuestos de 2027 (Ley 3/2026), de 9.254 millones. Canarias (Ley 11/2026, 13.209 millones) y el País Vasco (Ley 8/2026, 17.629 millones) publicaron ayer las suyas.",
+      "claro": "Con la ley publicada, esas cuentas se aplican desde el 1 de enero. El Estado y Cantabria empiezan 2027 con presupuestos prorrogados.",
+      "src": "Diario Oficial de Extremadura, Boletín Oficial de Canarias y Boletín Oficial del País Vasco",
+      "url": "https://doe.juntaex.es/pdfs/doe/2026/2500o/26010003.pdf",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "extremadura",
+       "canarias",
+       "paisvasco"
+      ]
+     },
+     {
+      "txt": "Castilla-La Mancha también tiene presupuestos para 2027: las Cortes los aprobaron el 16 de diciembre con los 17 votos del PSOE, que tiene mayoría absoluta, y los 16 en contra de PP y Vox. Son 13.587 millones, un 5,3% más que en 2026, y se publicaron el 29 de diciembre en el Diario Oficial de Castilla-La Mancha.",
+      "claro": "Se aplican desde el 1 de enero. Hasta hoy, en esta web aparecían todavía en elaboración: lo hemos corregido.",
+      "src": "CLM24 y La Comarca de Puertollano",
+      "url": "https://www.clm24.es/actualidad/castilla-mancha-aprueba-presupuesto-13587-millones-2027/20261216182541486922.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "castillalamancha"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "El BOE de hoy no estaba disponible cuando preparamos este resumen: la descarga automática no lo encontró a primera hora. Tampoco hemos podido abrir los textos de los boletines de Galicia, Canarias, Extremadura y Andalucía: los datos salen de las noticias sobre esas leyes. Los boletines de Asturias, Cantabria, Castilla-La Mancha, la Comunidad Valenciana, Murcia, Navarra, La Rioja, Ceuta y Melilla no tienen descarga automática.",
+      "claro": "Si el BOE de hoy trae algo importante, lo contaremos mañana. El texto que vale es siempre el publicado en cada boletín oficial.",
+      "src": "BOE",
+      "url": "https://www.boe.es/diario_boe/calendarios.php?a=2026",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-30",
   "titular": "El Rey propone a Feijóo y la investidura será el 12 y el 13 de enero. La tarifa regulada del gas sube de media un 8,5% desde el 1 de enero.",
   "resumen": [

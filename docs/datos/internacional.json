@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -47,7 +47,7 @@
    "valor": "20",
    "u": "céntimos por litro (15 en la gasolina en enero)",
    "fecha": "2026-12-22",
-   "cambio": "20 céntimos en la gasolina y el diésel hasta el 31 de diciembre. Prorrogada hasta el 31 de enero: en enero, 15 céntimos en la gasolina y 20 en el diésel",
+   "cambio": "Hoy, 31 de diciembre, es el último día con 20 céntimos en la gasolina y el diésel. Desde mañana y hasta el 31 de enero: 15 céntimos en la gasolina y 20 en el diésel",
    "tend": "baja",
    "fuente": {
     "t": "Real Decreto-ley 49/2026 (BOE, 22 de diciembre) y La Moncloa",
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "cuba-sin-negociacion-30-diciembre",
+   "fecha": "2026-12-30",
+   "region": "Cuba",
+   "tema": "seguridad",
+   "titular": "Cuba dice que no negocia con Estados Unidos; los vuelos de Madrid a La Habana siguen parados",
+   "txt": "El viceministro de Exteriores de Cuba, Carlos Fernández de Cossío, dijo el miércoles que “no hay negociación, ni proceso de diálogo” con Estados Unidos, aunque reconoció que ha habido comunicación. Según el Departamento de Estado, el secretario de Estado, Marco Rubio, insiste en que Cuba haga “reformas inmediatas y significativas”. En Madrid, cientos de personas se manifestaron contra el ataque, convocadas por el Movimiento de Solidaridad con Cuba y los sindicatos UGT y CCOO, con el apoyo del PSOE.",
+   "claro": "Cómo afecta a España: según Merca2, Air Europa ha suspendido sus vuelos a La Habana hasta el 4 de enero, siguiendo la recomendación de la agencia europea de seguridad aérea. Si tenías un vuelo, consulta con tu aerolínea las opciones de cambio.",
+   "src": "El Tiempo (con agencias) y Merca2",
+   "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/ultimas-noticias-del-ataque-de-estados-unidos-contra-cuba-conozca-aqui-los-hechos-anuncios-y-principales-reacciones-internacionales-3612675",
+   "tipo": "prensa"
+  },
   {
    "id": "cuba-onu-ue-30-diciembre",
    "fecha": "2026-12-30",
@@ -235,18 +247,6 @@
    "claro": "Afecta a los barcos españoles que pescan en el Mediterráneo y en el Atlántico desde el 1 de enero. La sardina ibérica y la del golfo de Vizcaya seguirán sin cuotas hasta 2029.",
    "src": "The Objective",
    "url": "https://theobjective.com/economia/2026-12-16/ue-cuotas-pesqueras-mediterraneo/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "ormuz-minas-centcom",
-   "fecha": "2026-12-13",
-   "region": "Oriente Medio",
-   "tema": "energia",
-   "titular": "Irán dice que cinco petroleros chocaron con minas en Ormuz; EE. UU. lo niega",
-   "txt": "La Guardia Revolucionaria de Irán afirmó el domingo que cinco barcos se incendiaron al chocar con minas en el estrecho de Ormuz por ir por “rutas no autorizadas”. El mando militar de Estados Unidos para la zona (Centcom) respondió que es falso y que las rutas internacionales están limpias de minas. Según EFE, la guerra lleva más de nueve meses y el proceso de paz sigue estancado.",
-   "claro": "Por Ormuz sale buena parte del petróleo del Golfo. Mientras siga bloqueado y con incidentes, el precio del petróleo, y con él el de la gasolina y el diésel en España, depende de lo que pase allí. El viernes, el Brent había bajado a su precio más bajo desde agosto.",
-   "src": "EFE (Infobae)",
-   "url": "https://www.infobae.com/america/agencias/2026/12/13/ee-uu-niega-que-cinco-petroleros-hayan-chocado-contra-minas-en-ormuz-como-afirma-iran/",
    "tipo": "prensa"
   }
  ],
