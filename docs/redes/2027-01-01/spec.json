@@ -1,0 +1,90 @@
+{
+ "fecha": "Viernes, 1 de enero",
+ "variante": "claro",
+ "portada": {
+  "titular": "¿Te quitan más de la nómina en 2027? Sube la cotización MEI",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "0,17%",
+   "unidad": "de tu sueldo bruto",
+   "texto": "Lo que pagas tú del MEI desde hoy; la empresa paga el 0,83%"
+  }
+ },
+ "claves": [
+  {
+   "icono": "trabajo",
+   "etq": "Nómina",
+   "titular": "Sube el MEI: del 0,9% al 1% del sueldo",
+   "txt": "Es una cotización extra a la Seguridad Social que va a la hucha de las pensiones. Tú pagas el 0,17% de tu sueldo bruto y la empresa, el 0,83%.",
+   "claro": "Con 2.000 euros brutos al mes, son unos 40 céntimos más al mes. Ya estaba fijado por ley desde 2023.",
+   "fuente": "Doble Lectura"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Presupuestos",
+   "titular": "El Estado empieza 2027 sin presupuestos nuevos",
+   "txt": "Sigue con los de 2023, prorrogados por cuarta vez seguida. Según EFE, es la primera vez que pasa en democracia.",
+   "claro": "Sueldos públicos, pensiones y servicios se siguen pagando. Feijóo promete presupuestos nuevos en primavera.",
+   "fuente": "EFE"
+  },
+  {
+   "icono": "ccaa",
+   "etq": "Comunidades",
+   "titular": "Cinco comunidades, también sin cuentas nuevas",
+   "txt": "Cataluña, la Comunitat Valenciana, Baleares, Murcia y Cantabria siguen con los presupuestos de años anteriores.",
+   "claro": "Las otras doce comunidades ya tienen presupuestos de 2027.",
+   "fuente": "Ara, Última Hora y Murcia Plaza"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Investidura",
+   "titular": "Feijóo se reunirá con los grupos el 7 de enero",
+   "txt": "Antes de su investidura, el 12 y el 13. Irán el PSOE y UPN; ERC, BNG y Compromís, no. A EH Bildu no lo ha convocado.",
+   "claro": "PP, Vox y UPN suman 186 de 350 diputados. En la primera votación hacen falta 176.",
+   "fuente": "La Región y Demócrata"
+  },
+  {
+   "icono": "ue",
+   "etq": "Europa",
+   "titular": "La UE veta desde hoy el gas ruso que llega en barco",
+   "txt": "Prohíbe el gas natural licuado ruso con contratos largos. Fue el 14,1% del gas que llegó a España hasta noviembre, según Enagás.",
+   "claro": "Ese gas tendrá que venir de otros países. Aún no se sabe cuánto se notará en la factura.",
+   "fuente": "Roams (datos de Enagás)"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "cotización MEI 2027",
+  "claves": [
+   1
+  ],
+  "compartir": "Pásaselo a quien revise su nómina cada mes",
+  "narracion": [
+   "¿Te quitan más de la nómina en dos mil veintisiete? Sube la cotización del Mei.",
+   "Sube el Mei, del cero coma nueve al uno por ciento del sueldo. Con dos mil euros brutos al mes, son unos cuarenta céntimos más al mes.",
+   "Pásaselo a quien revise su nómina cada mes. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Cotización MEI 2027: desde hoy, 1 de enero, sube del 0,9% al 1% del sueldo bruto. Es una cotización extra a la Seguridad Social que va a la hucha de las pensiones. Tú pagas el 0,17% y la empresa, el 0,83%: con 2.000 euros brutos al mes, son unos 40 céntimos más al mes.\n\nEl Estado empieza 2027 con los presupuestos de 2023, prorrogados por cuarta vez, y cinco comunidades tampoco tienen cuentas nuevas. Feijóo se reunirá con los grupos el 7 de enero, antes de su investidura del 12 y el 13. Y la UE prohíbe desde hoy el gas ruso que llega en barco con contratos largos.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#nómina #cotización #pensiones #política #España",
+  "alt": [
+   "Portada: ¿Te quitan más de la nómina en 2027? Sube la cotización MEI. Cifra destacada: 0,17% de tu sueldo bruto, lo que pagas tú del MEI desde hoy; la empresa paga el 0,83%.",
+   "Sube el MEI del 0,9% al 1% del sueldo. Es una cotización extra a la Seguridad Social que va a la hucha de las pensiones. Con 2.000 euros brutos al mes, son unos 40 céntimos más al mes.",
+   "El Estado empieza 2027 sin presupuestos nuevos: sigue con los de 2023, prorrogados por cuarta vez seguida. Feijóo promete presupuestos nuevos en primavera.",
+   "Cataluña, la Comunitat Valenciana, Baleares, Murcia y Cantabria también siguen con presupuestos de años anteriores. Las otras doce comunidades ya tienen los de 2027.",
+   "Feijóo se reunirá con los grupos el 7 de enero, antes de su investidura del 12 y el 13. Irán el PSOE y UPN; ERC, BNG y Compromís, no. EH Bildu no está convocado.",
+   "La UE prohíbe desde hoy el gas natural licuado ruso con contratos largos. Fue el 14,1% del gas que llegó a España hasta noviembre, según Enagás.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Cotización MEI 2027: por qué tu nómina de enero lleva un poco más",
+  "texto": "Cotización MEI 2027: desde el 1 de enero sube del 0,9% al 1% del sueldo bruto. Tú pagas el 0,17% y la empresa, el 0,83%. Con 2.000 € brutos al mes, son unos 40 céntimos más. Va a la hucha de las pensiones. #nomina #cotizacion #pensiones #MEI"
+ }
+}
