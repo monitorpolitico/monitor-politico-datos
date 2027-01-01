@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 18.1,
+ "caracteres": 280,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Te quitan más de la nómina en dos mil veintisiete? Sube la cotización del Mei.",
+   "archivo": "voz/escena-01-d8f01542cb97.mp3",
+   "audio_s": 4.29,
+   "pantalla_s": 5.0,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Sube el Mei, del cero coma nueve al uno por ciento del sueldo. Con dos mil euros brutos al mes, son unos cuarenta céntimos más al mes.",
+   "archivo": "voz/escena-02-afa7aca57a24.mp3",
+   "audio_s": 7.49,
+   "pantalla_s": 8.4,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Pásaselo a quien revise su nómina cada mes. Enlace en la biografía.",
+   "archivo": "voz/escena-03-69e95ae8633a.mp3",
+   "audio_s": 4.0,
+   "pantalla_s": 4.67,
+   "sincronia": "tts"
+  }
+ ]
+}
