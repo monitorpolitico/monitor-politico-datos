@@ -1,0 +1,1766 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20270101"
+   },
+   "diario": [
+    {
+     "numero": "1",
+     "sumario_diario": {
+      "identificador": "BOE-S-2027-1",
+      "url_pdf": {
+       "szBytes": "290061",
+       "szKBytes": "283",
+       "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-S-2027-1.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "1",
+       "nombre": "I. Disposiciones generales",
+       "departamento": {
+        "codigo": "9565",
+        "nombre": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+        "texto": {
+         "epigrafe": [
+          {
+           "nombre": "Títulos académicos",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-1",
+             "control": "2026/20988",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Grado y su inscripción en el Registro de Universidades, Centros y Títulos.",
+             "url_pdf": {
+              "szBytes": "203648",
+              "szKBytes": "199",
+              "pagina_inicial": "1",
+              "pagina_final": "3",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-1.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-1",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-1"
+            },
+            {
+             "identificador": "BOE-A-2027-2",
+             "control": "2026/20989",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Máster y su inscripción en el Registro de Universidades, Centros y Títulos.",
+             "url_pdf": {
+              "szBytes": "206393",
+              "szKBytes": "202",
+              "pagina_inicial": "4",
+              "pagina_final": "6",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-2.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-2",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-2"
+            },
+            {
+             "identificador": "BOE-A-2027-3",
+             "control": "2026/20990",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Doctor o Doctora y su inscripción en el Registro de Universidades, Centros y Títulos.",
+             "url_pdf": {
+              "szBytes": "204203",
+              "szKBytes": "199",
+              "pagina_inicial": "7",
+              "pagina_final": "9",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-3.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-3",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-3"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      },
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "1820",
+         "nombre": "CONSEJO GENERAL DEL PODER JUDICIAL",
+         "epigrafe": [
+          {
+           "nombre": "Situaciones",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-4",
+             "control": "2026/18359",
+             "titulo": "Acuerdo de 19 de mayo de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación voluntaria del Magistrado don Luis Miguel Rodríguez Fernández.",
+             "url_pdf": {
+              "szBytes": "191481",
+              "szKBytes": "187",
+              "pagina_inicial": "10",
+              "pagina_final": "10",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-4.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-4",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-4"
+            },
+            {
+             "identificador": "BOE-A-2027-5",
+             "control": "2026/18361",
+             "titulo": "Acuerdo de 8 de septiembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación voluntaria anticipada de la Magistrada doña Cristina Fernández Gil.",
+             "url_pdf": {
+              "szBytes": "191588",
+              "szKBytes": "187",
+              "pagina_inicial": "11",
+              "pagina_final": "11",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-5.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-5",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-5"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "3120",
+         "nombre": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2027-6",
+            "control": "2026/20995",
+            "titulo": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 13 de noviembre de 2026.",
+            "url_pdf": {
+             "szBytes": "213142",
+             "szKBytes": "208",
+             "pagina_inicial": "12",
+             "pagina_final": "13",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-6.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-6",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-6"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9593",
+         "nombre": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+         "epigrafe": [
+          {
+           "nombre": "Ceses",
+           "item": {
+            "identificador": "BOE-A-2027-7",
+            "control": "2026/20721",
+            "titulo": "Resolución de 22 de diciembre de 2026, de la Delegación del Gobierno en la Comunidad Autónoma de Cataluña, por la que se dispone el cese de don Pere Parramón Rubio como Subdelegado del Gobierno en Girona.",
+            "url_pdf": {
+             "szBytes": "190503",
+             "szKBytes": "186",
+             "pagina_inicial": "14",
+             "pagina_final": "14",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-7.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-7",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-7"
+           }
+          },
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2027-8",
+            "control": "2026/20720",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 10 de noviembre de 2026.",
+            "url_pdf": {
+             "szBytes": "230656",
+             "szKBytes": "225",
+             "pagina_inicial": "15",
+             "pagina_final": "17",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-8.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-8",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-8"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2027-9",
+            "control": "2026/20996",
+            "titulo": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 5 de noviembre de 2026.",
+            "url_pdf": {
+             "szBytes": "210115",
+             "szKBytes": "205",
+             "pagina_inicial": "18",
+             "pagina_final": "19",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-9.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-9",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-9"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4110",
+         "nombre": "MINISTERIO DE CULTURA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2027-10",
+            "control": "2026/20723",
+            "titulo": "Resolución de 17 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 26 de octubre de 2026, en el Instituto Nacional de las Artes Escénicas y de la Música.",
+            "url_pdf": {
+             "szBytes": "198338",
+             "szKBytes": "194",
+             "pagina_inicial": "20",
+             "pagina_final": "21",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-10.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-10",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-10"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2027-11",
+            "control": "2026/20724",
+            "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 6 de noviembre de 2026.",
+            "url_pdf": {
+             "szBytes": "220551",
+             "szKBytes": "215",
+             "pagina_inicial": "22",
+             "pagina_final": "24",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-11.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-11",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-11"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4335",
+         "nombre": "MINISTERIO DE SANIDAD",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": {
+            "identificador": "BOE-A-2027-12",
+            "control": "2026/20725",
+            "titulo": "Corrección de errores en la Resolución de 15 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se nombra personal estatutario fijo de la categoría de Titulado/a Sanitario: Médico/a de Emergencias.",
+            "url_pdf": {
+             "szBytes": "198066",
+             "szKBytes": "193",
+             "pagina_inicial": "25",
+             "pagina_final": "25",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-12.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-12",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-12"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9595",
+         "nombre": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2027-13",
+            "control": "2026/20728",
+            "titulo": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 20 de octubre de 2026.",
+            "url_pdf": {
+             "szBytes": "205679",
+             "szKBytes": "201",
+             "pagina_inicial": "26",
+             "pagina_final": "27",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-13.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-13",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-13"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-14",
+             "control": "2026/20496",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Catedrático de Universidad a don Josep María Ramón Muñoz.",
+             "url_pdf": {
+              "szBytes": "191581",
+              "szKBytes": "187",
+              "pagina_inicial": "28",
+              "pagina_final": "28",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-14.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-14",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-14"
+            },
+            {
+             "identificador": "BOE-A-2027-15",
+             "control": "2026/20497",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Profesora Titular de Universidad a doña Ana Isabel Foulquié Rubio.",
+             "url_pdf": {
+              "szBytes": "191624",
+              "szKBytes": "187",
+              "pagina_inicial": "29",
+              "pagina_final": "29",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-15.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-15",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-15"
+            },
+            {
+             "identificador": "BOE-A-2027-16",
+             "control": "2026/20498",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Universidad de Murcia, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+             "url_pdf": {
+              "szBytes": "191602",
+              "szKBytes": "187",
+              "pagina_inicial": "30",
+              "pagina_final": "30",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-16.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-16",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-16"
+            },
+            {
+             "identificador": "BOE-A-2027-17",
+             "control": "2026/20500",
+             "titulo": "Resolución de 22 de diciembre de 2026, de la Universidad del País Vasco/Euskal Herriko Unibertsitatea, por la que se nombra Profesora Titular de Universidad a doña Haizea González Barrio.",
+             "url_pdf": {
+              "szBytes": "191478",
+              "szKBytes": "187",
+              "pagina_inicial": "31",
+              "pagina_final": "31",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-17.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-17",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-17"
+            },
+            {
+             "identificador": "BOE-A-2027-18",
+             "control": "2026/20739",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Universidad de Alcalá, por la que se nombra Profesor Titular de Universidad a don Óscar Mauricio Bautista Aguilera.",
+             "url_pdf": {
+              "szBytes": "192244",
+              "szKBytes": "188",
+              "pagina_inicial": "32",
+              "pagina_final": "32",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-18.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-18",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-18"
+            },
+            {
+             "identificador": "BOE-A-2027-19",
+             "control": "2026/20740",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Universidad de Alcalá, por la que se nombra Profesor Titular de Universidad a don Rafael Castillo Romero.",
+             "url_pdf": {
+              "szBytes": "191400",
+              "szKBytes": "187",
+              "pagina_inicial": "33",
+              "pagina_final": "33",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-19.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-19",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-19"
+            },
+            {
+             "identificador": "BOE-A-2027-20",
+             "control": "2026/20742",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Universidad de Granada, por la que se nombran Catedráticas de Universidad.",
+             "url_pdf": {
+              "szBytes": "194901",
+              "szKBytes": "190",
+              "pagina_inicial": "34",
+              "pagina_final": "34",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-20.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-20",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-20"
+            },
+            {
+             "identificador": "BOE-A-2027-21",
+             "control": "2026/20743",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Universidad de Granada, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+             "url_pdf": {
+              "szBytes": "199765",
+              "szKBytes": "195",
+              "pagina_inicial": "35",
+              "pagina_final": "35",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-21.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-21",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-21"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2B",
+       "nombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+       "departamento": [
+        {
+         "codigo": "9525",
+         "nombre": "ADMINISTRACIÓN LOCAL",
+         "epigrafe": [
+          {
+           "nombre": "Personal funcionario",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-22",
+             "control": "2026/106813",
+             "titulo": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Pozuelo de Alarcón (Madrid), referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+             "url_pdf": {
+              "szBytes": "190938",
+              "szKBytes": "186",
+              "pagina_inicial": "36",
+              "pagina_final": "36",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-22.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-22",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-22"
+            },
+            {
+             "identificador": "BOE-A-2027-23",
+             "control": "2026/106892",
+             "titulo": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Rivas-Vaciamadrid (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+             "url_pdf": {
+              "szBytes": "191207",
+              "szKBytes": "187",
+              "pagina_inicial": "37",
+              "pagina_final": "37",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-23.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-23",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-23"
+            },
+            {
+             "identificador": "BOE-A-2027-24",
+             "control": "2026/106954",
+             "titulo": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+             "url_pdf": {
+              "szBytes": "190053",
+              "szKBytes": "186",
+              "pagina_inicial": "38",
+              "pagina_final": "38",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-24.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-24",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-24"
+            },
+            {
+             "identificador": "BOE-A-2027-25",
+             "control": "2026/106978",
+             "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Barakaldo (Bizkaia), referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+             "url_pdf": {
+              "szBytes": "190296",
+              "szKBytes": "186",
+              "pagina_inicial": "39",
+              "pagina_final": "39",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-25.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-25",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-25"
+            },
+            {
+             "identificador": "BOE-A-2027-26",
+             "control": "2026/106979",
+             "titulo": "Resolución de 23 de diciembre de 2026, del Ayuntamiento de Mijas (Málaga), referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+             "url_pdf": {
+              "szBytes": "190751",
+              "szKBytes": "186",
+              "pagina_inicial": "40",
+              "pagina_final": "40",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-26.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-26",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-26"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpos docentes universitarios",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-27",
+             "control": "2026/20764",
+             "titulo": "Resolución de 15 de diciembre de 2026, de la Universidad de La Rioja, por la que se declara concluido el procedimiento y desierta plaza de Profesor Titular de Universidad.",
+             "url_pdf": {
+              "szBytes": "191787",
+              "szKBytes": "187",
+              "pagina_inicial": "41",
+              "pagina_final": "41",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-27.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-27",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-27"
+            },
+            {
+             "identificador": "BOE-A-2027-28",
+             "control": "2026/20765",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Universidad de Granada, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "268361",
+              "szKBytes": "262",
+              "pagina_inicial": "42",
+              "pagina_final": "50",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-28.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-28",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-28"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "3",
+       "nombre": "III. Otras disposiciones",
+       "departamento": [
+        {
+         "codigo": "1820",
+         "nombre": "CONSEJO GENERAL DEL PODER JUDICIAL",
+         "epigrafe": [
+          {
+           "nombre": "Tribunales de Instancia",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-29",
+             "control": "2026/20766",
+             "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se dejan sin efecto los acuerdos de especialización de los antiguos Juzgados de Familia que constituyen la actual Sección de Familia, Infancia y Capacidad del Tribunal de Instancia de Bilbao.",
+             "url_pdf": {
+              "szBytes": "192261",
+              "szKBytes": "188",
+              "pagina_inicial": "51",
+              "pagina_final": "51",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-29.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-29",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-29"
+            },
+            {
+             "identificador": "BOE-A-2027-30",
+             "control": "2026/20767",
+             "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se dejan sin efecto los acuerdos de especialización de los antiguos Juzgados de Familia que constituyen la actual Sección de Familia, Infancia y Capacidad del Tribunal de Instancia de San Sebastián.",
+             "url_pdf": {
+              "szBytes": "192092",
+              "szKBytes": "188",
+              "pagina_inicial": "52",
+              "pagina_final": "52",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-30.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-30",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-30"
+            },
+            {
+             "identificador": "BOE-A-2027-31",
+             "control": "2026/20768",
+             "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se dejan sin efecto los acuerdos de especialización de los antiguos Juzgados de Familia que constituyen la actual Sección de Familia, Infancia y Capacidad del Tribunal de Instancia de Barakaldo.",
+             "url_pdf": {
+              "szBytes": "192304",
+              "szKBytes": "188",
+              "pagina_inicial": "53",
+              "pagina_final": "53",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-31.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-31",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-31"
+            },
+            {
+             "identificador": "BOE-A-2027-32",
+             "control": "2026/20769",
+             "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se modifican los acuerdos de especialización de las plazas de la Sección de Familia, Infancia y Capacidad de los Tribunales de Instancia de Lleida, Girona, Badalona, Granollers, Mataró, Sabadell y Terrassa.",
+             "url_pdf": {
+              "szBytes": "193246",
+              "szKBytes": "189",
+              "pagina_inicial": "54",
+              "pagina_final": "54",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-32.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-32",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-32"
+            }
+           ]
+          },
+          {
+           "nombre": "Tribunales Superiores de Justicia",
+           "item": {
+            "identificador": "BOE-A-2027-33",
+            "control": "2026/20917",
+            "titulo": "Acuerdo de 22 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se toma conocimiento del Acuerdo adoptado por la Sala de Gobierno del Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla el 30 de noviembre de 2026, en relación con la actualización de la distribución de Consejerías.",
+            "url_pdf": {
+             "szBytes": "191847",
+             "szKBytes": "187",
+             "pagina_inicial": "55",
+             "pagina_final": "55",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-33.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-33",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-33"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9562",
+         "nombre": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2027-34",
+            "control": "2026/20770",
+            "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre el Consorcio Centro Sefarad-Israel y la Federación de Comunidades Judías de España, para la organización de la VIII Cumbre de la Plataforma «Erensya».",
+            "url_pdf": {
+             "szBytes": "217781",
+             "szKBytes": "213",
+             "pagina_inicial": "56",
+             "pagina_final": "59",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-34.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-34",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-34"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Recursos",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-35",
+             "control": "2026/20386",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255600",
+              "szKBytes": "250",
+              "pagina_inicial": "60",
+              "pagina_final": "70",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-35.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-35",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-35"
+            },
+            {
+             "identificador": "BOE-A-2027-36",
+             "control": "2026/20387",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "253390",
+              "szKBytes": "247",
+              "pagina_inicial": "71",
+              "pagina_final": "81",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-36.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-36",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-36"
+            },
+            {
+             "identificador": "BOE-A-2027-37",
+             "control": "2026/20388",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255271",
+              "szKBytes": "249",
+              "pagina_inicial": "82",
+              "pagina_final": "92",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-37.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-37",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-37"
+            },
+            {
+             "identificador": "BOE-A-2027-38",
+             "control": "2026/20389",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254233",
+              "szKBytes": "248",
+              "pagina_inicial": "93",
+              "pagina_final": "103",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-38.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-38",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-38"
+            },
+            {
+             "identificador": "BOE-A-2027-39",
+             "control": "2026/20390",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254868",
+              "szKBytes": "249",
+              "pagina_inicial": "104",
+              "pagina_final": "114",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-39.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-39",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-39"
+            },
+            {
+             "identificador": "BOE-A-2027-40",
+             "control": "2026/20391",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254804",
+              "szKBytes": "249",
+              "pagina_inicial": "115",
+              "pagina_final": "125",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-40.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-40",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-40"
+            },
+            {
+             "identificador": "BOE-A-2027-41",
+             "control": "2026/20392",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254036",
+              "szKBytes": "248",
+              "pagina_inicial": "126",
+              "pagina_final": "136",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-41.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-41",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-41"
+            },
+            {
+             "identificador": "BOE-A-2027-42",
+             "control": "2026/20393",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "258248",
+              "szKBytes": "252",
+              "pagina_inicial": "137",
+              "pagina_final": "147",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-42.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-42",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-42"
+            },
+            {
+             "identificador": "BOE-A-2027-43",
+             "control": "2026/20394",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación negativa del registrador de la propiedad de Quintanar de la Orden, suspendiendo la inscripción una escritura de compraventa.",
+             "url_pdf": {
+              "szBytes": "241323",
+              "szKBytes": "236",
+              "pagina_inicial": "148",
+              "pagina_final": "155",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-43.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-43",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-43"
+            },
+            {
+             "identificador": "BOE-A-2027-44",
+             "control": "2026/20395",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Picassent n.º 1 a inscribir el apartado de un artículo de los estatutos de una comunidad aprobados en junta por unanimidad y elevados a público mediante escritura.",
+             "url_pdf": {
+              "szBytes": "259876",
+              "szKBytes": "254",
+              "pagina_inicial": "156",
+              "pagina_final": "168",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-44.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-44",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-44"
+            },
+            {
+             "identificador": "BOE-A-2027-45",
+             "control": "2026/20396",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Tudela n.º 1 a inscribir una escritura titulada como «aceptación de herencia».",
+             "url_pdf": {
+              "szBytes": "275974",
+              "szKBytes": "270",
+              "pagina_inicial": "169",
+              "pagina_final": "182",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-45.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-45",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-45"
+            },
+            {
+             "identificador": "BOE-A-2027-46",
+             "control": "2026/20397",
+             "titulo": "Resolución de 10 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Vigo n.º 2, por la que se suspende la inscripción de la asignación a una vivienda de una plaza de garaje y bodega en un acta de cesión de remate, sin que constaran especificados en el procedimiento de ejecución.",
+             "url_pdf": {
+              "szBytes": "272091",
+              "szKBytes": "266",
+              "pagina_inicial": "183",
+              "pagina_final": "196",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-46.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-46",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-46"
+            },
+            {
+             "identificador": "BOE-A-2027-47",
+             "control": "2026/20398",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "253946",
+              "szKBytes": "248",
+              "pagina_inicial": "197",
+              "pagina_final": "207",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-47.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-47",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-47"
+            },
+            {
+             "identificador": "BOE-A-2027-48",
+             "control": "2026/20399",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254963",
+              "szKBytes": "249",
+              "pagina_inicial": "208",
+              "pagina_final": "218",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-48.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-48",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-48"
+            },
+            {
+             "identificador": "BOE-A-2027-49",
+             "control": "2026/20400",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "253995",
+              "szKBytes": "248",
+              "pagina_inicial": "219",
+              "pagina_final": "229",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-49.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-49",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-49"
+            },
+            {
+             "identificador": "BOE-A-2027-50",
+             "control": "2026/20402",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "253887",
+              "szKBytes": "248",
+              "pagina_inicial": "230",
+              "pagina_final": "240",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-50.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-50",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-50"
+            },
+            {
+             "identificador": "BOE-A-2027-51",
+             "control": "2026/20403",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "261813",
+              "szKBytes": "256",
+              "pagina_inicial": "241",
+              "pagina_final": "251",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-51.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-51",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-51"
+            },
+            {
+             "identificador": "BOE-A-2027-52",
+             "control": "2026/20404",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255056",
+              "szKBytes": "249",
+              "pagina_inicial": "252",
+              "pagina_final": "262",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-52.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-52",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-52"
+            },
+            {
+             "identificador": "BOE-A-2027-53",
+             "control": "2026/20405",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255220",
+              "szKBytes": "249",
+              "pagina_inicial": "263",
+              "pagina_final": "273",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-53.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-53",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-53"
+            },
+            {
+             "identificador": "BOE-A-2027-54",
+             "control": "2026/20406",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "260101",
+              "szKBytes": "254",
+              "pagina_inicial": "274",
+              "pagina_final": "284",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-54.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-54",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-54"
+            },
+            {
+             "identificador": "BOE-A-2027-55",
+             "control": "2026/20407",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "253953",
+              "szKBytes": "248",
+              "pagina_inicial": "285",
+              "pagina_final": "295",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-55.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-55",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-55"
+            },
+            {
+             "identificador": "BOE-A-2027-56",
+             "control": "2026/20408",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255783",
+              "szKBytes": "250",
+              "pagina_inicial": "296",
+              "pagina_final": "306",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-56.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-56",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-56"
+            },
+            {
+             "identificador": "BOE-A-2027-57",
+             "control": "2026/20409",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254515",
+              "szKBytes": "249",
+              "pagina_inicial": "307",
+              "pagina_final": "317",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-57.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-57",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-57"
+            },
+            {
+             "identificador": "BOE-A-2027-58",
+             "control": "2026/20410",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "256395",
+              "szKBytes": "250",
+              "pagina_inicial": "318",
+              "pagina_final": "328",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-58.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-58",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-58"
+            },
+            {
+             "identificador": "BOE-A-2027-59",
+             "control": "2026/20411",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254097",
+              "szKBytes": "248",
+              "pagina_inicial": "329",
+              "pagina_final": "339",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-59.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-59",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-59"
+            },
+            {
+             "identificador": "BOE-A-2027-60",
+             "control": "2026/20412",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254033",
+              "szKBytes": "248",
+              "pagina_inicial": "340",
+              "pagina_final": "350",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-60.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-60",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-60"
+            },
+            {
+             "identificador": "BOE-A-2027-61",
+             "control": "2026/20413",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "254895",
+              "szKBytes": "249",
+              "pagina_inicial": "351",
+              "pagina_final": "361",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-61.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-61",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-61"
+            },
+            {
+             "identificador": "BOE-A-2027-62",
+             "control": "2026/20414",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "255144",
+              "szKBytes": "249",
+              "pagina_inicial": "362",
+              "pagina_final": "372",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-62.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-62",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-62"
+            },
+            {
+             "identificador": "BOE-A-2027-63",
+             "control": "2026/20415",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Madrid n.º 52 a inscribir determinados extremos de un convenio regulador de divorcio y que afectan a una finca registral.",
+             "url_pdf": {
+              "szBytes": "234559",
+              "szKBytes": "229",
+              "pagina_inicial": "373",
+              "pagina_final": "380",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-63.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-63",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-63"
+            },
+            {
+             "identificador": "BOE-A-2027-64",
+             "control": "2026/20416",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Sagunto n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+             "url_pdf": {
+              "szBytes": "217031",
+              "szKBytes": "212",
+              "pagina_inicial": "381",
+              "pagina_final": "385",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-64.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-64",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-64"
+            },
+            {
+             "identificador": "BOE-A-2027-65",
+             "control": "2026/20417",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Pastrana-Sacedón, por la que se deniega la inscripción de la representación gráfica georreferenciada catastral de una finca urbana y se da por concluido el expediente regulado en el artículo 199 de la Ley Hipotecaria.",
+             "url_pdf": {
+              "szBytes": "263612",
+              "szKBytes": "257",
+              "pagina_inicial": "386",
+              "pagina_final": "398",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-65.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-65",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-65"
+            },
+            {
+             "identificador": "BOE-A-2027-66",
+             "control": "2026/20418",
+             "titulo": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra un asiento de inscripción practicada, tras la tramitación de un expediente del artículo 201.3.b) de la Ley Hipotecaria, firmada por el registrador de la propiedad de Palencia n.º 2.",
+             "url_pdf": {
+              "szBytes": "254807",
+              "szKBytes": "249",
+              "pagina_inicial": "399",
+              "pagina_final": "410",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-66.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-66",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-66"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2027-67",
+            "control": "2026/20771",
+            "titulo": "Resolución de 23 de diciembre de 2026, del Consorcio de la Zona Franca de Vigo, por la que se publica el Convenio con la Asociación de Industriales Metalúrgicos de Galicia, para la promoción y participación en Mindtech 2027 y 2029.",
+            "url_pdf": {
+             "szBytes": "228038",
+             "szKBytes": "223",
+             "pagina_inicial": "411",
+             "pagina_final": "415",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-67.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-67",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-67"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2027-68",
+            "control": "2026/21025",
+            "titulo": "Resolución de 23 de noviembre de 2026, de la Entidad Pública Empresarial ENAIRE, por la que se publica el Convenio con Ingeniería y Economía del Transporte, S.M.E., M.P., SA, y Servicios y Estudios para la Navegación Aérea y la Seguridad Aeronáutica, S.M.E., M.P., SA, para la participación conjunta en el Congreso Airspace World 2027, que se celebrará del 25 al 27 de mayo de 2027 en Lisboa (Portugal).",
+            "url_pdf": {
+             "szBytes": "231735",
+             "szKBytes": "226",
+             "pagina_inicial": "416",
+             "pagina_final": "421",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-68.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-68",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-68"
+           }
+          },
+          {
+           "nombre": "Sellos de correos",
+           "item": {
+            "identificador": "BOE-A-2027-69",
+            "control": "2026/20945",
+            "titulo": "Resolución de 17 de diciembre de 2026, conjunta de las Subsecretarías de Transportes y Movilidad Sostenible y de Hacienda, sobre emisión y puesta en circulación de dos series de sellos de correo denominadas «Serie bàsica. - 2027. Bandera y Escudo. Principat d'Andorra» y «Museus. - 2027. Creu espinosa de Sant Serni de Nagol. Principat d'Andorra».",
+            "url_pdf": {
+             "szBytes": "203090",
+             "szKBytes": "198",
+             "pagina_inicial": "422",
+             "pagina_final": "423",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-69.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-69",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-69"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9590",
+         "nombre": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+         "epigrafe": [
+          {
+           "nombre": "Condecoraciones",
+           "item": {
+            "identificador": "BOE-A-2027-70",
+            "control": "2026/20600",
+            "titulo": "Resolución de 18 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se concede el ingreso en la Real Orden del Mérito Deportivo, en sus diferentes categorías.",
+            "url_pdf": {
+             "szBytes": "221961",
+             "szKBytes": "217",
+             "pagina_inicial": "424",
+             "pagina_final": "428",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-70.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-70",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-70"
+           }
+          },
+          {
+           "nombre": "Convenios",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-71",
+             "control": "2026/20775",
+             "titulo": "Resolución de 15 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se publica el Convenio con el Centro de Formación Instituto Format, para la realización de acciones conjuntas que faciliten la formación e inserción laboral de los deportistas de alto nivel y alto rendimiento en el marco del Programa de Atención al Deportista.",
+             "url_pdf": {
+              "szBytes": "249202",
+              "szKBytes": "243",
+              "pagina_inicial": "429",
+              "pagina_final": "437",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-71.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-71",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-71"
+            },
+            {
+             "identificador": "BOE-A-2027-72",
+             "control": "2026/20421",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Rusadir de Melilla.",
+             "url_pdf": {
+              "szBytes": "564232",
+              "szKBytes": "551",
+              "pagina_inicial": "438",
+              "pagina_final": "494",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-72.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-72",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-72"
+            },
+            {
+             "identificador": "BOE-A-2027-73",
+             "control": "2026/20777",
+             "titulo": "Resolución de 17 de diciembre de 2026, de la Secretaría General Técnica, por la que se publican Convenios para el desarrollo de estancias formativas del alumnado del Instituto de Educación Secundaria Leopoldo Queipo de Melilla.",
+             "url_pdf": {
+              "szBytes": "723939",
+              "szKBytes": "707",
+              "pagina_inicial": "495",
+              "pagina_final": "575",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-73.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-73",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-73"
+            },
+            {
+             "identificador": "BOE-A-2027-74",
+             "control": "2026/20949",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Fundación Ángel Llorca, en materia de formación permanente del profesorado.",
+             "url_pdf": {
+              "szBytes": "218210",
+              "szKBytes": "213",
+              "pagina_inicial": "576",
+              "pagina_final": "579",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-74.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-74",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-74"
+            },
+            {
+             "identificador": "BOE-A-2027-75",
+             "control": "2026/21026",
+             "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Federación de Sindicatos Independientes de Enseñanza del Estado Español, en materia de formación permanente del profesorado.",
+             "url_pdf": {
+              "szBytes": "216911",
+              "szKBytes": "212",
+              "pagina_inicial": "580",
+              "pagina_final": "584",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-75.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-75",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-75"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma de Cataluña. Convenio",
+           "item": {
+            "identificador": "BOE-A-2027-76",
+            "control": "2026/20787",
+            "titulo": "Resolución de 18 de diciembre de 2026, de la Dirección General del Agua, por la que se publica el Convenio con la Generalitat de Cataluña, para la financiación y construcción de las ITAM de Tordera II Foix.",
+            "url_pdf": {
+             "szBytes": "276934",
+             "szKBytes": "270",
+             "pagina_inicial": "585",
+             "pagina_final": "593",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-76.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-76",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-76"
+           }
+          },
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2027-77",
+            "control": "2026/20785",
+            "titulo": "Resolución de 15 de diciembre de 2026, de la Confederación Hidrográfica del Miño-Sil, O.A., por la que se publica el Convenio con la Asociación de Traídas de Agua, para la realización de un estudio sobre el régimen económico del uso del agua.",
+            "url_pdf": {
+             "szBytes": "276013",
+             "szKBytes": "270",
+             "pagina_inicial": "594",
+             "pagina_final": "603",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-77.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-77",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-77"
+           }
+          },
+          {
+           "nombre": "Espacios naturales",
+           "item": {
+            "identificador": "BOE-A-2027-78",
+            "control": "2026/20603",
+            "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Biodiversidad, Bosques y Desertificación, por la que se actualiza el Inventario español de zonas húmedas, integrando la modificación de la delimitación cartográfica de 27 humedales y la corrección de la adscripción provincial de 3 humedales de la Comunidad Autónoma de Andalucía.",
+            "url_pdf": {
+             "szBytes": "16685660",
+             "szKBytes": "16295",
+             "pagina_inicial": "604",
+             "pagina_final": "633",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-78.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-78",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-78"
+           }
+          },
+          {
+           "nombre": "Impacto ambiental",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-79",
+             "control": "2026/20338",
+             "titulo": "Resolución de 1 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Instalación de almacenamiento con baterías Aguasvivas, de 41,39 MW de potencia instalada, y para una parte de su infraestructura de evacuación, en la provincia de Zaragoza».",
+             "url_pdf": {
+              "szBytes": "591260",
+              "szKBytes": "577",
+              "pagina_inicial": "634",
+              "pagina_final": "645",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-79.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-79",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-79"
+            },
+            {
+             "identificador": "BOE-A-2027-80",
+             "control": "2026/20605",
+             "titulo": "Resolución de 15 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Sistema de almacenamiento energético BESS \"Las Capillas\", hibridado con el parque fotovoltaico \"Las Capillas\", en la provincia de Zamora».",
+             "url_pdf": {
+              "szBytes": "1920216",
+              "szKBytes": "1875",
+              "pagina_inicial": "646",
+              "pagina_final": "662",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-80.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-80",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-80"
+            }
+           ]
+          },
+          {
+           "nombre": "Instalaciones eléctricas",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-81",
+             "control": "2026/20336",
+             "titulo": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Recova Solar, SLU, autorización administrativa previa de modificaciones, autorización administrativa de construcción de las modificaciones y declaración de utilidad pública de las modificaciones para la instalación fotovoltaica Recova Solar Ampliación, de 50,40 MW de potencia instalada, y su infraestructura de evacuación, en Colmenar de Oreja (Madrid).",
+             "url_pdf": {
+              "szBytes": "297179",
+              "szKBytes": "290",
+              "pagina_inicial": "663",
+              "pagina_final": "671",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-81.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-81",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-81"
+            },
+            {
+             "identificador": "BOE-A-2027-82",
+             "control": "2026/20337",
+             "titulo": "Resolución de 23 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Enel Green Power España, SL, de autorización administrativa previa y autorización administrativa de construcción de la instalación de almacenamiento por baterías «Moeche Storage», de 10,5 MW de potencia instalada, y su infraestructura de evacuación, para su hibridación con el parque eólico «Moeche», de 50,4 MW de potencia instalada, en Moeche (A Coruña).",
+             "url_pdf": {
+              "szBytes": "219752",
+              "szKBytes": "215",
+              "pagina_inicial": "672",
+              "pagina_final": "676",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-82.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-82",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-82"
+            },
+            {
+             "identificador": "BOE-A-2027-83",
+             "control": "2026/20604",
+             "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Política Energética y Minas, por la que se desestima la solicitud de Iberdrola Renovables Andalucía, SAU, de autorización administrativa previa y autorización administrativa de construcción de la instalación híbrida fotovoltaica «FV HIB Ferreira 2», de 38,74 MW de potencia instalada, así como su infraestructura de evacuación, en la provincia de Granada.",
+             "url_pdf": {
+              "szBytes": "228232",
+              "szKBytes": "223",
+              "pagina_inicial": "677",
+              "pagina_final": "682",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-83.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-83",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-83"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9588",
+         "nombre": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+         "epigrafe": [
+          {
+           "nombre": "Ayudas",
+           "item": {
+            "identificador": "BOE-A-2027-84",
+            "control": "2026/21164",
+            "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría de Estado de Derechos Sociales, por la que se corrigen errores en la de 26 de junio de 2026, por la que se inicia el procedimiento para la selección de operaciones de acompañamiento a recursos residenciales del sistema de protección a la infancia (medida 7.L.03) y de formación de profesionales (medida 7.L.04), a cofinanciar por el Fondo Social Europeo Plus (FSE+), el marco del Programa de Inclusión Social, Garantía Infantil y Lucha contra la Pobreza.",
+            "url_pdf": {
+             "szBytes": "193889",
+             "szKBytes": "189",
+             "pagina_inicial": "683",
+             "pagina_final": "683",
+             "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-84.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-84",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-84"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9565",
+         "nombre": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Comunidades autónomas. Convenio",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-85",
+             "control": "2026/20793",
+             "titulo": "Resolución de 18 de diciembre de 2026 de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio entre el Centro Andaluz de Investigación en Biología Molecular y Medicina Regenerativa, la Universidad de Valladolid y la Universidad del País Vasco/Euskal Herriko Unibertsitatea, para la ejecución del proyecto y el reparto de fondos con motivo de la IX convocatoria del Premio Jóvenes Investigadores de la Fundación AstraZeneca.",
+             "url_pdf": {
+              "szBytes": "321821",
+              "szKBytes": "314",
+              "pagina_inicial": "684",
+              "pagina_final": "698",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-85.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-85",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-85"
+            },
+            {
+             "identificador": "BOE-A-2027-86",
+             "control": "2026/20794",
+             "titulo": "Resolución de 18 de diciembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio con la Universidad de Zaragoza, la Universidad de Oviedo, la Universitat Autònoma de Barcelona, la Universidad de Santiago de Compostela, la Universidad de Castilla-La Mancha, la Universidad de Sevilla, la Universidad Autónoma de Madrid, la Universidad Complutense de Madrid, la Universidad del País Vasco/Euskal Herriko Unibersitatea, la Universidad de Alicante, la Universitat Jaume I, para dar continuidad y establecer el funcionamiento de la Red ORFEO-CINQA como Centro Virtual de Innovación en Química Avanzada.",
+             "url_pdf": {
+              "szBytes": "299012",
+              "szKBytes": "292",
+              "pagina_inicial": "699",
+              "pagina_final": "715",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-86.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-86",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-86"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Planes de estudios",
+           "item": [
+            {
+             "identificador": "BOE-A-2027-87",
+             "control": "2026/20615",
+             "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica el plan de estudios de Máster Universitario en Asistencia y Gestión en las Emergencias Extrahospitalarias.",
+             "url_pdf": {
+              "szBytes": "208242",
+              "szKBytes": "203",
+              "pagina_inicial": "716",
+              "pagina_final": "716",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-87.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-87",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-87"
+            },
+            {
+             "identificador": "BOE-A-2027-88",
+             "control": "2026/20616",
+             "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica el plan de estudios de Máster Universitario en Biomedical Research and Industry.",
+             "url_pdf": {
+              "szBytes": "204526",
+              "szKBytes": "200",
+              "pagina_inicial": "717",
+              "pagina_final": "717",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-88.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-88",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-88"
+            },
+            {
+             "identificador": "BOE-A-2027-89",
+             "control": "2026/20617",
+             "titulo": "Resolución de 19 de octubre de 2026, de la Universidad de Vic-Universidad Central de Catalunya, por la que se publica el plan de estudios de Máster Universitario en Gestión de Datos y Transformación Empresarial.",
+             "url_pdf": {
+              "szBytes": "205022",
+              "szKBytes": "200",
+              "pagina_inicial": "718",
+              "pagina_final": "718",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-89.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-89",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-89"
+            },
+            {
+             "identificador": "BOE-A-2027-90",
+             "control": "2026/20618",
+             "titulo": "Resolución de 19 de noviembre de 2026, de la Universidad de Huelva, por la que se publica el plan de estudios de Máster Universitario en Atención a las Personas con Necesidades Específicas de Apoyo Educativo desde una Mirada Inclusiva.",
+             "url_pdf": {
+              "szBytes": "222489",
+              "szKBytes": "217",
+              "pagina_inicial": "719",
+              "pagina_final": "720",
+              "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-90.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-90",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-90"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "5B",
+       "nombre": "V. Anuncios. - B. Otros anuncios oficiales",
+       "departamento": {
+        "codigo": "9536",
+        "nombre": "OTROS ENTES",
+        "texto": {
+         "item": [
+          {
+           "identificador": "BOE-B-2027-1",
+           "titulo": "Anuncio de la Comunidad de Regantes de Aguas Subterráneas El Hondo de Almansa sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202601",
+            "szKBytes": "198",
+            "pagina_inicial": "1",
+            "pagina_final": "1",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-1.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-1",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-1"
+          },
+          {
+           "identificador": "BOE-B-2027-2",
+           "titulo": "Anuncio de la Comunidad de Regantes Margen Derecha del Río Bembézar sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "203380",
+            "szKBytes": "199",
+            "pagina_inicial": "2",
+            "pagina_final": "2",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-2.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-2",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-2"
+          },
+          {
+           "identificador": "BOE-B-2027-3",
+           "titulo": "Anuncio de la Comunidad de Regantes Agramasón, Benalúa, Palomar y Ceque sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201923",
+            "szKBytes": "197",
+            "pagina_inicial": "3",
+            "pagina_final": "3",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-3.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-3",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-3"
+          },
+          {
+           "identificador": "BOE-B-2027-4",
+           "titulo": "Anuncio de la Colectividad de Regantes número 7 de los Canales de Urgell sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201427",
+            "szKBytes": "197",
+            "pagina_inicial": "4",
+            "pagina_final": "4",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-4.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-4",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-4"
+          },
+          {
+           "identificador": "BOE-B-2027-5",
+           "titulo": "Anuncio de la Comunidad de Regantes del Trasvase Tajo-Segura comarcas Calasparra-Cieza sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201277",
+            "szKBytes": "197",
+            "pagina_inicial": "5",
+            "pagina_final": "5",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-5.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-5",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-5"
+          },
+          {
+           "identificador": "BOE-B-2027-6",
+           "titulo": "Anuncio de la Comunidad de Regantes de Fuencaliente, sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201657",
+            "szKBytes": "197",
+            "pagina_inicial": "6",
+            "pagina_final": "6",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-6.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-6",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-6"
+          },
+          {
+           "identificador": "BOE-B-2027-7",
+           "titulo": "Anuncio de la Comunidad de Regantes Fuente del Pantano de Tazona sobre convocatoria de Junta General Ordinaria.",
+           "url_pdf": {
+            "szBytes": "204059",
+            "szKBytes": "199",
+            "pagina_inicial": "7",
+            "pagina_final": "7",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-7.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-7",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-7"
+          },
+          {
+           "identificador": "BOE-B-2027-8",
+           "titulo": "Anuncio de la Comunidad de Regantes y Usuarios de la Acequia de Aynadamar sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201666",
+            "szKBytes": "197",
+            "pagina_inicial": "8",
+            "pagina_final": "8",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-8.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-8",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-8"
+          },
+          {
+           "identificador": "BOE-B-2027-9",
+           "titulo": "Anuncio de la Comunidad de Regantes del Canal Imperial de Aragón de la Villa de Buñuel sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201508",
+            "szKBytes": "197",
+            "pagina_inicial": "9",
+            "pagina_final": "9",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-9.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-9",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-9"
+          },
+          {
+           "identificador": "BOE-B-2027-10",
+           "titulo": "Anuncio de la Comunidad de Regantes de Illana y Leganiel sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202618",
+            "szKBytes": "198",
+            "pagina_inicial": "10",
+            "pagina_final": "10",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-10.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-10",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-10"
+          },
+          {
+           "identificador": "BOE-B-2027-11",
+           "titulo": "Anuncio de la Comunidad de Regantes La Norieta sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201375",
+            "szKBytes": "197",
+            "pagina_inicial": "11",
+            "pagina_final": "11",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-11.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-11",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-11"
+          },
+          {
+           "identificador": "BOE-B-2027-12",
+           "titulo": "Anuncio de la Comunidad de Regantes del Heredamiento Regante de Molina de Segura sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "206434",
+            "szKBytes": "202",
+            "pagina_inicial": "12",
+            "pagina_final": "13",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-12.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-12",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-12"
+          },
+          {
+           "identificador": "BOE-B-2027-13",
+           "titulo": "Anuncio de la Comunidad de Usuarios de San Bartolomé (Taboexa, As Neves) sobre convocatoria de Junta General Ordinaria.",
+           "url_pdf": {
+            "szBytes": "208459",
+            "szKBytes": "204",
+            "pagina_inicial": "14",
+            "pagina_final": "15",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-13.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-13",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-13"
+          },
+          {
+           "identificador": "BOE-B-2027-14",
+           "titulo": "Anuncio de la Comunidad de Regantes El Santillán sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202584",
+            "szKBytes": "198",
+            "pagina_inicial": "16",
+            "pagina_final": "16",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-14.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-14",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-14"
+          },
+          {
+           "identificador": "BOE-B-2027-15",
+           "titulo": "Anuncio de la Comunidad de Regantes de Fuencaliente, Colectividad de Almazaruca sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201623",
+            "szKBytes": "197",
+            "pagina_inicial": "17",
+            "pagina_final": "17",
+            "texto": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-B-2027-15.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2027-15",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2027-15"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

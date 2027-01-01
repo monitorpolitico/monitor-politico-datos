@@ -1,0 +1,43 @@
+{
+ "fecha": "2027-01-01",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20270101",
+ "formato": "json",
+ "total_items": 105,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2027-1",
+   "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Grado y su inscripción en el Registro de Universidades, Centros y Títulos.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Títulos académicos",
+   "url_pdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-1.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-1"
+  },
+  {
+   "id": "BOE-A-2027-2",
+   "titulo": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Máster y su inscripción en el Registro de Universidades, Centros y Títulos.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Títulos académicos",
+   "url_pdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-2.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-2"
+  },
+  {
+   "id": "BOE-A-2027-3",
+   "titulo": "Resolución de 23 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Doctor o Doctora y su inscripción en el Registro de Universidades, Centros y Títulos.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+   "epigrafe": "Títulos académicos",
+   "url_pdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-3.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-3"
+  }
+ ],
+ "secciones": [
+  "I. Disposiciones generales",
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "V. Anuncios. - B. Otros anuncios oficiales"
+ ],
+ "generado": "2027-01-01T09:15+01:00"
+}
