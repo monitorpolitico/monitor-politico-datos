@@ -1,53 +1,53 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,436",
+   "valor": "1,470",
    "u": "€ por litro",
-   "fecha": "2026-12-28",
-   "cambio": "Casi igual: 0,4 céntimos más que una semana antes (1,432). El 1 de enero la rebaja del impuesto baja de 20 a 15 céntimos por litro en la gasolina",
-   "tend": "igual",
+   "fecha": "2027-01-01",
+   "cambio": "3,4 céntimos más que el 28 de diciembre (1,436, con datos de otra fuente). Desde hoy, la rebaja del impuesto de la gasolina baja de 20 a 15 céntimos por litro",
+   "tend": "sube",
    "fuente": {
-    "t": "Precios comunicados por las gasolineras (QuéCuestaHoy), vía Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-28-diciembre-2026/"
+    "t": "Precios que las gasolineras comunican al Ministerio para la Transición Ecológica, vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-hoy-1-enero-2027/"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,601",
+   "valor": "1,597",
    "u": "€ por litro",
-   "fecha": "2026-12-28",
-   "cambio": "Casi igual: 0,4 céntimos menos que una semana antes (1,605)",
+   "fecha": "2027-01-01",
+   "cambio": "Casi igual: 0,4 céntimos menos que el 28 de diciembre (1,601, con datos de otra fuente). La rebaja del diésel sigue en 20 céntimos por litro",
    "tend": "igual",
    "fuente": {
-    "t": "Precios comunicados por las gasolineras (QuéCuestaHoy), vía Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-28-diciembre-2026/"
+    "t": "Precios que las gasolineras comunican al Ministerio para la Transición Ecológica, vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-hoy-1-enero-2027/"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "90,15",
+   "valor": "90,33",
    "u": "dólares por barril",
-   "fecha": "2026-12-28",
-   "cambio": "65 centavos menos que el 24 de diciembre (un 0,72% menos), por las dudas sobre el diálogo entre Estados Unidos e Irán",
-   "tend": "baja",
+   "fecha": "2026-12-31",
+   "cambio": "Sube un 7,13% en la última sesión del año, por el temor a nuevos ataques entre Estados Unidos e Irán. En todo 2026 ha subido un 48,4% (cerró 2025 en 60,85 dólares)",
+   "tend": "sube",
    "fuente": {
-    "t": "EFE (Swissinfo), contrato de febrero en el mercado de Londres",
-    "url": "https://www.swissinfo.ch/spa/el-brent-baja-0%2c72-%25%2c-hasta-90%2c15-d%c3%b3lares%2c-entre-dudas-sobre-el-di%c3%a1logo-entre-eeuu-e-ir%c3%a1n/92607878"
+    "t": "EFE (Infobae), contrato de marzo en el mercado de Londres",
+    "url": "https://www.infobae.com/america/agencias/2026/12/31/el-brent-sube-un-713-a-9033-dolares-ante-el-aumento-de-la-tension-entre-eeuu-e-iran/"
    }
   },
   {
    "id": "rebaja",
    "n": "Rebaja del impuesto de los carburantes",
-   "valor": "20",
-   "u": "céntimos por litro (15 en la gasolina en enero)",
-   "fecha": "2026-12-22",
-   "cambio": "Hoy, 31 de diciembre, es el último día con 20 céntimos en la gasolina y el diésel. Desde mañana y hasta el 31 de enero: 15 céntimos en la gasolina y 20 en el diésel",
+   "valor": "15",
+   "u": "céntimos por litro en la gasolina (20 en el diésel)",
+   "fecha": "2027-01-01",
+   "cambio": "Desde hoy y hasta el 31 de enero: 15 céntimos en la gasolina (5 menos que en diciembre) y 20 en el diésel. Si sigue después, lo decidirá el nuevo Gobierno",
    "tend": "baja",
    "fuente": {
     "t": "Real Decreto-ley 49/2026 (BOE, 22 de diciembre) y La Moncloa",
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "veto-gnl-ruso-1-enero-2027",
+   "fecha": "2027-01-01",
+   "region": "Unión Europea",
+   "tema": "energia",
+   "titular": "La UE prohíbe desde hoy el gas ruso que llega en barco con contratos largos",
+   "txt": "Desde hoy, 1 de enero, la Unión Europea ya no permite importar gas natural licuado (GNL) ruso, el que llega en barco, con contratos de larga duración. Es un paso del calendario que aprobó la UE para dejar el gas ruso: el de gasoducto con contratos largos acaba el 30 de septiembre de 2027, y algunos países podrán alargarlo hasta noviembre.",
+   "claro": "Rusia fue el tercer proveedor de gas de España: el 14,1% del gas que llegó entre enero y noviembre de 2026, todo en barco, según Enagás. Ese gas tendrá que venir de otros países, como Argelia o Estados Unidos. Enagás dice que España está preparada; Naturgy avisa de que los precios pueden subir. Ninguna fuente da todavía una cifra de cuánto se notará en la factura.",
+   "src": "Roams (con datos de Enagás) y Qué!",
+   "url": "https://roams.es/actualidad/energia/espana-perdera-enero-tercer-proveedor-gas-aporta-14-suministro/",
+   "tipo": "prensa"
+  },
   {
    "id": "cuba-sin-negociacion-30-diciembre",
    "fecha": "2026-12-30",
@@ -226,18 +238,6 @@
    "tipo": "prensa"
   },
   {
-   "id": "bce-hernandez-de-cos-confirmado",
-   "fecha": "2026-12-16",
-   "region": "Unión Europea",
-   "tema": "ue",
-   "titular": "Los líderes de la UE confirman a Hernández de Cos como presidente del BCE",
-   "txt": "Los jefes de Estado y de Gobierno de la UE, reunidos en Bruselas, aprobaron el nombramiento de Pablo Hernández de Cos, exgobernador del Banco de España, como presidente del Banco Central Europeo. Su mandato dura ocho años y no se puede renovar; empieza en febrero de 2027, cuando se va Christine Lagarde. Antes le habían respaldado el Consejo de Gobierno del BCE y el Parlamento Europeo. En la misma reunión se aplazó, a petición de España, el debate del presupuesto europeo hasta que haya Gobierno nuevo.",
-   "claro": "Cómo afecta a España: es el primer español al frente del BCE, que fija los tipos de interés del euro, de los que dependen las hipotecas variables y los préstamos.",
-   "src": "El Independiente y Demócrata",
-   "url": "https://www.elindependiente.com/economia/2026/12/16/la-ue-ratifica-el-nombramiento-de-hernandez-de-cos-como-nuevo-presidente-del-bce/",
-   "tipo": "prensa"
-  },
-  {
    "id": "pesca-acuerdo-2027",
    "fecha": "2026-12-16",
    "region": "Unión Europea",
@@ -323,6 +323,10 @@
   {
    "fecha": "",
    "txt": "Nueva fecha para que el Parlamento Europeo vote el acuerdo sobre Gibraltar: según Europa Press, no antes de febrero."
+  },
+  {
+   "fecha": "2027-09-30",
+   "txt": "Último día para el gas ruso por gasoducto con contratos largos en la UE; algunos países podrán alargarlo hasta noviembre."
   }
  ]
 }

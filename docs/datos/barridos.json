@@ -1,5 +1,140 @@
 [
  {
+  "fecha": "2027-01-01",
+  "titular": "Año nuevo sin presupuestos nuevos: el Estado, Cataluña, la Comunitat Valenciana, Baleares, Murcia y Cantabria empiezan 2027 con cuentas prorrogadas. Feijóo se reunirá con los grupos el 7 de enero, antes de su investidura.",
+  "resumen": [
+   "El Estado empieza 2027 con los presupuestos de 2023, prorrogados por cuarta vez seguida. Según EFE, es la primera vez que pasa en democracia.",
+   "Cataluña, la Comunitat Valenciana, Baleares, Murcia y Cantabria tampoco tienen presupuestos nuevos y siguen con los de años anteriores.",
+   "Feijóo abrirá el 7 de enero una ronda de contactos con los grupos antes de su investidura, el 12 y el 13. El PSOE y UPN irán; ERC, BNG y Compromís, no. A EH Bildu no lo ha convocado.",
+   "Desde hoy, la cotización que va a la hucha de las pensiones (el MEI) sube del 0,9% al 1% del sueldo bruto.",
+   "Hoy no hay BOE. El de ayer publicó la ley de Navarra que reconoce a las víctimas del terrorismo y ayudas para contratar a personas en paro en zonas dañadas por temporales en Andalucía y Extremadura."
+  ],
+  "secciones": [
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Alberto Núñez Feijóo (PP) abrirá el 7 de enero una ronda de contactos con los grupos parlamentarios, antes de su debate de investidura del 12 y el 13 de enero. El PSOE irá: lo representará Arcadi España, ministro de Hacienda en funciones, que pregunta de qué quiere hablar Feijóo mientras no se conoce lo que negocia con Vox. UPN también irá y votará a favor. ERC, BNG y Compromís han dicho que no irán. A EH Bildu no lo ha convocado: según fuentes del PP, porque no condena los años de terrorismo.",
+      "claro": "Esta ronda no es obligatoria: la organiza el candidato para buscar apoyos. Los votos que necesita Feijóo están en PP, Vox y UPN, que suman 186 de 350. Según Demócrata, el PNV busca fecha para reunirse y Junts no hará una reunión en persona.",
+      "src": "La Región y Demócrata",
+      "url": "https://www.laregion.es/espana/feijoo-7-enero-ronda-contactos-investidura-exclusion-bildu_1_20261231-4547899.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "El Estado empieza 2027 con los presupuestos de 2023, prorrogados por cuarta vez seguida. Según EFE, es la primera vez que pasa en democracia. Feijóo ha prometido presentar unos presupuestos nuevos en primavera.",
+      "claro": "Con unos presupuestos prorrogados se siguen pagando sueldos públicos, pensiones y servicios con las cifras del último presupuesto aprobado. Las subidas de este año, como las de las pensiones y el salario mínimo, se han aprobado con decretos.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/31/temas-del-dia-de-efe-espana-del-viernes-1-de-enero-de-2027/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Cinco comunidades empiezan también el año sin presupuestos nuevos. Cataluña prorroga los de 2026, de 49.162 millones, aprobados en julio. La Comunitat Valenciana, también los de 2026, de 33.305 millones. Baleares y la Región de Murcia siguen con los de 2025: en Baleares es el segundo año seguido sin cuentas nuevas, después de no llegar a un acuerdo con Vox. Cantabria sigue con los de 2026, porque su Parlamento rechazó los de 2027 el 22 de diciembre.",
+      "claro": "Las otras doce comunidades, Ceuta y Melilla aparte, ya tienen presupuestos de 2027. Baleares deja los suyos para después de las elecciones autonómicas del 23 de mayo. Cataluña no descarta presentar unos de 2027, aunque lo ve poco probable, según NacióDigital.",
+      "src": "Ara, València Extra, Última Hora, elDiario.es, Murcia Plaza y NacióDigital",
+      "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2779523/baleares-entrara-2027-presupuestos-prorrogados-igual-resto-gobiernos-del-minoria.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "cataluna",
+       "valenciana",
+       "baleares",
+       "murcia",
+       "cantabria"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "Desde hoy sube el Mecanismo de Equidad Intergeneracional (MEI), una cotización extra a la Seguridad Social que va a la hucha de las pensiones: pasa del 0,9% al 1% del sueldo bruto. La empresa paga el 0,83% y el trabajador, el 0,17%; los autónomos pagan el 1% entero. También sube la cuota de solidaridad, que pagan solo los sueldos más altos por la parte que pasa de la base máxima: entre el 1,38% y el 1,75%, según el tramo.",
+      "claro": "Con un sueldo bruto de 2.000 euros al mes pagarás unos 40 céntimos más al mes, según Doble Lectura. La subida ya estaba fijada por ley desde la reforma de pensiones de 2023: no depende del nuevo Gobierno.",
+      "src": "Doble Lectura (guía de cambios de enero)",
+      "url": "https://doblelectura.es/guia/que-cambia-enero-2027",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo",
+       "pensiones"
+      ]
+     },
+     {
+      "txt": "El BOE de ayer publicó un real decreto del Ministerio de Trabajo (Real Decreto 1108/2026) para que el Servicio Público de Empleo Estatal (SEPE) dé subvenciones directas a más ayuntamientos y entidades locales, que no estaban en el reparto de julio, para contratar a personas en paro en la reconstrucción de zonas dañadas por temporales, sobre todo en Andalucía y Extremadura.",
+      "claro": "Si estás en paro en uno de esos municipios, puede haber contratos para trabajos de reconstrucción. No hemos podido abrir el texto para ver qué ayuntamientos entran ni con cuánto dinero.",
+      "src": "BOE (Real Decreto 1108/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo"
+      ],
+      "ccaa": [
+       "andalucia",
+       "extremadura"
+      ]
+     },
+     {
+      "txt": "El BOE publicó también una sentencia del Tribunal Supremo, del 2 de diciembre, que da en parte la razón a la empresa Iberenergia en su recurso contra el 7.º Plan General de Residuos Radiactivos, el plan del Gobierno para los residuos de las centrales nucleares. En octubre, en otras sentencias sobre el mismo plan, el Supremo anuló el coste que se calculaba para cargar los contenedores de combustible gastado y avaló dejar de lado el almacén central de Villar de Cañas (Cuenca), según Merca2.",
+      "claro": "Esos costes los pagan las dueñas de las centrales con una tasa a Enresa, la empresa pública de residuos nucleares. Según Merca2, por ahora la tasa no cambia. No hemos podido abrir el texto de esta sentencia para ver qué anula exactamente.",
+      "src": "BOE (sentencia del Tribunal Supremo) y Merca2",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27600",
+      "tipo": "oficial",
+      "temas": [
+       "energia",
+       "medioambiente"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "El BOE de ayer publicó tres leyes forales de Navarra. La más destacada es la de reconocimiento y reparación de las víctimas del terrorismo (Ley Foral 20/2026), que sustituye a la de 2010 y salió en el Boletín Oficial de Navarra el 4 de diciembre. Da a las víctimas un 30% más de lo que les reconoce el Estado por muerte, heridas o secuestro, además de ayudas en salud, educación, empleo y vivienda. Cubre hechos desde el 1 de enero de 1960 y fija el 11 de marzo como día de reconocimiento de las víctimas.",
+      "claro": "Para recibir las ayudas, el Estado tiene que haber reconocido antes a la persona como víctima. Las otras dos leyes son la de industria y fomento empresarial (Ley Foral 18/2026) y un cambio en la ley de patrimonio de Navarra (Ley Foral 19/2026).",
+      "src": "BOE y La Administración al Día (INAP)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27603",
+      "tipo": "oficial",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ],
+      "ccaa": [
+       "navarra"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "Hoy, 1 de enero, no hay BOE, y los boletines autonómicos descargados esta mañana son los de ayer o anteriores; el de Aragón dio error. No hemos podido abrir los textos del BOE de ayer: lo que contamos sale de sus títulos y, en el caso de Navarra, del resumen de la ley de La Administración al Día (INAP). Sobre la ronda de Feijóo, las fuentes no coinciden en si irán el PNV, Coalición Canaria y Junts.",
+      "claro": "Cuando el PNV, Coalición Canaria y Junts confirmen qué harán, lo contaremos. El texto que vale es siempre el publicado en cada boletín oficial.",
+      "src": "BOE",
+      "url": "https://www.boe.es/boe/dias/2026/12/31/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-31",
   "titular": "Último día de 2026: mañana suben el salario mínimo y las pensiones, y la rebaja de la gasolina baja a 15 céntimos. PP y Vox siguen negociando a 12 días de la investidura de Feijóo.",
   "resumen": [
