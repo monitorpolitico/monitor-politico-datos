@@ -31,5 +31,6 @@
 {"fecha":"2026-12-29","tipo":"diario","variante":"color"},
 {"fecha":"2026-12-30","tipo":"diario","variante":"claro"},
 {"fecha":"2026-12-31","tipo":"diario","variante":"color"},
-{"fecha":"2027-01-01","tipo":"diario","variante":"claro"}
+{"fecha":"2027-01-01","tipo":"diario","variante":"claro"},
+{"fecha":"2027-01-02","tipo":"semana","variante":"oscuro"}
 ]

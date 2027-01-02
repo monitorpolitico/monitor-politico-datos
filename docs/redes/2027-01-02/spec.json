@@ -1,0 +1,85 @@
+{
+ "fecha": "Semana del 28 de diciembre al 2 de enero",
+ "variante": "oscuro",
+ "portada": {
+  "titular": "¿Cobras el salario mínimo? Desde enero, 1.286 € y sin retención de IRPF",
+  "sub": "Lo más importante de la semana en política, con fuentes.",
+  "grafico": {"tipo": "cifra", "valor": "1.286", "unidad": "euros al mes", "texto": "El salario mínimo de 2027, en 14 pagas"}
+ },
+ "claves": [
+  {
+   "icono": "trabajo",
+   "etq": "Sueldos",
+   "titular": "Salario mínimo: 1.286 € y sin retención de IRPF",
+   "txt": "Desde el 1 de enero sube un 5,3%: 65 euros más al mes en 14 pagas. Las pensiones suben un 3,5%.",
+   "claro": "Sin retención: la empresa ya no te descuenta cada mes una parte del sueldo para Hacienda a cuenta del IRPF.",
+   "fuente": "BOE y Cuestiones Laborales"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Investidura",
+   "titular": "Feijóo irá a la investidura el 12 y el 13 de enero",
+   "txt": "El Rey lo propuso el martes, después de reunirse con los partidos. Vox dice que sus 52 diputados votarán a favor; con UPN suman 186 de 350.",
+   "claro": "PP y Vox siguen sin cerrar su acuerdo: falta saber si Vox entra en el Gobierno.",
+   "fuente": "Hoy Aragón, EDATV y Qué!"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Presupuestos",
+   "titular": "El Estado empieza 2027 sin presupuestos nuevos",
+   "txt": "Sigue con los de 2023, prorrogados por cuarta vez. Cataluña, la Comunitat Valenciana, Baleares, Murcia y Cantabria tampoco tienen cuentas nuevas.",
+   "claro": "Prorrogar es seguir con las cuentas del último año aprobado. Asturias aprobó las suyas el lunes.",
+   "fuente": "EFE"
+  },
+  {
+   "icono": "mundo",
+   "etq": "Internacional",
+   "titular": "EE. UU. ataca Cuba y, con Israel, vuelve a atacar Irán",
+   "txt": "El lunes atacó el puerto de La Habana; la UE, con España, pidió “máxima moderación”. En la noche del viernes al sábado atacaron Irán, que respondió con misiles.",
+   "claro": "El lunes se verá si sube el petróleo. La rebaja de la gasolina y el diésel sigue hasta el 31 de enero.",
+   "fuente": "EFE y Europa Press"
+  },
+  {
+   "icono": "energia",
+   "etq": "Recibos",
+   "titular": "La tarifa regulada del gas sube un 8,5% de media",
+   "txt": "Es la tarifa de último recurso, la que fija el Gobierno, de enero a marzo. Y la cotización del MEI para las pensiones pasa al 1% del sueldo.",
+   "claro": "La rebaja del impuesto de la gasolina bajó a 15 céntimos por litro; la del diésel sigue en 20.",
+   "fuente": "BOE"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "video": {
+  "busqueda": "salario mínimo 2027",
+  "gancho": "¿Cobras el salario mínimo? Esto cambia en tu nómina de enero",
+  "sub": "Lo que te afecta de esta semana, con fuentes.",
+  "claves": [1],
+  "compartir": "Mándaselo a quien cobra el salario mínimo",
+  "narracion": [
+   "¿Cobras el salario mínimo? Esto cambia en tu nómina de enero.",
+   "Salario mínimo: mil doscientos ochenta y seis euros al mes, y sin retención. La empresa ya no te descuenta cada mes una parte del sueldo para Hacienda a cuenta del impuesto de la renta.",
+   "Mándaselo a quien cobra el salario mínimo. Enlace en la biografía."
+  ]
+ },
+ "instagram": {
+  "texto": "Salario mínimo 2027: desde el 1 de enero es de 1.286 euros al mes en 14 pagas, y quien lo cobra deja de tener retención de IRPF en la nómina. Es lo que más te toca de la semana en política. Además, las pensiones suben un 3,5%, la tarifa regulada del gas sube un 8,5% de media y la rebaja del impuesto de la gasolina baja a 15 céntimos por litro (la del diésel sigue en 20).\n\nTambién esta semana: el Rey propuso a Feijóo como candidato y la investidura será el 12 y el 13 de enero; el Estado empieza 2027 con los presupuestos de 2023 prorrogados; y Estados Unidos atacó Cuba y, con Israel, volvió a atacar Irán, que respondió con misiles.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#salariominimo #irpf #investidura #política #España",
+  "alt": [
+   "Portada, fondo oscuro: ¿Cobras el salario mínimo? Desde enero, 1.286 euros y sin retención de IRPF. Semana del 28 de diciembre al 2 de enero. Lo más importante de la semana en política, con fuentes. En grande, la cifra 1.286 euros al mes: el salario mínimo de 2027, en 14 pagas.",
+   "Sueldos: el salario mínimo sube a 1.286 euros al mes y quien lo cobra deja de tener retención de IRPF. Desde el 1 de enero sube un 5,3%, 65 euros más al mes en 14 pagas, y las pensiones suben un 3,5%. Sin retención, la empresa ya no descuenta cada mes una parte del sueldo para Hacienda.",
+   "Investidura: Feijóo irá a la investidura el 12 y el 13 de enero. El Rey lo propuso el martes, después de reunirse con los partidos. Vox dice que sus 52 diputados votarán a favor y con UPN suman 186 de 350. PP y Vox siguen sin cerrar su acuerdo.",
+   "Presupuestos: el Estado empieza 2027 con los presupuestos de 2023, prorrogados por cuarta vez. Cataluña, la Comunitat Valenciana, Baleares, Murcia y Cantabria tampoco tienen cuentas nuevas. Asturias aprobó las suyas el lunes.",
+   "Internacional: Estados Unidos atacó el lunes el puerto de La Habana y la UE, con España, pidió máxima moderación. En la noche del viernes al sábado, Estados Unidos e Israel atacaron Irán, que respondió con misiles. El lunes se verá si sube el petróleo; la rebaja de los carburantes sigue hasta el 31 de enero.",
+   "Recibos: la tarifa regulada del gas sube un 8,5% de media de enero a marzo, y la cotización del MEI para las pensiones pasa al 1% del sueldo. La rebaja del impuesto de la gasolina bajó a 15 céntimos por litro y la del diésel sigue en 20.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Salario mínimo 2027: 1.286 € al mes y sin retención de IRPF en la nómina",
+  "texto": "Salario mínimo 2027: desde enero son 1.286 euros al mes en 14 pagas, y quien lo cobra deja de tener retención de IRPF. La empresa ya no le descuenta cada mes una parte del sueldo para Hacienda. #salariominimo #smi #irpf #nomina"
+ }
+}
