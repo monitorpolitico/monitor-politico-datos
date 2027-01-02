@@ -1,6 +1,6 @@
 {
  "fecha": "2027-01-02",
- "generado": "2027-01-02T07:35:08+00:00",
+ "generado": "2027-01-02T12:35:19+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -49,7 +49,7 @@
    "portada": "https://www.boa.aragon.es/",
    "items": [],
    "errores": [
-    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-200&SEC=OPENDATABOAXML&OUTPUTMODE=XML&SEPARADOR=&PUBL-C={AAAAMMDD}: <urlopen error [Errno 104] Connection reset by peer>"
+    "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-200&SEC=OPENDATABOAXML&OUTPUTMODE=XML&SEPARADOR=&PUBL-C={AAAAMMDD}: undefined entity: line 4, column 12"
    ],
    "estado": "error"
   },
@@ -417,8 +417,93 @@
   "madrid": {
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "Convenio colectivo – Resolución de 3 de diciembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del convenio colectivo de la empresa Clece Personal de Limpieza del Centro de Trabajo Hospital Universitario “Príncipe de Asturias” de Alcalá de Henares (Código número 28100451012014) Orden Nº 1 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-1 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-1",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio colectivo – Resolución de 11 de diciembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del convenio colectivo de la Federación Española de Municipios y Provincias (Código número 28001652011986) Orden Nº 2 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-2 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-2",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio colectivo – Resolución de 11 de diciembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del convenio colectivo de la empresa Mancomunidad de Servicios Sociales del Este de Madrid (MISSEM) (Código número 28104492012026) Orden Nº 3 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-3 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-3",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio colectivo – Resolución de 11 de diciembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del acuerdo de modificación del convenio colectivo de la empresa Gefco España, S. A. (Madrid) (Código número 28004722011987) Orden Nº 4 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-4 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-4",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio colectivo – Resolución de 11 de diciembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del convenio colectivo del Sector Transporte de Mercancías por Carretera y Operadores de Transporte de la Comunidad de Madrid, suscrito por las organizaciones empresariales COMAT y UNO y por las representaciones sindicales UGT y CC. OO (Código número 28004115011982) Orden Nº 5 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-5 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-5",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio colectivo – Resolución de 11 de diciembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del convenio colectivo de la empresa Taller de Editores, S. A (Código número 28011232012000) Orden Nº 6 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-6 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-6",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 2 de diciembre de 2026, entre la Comunidad de Madrid (Instituto Regional de Seguridad y Salud en el Trabajo) y la Asociación de Empresas de la Construcción de Madrid (AECOM), la Federación de Comisiones Obreras del Hábitat y la Federación de Industria, Construcción y Agro de la Unión General de Trabajadores (UGT-FICA), para la realización durante 2027 de actuaciones conjuntas de prevención de riesgos laborales en el sector de la construcción Orden Nº 7 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-7 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad",
+     "url": "https://www.bocm.es/bocm-20270102-7",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de colaboración de 5 de octubre de 2026, entre la Agencia de Ciberseguridad de la Comunidad de Madrid y el Ayuntamiento de Pozuelo del Rey, con población inferior a 20.000 habitantes, para el apoyo y asistencia en materia de ciberseguridad vinculada a la administración electrónica municipal Orden Nº 8 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-8 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-8",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 16 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Vivienda, Transportes e Infraestructuras y la Agencia de Vivienda Social de la Comunidad de Madrid, y el Ayuntamiento de Valdemoro, por el que se determinan las condiciones para la adjudicación de la promoción de 39 viviendas en la parcela RC-II 5 del Plan Parcial UDE Oeste-Este de Valdemoro, cofinanciada en el marco del Plan Estatal para el Acceso a la Vivienda 2022-2025 Orden Nº 9 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-9 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de",
+     "url": "https://www.bocm.es/bocm-20270102-9",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 11 de diciembre de 2026, de modificación y prórroga del Convenio entre la Comunidad de Madrid, a través de la Consejería de Familia, Juventud y Asuntos Sociales, el Ayuntamiento de Fuenlabrada, para articular la atención a personas mayores en el Centro de Día Ayuntamiento de Fuenlabrada Ramón Rubial Orden Nº 10 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-10 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-10",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 11 de diciembre de 2026, de modificación y prórroga del convenio de colaboración entre la Comunidad de Madrid, a través de la Consejería de Familia, Juventud y Asuntos Sociales, y el Ayuntamiento de Navalcarnero. para articular la atención a personas mayores en el Centro de día municipal Mariana de Austria de Navalcarnero Orden Nº 11 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-11 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-11",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda segunda de 11 de diciembre de 2026, de prórroga del convenio de colaboración entre la Comunidad de Madrid, a través de la Consejería de Familia, Juventud y Asuntos Sociales, y la Mancomunidad de Servicios Sierra Norte, para articular la atención a personas mayores en el alojamiento para personas mayores en el entorno rural de Gargantilla de Lozoya Orden Nº 12 del Boletín Nº 1 / año 2027 con CVE BOCM-20270102-12 publicado el Sábado, Enero 2, 2027 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20270102-12",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "murcia": {
    "boletin": "BORM",
