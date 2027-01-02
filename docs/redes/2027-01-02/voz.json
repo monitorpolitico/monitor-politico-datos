@@ -1,0 +1,33 @@
+{
+ "voz": "Max - Elegant Narration",
+ "modelo": "eleven_v4",
+ "estado": "ok",
+ "duracion_s": 19.5,
+ "caracteres": 312,
+ "piezas": [
+  {
+   "tipo": "portada",
+   "texto": "¿Cobras el salario mínimo? Esto cambia en tu nómina de enero.",
+   "archivo": "voz/escena-01-8f019ef99b0c.mp3",
+   "audio_s": 3.49,
+   "pantalla_s": 4.2,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "clave",
+   "texto": "Salario mínimo: mil doscientos ochenta y seis euros al mes, y sin retención. La empresa ya no te descuenta cada mes una parte del sueldo para Hacienda a cuenta del impuesto de la renta.",
+   "archivo": "voz/escena-02-f4604542ecb7.mp3",
+   "audio_s": 10.04,
+   "pantalla_s": 10.97,
+   "sincronia": "tts"
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien cobra el salario mínimo. Enlace en la biografía.",
+   "archivo": "voz/escena-03-a5f1466c6b64.mp3",
+   "audio_s": 3.64,
+   "pantalla_s": 4.3,
+   "sincronia": "tts"
+  }
+ ]
+}
