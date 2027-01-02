@@ -1,18 +1,18 @@
 {
- "actualizado": "2027-01-01",
+ "actualizado": "2027-01-02",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,470",
+   "valor": "1,477",
    "u": "€ por litro",
-   "fecha": "2027-01-01",
-   "cambio": "3,4 céntimos más que el 28 de diciembre (1,436, con datos de otra fuente). Desde hoy, la rebaja del impuesto de la gasolina baja de 20 a 15 céntimos por litro",
+   "fecha": "2027-01-02",
+   "cambio": "0,6 céntimos más que el día anterior (1,471) y 4,1 más que una semana antes (1,436). Desde el 1 de enero, la rebaja del impuesto de la gasolina es de 15 céntimos por litro, 5 menos que en diciembre",
    "tend": "sube",
    "fuente": {
-    "t": "Precios que las gasolineras comunican al Ministerio para la Transición Ecológica, vía Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-hoy-1-enero-2027/"
+    "t": "Geoportal de Gasolineras del Ministerio para la Transición Ecológica, vía Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-sabado-2-de-enero-el-ano-comienza-con-subidas-en-los-carburantes.html"
    }
   },
   {
@@ -20,12 +20,12 @@
    "n": "Diésel",
    "valor": "1,597",
    "u": "€ por litro",
-   "fecha": "2027-01-01",
-   "cambio": "Casi igual: 0,4 céntimos menos que el 28 de diciembre (1,601, con datos de otra fuente). La rebaja del diésel sigue en 20 céntimos por litro",
+   "fecha": "2027-01-02",
+   "cambio": "Igual que el día anterior y 0,5 céntimos menos que una semana antes (1,602). La rebaja del diésel sigue en 20 céntimos por litro",
    "tend": "igual",
    "fuente": {
-    "t": "Precios que las gasolineras comunican al Ministerio para la Transición Ecológica, vía Demócrata",
-    "url": "https://www.democrata.es/economia/precio-gasolina-diesel-hoy-1-enero-2027/"
+    "t": "Geoportal de Gasolineras del Ministerio para la Transición Ecológica, vía Vozpópuli",
+    "url": "https://www.vozpopuli.com/economia/energia/precio-de-la-gasolina-y-el-diesel-hoy-sabado-2-de-enero-el-ano-comienza-con-subidas-en-los-carburantes.html"
    }
   },
   {
@@ -34,7 +34,7 @@
    "valor": "90,33",
    "u": "dólares por barril",
    "fecha": "2026-12-31",
-   "cambio": "Sube un 7,13% en la última sesión del año, por el temor a nuevos ataques entre Estados Unidos e Irán. En todo 2026 ha subido un 48,4% (cerró 2025 en 60,85 dólares)",
+   "cambio": "Sube un 7,13% en la última sesión del año, por el temor a nuevos ataques entre Estados Unidos e Irán. En todo 2026 ha subido un 48,4% (cerró 2025 en 60,85 dólares). Los mercados no abren hasta el lunes 4: será la primera sesión después de los nuevos ataques de Estados Unidos e Israel contra Irán",
    "tend": "sube",
    "fuente": {
     "t": "EFE (Infobae), contrato de marzo en el mercado de Londres",
@@ -69,6 +69,18 @@
   }
  ],
  "noticias": [
+  {
+   "id": "iran-ataques-2-enero-2027",
+   "fecha": "2027-01-02",
+   "region": "Oriente Medio",
+   "tema": "seguridad",
+   "titular": "Estados Unidos e Israel vuelven a atacar Irán y rompen el alto el fuego de abril",
+   "txt": "En la noche del viernes al sábado, Estados Unidos e Israel lanzaron ataques conjuntos contra Irán, con explosiones en Teherán, Mashad, Isfahán, Karaj y otras ciudades, según medios iraníes y EFE. Trump confirmó un ataque “con misiles, aviones y drones”. Son los primeros desde el alto el fuego de abril de 2026. Irán respondió con misiles y drones contra Israel; según la Guardia Revolucionaria, también contra bases de Estados Unidos en Emiratos Árabes Unidos, Catar, Kuwait y Arabia Saudí. En Dubái murió una persona por los restos de un misil, según Europa Press. La Guardia Revolucionaria ordenó a los petroleros no atracar en los puertos del golfo Pérsico y del golfo de Omán.",
+   "claro": "Cómo afecta a España: los mercados del petróleo están cerrados el fin de semana y el lunes 4 se verá cómo reacciona el Brent, que ya subió un 48% en 2026 por la guerra y por el poco tráfico de petroleros en Ormuz. Si el petróleo sube, la gasolina y el diésel suelen encarecerse en los días siguientes. La rebaja del impuesto de los carburantes sigue hasta el 31 de enero.",
+   "src": "EFE y Europa Press (Infobae)",
+   "url": "https://www.infobae.com/america/agencias/2027/01/02/trump-confirma-ataques-con-drones-cazas-y-misiles-contra-iran-y-urge-al-congreso-a-actuar/",
+   "tipo": "prensa"
+  },
   {
    "id": "veto-gnl-ruso-1-enero-2027",
    "fecha": "2027-01-01",
@@ -236,18 +248,6 @@
    "src": "EFE (Infobae) y Campo de Gibraltar 24h",
    "url": "https://www.infobae.com/espana/agencias/2026/12/09/fabian-picardo-dejara-el-cargo-de-ministro-principal-de-gibraltar-el-17-de-diciembre/",
    "tipo": "prensa"
-  },
-  {
-   "id": "pesca-acuerdo-2027",
-   "fecha": "2026-12-16",
-   "region": "Unión Europea",
-   "tema": "ue",
-   "titular": "La UE fija la pesca de 2027: 140 días de media en el Mediterráneo para los barcos españoles",
-   "txt": "Los ministros de Pesca de la UE llegaron a un acuerdo esta madrugada en Bruselas, tras dos días de negociación. Los barcos españoles del Mediterráneo podrán faenar de media 140 días por barco en 2027, tres menos que este año; la Comisión Europea proponía 97 para el arrastre. Parte de esos días se recuperan con medidas como vedas o artes de pesca más selectivas. En el Atlántico, la cuota de merluza sur baja un 15% (la propuesta era un 20%) y la de lenguado del golfo de Vizcaya, un 9%. España apoyó el acuerdo del Mediterráneo y votó en contra del reparto del Atlántico.",
-   "claro": "Afecta a los barcos españoles que pescan en el Mediterráneo y en el Atlántico desde el 1 de enero. La sardina ibérica y la del golfo de Vizcaya seguirán sin cuotas hasta 2029.",
-   "src": "The Objective",
-   "url": "https://theobjective.com/economia/2026-12-16/ue-cuotas-pesqueras-mediterraneo/",
-   "tipo": "prensa"
   }
  ],
  "cadenas": [
@@ -313,8 +313,8 @@
    "txt": "Próxima reunión del BCE sobre los tipos de interés. Según idealista, el mercado espera otra subida, hasta el 3%, en el primer trimestre de 2027."
   },
   {
-   "fecha": "",
-   "txt": "Negociaciones entre Irán y Estados Unidos: un acuerdo que reabra Ormuz abarataría el petróleo; un nuevo ataque lo encarecería."
+   "fecha": "2027-01-04",
+   "txt": "Guerra con Irán: el lunes 4 abren los mercados después de los nuevos ataques de Estados Unidos e Israel. Qué pasa con el petróleo y con el paso de petroleros por Ormuz."
   },
   {
    "fecha": "",

@@ -1,5 +1,158 @@
 [
  {
+  "fecha": "2027-01-02",
+  "titular": "Estados Unidos e Israel vuelven a atacar Irán, que responde con misiles. En España, quien cobra el salario mínimo deja de tener retención de IRPF, y Casa 47, la empresa pública de vivienda, solo ha alquilado 125 de los 1.577 pisos que ha ofrecido.",
+  "resumen": [
+   "Estados Unidos e Israel volvieron a atacar Irán en la noche del viernes al sábado. Irán ha respondido con misiles y drones contra Israel y contra bases de Estados Unidos en el Golfo.",
+   "El petróleo no cotiza hasta el lunes: entonces se verá si sube. La rebaja del impuesto de los carburantes sigue hasta el 31 de enero.",
+   "Desde este mes, quien cobra el salario mínimo (1.286 euros al mes) deja de tener retención de IRPF en la nómina.",
+   "Casa 47, la empresa pública de vivienda del Estado, ha firmado 125 alquileres en un año, de 1.577 pisos ofrecidos. Su cuarta convocatoria, de 312 pisos en seis comunidades, está abierta hasta el 20 de enero.",
+   "El BOE de hoy no trae leyes ni decretos; publica el resultado oficial de las elecciones del 29 de noviembre. PP y Vox siguen negociando a diez días de la investidura de Feijóo."
+  ],
+  "semana": {
+   "desde": "2026-12-28",
+   "hasta": "2027-01-02",
+   "titular": "El Rey propone a Feijóo, que irá a la investidura el 12 y el 13 de enero; suben el salario mínimo y las pensiones, y el Estado empieza 2027 sin presupuestos nuevos.",
+   "puntos": [
+    "El martes 29, después de reunirse con los partidos, el Rey propuso a Alberto Núñez Feijóo (PP) como candidato a presidente. El debate de investidura será el 12 y el 13 de enero. Vox dice que sus 52 diputados votarán a favor; con UPN suman 186 de 350. PP y Vox siguen sin cerrar su acuerdo.",
+    "El viernes 1 de enero, el salario mínimo subió a 1.286 euros al mes y las pensiones, un 3,5%. Quien cobra el salario mínimo deja de tener retención de IRPF. La rebaja del impuesto de la gasolina bajó a 15 céntimos por litro; la del diésel sigue en 20.",
+    "El Estado empieza 2027 con los presupuestos de 2023, prorrogados por cuarta vez. Cataluña, la Comunitat Valenciana, Baleares, Murcia y Cantabria también siguen con presupuestos anteriores. Asturias aprobó los suyos el lunes 28.",
+    "El lunes 28, Estados Unidos atacó el puerto de La Habana (Cuba); la Unión Europea, con la firma de España, pidió “máxima moderación”. En la noche del viernes al sábado, Estados Unidos e Israel volvieron a atacar Irán, que respondió con misiles.",
+    "Desde el 1 de enero, la tarifa regulada del gas sube de media un 8,5% y la cotización del MEI para las pensiones pasa al 1% del sueldo. Feijóo se reunirá con los grupos el jueves 7, el mismo día que la Mesa del Congreso valide los grupos parlamentarios."
+   ]
+  },
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "Desde enero, quien cobra el salario mínimo deja de tener retención de IRPF en la nómina: la empresa ya no le descuenta cada mes una parte del sueldo para Hacienda a cuenta del impuesto. El salario mínimo de 2027 es de 1.286 euros al mes en 14 pagas, 18.004 euros al año. Lo permite una deducción de 1.033,58 euros al año para quien gane hasta esa cifra, que se va reduciendo hasta desaparecer en los 23.171,89 euros. La aprobó el Gobierno en el Real Decreto-ley 38/2026, convalidado en noviembre.",
+      "claro": "Si cobras el salario mínimo, tu nómina de enero debería salir algo más alta: además de la subida de 65 euros al mes, no te retienen IRPF. Hace falta no tener más de 6.500 euros al año de otros ingresos. Según Qué!, Hacienda calcula que afecta a unos 2,7 millones de personas.",
+      "src": "Cuestiones Laborales, Qué! y EFE (Infobae)",
+      "url": "https://www.cuestioneslaborales.es/smi-2027-sin-retencion-irpf-deduccion-rendimientos-trabajo/",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo",
+       "impuestos"
+      ]
+     },
+     {
+      "txt": "Casa 47, la empresa pública estatal de vivienda, ha firmado 125 contratos de alquiler asequible en su primer año, de 1.577 viviendas que ha ofrecido en convocatorias públicas desde diciembre de 2025. Son datos de su Portal de Transparencia publicados por Europa Press. De las 2.467 viviendas que tiene, un 5% está alquilado. La cuarta convocatoria, de 312 viviendas en Galicia, la Comunitat Valenciana, Cataluña, Murcia, Castilla-La Mancha y Baleares, está abierta hasta el 20 de enero.",
+      "claro": "Casa 47 alquila pisos públicos a precio asequible. Si buscas piso en alguna de esas seis comunidades, puedes apuntarte a la convocatoria hasta el 20 de enero. Los datos publicados no explican por qué se han firmado tan pocos contratos.",
+      "src": "Europa Press (Infobae)",
+      "url": "https://www.infobae.com/espana/2027/01/01/casa-47-ha-firmado-solo-125-alquileres-asequible-en-un-ano-pese-a-ofertar-mas-de-1500-viviendas-publicas/",
+      "tipo": "prensa",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "galicia",
+       "valenciana",
+       "cataluna",
+       "murcia",
+       "castillalamancha",
+       "baleares"
+      ]
+     },
+     {
+      "txt": "El BOE de hoy no trae disposiciones generales (leyes, decretos u órdenes). Publica el resumen oficial de los resultados de las elecciones al Congreso y al Senado del 29 de noviembre, de la Junta Electoral Central; una convocatoria de oposiciones al Cuerpo de Subinspectores Laborales, que vigilan que se cumplan las normas de empleo y de Seguridad Social, y la lista de sanciones de más de un millón de euros de la Agencia Española de Protección de Datos.",
+      "claro": "Con su publicación en el BOE, el resultado de las elecciones queda como oficial. Si te interesan las oposiciones de subinspector laboral, las plazas y el plazo para apuntarse están en la convocatoria.",
+      "src": "BOE",
+      "url": "https://www.boe.es/boe/dias/2027/01/02/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones",
+       "trabajo"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "PP y Vox siguen sin acuerdo cerrado a diez días del debate de investidura de Alberto Núñez Feijóo, el 12 y el 13 de enero. Según Qué!, Santiago Abascal dice que el acuerdo de programa está “a la mitad” y da las mismas posibilidades a tres salidas: un Gobierno de coalición, un acuerdo de programa con apoyo desde fuera, o votar la investidura y negociar ley a ley. Según Libertad Digital, Vox no acepta comprometerse a aprobar cuatro presupuestos: quiere negociarlos “uno a uno”.",
+      "claro": "Vox ya ha dicho que sus 52 diputados votarán a favor de Feijóo. PP, Vox y UPN suman 186 de los 350 diputados, más de los 176 que hacen falta en la primera votación. Lo que falta por saber es si Vox entra en el Gobierno.",
+      "src": "Qué! y Libertad Digital",
+      "url": "https://www.que.es/2027/01/02/investidura-feijoo-pacto-pp-vox-3/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Hasta el lunes 4, los partidos pueden registrar sus grupos en el Congreso. Según El Debate, serán diez: PP, PSOE y Vox; Frente Amplio, ERC, EH Bildu y Junts; PNV con Coalición Canaria; Adelante Andalucía con el BNG, y el Grupo Mixto, con Compromís, Podemos y UPN. El jueves 7, la Mesa del Congreso decidirá si los acepta, dónde se sienta cada uno y cuánto dinero recibe. El PP propone bajar a la mitad la parte fija de la subvención, que era de 364.160 euros al año por grupo, y mejorar la parte que va por diputado.",
+      "claro": "Tener grupo propio da más tiempo para hablar en los debates, dinero y puestos en las comisiones. Según El Debate, algunos partidos con pocos diputados se quejaron ante el Rey de la propuesta sobre la subvención.",
+      "src": "El Debate",
+      "url": "https://www.eldebate.com/espana/20270101/congreso-ultima-detalles-organizativos-antes-investidura-grupos-batalla-asientos_497166.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "dinero"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "El boletín del País Vasco ha publicado la Ley 7/2026, de medidas urgentes para simplificar y agilizar los trámites de la Administración para la actividad económica, y una subida adicional del 0,5% en los sueldos de 2026 del personal del sector público vasco.",
+      "claro": "La ley pretende que la Administración vasca tarde menos en los trámites que piden las empresas. La subida del 0,5% es para quienes trabajan en el sector público vasco y se suma a la que ya tenían este año.",
+      "src": "Boletín Oficial del País Vasco",
+      "url": "https://www.euskadi.eus/y22-bopv/es/bopv2/datos/2026/12/2605490a.shtml",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones",
+       "trabajo"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
+     },
+     {
+      "txt": "El boletín de la Junta de Andalucía del 31 de diciembre convoca para 2027 las ayudas de la Línea 2 para fomentar el trabajo autónomo. También aprueba los planes de gestión de la Agencia Tributaria de Andalucía (2027-2030) y del Servicio Andaluz de Empleo (2027-2028).",
+      "claro": "Si eres autónomo en Andalucía, en la convocatoria puedes ver si cumples los requisitos de estas ayudas.",
+      "src": "Boletín Oficial de la Junta de Andalucía",
+      "url": "https://www.juntadeandalucia.es/boja/2026/251/4.html",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo"
+      ],
+      "ccaa": [
+       "andalucia"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "A la hora de cerrar este resumen no hemos encontrado ninguna reacción del Gobierno en funciones ni de los partidos a los nuevos ataques contra Irán. Trump dice que uno de los objetivos era una reunión del líder supremo iraní, Mojtaba Jamenei, con altos mandos militares; Irán no ha dicho qué les ha pasado. Tampoco se sabe cuántas víctimas ha habido.",
+      "claro": "Lo que pase con el petróleo se verá el lunes, cuando vuelvan a abrir los mercados. Lo seguimos en la sección Internacional.",
+      "src": "Europa Press y EFE (Infobae)",
+      "url": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
+      "tipo": "prensa",
+      "temas": [
+       "energia"
+      ]
+     },
+     {
+      "txt": "La descarga automática del BOE no se hizo a primera hora y la hemos lanzado a mano. No hemos podido abrir sus textos: lo que contamos sale de los títulos. No sabemos cuántas plazas tiene la convocatoria de subinspectores ni qué empresas ha sancionado Protección de Datos. El boletín de Aragón dio error y casi todos los boletines autonómicos descargados son de días anteriores.",
+      "claro": "El texto que vale es siempre el que publica cada boletín oficial.",
+      "src": "BOE",
+      "url": "https://www.boe.es/boe/dias/2027/01/02/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2027-01-01",
   "titular": "Año nuevo sin presupuestos nuevos: el Estado, Cataluña, la Comunitat Valenciana, Baleares, Murcia y Cantabria empiezan 2027 con cuentas prorrogadas. Feijóo se reunirá con los grupos el 7 de enero, antes de su investidura.",
   "resumen": [
