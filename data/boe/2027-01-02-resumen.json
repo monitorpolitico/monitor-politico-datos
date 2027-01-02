@@ -1,0 +1,16 @@
+{
+ "fecha": "2027-01-02",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20270102",
+ "formato": "json",
+ "total_items": 147,
+ "seccion_I": [],
+ "secciones": [
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "IV. Administración de Justicia",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2027-01-02T08:35+01:00"
+}
